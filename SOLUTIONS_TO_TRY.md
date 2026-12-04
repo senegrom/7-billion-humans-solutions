@@ -406,11 +406,11 @@ parked long shot moves in a figure its entry quotes.
 2. **Only if item 1 kept its command:** the Year 16 four (record 6) and
    the Year 15 five (records 8 and 6), each a couple of short runs.
 3. **Speed tie-breaks**, each with the incumbent control run first,
-   every run under a minute and a half: Year 58 at 97, Year 59 at 132,
-   Year 38 at 140, Year 21 at 40, Year 40 at 120 (then 123), Year 29
-   at 199, Year 30 at 216 (then 217), Year 66 at 231, then Year 40 at
-   93 (yifeixuer's 2018 program, which the model now reads level with
-   the incumbent, 36 s by the game's rule).
+   every run under a minute and a half: Year 58 at 97, Year 59 at 128
+   (then 130), Year 38 at 140, Year 21 at 40, Year 40 at 120 (then
+   123), Year 29 at 199, Year 30 at 216 (then 217), Year 66 at 231,
+   then Year 40 at 93 (yifeixuer's 2018 program, which the model now
+   reads level with the incumbent, 36 s by the game's rule).
 4. Optional control: the Year 15 community six, already the Solutions50+
    row on public evidence (16/25 live); about 68% here.  Skip it if the
    Year 15 five in item 2 completes.
@@ -446,7 +446,13 @@ tie-break at size 199 and the Year 58 and Year 40 ones followed on
 2026-11-23, the Year 59, Year 30 and Year 66 ones on 2026-11-24.
 Where a level's runs do not vary, a candidate is also run on the
 game's own code; the entries say where that has been done, and Year
-38's and Year 66's rest on the model alone.
+38's and Year 66's rest on the model alone.  On 2026-12-03 the scan ran
+again on the re-measured model, wider (any two commands, three in a
+short program), and found no further trim.  Since 2026-12-04 a second
+search rewrites the programs of the levels whose runs do not vary
+(a test changed, two branches joined, a command moved) and keeps what
+the model runs in the incumbent's frames or fewer; the Year 59
+tie-break at 128 is its first entry.
 
 ### [ ] Year 23 - Sorting Hall - paste test for a command the editor lacks at size 2 📋
 
@@ -551,25 +557,40 @@ game's own code; the entries say where that has been done, and Year
   2-second runs; discard it on any displayed-speed regression.
 - Result: _not yet tested in the game_.
 
-### [ ] Year 59 - Glory Hole - speed tie-break at size 132
+### [ ] Year 59 - Glory Hole - speed tie-break at size 128 (fallbacks 130, 132)
 
-- **Paste-ready program:** [SolutionsToTry/Year 59 - Glory Hole - speed tie-break at size 132.txt](<SolutionsToTry/Year 59 - Glory Hole - speed tie-break at size 132.txt>)
+- **Paste-ready program:** [SolutionsToTry/Year 59 - Glory Hole - speed tie-break at size 128.txt](<SolutionsToTry/Year 59 - Glory Hole - speed tie-break at size 128.txt>)
+- **Fallback (size 130):** [SolutionsToTry/Year 59 - Glory Hole - speed tie-break fallback at size 130.txt](<SolutionsToTry/Year 59 - Glory Hole - speed tie-break fallback at size 130.txt>)
+- **Second fallback (size 132):** [SolutionsToTry/Year 59 - Glory Hole - speed tie-break at size 132.txt](<SolutionsToTry/Year 59 - Glory Hole - speed tie-break at size 132.txt>)
 - Goal: retain the displayed 6 while reducing the size from 134 to
-  **132** (commonnickname's program).
-- Exact edit: in the `mem1 = foreachdir n:` block that follows the
-  label `c:`, the last `else:` branch is `step nw`, `step nw`,
-  `step w`; delete the two `step nw`.
-- Why they can go: one worker takes that branch.  Without the two
+  **128** (commonnickname's program).
+- Exact edit, both in the `mem1 = foreachdir n:` block that follows
+  the label `c:`.  (1) Its first two branches become one: the tests
+  `if mem1 == 1:` and `if mem1 == 2:` are joined into
+  `if mem1 == 1 or mem1 == 2:` over the second branch's body
+  (`step ne`, `step n`, `step e`); one test, the first branch's two
+  steps and its `else:` go, four commands.  (2) The last `else:`
+  branch is `step nw`, `step nw`, `step w`; delete the two `step nw`.
+  The fallback at 130 makes only the first change, the one at 132 only
+  the second.
+- Why they can go: (1) one worker takes each of the two branches, from
+  squares side by side, and both walk into the same hole, the first
+  with `step ne`, `step n`, the second with `step ne`, `step n`,
+  `step e`.  In the joined branch the first worker is gone before the
+  third step comes up, and the other two workers of the block start a
+  tick sooner.  (2) One worker takes the last branch.  Without the two
   steps it steps west, leaves the block and runs on into the section
   under the label `d:`, whose first two `step nw` take it into the same
   hole, three strides either way.
-- Evidence (2026-11-24): on the game's own code it completes after 435
-  ticks (6.96 s) against the record's 429 (6.864 s, the time the table
-  it came from gives), and the model agrees to the tick: 1000/1000
-  plain at 435 frames, and 1000/1000 shuffled.  It is 2.5 frames short
-  of 7 s.
-- Suggested live test: incumbent once as control, then the candidate;
-  6-second runs; discard it if it shows 7.
+- Evidence (2026-12-04): on the game's own code the 128 completes
+  after 435 ticks (6.96 s) and the 130 after 429, the record's own
+  count (6.864 s, the time the table it came from gives); the 132 took
+  435 on 2026-11-24.  The model agrees to the tick, and each of the
+  three wins 1000/1000 plain and 1000/1000 shuffled.  The 128 is
+  2.5 frames short of 7 s; the 130 runs in the record's time.
+- Suggested live test: incumbent once as control, then the 128; if it
+  shows 7, the 130; the 132 only if the 130 does not complete; 6-second
+  runs.
 - Result: _not yet tested in the game_.
 
 ### [ ] Year 38 - Seek and Destroy 3 - speed tie-break at size 140 (fallback 141)
