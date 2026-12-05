@@ -1,0 +1,70 @@
+-- 7 Billion Humans (2059) --
+-- 41: Image Decrypter --
+-- Size 42 Speed 6s --
+
+mem4 = nearest datacube
+step w
+step w
+pickup e
+if myitem == 9:
+	if mem4 == 12:
+		step nw
+		jump a
+	endif
+	jump b
+endif
+if myitem == 11:
+	if nw == worker:
+		step nw
+	else:
+		step s
+	endif
+endif
+if myitem == 7 or
+ myitem == 11:
+	jump d
+endif
+if myitem == 6 or
+ myitem == 12:
+	if mem4 == 11 or
+	 myitem == 12:
+		step sw
+		b:
+		jump e
+	endif
+	jump f
+endif
+if myitem != 5:
+	if myitem == 4:
+		if s == nothing:
+			step nw
+			f:
+			jump h
+		endif
+		jump i
+	endif
+	if myitem == 3:
+		jump j
+	endif
+	if myitem == 1:
+		jump k
+	endif
+	a:
+	step w
+	e:
+	step w
+	step w
+	d:
+	step w
+	h:
+	step w
+endif
+step w
+i:
+step w
+j:
+step w
+step w
+k:
+drop
+mem1 = calc 0 / 0

@@ -408,9 +408,10 @@ parked long shot moves in a figure its entry quotes.
 3. **Speed tie-breaks**, each with the incumbent control run first,
    every run under a minute and a half: Year 58 at 97, Year 59 at 124
    (then 126, 130), Year 38 at 123 (then 125, 140, 141), Year 21 at
-   40, Year 40 at 120 (then 123), Year 29 at 199, Year 30 at 214 (then
-   215, 216), Year 68 at 150 (then 151, 152), Year 66 at 231; then the
-   seven found on 2026-12-05 on
+   40, Year 40 at 120 (then 123), Year 29 at 199, Year 30 at 213 (then
+   214, 215, 216), Year 41 at 42 (then 43), Year 61 at 229 (then 230),
+   Year 68 at 150 (then 151, 152), Year 66 at 231; then the seven found
+   on 2026-12-05 on
    levels whose runs vary, the largest saving first: Year 36 at 182,
    Year 52 at 200, Year 37 at 233, Year 55 at 228, Year 60 at 139,
    Year 42 at 140, Year 62 at 212; then Year 40 at 93 (yifeixuer's
@@ -471,7 +472,12 @@ eight are on levels whose runs vary, so they rest on the model alone
 (Year 68's runs do not vary, and its entry has the counts of the
 game's own code); where an entry says "measured, not derived", the
 record does run what is removed, and the claim is only that 1000 plain
-and 1000 shuffled worlds end as before.
+and 1000 shuffled worlds end as before.  The second search's pass
+over every level, the same day, gave three more: the Year 30 tie-break
+went from 214 to 213, and the Year 41 and Year 61 entries are new.  In
+each a worker looks at the board where the record had it remember an
+answer, and every worker still runs the record's commands in the
+record's order.
 
 ### [ ] Year 23 - Sorting Hall - paste test for a command the editor lacks at size 2 📋
 
@@ -777,40 +783,113 @@ and 1000 shuffled worlds end as before.
   52-second runs.
 - Result: _not yet tested in the game_.
 
-### [ ] Year 30 - Fill the Floor - speed tie-break at size 214 (fallbacks 215, 216)
+### [ ] Year 30 - Fill the Floor - speed tie-break at size 213 (fallbacks 214, 215, 216)
 
-- **Paste-ready program:** [SolutionsToTry/Year 30 - Fill the Floor - speed tie-break at size 214.txt](<SolutionsToTry/Year 30 - Fill the Floor - speed tie-break at size 214.txt>)
-- **Fallback (size 215):** [SolutionsToTry/Year 30 - Fill the Floor - speed tie-break fallback at size 215.txt](<SolutionsToTry/Year 30 - Fill the Floor - speed tie-break fallback at size 215.txt>)
-- **Second fallback (size 216):** [SolutionsToTry/Year 30 - Fill the Floor - speed tie-break fallback at size 216.txt](<SolutionsToTry/Year 30 - Fill the Floor - speed tie-break fallback at size 216.txt>)
+- **Paste-ready program:** [SolutionsToTry/Year 30 - Fill the Floor - speed tie-break at size 213.txt](<SolutionsToTry/Year 30 - Fill the Floor - speed tie-break at size 213.txt>)
+- **Fallback (size 214):** [SolutionsToTry/Year 30 - Fill the Floor - speed tie-break fallback at size 214.txt](<SolutionsToTry/Year 30 - Fill the Floor - speed tie-break fallback at size 214.txt>)
+- **Second fallback (size 215):** [SolutionsToTry/Year 30 - Fill the Floor - speed tie-break fallback at size 215.txt](<SolutionsToTry/Year 30 - Fill the Floor - speed tie-break fallback at size 215.txt>)
+- **Third fallback (size 216):** [SolutionsToTry/Year 30 - Fill the Floor - speed tie-break fallback at size 216.txt](<SolutionsToTry/Year 30 - Fill the Floor - speed tie-break fallback at size 216.txt>)
 - Goal: retain the displayed 81 while reducing the size from 218 to
-  **214** (commonnickname's program).
-- Exact edit, three changes.  (1) The record sets a flag,
-  `if e == nothing:` / `mem2 = nearest wall` / `endif`, and tests it
-  once the worker's next cube is down, with `if mem2 != wall:`.  The
-  flag's two commands go, and the test becomes `if e == datacube:`.
-  (2, 3) Two steps go, each standing between a `takefrom mem4` and a
-  `step mem2`: the first `step se` so placed and the last `step ne`
-  so placed.  The fallback at 215 makes the first change and deletes
-  the `step se`; the one at 216 makes only the first change.
-- Why they can go: (1) three workers come this way one behind the
-  other, and each sets a cube down in one row and its next cube in
-  another, the first of them furthest east both times.  The flag marks
-  that first worker: when its cube is down the square to its east is
-  empty, where each of the other two finds the cube of the worker
-  before it.  Once the next cube is down the same holds again, so the
-  look `e == datacube` tells the three apart as the flag did.  (2, 3)
-  Each step only places its worker before a `step mem2`, which walks
-  it to the cube it remembers either way.
-- Evidence (2026-12-05): on the game's own code the 216 completes
-  after 5,120 ticks, the record's own count (81.92 s, the time the
-  table it came from gives), the 215 after 5,121 and the 214 after
-  5,123.  The model agrees to the tick on all three, in every one of
-  1000 plain runs each, with the same item count (156); shuffled, they
-  win 777, 784 and 778 runs in 1000 against the record's 777.  The
+  **213** (commonnickname's program).
+- Exact edit, four changes.  (1) The record sets a flag, `if e ==
+  nothing:` / `mem2 = nearest wall` / `endif`, and tests it once the
+  worker's next cube is down, with `if mem2 != wall:`.  The flag's two
+  commands go, and the test becomes `if e == datacube:`.  (2, 3) Two
+  steps go, each standing between a `takefrom mem4` and a `step mem2`:
+  the first `step se` so placed and the last `step ne` so placed.  (4) A
+  second flag goes the same way: the `mem3 = nearest wall` under `if w
+  == nothing:` is deleted (the `if` stays, with only its `else:`
+  branch), and the later test `if mem3 == wall:` becomes `if n ==
+  nothing:`.  The fallback at 214 makes (1) to (3), the one at 215 makes
+  (1) and deletes the `step se`, and the one at 216 makes only (1).
+- Why they can go: (1) three workers come this way one behind the other,
+  and each sets a cube down in one row and its next cube in another, the
+  first of them furthest east both times.  The flag marks that first
+  worker: when its cube is down the square to its east is empty, where
+  each of the other two finds the cube of the worker before it.  Once
+  the next cube is down the same holds again, so the look `e ==
+  datacube` tells the three apart as the flag did.  (2, 3) Each step
+  only places its worker before a `step mem2`, which walks it to the
+  cube it remembers either way.  (4) Two workers come to that test on
+  the same square, one after the other, late in the run.  The first, the
+  one the flag marked, finds the square to its north empty and steps
+  onto it; the second finds a cube there.  The look takes 33 ticks where
+  the flag's test took one; both workers have that time to spare.
+- Evidence (2026-12-05): on the game's own code the 216 completes after
+  5,120 ticks, the record's own count (81.92 s, the time the table it
+  came from gives), the 215 after 5,121, and the 214 and the 213 after
+  5,123 each.  The model agrees to the tick on all four, in every one of
+  1000 plain runs each; shuffled, the 216, the 215, the 214 and the 213
+  win 777, 784, 778 and 781 runs in 1000 against the record's 777.  The
   margin is thin: 82 s begins at 5,125 frames, five past the record
   itself.
-- Suggested live test: incumbent once as control, then the 214; if it
-  shows 82, the 215, then the 216; 81-second runs.
+- Suggested live test: incumbent once as control, then the 213; if it
+  shows 82, the 214, then the 215, then the 216; 81-second runs.
+- Result: _not yet tested in the game_.
+
+### [ ] Year 41 - Image Decrypter - speed tie-break at size 42 (fallback 43)
+
+- **Paste-ready program:** [SolutionsToTry/Year 41 - Image Decrypter - speed tie-break at size 42.txt](<SolutionsToTry/Year 41 - Image Decrypter - speed tie-break at size 42.txt>)
+- **Fallback (size 43):** [SolutionsToTry/Year 41 - Image Decrypter - speed tie-break fallback at size 43.txt](<SolutionsToTry/Year 41 - Image Decrypter - speed tie-break fallback at size 43.txt>)
+- Goal: retain the displayed 6 while reducing the size from 44 to **42**
+  (commonnickname's program).
+- Exact edit, two places.  (1) The branch for `myitem == 11` ends in
+  `jump c`, and `c:` stands in the next branch, `if myitem == 7:` / `c:`
+  / `jump d`.  The `jump c` and its label go, and the next test becomes
+  `if myitem == 7 or myitem == 11:`.  (2) The `mem3 = nearest datacube`
+  near the top goes; `if mem3 == 6:` becomes `if nw == worker:` and `if
+  mem3 == 4:` becomes `if s == nothing:`.  The fallback at 43 makes only
+  (1).
+- Why they can go: (1) a worker with an 11 reached `jump d` by way of
+  `c:`; it now leaves its branch, meets the joined test and takes the
+  same `jump d`, and no other worker's test changes its answer.  (2)
+  Each look parts two workers as the remembered cube did: of the two
+  with an 11, the one that went north-west has a worker to its
+  north-west; of the two with a 4, the one that went north-west has
+  nothing to its south.  Every one of the 28 workers takes the record's
+  steps in the record's order.  A look takes 33 ticks where the
+  remembered test took one; the four workers that look have that time to
+  spare.
+- Evidence (2026-12-05): on the game's own code the record completes
+  after 436 ticks, and the 42 and the 43 after the same 436 (the table
+  the record came from gives 6.96 s, a tick less; either way it shows
+  6).  The model runs all three in the same 436 frames, in every one of
+  1000 plain runs each; with the workers' turns shuffled each of the
+  three wins every one of 1000 runs as well.  7 s begins at 438 frames.
+- Suggested live test: incumbent once as control, then the 42; if it
+  shows 7, the 43; 6-second runs.
+- Result: _not yet tested in the game_.
+
+### [ ] Year 61 - Lazy Pathways - speed tie-break at size 229 (fallback 230)
+
+- **Paste-ready program:** [SolutionsToTry/Year 61 - Lazy Pathways - speed tie-break at size 229.txt](<SolutionsToTry/Year 61 - Lazy Pathways - speed tie-break at size 229.txt>)
+- **Fallback (size 230):** [SolutionsToTry/Year 61 - Lazy Pathways - speed tie-break fallback at size 230.txt](<SolutionsToTry/Year 61 - Lazy Pathways - speed tie-break fallback at size 230.txt>)
+- Goal: retain the displayed 15 while reducing the size from 231 to
+  **229** (commonnickname's program).
+- Exact edit, two places, each a remembered answer turned into a look.
+  (1) After `write 2` / `drop` / `step w` / `step w`, the pair `mem1 =
+  nearest datacube` / `if mem1 == 2:` becomes `if s == nothing:`.  (2)
+  Further down, the `mem3 = nearest datacube` between a `step s` and a
+  `step sw` goes, and the `if mem3 == 2:` two commands later becomes `if
+  s != worker:`.  The fallback at 230 makes only (2).
+- Why they can go: (1) two workers come to that test, side by side in
+  one row; the one whose nearest cube is a 2 has no cube to its south,
+  and the other has one.  (2) Three workers come to it, one below the
+  other in a column; the lowest, the one that remembered a 2, has no
+  worker to its south.  So each look parts the workers as the remembered
+  answer did, and every one of the sixteen runs the record's own
+  commands in the record's order.  A look takes 33 ticks where the
+  remembered test took one; the five workers that look have that time to
+  spare, and the run's last command is taken up on the same tick.
+- Evidence (2026-12-05; the model alone: this room does not run on the
+  game's own code here, where the record's own control run does not
+  complete): the model runs the record in 994 frames, its published
+  15.904 s, and the 229 and the 230 in the same 994, in every one of
+  1000 plain runs each; with the workers' turns shuffled each of the
+  three wins every one of 1000 runs as well.  16 s begins at 1,000
+  frames.
+- Suggested live test: incumbent once as control, then the 229; if it
+  shows 16, the 230; 15-second runs.
 - Result: _not yet tested in the game_.
 
 ### [ ] Year 68 - Goodbye Humans - speed tie-break at size 150 (fallbacks 151, 152)
