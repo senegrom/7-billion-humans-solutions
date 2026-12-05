@@ -408,9 +408,9 @@ parked long shot moves in a figure its entry quotes.
 3. **Speed tie-breaks**, each with the incumbent control run first,
    every run under a minute and a half: Year 58 at 97, Year 59 at 124
    (then 126, 130), Year 38 at 140, Year 21 at 40, Year 40 at 120
-   (then 123), Year 29 at 199, Year 30 at 216 (then 217), Year 66 at
-   231, then Year 40 at 93 (yifeixuer's 2018 program, which the model
-   now reads level with the incumbent, 36 s by the game's rule).
+   (then 123), Year 29 at 199, Year 30 at 214 (then 215, 216), Year
+   66 at 231, then Year 40 at 93 (yifeixuer's 2018 program, which the
+   model now reads level with the incumbent, 36 s by the game's rule).
 4. Optional control: the Year 15 community six, already the Solutions50+
    row on public evidence (16/25 live); about 68% here.  Skip it if the
    Year 15 five in item 2 completes.
@@ -454,7 +454,9 @@ search rewrites the programs of the levels whose runs do not vary
 the model runs in the incumbent's frames or fewer; it led to the
 Year 59 tie-break.  Since 2026-12-05 the scan itself joins tests (two
 branches under one `or`, a nested pair under one `and`), and the Year
-59 tie-break at 124 is its first result.
+59 tie-break at 124 is its first result.  The Year 30 tie-break at 214
+came from the second search the same day: a flag that the record sets
+and tests later gives way to a direct look.
 
 ### [ ] Year 23 - Sorting Hall - paste test for a command the editor lacks at size 2 📋
 
@@ -729,26 +731,40 @@ branches under one `or`, a nested pair under one `and`), and the Year
   52-second runs.
 - Result: _not yet tested in the game_.
 
-### [ ] Year 30 - Fill the Floor - speed tie-break at size 216 (fallback 217)
+### [ ] Year 30 - Fill the Floor - speed tie-break at size 214 (fallbacks 215, 216)
 
-- **Paste-ready program:** [SolutionsToTry/Year 30 - Fill the Floor - speed tie-break at size 216.txt](<SolutionsToTry/Year 30 - Fill the Floor - speed tie-break at size 216.txt>)
-- **Fallback (size 217):** [SolutionsToTry/Year 30 - Fill the Floor - speed tie-break fallback at size 217.txt](<SolutionsToTry/Year 30 - Fill the Floor - speed tie-break fallback at size 217.txt>)
+- **Paste-ready program:** [SolutionsToTry/Year 30 - Fill the Floor - speed tie-break at size 214.txt](<SolutionsToTry/Year 30 - Fill the Floor - speed tie-break at size 214.txt>)
+- **Fallback (size 215):** [SolutionsToTry/Year 30 - Fill the Floor - speed tie-break fallback at size 215.txt](<SolutionsToTry/Year 30 - Fill the Floor - speed tie-break fallback at size 215.txt>)
+- **Second fallback (size 216):** [SolutionsToTry/Year 30 - Fill the Floor - speed tie-break fallback at size 216.txt](<SolutionsToTry/Year 30 - Fill the Floor - speed tie-break fallback at size 216.txt>)
 - Goal: retain the displayed 81 while reducing the size from 218 to
-  **216** (commonnickname's program).
-- Exact edit: two steps go, each standing between a `takefrom mem4`
-  and a `step mem2`: the first `step se` so placed and the last
-  `step ne` so placed.  The fallback deletes only the `step se`.
-- Why they can go: each only places its worker before a `step mem2`,
-  which walks it to the cube it remembers either way.
-- Evidence (2026-11-24): on the game's own code the record completes
-  after 5,120 ticks (81.92 s, the time the table it came from gives),
-  the 216-command program after 5,123 and the fallback after 5,121,
-  and the model agrees to the tick on all three, in every one of 1000
-  plain runs each, with the same item count (156).  Shuffled, the 216
-  wins 771 runs in 1000 against the record's 777.  The margin is thin:
-  82 s begins at 5,125 frames, five past the record itself.
-- Suggested live test: incumbent once as control, then the 216; if it
-  shows 82, the 217; 81-second runs.
+  **214** (commonnickname's program).
+- Exact edit, three changes.  (1) The record sets a flag,
+  `if e == nothing:` / `mem2 = nearest wall` / `endif`, and tests it
+  once the worker's next cube is down, with `if mem2 != wall:`.  The
+  flag's two commands go, and the test becomes `if e == datacube:`.
+  (2, 3) Two steps go, each standing between a `takefrom mem4` and a
+  `step mem2`: the first `step se` so placed and the last `step ne`
+  so placed.  The fallback at 215 makes the first change and deletes
+  the `step se`; the one at 216 makes only the first change.
+- Why they can go: (1) three workers come this way one behind the
+  other, and each sets a cube down in one row and its next cube in
+  another, the first of them furthest east both times.  The flag marks
+  that first worker: when its cube is down the square to its east is
+  empty, where each of the other two finds the cube of the worker
+  before it.  Once the next cube is down the same holds again, so the
+  look `e == datacube` tells the three apart as the flag did.  (2, 3)
+  Each step only places its worker before a `step mem2`, which walks
+  it to the cube it remembers either way.
+- Evidence (2026-12-05): on the game's own code the 216 completes
+  after 5,120 ticks, the record's own count (81.92 s, the time the
+  table it came from gives), the 215 after 5,121 and the 214 after
+  5,123.  The model agrees to the tick on all three, in every one of
+  1000 plain runs each, with the same item count (156); shuffled, they
+  win 777, 784 and 778 runs in 1000 against the record's 777.  The
+  margin is thin: 82 s begins at 5,125 frames, five past the record
+  itself.
+- Suggested live test: incumbent once as control, then the 214; if it
+  shows 82, the 215, then the 216; 81-second runs.
 - Result: _not yet tested in the game_.
 
 ### [ ] Year 66 - Decimal Counter - speed tie-break at size 231

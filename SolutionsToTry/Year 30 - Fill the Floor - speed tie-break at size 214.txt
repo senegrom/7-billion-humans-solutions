@@ -1,6 +1,6 @@
 -- 7 Billion Humans (2214M) --
 -- 30: Fill the Floor --
--- Size 217 Speed 81s --
+-- Size 214 Speed 81s --
 
 mem1 = nearest wall
 mem4 = nearest printer
@@ -141,7 +141,6 @@ else:
 				endif
 				step mem1
 				takefrom mem4
-				step ne
 				step mem2
 				step nw
 				step w
@@ -190,9 +189,6 @@ step nw
 step mem2
 step n
 drop
-if e == nothing:
-	mem2 = nearest wall
-endif
 step mem1
 takefrom mem4
 step sw
@@ -207,7 +203,7 @@ step e
 step e
 step e
 drop
-if mem2 != wall:
+if e == datacube:
 	if w != nothing:
 		mem1 = nearest datacube
 		step w

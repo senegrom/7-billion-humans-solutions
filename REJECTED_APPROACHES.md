@@ -1359,3 +1359,15 @@ well, in the same 435 ticks, so neither smaller set of edits is worth a
 live run of its own, and their paste files are deleted.  The queue's
 entry keeps the 126 and the 130 as fallbacks because they run in fewer
 ticks (432 and 429).
+
+## Year 30 speed tie-breaks at 216 and 217 — superseded by the 214 (2026-12-05)
+
+The Year 30 speed tie-break was queued on 2026-11-24 at 216 (the record
+less a `step se` and a `step ne`, each standing between a
+`takefrom mem4` and a `step mem2`; 5,123 ticks on the game's own code)
+with a fallback at 217 (the `step se` alone; 5,121).  On 2026-12-05 the
+record's flag turned out to give way to a direct look, two commands
+smaller at no cost in time, and the ladder was rebuilt on it: the 214,
+the 215 and the 216 run the 5,123, 5,121 and 5,120 ticks that the old
+216, the old 217 and the record ran.  The two older paste files are
+deleted.
