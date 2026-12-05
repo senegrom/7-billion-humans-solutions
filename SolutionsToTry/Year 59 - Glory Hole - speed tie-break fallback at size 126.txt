@@ -1,29 +1,26 @@
 -- 7 Billion Humans (2235) --
 -- 59: Glory Hole --
--- Size 132 Speed 6s --
+-- Size 126 Speed 6s --
 
 mem1 = nearest datacube
 if mem1 != 2:
-	if mem1 == 3:
+	if mem1 == 3 or
+	 mem1 == 4:
 		jump a
 	else:
-		if mem1 == 4:
-			jump b
+		if mem1 == 5:
+			jump c
 		else:
-			if mem1 == 5:
-				jump c
+			if mem1 == 6:
+				jump d
 			else:
-				if mem1 == 6:
-					jump d
+				if mem1 == 10:
+					jump e
 				else:
-					if mem1 == 10:
-						jump e
+					if mem1 == 11:
+						jump f
 					else:
-						if mem1 == 11:
-							jump f
-						else:
-							jump g
-						endif
+						jump g
 					endif
 				endif
 			endif
@@ -88,12 +85,10 @@ mem1 = foreachdir s:
 	endif
 endfor
 comment 1
-b:
 step sw
 step sw
 step s
 step s
-step w
 step w
 comment 3
 c:
@@ -102,17 +97,15 @@ step nw
 step n
 step n
 mem1 = foreachdir n:
-	if mem1 == 1:
+	if mem1 == 1 or
+	 mem1 == 2:
 		step ne
 		step n
+		step e
 	else:
-		if mem1 == 2:
-			step ne
-			step n
-			step e
-		else:
-			step w
-		endif
+		step nw
+		step nw
+		step w
 	endif
 endfor
 comment 4

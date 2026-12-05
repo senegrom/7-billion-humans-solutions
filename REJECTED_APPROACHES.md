@@ -1346,3 +1346,16 @@ take a row any more; their paste files are deleted.
   failed its three live attempts on 2026-08-22 and the 171 rung its
   one, and the model, which wins the 172-command program every plain
   run, lost both rungs every run.
+
+## Year 59 speed tie-breaks at 132 and 128 — superseded by the 124 (2026-12-05)
+
+The Year 59 speed tie-break was queued at 132 on 2026-11-24 (the two
+`step nw` of the last branch of the record's `foreachdir n` block
+deleted) and at 128 on 2026-12-04 (those two and the join of that
+block's first two branches).  Each completed on the game's own code
+after 435 ticks, 6.96 s.  On 2026-12-05 the candidate at 124 took their
+place: it makes both edits and joins the top's tests for 3 and 4 as
+well, in the same 435 ticks, so neither smaller set of edits is worth a
+live run of its own, and their paste files are deleted.  The queue's
+entry keeps the 126 and the 130 as fallbacks because they run in fewer
+ticks (432 and 429).
