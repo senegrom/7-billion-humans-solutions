@@ -409,7 +409,8 @@ parked long shot moves in a figure its entry quotes.
    every run under a minute and a half: Year 58 at 97, Year 59 at 124
    (then 126, 130), Year 38 at 123 (then 125, 140, 141), Year 21 at
    40, Year 40 at 120 (then 123), Year 29 at 199, Year 30 at 214 (then
-   215, 216), Year 66 at 231; then the seven found on 2026-12-05 on
+   215, 216), Year 68 at 150 (then 151, 152), Year 66 at 231; then the
+   seven found on 2026-12-05 on
    levels whose runs vary, the largest saving first: Year 36 at 182,
    Year 52 at 200, Year 37 at 233, Year 55 at 228, Year 60 at 139,
    Year 42 at 140, Year 62 at 212; then Year 40 at 93 (yifeixuer's
@@ -464,11 +465,13 @@ and tests later gives way to a direct look.  The scan also had a blind
 spot until that day: of each level's trims it verified only the three
 smallest, so a sound trim behind three unsound ones was never looked
 at, and the "no further trim" of 2026-12-03 was wrong.  With that fixed
-it found the seven entries from Year 36 to Year 62 below and the newer
-of the two Year 38 trims.  All eight are on levels whose runs vary, so
-they rest on the model alone; where an entry says "measured, not
-derived", the record does run what is removed, and the claim is only
-that 1000 plain and 1000 shuffled worlds end as before.
+it found the seven entries from Year 36 to Year 62 below, the newer of
+the two Year 38 trims and the Year 68 tie-break at 150.  The first
+eight are on levels whose runs vary, so they rest on the model alone
+(Year 68's runs do not vary, and its entry has the counts of the
+game's own code); where an entry says "measured, not derived", the
+record does run what is removed, and the claim is only that 1000 plain
+and 1000 shuffled worlds end as before.
 
 ### [ ] Year 23 - Sorting Hall - paste test for a command the editor lacks at size 2 📋
 
@@ -808,6 +811,43 @@ that 1000 plain and 1000 shuffled worlds end as before.
   itself.
 - Suggested live test: incumbent once as control, then the 214; if it
   shows 82, the 215, then the 216; 81-second runs.
+- Result: _not yet tested in the game_.
+
+### [ ] Year 68 - Goodbye Humans - speed tie-break at size 150 (fallbacks 151, 152)
+
+- **Paste-ready program:** [SolutionsToTry/Year 68 - Goodbye Humans - speed tie-break at size 150.txt](<SolutionsToTry/Year 68 - Goodbye Humans - speed tie-break at size 150.txt>)
+- **Fallback (size 151):** [SolutionsToTry/Year 68 - Goodbye Humans - speed tie-break fallback at size 151.txt](<SolutionsToTry/Year 68 - Goodbye Humans - speed tie-break fallback at size 151.txt>)
+- **Second fallback (size 152):** [SolutionsToTry/Year 68 - Goodbye Humans - speed tie-break fallback at size 152.txt](<SolutionsToTry/Year 68 - Goodbye Humans - speed tie-break fallback at size 152.txt>)
+- Goal: retain the displayed 16 while reducing the size from 153 to
+  **150** (commonnickname's program).
+- Exact edit, three places.  (1) Near the top, under `if mem3 == nothing
+  or mem1 == nothing:`, the branch `step e` / `step s` / `step s` /
+  `jump c` loses one `step s`.  (2) Under `if e != wall:` / `if mem3 ==
+  nothing:`, the branch `step w` / `step n` / `jump x` loses its `step
+  n`.  (3) Under `if mem1 == worker:`, the `jump l` that follows two
+  `step s` goes, with its label `l:`, the first line inside the `mem1 =
+  foreachdir n:` right after it.  The fallback at 151 makes (1) and (2),
+  the one at 152 only (1).
+- What changes: none of the three is dead code; each moves a few workers
+  or their timing.  (1) Two workers run that branch: the first does not
+  move at either `step s`, so it only comes a tick earlier, and the
+  second walks one square less.  (2) Two workers run it, and each then
+  goes east a row lower.  (3) Ten workers take that jump; without it
+  each begins the `foreachdir n` at its head.  The three were found
+  together by search: (3) alone costs 22 ticks, beside (2) it costs one.
+- Evidence (2026-12-05): on the game's own code the record completes
+  after 1,058 ticks (16.928 s, the time the table it came from gives),
+  the 150 after 1,061, the 151 after 1,060 and the 152 after 1,059; the
+  model agrees to the tick on all four, in every one of 1000 plain runs
+  each, with the same item count (239).  The margin is thin: 1,062 is
+  the last count that shows 16.  The room leans on exact timing: with
+  the workers' turns shuffled neither the record nor any of the three
+  wins a run in 1000, so that screen tells nothing here.  A smaller trim
+  that the model also wins, the record less the `mem4 = set 0` between
+  its two `tell` commands, is refused by the game's own code; these
+  three keep that command.
+- Suggested live test: incumbent once as control, then the 150; if it
+  shows 17, the 151, then the 152; 16-second runs.
 - Result: _not yet tested in the game_.
 
 ### [ ] Year 66 - Decimal Counter - speed tie-break at size 231
