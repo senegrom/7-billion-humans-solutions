@@ -396,6 +396,70 @@ three of them to the game's own 1,400 s, where the sort is still
 unfinished.  No entry falls below the floor, and the order stands.  No
 parked long shot moves in a figure its entry quotes.
 
+**Model re-measured for the errand's walk, the two rooms' wait and the
+pasted numbers (2026-12-12):** the model now follows ten more of the
+game's rules.  A pickup aimed at a remembered cube asks after that cube
+on every tick of its walk, in its worker's own turn: when another worker
+lifts the cube first, a slot that `nearest` filled looks again at once,
+and the walk turns to the next cube or stops where its body is, while a
+slot that still names the cube walks its stride out and gives up there.
+A worker left with its claim on a square its body does not stand on acts
+from where its body is, and its next walk takes the body to the claimed
+square first.  On Reverse Line and Understaffed Sorting a condition that
+compares a direction with a kind of thing waits while a worker is
+walking into the square it looks at, or while the worker on it is in the
+middle of a drop or of a condition of its own.  A worker whose command
+is over, with a direction step next, counts as under way to the others'
+routes, which no longer go round it.  A walker that a trade sent off its
+way keeps wanting the square it was refused and claims it once nobody
+holds it.  A last command that is over as it is taken up holds its
+worker two ticks before a walker may push it aside.  `nearest worker`
+measures a printer's customer where its body leans into the printer.
+Two memory slots that both hold things are compared by what they hold,
+so a memory of a worker standing on a cube equals a memory of that
+worker alone.  On Goodbye Humans a worker whose fall begins after the
+goodbye is delivered still counts as standing.  On Biometric Access a
+shredder killed by another worker's cube is out of sight from the 71st
+tick after the hand-over, and a give or a take at it fails or waits for
+good.  And a pasted number above 255 is kept as one byte (300 reads as
+44), a number pasted on a condition's left reads 0 against a number, and
+words between an assignment's target and its `=` are skipped.  Every
+queued program was measured again, and seven entries above the parked
+long shots move in a figure they quote.  The Year 30 probabilistic four
+wins 114/200 plain, from 111, and 120/200 shuffled as before (231/400
+and 228/400), 58.5% of 8,000 plain runs against 58.6%, within noise, and
+still about 1 run in 58 crashes (see its warning); the alternate five
+now reads level with the size-5 row over 1,000 plain worlds, 0.6 seconds
+slower where it read 3 faster, and still faster on the other three
+screens, all within noise; the Year 38 tie-break, its fallbacks and its
+record move in the third decimal of their mean seconds, the two newer
+trims by one shuffled win as well; the Year 42 tie-break and its record
+each run a little over a tenth of a second longer on average, the trim
+still 0.07 s sooner on the plain screen; the Year 29 tie-break's
+incumbent averages 55.2 s shuffled, from 55.1; the Year 30 speed
+tie-break's fallback at 216 wins 780 shuffled runs in 1,000, from 777;
+and the smaller trim named in the Year 68 entry, which the game's own
+code refuses, is now lost by the model too.  Every other entry keeps its
+figures as quoted.  Among the published rows, the model now reads the
+Year 20 size row at its live 11 s, where it read 15, and the Year 25
+size row at its live 139, where it read 138.  On the game's own code, on
+the real levels, the model now follows to their ends the whole runs of
+the Year 20, Year 25 and Year 29 size records, 731, 8,714 and 3,780
+ticks, and of the Year 25 speed record; five runs of the Year 42 speed
+record and three of its queued tie-break, each begun on the cube numbers
+of one world, end on the model's tick, seven of the eight followed
+square for square; and a whole run of the Year 60 size record, 36,519
+ticks, is followed through 273 waits.  That last run also shows a gap
+the model still has: it counts Understaffed Sorting's row as sorted
+while a cube is still in a worker's hands or lies outside the row, 880
+ticks before the game does on that run, so its seconds for Year 60
+programs may read early (see the caution in the Year 60 tie-break).  And
+the Year 29 trim that failed live with one worker left holding a cube
+(Y29 size 182 in REJECTED_APPROACHES.md), which the model used to win
+every plain run, it now loses every plain run the same way.  No entry
+falls below the floor, and the order stands.  No parked long shot moves
+in a figure its entry quotes.
+
 **Next session (CLAUDE.md's floor: 35% of plain runs):**
 
 1. **Year 23 paste test, size 2**: one paste and one look at the editor,
@@ -664,7 +728,11 @@ record's order.
   and 982 at 9.826 s; item counts 19.3, 19.3 and 19.3.  By the game's
   rule the record's mean reads 10, the 125's 9 (it is 9.997 s, on the
   line) and the 123's 9; each trim loses about one world in a hundred
-  more than the record.
+  more than the record.  Re-measured 2026-12-12, with a worker whose
+  direction step is due counted as under way by the others' routes, as
+  in the game: the record 997 and 997 at 10.044 s, the 125 988 and 986
+  at 9.995 s, and the 123 985 and 983 at 9.824 s; item counts 19.3 each,
+  and the same readings by the game's rule.
 - Emulator evidence for the older trim (below, "the candidate" is the
   140 and "the fallback" the 141): 199/200 wins at 606 frames versus the
   incumbent's 620 (the fallback: 200/200 at 614).  Item-action count
@@ -777,8 +845,9 @@ record's order.
   the slot that remembers a cube just fed to a shredder became over at
   once in the model, as it is in the game, and that worker's next pickup
   came sooner), and the next shown second is 34 frames away.  Shuffled,
-  the two average 55.4 s and 55.1 s.  On the game's own code they
-  complete after 3,278 and 3,277 ticks, the model's counts.
+  the two average 55.4 s and 55.2 s (55.1 s for the incumbent until
+  2026-12-12).  On the game's own code they complete after 3,278 and
+  3,277 ticks, the model's counts.
 - Suggested live test: incumbent once as control, then the candidate;
   52-second runs.
 - Result: _not yet tested in the game_.
@@ -820,9 +889,9 @@ record's order.
   came from gives), the 215 after 5,121, and the 214 and the 213 after
   5,123 each.  The model agrees to the tick on all four, in every one of
   1000 plain runs each; shuffled, the 216, the 215, the 214 and the 213
-  win 777, 784, 778 and 781 runs in 1000 against the record's 777.  The
-  margin is thin: 82 s begins at 5,125 frames, five past the record
-  itself.
+  win 780, 784, 778 and 781 runs in 1000 against the record's 777 (the
+  216 won 777 until 2026-12-12).  The margin is thin: 82 s begins at
+  5,125 frames, five past the record itself.
 - Suggested live test: incumbent once as control, then the 213; if it
   shows 82, the 214, then the 215, then the 216; 81-second runs.
 - Result: _not yet tested in the game_.
@@ -921,10 +990,12 @@ record's order.
   each, with the same item count (239).  The margin is thin: 1,062 is
   the last count that shows 16.  The room leans on exact timing: with
   the workers' turns shuffled neither the record nor any of the three
-  wins a run in 1000, so that screen tells nothing here.  A smaller trim
-  that the model also wins, the record less the `mem4 = set 0` between
-  its two `tell` commands, is refused by the game's own code; these
-  three keep that command.
+  wins a run in 1000, so that screen tells nothing here.  A smaller
+  trim, the record less the `mem4 = set 0` between its two `tell`
+  commands, is refused by the game's own code, and since 2026-12-12 by
+  the model too, which won it until then: a worker whose fall begins
+  after the goodbye is delivered now counts as still standing, as in the
+  game.  These three keep that command.
 - Suggested live test: incumbent once as control, then the 150; if it
   shows 17, the 151, then the 152; 16-second runs.
 - Result: _not yet tested in the game_.
@@ -1072,6 +1143,14 @@ record's order.
   1000 shuffled worlds the record wins 1000 and 1000 runs at a mean of
   55.077 s plain and 55.085 s shuffled, the trimmed program 997 and 997
   at 55.006 s and 55.002 s; item counts 303.7 and 303.7.
+- Caution (2026-12-12): the model counts this room's row as sorted while
+  a cube is still in a worker's hands, at that worker's column, or lies
+  outside the row.  On a whole run of the Year 60 size record on the
+  game's own code the model's squares and hands were the game's to the
+  last tick, but the game counted the row sorted 880 ticks after the
+  model did.  So the seconds above may be read early too, for the record
+  and the trim alike; by how much is not known, nor what the game's
+  count would make of the trim's 997 wins.
 - Suggested live test: incumbent once as control, then the candidate;
   runs of about a minute.
 - Result: _not yet tested in the game_.
@@ -1099,6 +1178,16 @@ record's order.
   1000 shuffled worlds the record wins 1000 and 1000 runs at a mean of
   72.931 s plain and 72.942 s shuffled, the trimmed program 1000 and
   1000 at 72.865 s and 72.887 s; item counts 122.0 and 122.1.
+  Re-measured 2026-12-12, with a pickup at a remembered cube asking
+  after its cube on every tick of its walk, as the game's does: the
+  record 1000 and 1000 at 73.066 s plain and 73.044 s shuffled, the
+  trimmed program 1000 and 1000 at 72.998 s and 73.003 s; item counts
+  122.0 and 122.1; the trim still 0.07 s sooner plain.  And runs on the
+  game's own code can be set beside the model's after all, each begun on
+  the cube numbers of one world: the trimmed program completes after
+  4,375, 4,485 and 4,607 ticks in three such runs and the record after
+  4,694, 4,472, 4,781, 4,568 and 4,596 in five, the model's count each
+  time, where before 2026-12-12 it read five of the eight otherwise.
 - Suggested live test: incumbent once as control, then the candidate;
   73-second runs.
 - Result: _not yet tested in the game_.
@@ -1275,52 +1364,59 @@ record's order.
   diagonal shredder give walked them onto the shredder's front, where
   their next `takefrom s` named the shredder.
 - Public evidence: abfipes12 and martinez8859 report 15/25 wins (60%).
-- Current emulator evidence: 111/200 plain and 120/200 shuffled
-  (2026-12-03, with a sheet thrown to or from a worker resting where its
-  walk stopped short flying 8 ticks for 18, as in the game; 226/400 and
-  232/400 over 400 runs; 111/200 and 120/200 on 2026-11-13, with walkers
-  that trade places striding and landing as the game's do, 223/400 and
-  232/400 over 400 runs; 117/200 and 106/200 on 2026-11-09, with the
-  first stride and the bodies' reads as the game's, 228/400 and 219/400
-  over 400 runs; 120/200 and 106/200 on 2026-11-06, with the walks timed
-  as the game's, 228/400 and 214/400 over 400 runs; 125/200 and 106/200
-  on 2026-11-03, with the bodies following the game's paths, 249/400 and
-  208/400 over 400 runs; 115/200 and 123/200 on 2026-11-02, with its
-  step drawing its square as the game does and giving way while it
-  waits, 240/400 and 215/400 over 400 runs; 119/200 and 125/200 on
-  2026-11-01, with a take by direction at a printer looking before it
-  walks to the front, 238/400 and 243/400 over 400 runs; 131/200 and
-  130/200 on 2026-10-31, with takers heading for the square beside the
-  partner nearest them and waiting for it, 250/400 and 243/400 over 400
-  runs; 154/200 and 151/200 on 2026-10-28, with walkers trading places
-  with a worker its take has pinned, 301/400 on both screens over 400
-  runs; 152/200 and 152/200 on 2026-10-26, with the game's hand-off: its
-  take also takes sheets from other workers' hands, 301/400 and 309/400
-  over 400 runs; 146/200 and 133/200 on 2026-10-23, 147/200 and 149/200
-  on 2026-10-18, 618/1000 and 616/1000 on 2026-09-14), a completion kept
-  on about 31% of attempts (34% over 400 runs).  Over 2,000 runs the
-  program wins 1,180 plain, against 1,179 before (1,178 before
+- Current emulator evidence: 114/200 plain and 120/200 shuffled
+  (2026-12-12, with a worker whose direction step is due counted as
+  under way by the others' routes, as in the game; 231/400 and 228/400
+  over 400 runs; 111/200 and 120/200 on 2026-12-03, with a sheet thrown
+  to or from a worker resting where its walk stopped short flying 8
+  ticks for 18, as in the game, 226/400 and 232/400 over 400 runs;
+  111/200 and 120/200 on 2026-11-13, with walkers that trade places
+  striding and landing as the game's do, 223/400 and 232/400 over 400
+  runs; 117/200 and 106/200 on 2026-11-09, with the first stride and the
+  bodies' reads as the game's, 228/400 and 219/400 over 400 runs;
+  120/200 and 106/200 on 2026-11-06, with the walks timed as the game's,
+  228/400 and 214/400 over 400 runs; 125/200 and 106/200 on 2026-11-03,
+  with the bodies following the game's paths, 249/400 and 208/400 over
+  400 runs; 115/200 and 123/200 on 2026-11-02, with its step drawing its
+  square as the game does and giving way while it waits, 240/400 and
+  215/400 over 400 runs; 119/200 and 125/200 on 2026-11-01, with a take
+  by direction at a printer looking before it walks to the front,
+  238/400 and 243/400 over 400 runs; 131/200 and 130/200 on 2026-10-31,
+  with takers heading for the square beside the partner nearest them and
+  waiting for it, 250/400 and 243/400 over 400 runs; 154/200 and 151/200
+  on 2026-10-28, with walkers trading places with a worker its take has
+  pinned, 301/400 on both screens over 400 runs; 152/200 and 152/200 on
+  2026-10-26, with the game's hand-off: its take also takes sheets from
+  other workers' hands, 301/400 and 309/400 over 400 runs; 146/200 and
+  133/200 on 2026-10-23, 147/200 and 149/200 on 2026-10-18, 618/1000 and
+  616/1000 on 2026-09-14), a completion kept on about 36% of attempts
+  (38% over 400 runs).  Over 2,000 runs the program wins 1,186 plain,
+  against 1,180 before (1,179 before 2026-12-03, 1,178 before
   2026-11-13, 1,176 before 2026-11-09, 1,216 before 2026-11-06 and 1,262
-  before 2026-11-02), a completion kept on about 41% of attempts, and
-  58.6% of 8,000 runs, against 58.4%, within noise: the shorter flights
-  deal some of its long runs afresh, 28 of the 8,000 lost and 41 gained,
-  and it loses them in the kinds it lost before.  That 58.4% stood
-  against 58.3% on 2026-11-13, when the trades dealt its long runs
-  afresh, 555 of the 8,000 lost and 565 gained, and the 58.3% against
-  58.4% on 2026-11-09, within noise each time; that 58.4% fell from
-  60.1% on 2026-11-06: more of its runs end in a standstill the game's
-  own code shows on the real level too, a worker walking up to its
-  partner bound for a square held by a worker waiting in its own take on
-  that partner, and more of them crash (below).  The 60.1% fell from
-  64.3% on 2026-11-02, more of its runs ending with a worker on its
-  step, holding a cube, waiting for a square that a worker waiting in
-  its own take on it holds, a standstill the game's own code shows on
-  the real level too.  Shuffled it wins 2,127 of 4,000 runs, against
-  2,125, 13 lost and 15 gained (2,125 before 2026-11-13 too, 2,110
-  before 2026-11-09, 2,065 before 2026-11-06 and 2,194 before
-  2026-11-03).  Winning runs average about 1,175 s (1,158 s over 400),
-  so they often finish only just before the game deadline.
-- **Crash warning (2026-10-31, re-measured 2026-12-03), not tested by
+  before 2026-11-02), a completion kept on about 42% of attempts, and
+  58.5% of 8,000 runs, against 58.6%, within noise: the routes that now
+  pass a worker whose step is due deal some of its long runs afresh, 62
+  of the 8,000 lost and 60 gained, and it loses them in the kinds it
+  lost before.  That 58.6% stood against 58.4% on 2026-12-03, when the
+  shorter flights dealt some of its long runs afresh, 28 of the 8,000
+  lost and 41 gained; the 58.4% against 58.3% on 2026-11-13, when the
+  trades dealt its long runs afresh, 555 of the 8,000 lost and 565
+  gained, and the 58.3% against 58.4% on 2026-11-09, within noise each
+  time; that 58.4% fell from 60.1% on 2026-11-06: more of its runs end
+  in a standstill the game's own code shows on the real level too, a
+  worker walking up to its partner bound for a square held by a worker
+  waiting in its own take on that partner, and more of them crash
+  (below).  The 60.1% fell from 64.3% on 2026-11-02, more of its runs
+  ending with a worker on its step, holding a cube, waiting for a square
+  that a worker waiting in its own take on it holds, a standstill the
+  game's own code shows on the real level too.  Shuffled it wins 2,108
+  of 4,000 runs, against 2,127, 39 lost and 20 gained, which a second
+  4,000 did not repeat (2,135 against 2,128): 4,243 of 8,000 against
+  4,255, within noise (2,127 against 2,125 on 2026-12-03, 2,125 before
+  2026-11-13 too, 2,110 before 2026-11-09, 2,065 before 2026-11-06 and
+  2,194 before 2026-11-03).  Winning runs average about 1,171 s (1,156 s
+  over 400), so they often finish only just before the game deadline.
+- **Crash warning (2026-10-31, re-measured 2026-12-12), not tested by
   the maintainer:** a walker on a rising diagonal onto a cube passes
   through a third square for about ten ticks, so one square can hold two
   bodies, and this program's `takefrom nw,sw,ne` can then reach six
@@ -1328,26 +1424,28 @@ record's order.
   on the real level, that overruns the list at the take's first tick,
   which would end the game.  This has not been run in the real game, and
   what a crash would do to the save is unknown.  How often it happens is
-  a model figure: with a sheet's flight to or from a resting worker
-  timed as the game's (2026-12-03) it crashes 139 of 8,000 plain runs,
-  about 1 in 58, as before, 137 of them the runs that crashed before,
-  and 58 of 4,000 shuffled, against 56, so about one attempt in four or
-  five over the visible run and its 25 rounds.  The rates above count
-  those runs as lost, but the kept figures do not allow for a crash
-  ending the attempt.  (On 2026-10-31 a model whose bodies followed the
-  game's swing forecast about 1 run in 65, while the model then behind
-  the rates, whose bodies did not, read about 1 in 1,000; 7 of 8,000
-  plain runs on 2026-11-02, 115, about 1 in 70, on 2026-11-03, once the
-  bodies followed the game's paths, 150, with 52 of 4,000 shuffled, on
-  2026-11-06, with the walks timed as the game's, 150, about 1 in 53,
-  with 56 of 4,000 shuffled, on 2026-11-09, with the first stride and
-  the bodies' reads as the game's, and 139, about 1 in 58, with 56 of
-  4,000 shuffled, on 2026-11-13, with walkers that trade places striding
-  and landing as the game's do.)  The confirmation only re-checks a row
-  that is already published, so copy the save aside first, or skip it.
-  CLAUDE.md's rule against a list that can crash was written for one
-  that crashes in every run; this entry stays queued with this warning
-  by the maintainer's choice.
+  a model figure: with a worker whose direction step is due counted as
+  under way by the others' routes (2026-12-12) it crashes 138 of 8,000
+  plain runs, about 1 in 58, as before, 137 of them the runs that
+  crashed before, and 58 of 4,000 shuffled, as before, 56 of them the
+  same runs, so about one attempt in four or five over the visible run
+  and its 25 rounds.  The rates above count those runs as lost, but the
+  kept figures do not allow for a crash ending the attempt.  (On
+  2026-10-31 a model whose bodies followed the game's swing forecast
+  about 1 run in 65, while the model then behind the rates, whose bodies
+  did not, read about 1 in 1,000; 7 of 8,000 plain runs on 2026-11-02,
+  115, about 1 in 70, on 2026-11-03, once the bodies followed the game's
+  paths, 150, with 52 of 4,000 shuffled, on 2026-11-06, with the walks
+  timed as the game's, 150, about 1 in 53, with 56 of 4,000 shuffled, on
+  2026-11-09, with the first stride and the bodies' reads as the game's,
+  139, about 1 in 58, with 56 of 4,000 shuffled, on 2026-11-13, with
+  walkers that trade places striding and landing as the game's do, and
+  139, with 58 of 4,000 shuffled, on 2026-12-03, with a sheet's flight
+  to or from a resting worker timed as the game's.)  The confirmation
+  only re-checks a row that is already published, so copy the save aside
+  first, or skip it.  CLAUDE.md's rule against a list that can crash was
+  written for one that crashes in every run; this entry stays queued
+  with this warning by the maintainer's choice.
 - Expected editor size: **4**; paste-only because of the multi-direction
   `takefrom`.
 - Suggested live test: 10 uninterrupted runs, allowing every run to reach the
@@ -1423,8 +1521,17 @@ record's order.
   615 seconds against 993/1000 at 618; shuffled, 999/1000 at 616 against
   996/1000 at 622.  It still reads faster on both screens over 200 and
   over 1,000 worlds, now by 1 to 15 seconds, each time within one
-  standard error.  It stays queued for now by the maintainer's choice
-  (2026-11-02).
+  standard error.  Re-measured 2026-12-12, with a worker whose direction
+  step is due counted as under way by the others' routes, as in the
+  game: over 200 worlds, plain, candidate 200/200 at 615 seconds against
+  the incumbent's 197/200 at 618; shuffled, 200/200 at 618 against
+  198/200 at 633.  Over 1,000 worlds, plain, 998/1000 at 617 seconds
+  against 992/1000 at 616; shuffled, 1000/1000 at 618 against 996/1000
+  at 623.  Over 1,000 plain worlds it now reads 0.6 seconds slower than
+  the size-5 row, where it read 3 seconds faster, and on the other three
+  screens faster by 3 to 14 seconds, every difference within one
+  standard error (about 17 seconds over 200 worlds and 8 over 1,000).
+  It stays queued for now by the maintainer's choice (2026-11-02).
 - Suggested live test: five alternating fresh runs of the incumbent and this
   candidate; compare medians and timeout count.
 - Result: _not yet tested in the game_.

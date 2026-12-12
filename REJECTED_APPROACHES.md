@@ -527,6 +527,14 @@ the new ones.
     caught it; the simulator's machine model parks-until-served and never
     fails a give, so it endorsed the deletion.  FINAL, and a prime
     witness for the machine-serve rules still missing from the model.
+    (Re-measured 2026-12-12, the model now loses it every plain run too,
+    one worker left holding a cube at the end: 0/200 in the game's own
+    order of turns, 133/200 with the turns shuffled.  A pickup at a
+    remembered cube now asks after its cube on every tick of its walk,
+    as the game's does, and the record's feeder is done with its own
+    give before another worker's `giveto mem1` hands it a second cube;
+    the second `giveto mem3` is what feeds that cube, so in the model
+    it is no retry.)
   - Y25 size 6: "really almost works -- at the end people stand around in
     a queue."  Same signature as Y29: the final gives at a contended
     machine never land in the game while the simulator serves them.
