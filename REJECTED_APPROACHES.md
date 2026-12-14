@@ -1379,3 +1379,41 @@ smaller at no cost in time, and the ladder was rebuilt on it: the 214,
 the 215 and the 216 run the 5,123, 5,121 and 5,120 ticks that the old
 216, the old 217 and the record ran.  The two older paste files are
 deleted.
+
+## Year 42 speed tie-break at 140 — superseded by the 115 and its fallbacks (2026-12-14)
+
+The Year 42 speed tie-break was queued at 140 on 2026-12-05: the record
+less the first `if mem1 == mem2:` of its walk north, the third and the
+fifth `mem2 = nearest datacube` of that walk, and further down an
+`else:` with a lone `step n` under it.  On 2026-12-14 a candidate at 115
+took its place, with fallbacks at 130 and 139.  Every edit of the 140 is
+inside the 115, and the 139, which only looks after every second step of
+the walk, is smaller than the 140 and sooner: over 5000 plain and 5000
+shuffled worlds both win every run, the 140 at a mean of 73.040 s and
+73.024 s, the 139 at 72.869 s and 72.851 s, for the record's 73.114 s
+and 73.077 s.  On the game's own code the 140 had completed after 4,375,
+4,485 and 4,607 ticks in three runs, each begun on the cube numbers of
+one world.  It is not worth a live run of its own, and its paste file is
+deleted.
+
+Three other trims of that walk were measured the same day and not
+queued.  (1) The 139's edit with the second stage's diagonal step
+deleted (`if mem1 < 3 or mem1 > 6:`, everything under it and its
+`else:`, fourteen commands) gives a 125 that wins 4,995 of 5000 plain
+worlds and 4,997 shuffled.  Its outer workers end their walks a column
+further out, and when all five have come to walk the same column, the
+third from one side wall, with the last cube in the column along the
+other wall, `nearest` answers with the label at the foot of their own
+column from every square they look from, and the run never ends.  On the
+game's own code it completed in five worlds of five (4,482, 4,482,
+4,552, 4,577 and 4,464 ticks, the model's counts); the 115 is smaller
+and loses no world.  (2) The 139's edit with the second stage's `else:`
+and `step n` deleted gives a 137 that wins every world and completed on
+the game's own code after 4,369, 4,482, 4,591, 4,577 and 4,464 ticks;
+the 130 is smaller and sooner.  (3) Reading the remembered cube afresh
+after the first stage's step (`mem1 = nearest datacube`) and picking a
+cube numbered above 9 up at once loses a fifth of all worlds: a pickup
+at a slot that `nearest` filled turns to the next nearest cube when its
+own is taken on the way, and the next nearest can be a label.  The
+record's `mem1 = set mem2` in front of its `pickup mem1` is what keeps
+its pickups off the labels, and every trim queued keeps it.

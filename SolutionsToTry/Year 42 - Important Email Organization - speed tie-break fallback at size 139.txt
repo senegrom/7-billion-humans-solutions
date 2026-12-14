@@ -1,6 +1,6 @@
 -- 7 Billion Humans (2214M) --
 -- 42: Important Email Organization --
--- Size 140 Speed 72-74s --
+-- Size 139 Speed 72-74s --
 
 mem2 = nearest datacube
 pickup mem2
@@ -113,38 +113,56 @@ giveto mem1
 e:
 mem1 = nearest datacube
 step n
-mem2 = nearest datacube
 step n
 mem2 = nearest datacube
 if mem1 == mem2:
 	step n
+	step n
+	mem2 = nearest datacube
 	if mem1 == mem2:
 		step n
-		mem2 = nearest datacube
-		if mem1 == mem2:
-			step n
-			jump f
-		endif
+		jump f
 	endif
 endif
 jump g
 f:
+if mem1 < 2 or
+ mem1 > 7:
+	if mem1 < 2:
+		step ne
+		if mem1 == 0:
+			mem1 = set 1
+		else:
+			mem1 = set 2
+		endif
+	else:
+		step nw
+		if mem1 == 8:
+			mem1 = set 7
+		else:
+			mem1 = set 8
+		endif
+	endif
+else:
+	step n
+endif
+mem2 = nearest datacube
 if mem1 == mem2:
-	if mem1 < 2 or
-	 mem1 > 7:
-		if mem1 < 2:
+	if mem1 < 3 or
+	 mem1 > 6:
+		if mem1 < 3:
 			step ne
-			if mem1 == 0:
-				mem1 = set 1
-			else:
+			if mem1 == 1:
 				mem1 = set 2
+			else:
+				mem1 = set 3
 			endif
 		else:
 			step nw
-			if mem1 == 8:
-				mem1 = set 7
+			if mem1 == 7:
+				mem1 = set 6
 			else:
-				mem1 = set 8
+				mem1 = set 7
 			endif
 		endif
 	else:
@@ -152,28 +170,7 @@ if mem1 == mem2:
 	endif
 	mem2 = nearest datacube
 	if mem1 == mem2:
-		if mem1 < 3 or
-		 mem1 > 6:
-			if mem1 < 3:
-				step ne
-				if mem1 == 1:
-					mem1 = set 2
-				else:
-					mem1 = set 3
-				endif
-			else:
-				step nw
-				if mem1 == 7:
-					mem1 = set 6
-				else:
-					mem1 = set 7
-				endif
-			endif
-		endif
-		mem2 = nearest datacube
-		if mem1 == mem2:
-			jump h
-		endif
+		jump h
 	endif
 endif
 g:
