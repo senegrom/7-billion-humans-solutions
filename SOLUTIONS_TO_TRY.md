@@ -575,13 +575,15 @@ from the game's own code before it was queued.  Year 38 leads with a 134
 and a fallback at 135: the 123 and the 125 queued on 2026-12-05 win
 97.8% and 98.4% of their plain worlds, under the README's 99% for the
 main table, and stay in the entry marked so; the 140 and the 141 gave
-way to the new pair (see REJECTED_APPROACHES.md).  Year 60's entry has
-the new figures but no run on the game's own code yet: its room's count
-of the sorted row is still open (see its caution).  The rooms of Years
-61, 66 and 67, which gave no verdict on the game's own code here, run
-there since the same day: the Year 61 and Year 66 tie-breaks complete on
-the model's ticks, beside records that complete on their published ones
-(see the entries), and the five parked Year 67 files do not complete.
+way to the new pair (see REJECTED_APPROACHES.md).  Year 60's entry got
+its runs on the game's own code later the same day: the record and the
+trim complete in five worlds each, the trim two to six ticks sooner, and
+the game counts the row sorted 54 to 217 ticks after the model does
+(see its caution).  The rooms of Years 61, 66 and 67, which gave no
+verdict on the game's own code here, run there since the same day: the
+Year 61 and Year 66 tie-breaks complete on the model's ticks, beside
+records that complete on their published ones (see the entries), and
+the five parked Year 67 files do not complete.
 
 **Year 67 speed row taken from another table (2026-12-15):** the record
 table's Year 67 speed row is now the abfipes12 table's 221-command
@@ -1339,18 +1341,26 @@ files (see REJECTED_APPROACHES.md).
   it asks for in all 880 passes.  Neither is ruled out for good: where
   the pickup of (1) does come up empty the trimmed program loses the
   round, 29 worlds in 5000 that the record wins.
-- Evidence (2026-12-15; the model alone so far): over 5000 plain and
-  5000 shuffled worlds the record wins 4,998 and 4,998 runs at a mean of
-  55.016 s plain and 55.017 s shuffled, the trimmed program 4,969 and
-  4,969 at 54.950 s and 54.946 s; item counts 303.0 and 303.1.
-- Caution (2026-12-12): the model counts this room's row as sorted while
-  a cube is still in a worker's hands, at that worker's column, or lies
-  outside the row.  On a whole run of the Year 60 size record on the
-  game's own code the model's squares and hands were the game's to the
-  last tick, but the game counted the row sorted 880 ticks after the
-  model did.  So the seconds above may be read early too, for the record
-  and the trim alike; by how much is not known, nor what the game's
-  count would make of the trim's wins.
+- Evidence (2026-12-15): over 5000 plain and 5000 shuffled worlds the
+  record wins 4,998 and 4,998 runs at a mean of 55.016 s plain and
+  55.017 s shuffled, the trimmed program 4,969 and 4,969 at 54.950 s and
+  54.946 s; item counts 303.0 and 303.1.  On the game's own code, each
+  run begun on one world's cube numbers, both complete in the five
+  worlds tried: the record after 3,166, 3,967, 3,702, 3,033 and 3,747
+  ticks, the trimmed program after 3,162, 3,962, 3,696, 3,031 and 3,743,
+  two to six ticks sooner each time.  The model follows all ten runs
+  square for square to the end, but calls the row sorted before the game
+  does (see the caution).
+- Caution (2026-12-12, measured 2026-12-15): the model counts this
+  room's row as sorted while a cube is still in a worker's hands, at
+  that worker's column, or lies outside the row.  On the ten runs above
+  the game counted the row sorted 54 to 217 ticks after the model did,
+  by the same margin, to a tick, for the record and the trim in each
+  world (on a whole run of the Year 60 size record, 880 ticks after).
+  So the seconds above are read early, by one to three and a half
+  seconds on those runs, for the record and the trim alike.  What the
+  game's count makes of the trim's wins over thousands of worlds is not
+  known yet: it takes a model that counts the row as the game does.
 - Suggested live test: incumbent once as control, then the candidate;
   runs of about a minute.
 - Result: _not yet tested in the game_.
