@@ -1442,3 +1442,31 @@ README's 99% for the main table: the 125 wins 98.4% of 5000 plain worlds
 and the 123 97.8%, where 1000 worlds had read 98.8% and 98.5%.  They are
 not superseded, being smaller still, and stay in the queue's Year 38
 entry, marked as candidates for a Solutions50+ row only.
+
+## Year 67 speed ladder at 205 to 209 — overtaken by a row taken from another table (2026-12-15)
+
+The Year 67 speed row was commonnickname's 210-command program at 41 s,
+and a ladder of five trims stood parked in the queue against it.  After
+the opening `pickup ne; step n` it deleted the three consecutive
+`mem2 = set c` commands, and in loop `j`, after `step mem3; step e`, the
+two consecutive `tell everyone hi` commands, one command per rung: the
+209 one tell, the 208 one store as well, the 207 the second tell, the
+206 a second store and the 205 the third.  On 2026-12-15 the row went to
+the abfipes12 table's 221-command program at 40 s, motlin and
+commonnickname's, so a trim that keeps 41 s can take no row any more.
+The five paste files are deleted.
+
+The ladder was dead before that.  The two tells are the presser's
+clock, not padding: the program has no `listenfor`, but the tells make
+loop `j` last exactly 127 frames, the length of the writers' digit
+cycle, and the pads show the full number for only 11 frames of each
+cycle.  With one tell gone the presser's lap is 85 frames (43 with both
+gone), so most presses read part-written or empty pads; Decimal Doubler
+counts a press only when it reads the next doubling, and any other
+reading starts the count again.  Every rung deletes the first tell.  The
+ladder was never run in the game.  The model of 2026-10-20 won the
+210-command program 20 times in 20 and every rung in none of 20, and on
+the game's own code (2026-12-15, with the room's machine counting the
+presses itself) the 210-command program completes after 2,602 ticks, its
+published 41.632 s, while none of the five rungs completes in 2,800
+ticks.  Screen any future Year 67 speed edit on the model first.

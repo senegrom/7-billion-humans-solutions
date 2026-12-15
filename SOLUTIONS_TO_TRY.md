@@ -90,6 +90,9 @@ emulator against the game's own code shows that the Year 67 ladder's
 deleted tells are the presser's clock rather than padding, and that the
 Year 68 ladder can never get the passing control run it needs.  Both now
 sit with the parked long shots at the end, and neither needs game time.
+(Both have since left the queue, overtaken by rows taken from another
+table: the Year 68 ladder on 2026-11-22 and the Year 67 ladder on
+2026-12-15; see REJECTED_APPROACHES.md.)
 
 **Completions count only once kept (2026-10-21):** after a visible win
 the game plays 25 fresh random rounds and keeps the completion only if at
@@ -577,8 +580,18 @@ the new figures but no run on the game's own code yet: its room's count
 of the sorted row is still open (see its caution).  The rooms of Years
 61, 66 and 67, which gave no verdict on the game's own code here, run
 there since the same day: the Year 61 and Year 66 tie-breaks complete on
-the model's ticks, beside records that complete on their published ones,
-and the five parked Year 67 files do not complete (see the entries).
+the model's ticks, beside records that complete on their published ones
+(see the entries), and the five parked Year 67 files do not complete.
+
+**Year 67 speed row taken from another table (2026-12-15):** the record
+table's Year 67 speed row is now the abfipes12 table's 221-command
+program, motlin and commonnickname's, timed there at 40.608 s.  On the
+game's own code here it completes after 2,538 ticks, that very time, a
+second under the 41 s of the 210-command row it replaces.  The parked
+Year 67 ladder at 205 to 209 was cut from that 210-command program to
+keep its 41 s, so it can take no row any more, and on the game's own
+code none of its rungs completes.  It leaves the queue with its five
+files (see REJECTED_APPROACHES.md).
 
 ### [ ] Year 23 - Sorting Hall - paste test for a command the editor lacks at size 2 📋
 
@@ -1729,10 +1742,9 @@ a candidate needs about a 35% win rate per run; below that, one kept
 completion costs more than 100 attempts (about 4,400 at 25% and 650
 million at 10%).  Nothing here clears it.  First come the low-percent
 leads (valid programs for the SolutionsLowPercent tier, at about 1% to
-25% per run), then a speed ladder that cannot be settled, then the
-long shots below 1 in 100 runs.  All stay here with their paste-ready
-files in case the rule changes or a higher-rate variant turns up.
-Nothing below this line needs game time.
+25% per run), then the long shots below 1 in 100 runs.  All stay here
+with their paste-ready files in case the rule changes or a higher-rate
+variant turns up.  Nothing below this line needs game time.
 
 ### [ ] Year 44 - Unique Fashion Party - static-cull low-percent size 3
 
@@ -1987,37 +1999,6 @@ Nothing below this line needs game time.
 - Suggested live test: repeated quick runs; record the random range and capture
   the first completion panel with editor size 5.
 - Result: _not yet tested locally in the game_.
-
-### [ ] Year 67 - Decimal Doubler - speed tie-break at size 205 (fallbacks 206-209)
-
-- **Paste-ready program:** [SolutionsToTry/Year 67 - Decimal Doubler - live-only speed tie-break at size 205.txt](<SolutionsToTry/Year 67 - Decimal Doubler - live-only speed tie-break at size 205.txt>)
-- **Fallback (size 206):** [SolutionsToTry/Year 67 - Decimal Doubler - fallback size 206.txt](<SolutionsToTry/Year 67 - Decimal Doubler - fallback size 206.txt>)
-- **Fallback (size 207):** [SolutionsToTry/Year 67 - Decimal Doubler - fallback size 207.txt](<SolutionsToTry/Year 67 - Decimal Doubler - fallback size 207.txt>)
-- **Fallback (size 208):** [SolutionsToTry/Year 67 - Decimal Doubler - fallback size 208.txt](<SolutionsToTry/Year 67 - Decimal Doubler - fallback size 208.txt>)
-- **Fallback (size 209):** [SolutionsToTry/Year 67 - Decimal Doubler - conservative fallback size 209.txt](<SolutionsToTry/Year 67 - Decimal Doubler - conservative fallback size 209.txt>)
-- Goal: retain the displayed speed record of 41 while reducing the
-  secondary size from 210 commands to 205.
-- Exact edits: after opening `pickup ne; step n`, delete all three consecutive
-  `mem2 = set c` commands; in loop `j`, after `step mem3; step e`, delete both
-  consecutive `tell everyone hi` commands.  The ladder removes one of them
-  per rung: 209 deletes one tell, 208 one store as well, 207 the second
-  tell, 206 a second store, and 205 the third.
-- Why it is parked (2026-10-20): the two tells are the presser's clock, not
-  padding.  The program has no `listenfor`, but the tells make loop `j`
-  last exactly 127 frames, the length of the writers' digit cycle, and the
-  pads show the full number for only 11 frames of each cycle.  With one
-  tell gone the presser's lap is 85 frames (43 with both gone), so most
-  presses read part-written or empty pads; Decimal Doubler counts a press
-  only when it reads the next doubling, and any other reading starts the
-  count again.  Every rung deletes the first tell.  On the game's own code
-  the 209 rung fails this way, and the review's corrected model wins the
-  incumbent 20 times in 20 and every rung in none of 20.
-  Run again on 2026-12-15 on the game's own code, with the room's machine
-  counting the presses itself: the record completes after 2,602 ticks, its
-  published 41.632 s, and none of the five rungs completes in 2,800 ticks.
-- Suggested live test: none.  Screen any future Year 67 speed edit on the
-  corrected model first.
-- Result: _not tested in the game_.
 
 ### [ ] Year 44 - Unique Fashion Party - divide-by-zero long-shot size 2
 
