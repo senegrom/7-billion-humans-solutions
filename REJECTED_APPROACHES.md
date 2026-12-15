@@ -1417,3 +1417,28 @@ at a slot that `nearest` filled turns to the next nearest cube when its
 own is taken on the way, and the next nearest can be a label.  The
 record's `mem1 = set mem2` in front of its `pickup mem1` is what keeps
 its pickups off the labels, and every trim queued keeps it.
+
+## Year 38 speed tie-breaks at 140 and 141 — superseded by the 134 and 135 (2026-12-15)
+
+The Year 38 speed tie-break stood in the queue from August 2026 as a 140
+with a fallback at 141.  The worker that starts in front of the shredder
+walks a column: `step w`, five `step n`, `step e`, `step w`.  The 141
+deletes the first `step w`, which the wall refuses, and the 140 the
+`step e` as well, which puts that worker 41 ticks ahead.  On 2026-12-15
+a 134 with a fallback at 135 took their place.  The 135 makes the 141's
+edit and two more (the record's shortcut for a first cube that says 0,
+and the last of its five tests for a neighbour with empty hands); the
+134 makes the 140's edits and the same two.  Over 5000 plain and 5000
+shuffled worlds each new program wins what its older one wins: the
+record 4,992 and 4,992 runs, the 141 4,992 and 4,992, the 135 4,992 and
+4,992, the 140 4,962 and 4,963, the 134 4,962 and 4,961.  On the game's
+own code, each run begun on one world's cube numbers, the 140 and the
+141 completed in five worlds of five on the record's own ticks (632,
+720, 676, 661 and 644).  They are larger than the new pair and no safer,
+so their paste files are deleted.
+
+The same measurement put the two smaller trims of 2026-12-05 under the
+README's 99% for the main table: the 125 wins 98.4% of 5000 plain worlds
+and the 123 97.8%, where 1000 worlds had read 98.8% and 98.5%.  They are
+not superseded, being smaller still, and stay in the queue's Year 38
+entry, marked as candidates for a Solutions50+ row only.

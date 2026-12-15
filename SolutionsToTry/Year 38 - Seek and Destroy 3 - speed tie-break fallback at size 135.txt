@@ -1,16 +1,12 @@
 -- 7 Billion Humans (2214M) --
 -- 38: Seek and Destroy 3 --
--- Size 140 Speed 9-10s --
+-- Size 135 Speed 9-10s --
 
 mem1 = nearest datacube
 mem2 = nearest worker
 mem3 = nearest wall
 step n
 mem4 = nearest wall
-if mem1 == 0:
-	pickup n
-	jump a
-endif
 step n
 if mem3 != mem4:
 	mem3 = nearest wall
@@ -20,6 +16,7 @@ if mem3 != mem4:
 		step n
 		step n
 		step n
+		step e
 		step w
 		pickup c
 		pickup c
@@ -37,7 +34,6 @@ step n
 mem4 = nearest datacube
 if mem4 <= mem1:
 	if mem4 == 0:
-		a:
 		jump b
 	endif
 	mem1 = nearest datacube
@@ -204,16 +200,11 @@ if mem3 < myitem:
 	y:
 	jump w
 endif
-if mem3 >= 0:
-else:
-	x:
-	jump z
-endif
 step w
 mem3 = nearest worker
 if mem3 < myitem:
 	jump y
 endif
-z:
+x:
 mem2 = nearest shredder
 giveto mem2

@@ -471,15 +471,16 @@ in a figure its entry quotes.
    the Year 15 five (records 8 and 6), each a couple of short runs.
 3. **Speed tie-breaks**, each with the incumbent control run first,
    every run under a minute and a half: Year 58 at 97, Year 59 at 124
-   (then 126, 130), Year 38 at 123 (then 125, 140, 141), Year 21 at
-   40, Year 40 at 120 (then 123), Year 29 at 199, Year 30 at 213 (then
-   214, 215, 216), Year 41 at 42 (then 43), Year 61 at 229 (then 230),
-   Year 68 at 150 (then 151, 152), Year 66 at 231; then the seven found
-   on levels whose runs vary, the largest saving first: Year 42 at 115
-   (then 130, 139), Year 36 at 182, Year 52 at 200, Year 37 at 233,
-   Year 55 at 228, Year 60 at 139, Year 62 at 212; then Year 40 at 93
-   (yifeixuer's 2018 program, which the model now reads level with the
-   incumbent, 36 s by the game's rule).
+   (then 126, 130), Year 38 at 134 (then 135; the 123 and the 125 only
+   for a Solutions50+ row), Year 21 at 40, Year 40 at 120 (then 123),
+   Year 29 at 199, Year 30 at 213 (then 214, 215, 216), Year 41 at 42
+   (then 43), Year 61 at 229 (then 230), Year 68 at 150 (then 151, 152),
+   Year 66 at 231; then the seven found on levels whose runs vary, the
+   largest saving first: Year 42 at 115 (then 130, 139), Year 36 at 179
+   (then 182), Year 52 at 200, Year 37 at 233, Year 55 at 228, Year 60
+   at 139, Year 62 at 212; then Year 40 at 93 (yifeixuer's 2018 program,
+   which the model now reads level with the incumbent, 36 s by the
+   game's rule).
 4. Optional control: the Year 15 community six, already the Solutions50+
    row on public evidence (16/25 live); about 68% here.  Skip it if the
    Year 15 five in item 2 completes.
@@ -554,6 +555,25 @@ record's walk north works out is read by one test only, and the Year
 139, each winning every one of 10,000 worlds and run on the game's own
 code on the cube numbers of five.  The 140 queued on 2026-12-05 gave
 way to them (see REJECTED_APPROACHES.md).
+
+**Runs on the game's own code for the levels whose runs vary
+(2026-12-15):** the entries of Years 36, 37, 38, 52, 55 and 62 no longer
+rest on the model alone.  Each record and each queued trim was run on
+the game's own code in five worlds, each run begun on one world's cube
+numbers.  Every program completes in every world, and the model counts
+the game's ticks on every run but in Year 38's room, which it calls won
+20 ticks early (see that entry).  Each pair was also measured over 5000
+plain and 5000 shuffled worlds, where 1000 and 1000 had hidden or
+understated the worlds some trims lose; the entries give the new figures
+and say which worlds those are.  Two entries changed their programs.
+Year 36 leads with a 179 made by hand from the scan's results, with the
+182 as its fallback.  Year 38 leads with a 134 and a fallback at 135:
+the 123 and the 125 queued on 2026-12-05 win 97.8% and 98.4% of their
+plain worlds, under the README's 99% for the main table, and stay in the
+entry marked so; the 140 and the 141 gave way to the new pair (see
+REJECTED_APPROACHES.md).  Year 60's entry has the new figures but no run
+on the game's own code yet: its room's count of the sorted row is still
+open (see its caution).
 
 ### [ ] Year 23 - Sorting Hall - paste test for a command the editor lacks at size 2 📋
 
@@ -703,76 +723,78 @@ way to them (see REJECTED_APPROACHES.md).
   shows 7, the 126, then the 130; 6-second runs.
 - Result: _not yet tested in the game_.
 
-### [ ] Year 38 - Seek and Destroy 3 - speed tie-break at size 123 (fallbacks 125, 140, 141)
+### [ ] Year 38 - Seek and Destroy 3 - speed tie-break at size 134 (fallback 135; under 99%: 123, 125)
 
-- **Paste-ready program:** [SolutionsToTry/Year 38 - Seek and Destroy 3 - speed tie-break at size 123.txt](<SolutionsToTry/Year 38 - Seek and Destroy 3 - speed tie-break at size 123.txt>)
-- **Fallback (size 125):** [SolutionsToTry/Year 38 - Seek and Destroy 3 - speed tie-break fallback at size 125.txt](<SolutionsToTry/Year 38 - Seek and Destroy 3 - speed tie-break fallback at size 125.txt>)
-- **Second fallback (size 140):** [SolutionsToTry/Year 38 - Seek and Destroy 3 - speed tie-break fallback at size 140.txt](<SolutionsToTry/Year 38 - Seek and Destroy 3 - speed tie-break fallback at size 140.txt>)
-- **Third fallback (size 141):** [SolutionsToTry/Year 38 - Seek and Destroy 3 - speed tie-break fallback at size 141.txt](<SolutionsToTry/Year 38 - Seek and Destroy 3 - speed tie-break fallback at size 141.txt>)
+- **Paste-ready program:** [SolutionsToTry/Year 38 - Seek and Destroy 3 - speed tie-break at size 134.txt](<SolutionsToTry/Year 38 - Seek and Destroy 3 - speed tie-break at size 134.txt>)
+- **Fallback (size 135):** [SolutionsToTry/Year 38 - Seek and Destroy 3 - speed tie-break fallback at size 135.txt](<SolutionsToTry/Year 38 - Seek and Destroy 3 - speed tie-break fallback at size 135.txt>)
+- **Under the main table's 99% (size 123):** [SolutionsToTry/Year 38 - Seek and Destroy 3 - speed tie-break at size 123.txt](<SolutionsToTry/Year 38 - Seek and Destroy 3 - speed tie-break at size 123.txt>)
+- **Under the main table's 99% (size 125):** [SolutionsToTry/Year 38 - Seek and Destroy 3 - speed tie-break fallback at size 125.txt](<SolutionsToTry/Year 38 - Seek and Destroy 3 - speed tie-break fallback at size 125.txt>)
 - Goal: retain the displayed 9-10 while reducing the size from 142 to
-  **123** (abfipes12's program).
-- Exact edit, two trims.  The newer one (2026-12-05), seventeen
-  commands, is the fallback at 125 on its own.  (a) After the opening
-  `mem4 = nearest wall`, the test `if mem1 == 0:` goes with its `pickup
-  n` and `jump a`, and so does the label `a:` further down.  (b) The
-  record's last part looks for the nearest worker three times, with a
-  `step w` before the second and the third look.  Only the first look
-  stays, with its test `if mem3 < myitem:` / `jump u`: everything
-  between that test's `endif` and `mem2 = nearest shredder` goes except
-  the label `v:`, and so does the label `w:` in front of `jump u`.  The
-  older trim, two commands: inside the second `if mem3 != mem4:` block,
-  the column walk goes `step w`, five `step n`, `step e`, `step w`.  The
-  first `step w` and the `step e` cancel (identical endpoint), so both
-  are deleted.  The 123 makes both trims, the 140 only the older one,
-  and the 141 deletes only that `step w`.
-- Why the newer trim can go: measured, not derived.  (a) `mem1` is not 0
-  there: of 1,800 passes in 200 worlds none held.  (b) is a change of
-  route: before it gives to the shredder the record walks up to two
-  squares west and looks again after each, and the two later looks never
-  sent a worker anywhere else (their `if mem3 < myitem:` held in none of
-  240 passes).  The give walks to the remembered shredder from wherever
-  the worker stands, so the trimmed program gives straight after the
-  first look.
-- Evidence for the newer trim (2026-12-05; the model alone: this level's
-  runs vary, so no run on the game's own code can be set beside it): in
-  1000 plain and 1000 shuffled worlds the record wins 997 and 997 runs
-  at a mean of 10.046 s, the 125 988 and 985 at 9.997 s, and the 123 985
-  and 982 at 9.826 s; item counts 19.3, 19.3 and 19.3.  By the game's
-  rule the record's mean reads 10, the 125's 9 (it is 9.997 s, on the
-  line) and the 123's 9; each trim loses about one world in a hundred
-  more than the record.  Re-measured 2026-12-12, with a worker whose
-  direction step is due counted as under way by the others' routes, as
-  in the game: the record 997 and 997 at 10.044 s, the 125 988 and 986
-  at 9.995 s, and the 123 985 and 983 at 9.824 s; item counts 19.3 each,
-  and the same readings by the game's rule.
-- Emulator evidence for the older trim (below, "the candidate" is the
-  140 and "the fallback" the 141): 199/200 wins at 606 frames versus the
-  incumbent's 620 (the fallback: 200/200 at 614).  Item-action count
-  identical.
-  Re-screened 2026-09-03 with the build that implements the screen:
-  199/200 for the candidate and 200/200 for the fallback, frames and
-  item counts unchanged.  Re-measured 2026-10-18 over 1000 worlds: the
-  candidate 994 plain and 993 shuffled at 608 frames, the fallback 998
-  on both at 617, the incumbent 998 on both at 618, item counts within
-  0.1 of each other.  Re-measured 2026-10-23 with the second review's
-  fixes: the candidate 992 on both screens at 617 frames, the fallback
-  and the incumbent 998 on both at 627; by the game's rule the model
-  reads the candidate at 9 s and the other two at 10 (live 9-10), so the
-  live control decides.  Re-measured 2026-11-03, with the bodies
-  following the game's paths: the candidate 989 on both screens at 616
-  frames plain and 617 shuffled, the fallback and the incumbent 997 on
-  both at 628, a few runs fewer each, within noise; still 9 s against 10
-  by the game's rule.  Re-measured 2026-11-06, with the walks timed as
-  the game's: the candidate 988 plain and 989 shuffled at 615 frames,
-  the fallback and the incumbent 997 on both screens at 627, within
-  noise; still 9 s against 10 by the game's rule.  Re-measured
-  2026-11-09, with the first stride and the bodies' reads as the game's:
-  the candidate 994 plain and 995 shuffled at 617 frames, the fallback
-  and the incumbent 997 on both screens at 627 to 628, within noise;
-  still 9 s against 10 by the game's rule.
-- Suggested live test: incumbent once as control, then the 123; if it
-  does not hold the 9-10, the 125, then the 140, then the 141;
-  10-second runs.
+  **134** (abfipes12 and commonnickname's program).
+- Exact edit, four places; the 135 makes (1), (2) and (4).  (1) After
+  the opening `mem4 = nearest wall`, the test `if mem1 == 0:` goes with
+  its `pickup n` and `jump a`, and so does the label `a:` further down.
+  (2) Inside the second `if mem3 != mem4:` block the column walk goes
+  `step w`, five `step n`, `step e`, `step w`; the first `step w` goes.
+  (3) The `step e` of that walk goes.  (4) The record's last part has
+  five tests `if mem3 >= 0:` with nothing under them but an `else:` that
+  holds a label and a jump.  The last of the five goes, the one with
+  `x:` and `jump z`: the test, its `else:`, the jump and the `endif`.
+  Its label `x:` is kept and stands where the label `z:` stood, right
+  before `mem2 = nearest shredder`, and `z:` goes.
+- What changes: measured, not derived.  (1) is the record's shortcut for
+  a first cube that says 0: in 1,000 worlds the test held 3 times in
+  9,000 passes, and without it that worker finds its 0 on the ordinary
+  way.  (2) is a step at the wall, which the game refuses: one tick.
+  (3) The worker that starts in front of the shredder walks up the west
+  wall, steps a square east and back, waits and comes down again.
+  Without the `step e` the `step w` after it is refused, and the worker
+  is 41 ticks ahead from there on.  The others look at their nearest
+  worker as they go, so a few of them see something else: the 134 loses
+  6 worlds in 1,000 that the 135 wins, and is 0.18 s sooner on average.
+  (4) Each of the five tests sends a worker whose nearest worker holds
+  nothing straight to the give.  The first four stay, and their jumps
+  still end at the give.  A worker that comes to the fifth itself (649
+  times in 1,000 worlds, 67 of them with such a neighbour) takes the
+  record's last `step w` and look first.
+- Evidence (2026-12-15): over 5000 plain and 5000 shuffled worlds the
+  record wins 4,992 and 4,992 runs at a mean of 10.083 s and 10.082 s,
+  the 135 4,992 and 4,992 at 10.069 s and 10.074 s, and the 134 4,962
+  and 4,961 at 9.891 s and 9.896 s; item counts 19.3 each.  World by
+  world on the plain screen the 135 wins exactly the record's worlds and
+  is sooner in 4,638 of them, on the same frame in 341 and later in 13.
+  On the game's own code, each run begun on one world's cube numbers,
+  all three complete in the five worlds tried: the record after 632,
+  720, 676, 661 and 644 ticks, the 135 and the 134 after 631, 718, 674,
+  661 and 642 each.  The model follows the fifteen runs square for
+  square but for one worker's walk on the fourth world, in the record's
+  run and the trims' alike.  Its counts are 20 ticks under the game's on
+  every run: the model calls this room won when the smallest cube is
+  handed to the shredder, the game when the shredder has taken it in, 20
+  ticks later.  So every mean in this entry is 0.32 s early: the
+  record's is about 10.4 s.  With the 20 ticks added and the 5000 plain
+  worlds taken 25 at a time, as the game takes its rounds, the record's
+  mean shows 10 in 198 batches of 200 and 9 in 2, the 135's the same,
+  and the 134's 10 in 174 and 9 in 26.  (Until now this entry read the
+  trims at 9 against the record's 10: that second was the early count.)
+- Under the main table's 99%: the README asks 99% or more of a program
+  in the main table, and the two trims queued on 2026-12-05 do not reach
+  it.  The 125 makes edit (1) and cuts the record's last part short: of
+  its last three looks for the nearest worker only the first stays, with
+  its test `if mem3 < myitem:` / `jump u` (everything between that
+  test's `endif` and `mem2 = nearest shredder` goes except the label
+  `v:`, and so does the label `w:` in front of `jump u`), seventeen
+  commands in all.  The 123 makes (2) and (3) as well.  Over the same
+  worlds the 125 wins 4,918 and 4,911 runs (98.4% and 98.2%) at
+  10.031 s, and the 123 4,888 and 4,880 (97.8% and 97.6%) at 9.846 s and
+  9.847 s; over 1000 worlds they had read 988 and 985.  On the game's
+  own code both complete in the five worlds, after 631, 730, 665, 657
+  and 638 ticks each, with the model's count 20 under as above.  At that
+  rate they cannot replace the record's row; they could stand as a
+  Solutions50+ row beside a main row at 134 or 135.
+- Suggested live test: incumbent once as control, then the 134; if it
+  does not hold the 9-10, the 135; 10-second runs.  The 123 and the 125
+  only if a Solutions50+ row is wanted.
 - Note (2026-11-24): the abfipes12 table has had this row at 139
   commands since 2026-11-23, timed there at about 10.5 s (ten batches,
   each of which shows 10).  The model wins that program 1000/1000 on
@@ -1117,29 +1139,48 @@ way to them (see REJECTED_APPROACHES.md).
   does not hold the 72-74, the 130, then the 139; 73-second runs.
 - Result: _not yet tested in the game_.
 
-### [ ] Year 36 - Seek and Destroy 2 - speed tie-break at size 182
+### [ ] Year 36 - Seek and Destroy 2 - speed tie-break at size 179 (fallback 182)
 
-- **Paste-ready program:** [SolutionsToTry/Year 36 - Seek and Destroy 2 - speed tie-break at size 182.txt](<SolutionsToTry/Year 36 - Seek and Destroy 2 - speed tie-break at size 182.txt>)
+- **Paste-ready program:** [SolutionsToTry/Year 36 - Seek and Destroy 2 - speed tie-break at size 179.txt](<SolutionsToTry/Year 36 - Seek and Destroy 2 - speed tie-break at size 179.txt>)
+- **Fallback (size 182):** [SolutionsToTry/Year 36 - Seek and Destroy 2 - speed tie-break at size 182.txt](<SolutionsToTry/Year 36 - Seek and Destroy 2 - speed tie-break at size 182.txt>)
 - Goal: retain the displayed 46-47 while reducing the size from 210 to
-  **182**.
-- Exact edit: under the label `d:`, after its `step n`, the record has a
-  block `if mem4 == nothing:` ... `endif` of 28 commands: two passes
-  that look at the nearest cube and sort it into the three remembered
-  ones, and five steps north.  The whole block goes.  The comment that
-  stood in it stays where the block was, so the file keeps its three
-  comments.
-- Why it can go: `mem4` is never empty there.  In 100 worlds the
-  record's workers came to that test 600 times, six in every world, and
-  it failed each time: the block never ran.  Without the test those
-  workers are a moment earlier, which moves the mean by a hundredth of a
-  second.
-- Evidence (2026-12-05; the model alone: this level's runs vary, so no
-  run on the game's own code can be set beside it): in 1000 plain and
-  1000 shuffled worlds the record wins every run at a mean of 47.651 s,
-  the trimmed program every run at 47.640 s; item counts 220.5 and
-  220.4.
-- Suggested live test: incumbent once as control, then the candidate;
-  47-second runs.
+  **179**.
+- Exact edit, two places; the 182 makes only (1).  (1) Under the label
+  `d:`, after its `step n`, the record has a block `if mem4 == nothing:`
+  ... `endif` of 28 commands: two passes that look at the nearest cube
+  and sort it into the three remembered ones, and five steps north.  The
+  whole block goes.  The comment that stood in it stays where the block
+  was, so the file keeps its three comments.  (2) In the part after
+  `comment 1`, `if mem2 == wall:` / `pickup mem1` / `else:` go, and so
+  does the `endif` that closed them, the one right before the second
+  `mem4 = nearest shredder`; what stood under the `else:` stays.
+- What changes.  (1) Nothing: `mem4` is never empty there.  In 200
+  worlds the record's workers came to that test 1,200 times, six in
+  every world, and it failed each time: the block never ran.  (2) Only
+  the worker whose column holds four cubes comes to the wall at that
+  test, once in every world.  Without the test it goes a rung further: a
+  `step n` that the wall refuses, a look at the wall, and the next test,
+  `if mem3 == wall:`, sends it to the same `pickup mem1` half a second
+  later.  That column is never the last to be done, and every worker
+  passes the deleted test once: the 179 is a tick or two sooner than the
+  record in every one of 5,000 worlds (the 182 a tick sooner in 3,369
+  and never later).  The look at the wall is one item action more in
+  every world.  As in the record, a worker that has shredded its
+  column's last cube gives once more with empty hands and goes into its
+  shredder: the room asks only for the cubes.  In the runs on the game's
+  own code four to seven of the eight workers are still there at the
+  win, the same number for the record and each trim in every world.
+- Evidence (2026-12-15): over 5000 plain and 5000 shuffled worlds all
+  three programs win every run, the record at a mean of 47.685 s, the
+  182 at 47.674 s and the 179 at 47.658 s, the same on both screens;
+  item counts 220.5, 220.5 and 221.5.  On the game's own code, each run
+  begun on one world's cube numbers, all three complete in the five
+  worlds tried: the record after 2,999, 2,740, 2,987, 3,028 and 2,981
+  ticks, the 182 after 2,999, 2,739, 2,986, 3,028 and 2,981 and the 179
+  after 2,998, 2,738, 2,985, 3,027 and 2,980.  The model counts those
+  ticks on all fifteen runs and follows each square for square.
+- Suggested live test: incumbent once as control, then the 179; if it
+  does not hold the 46-47, the 182; 47-second runs.
 - Result: _not yet tested in the game_.
 
 ### [ ] Year 52 - The Mode Code - speed tie-break at size 200
@@ -1153,13 +1194,17 @@ way to them (see REJECTED_APPROACHES.md).
   mem1`.  The test and its `else:` branch go; `mem3 = set 20` stays in
   their place.
 - Why it can go: the record's workers seldom come to that test (twice in
-  100 worlds), and it held both times.  Where it would fail, the trimmed
-  program sets 20 all the same and loses the round: 3 worlds in 1000.
-- Evidence (2026-12-05; the model alone: this level's runs vary, so no
-  run on the game's own code can be set beside it): in 1000 plain and
-  1000 shuffled worlds the record wins every run at a mean of 33.495 s
-  plain and 33.509 s shuffled, the trimmed program 997 and 997 at 33.484
-  s and 33.498 s; item counts 18.0 and 18.0.
+  100 worlds), and it held both times.  Where it fails, the trimmed
+  program sets 20 all the same and loses the round: 21 worlds in 5000,
+  in each of which the record's own run has the test fail.
+- Evidence (2026-12-15): over 5000 plain and 5000 shuffled worlds the
+  record wins every run at a mean of 33.498 s plain and 33.511 s
+  shuffled, the trimmed program 4,979 and 4,979 at 33.486 s and
+  33.499 s; item counts 18.0 and 18.0.  On the game's own code, each run
+  begun on one world's cube numbers, both complete in the five worlds
+  tried, the record and the trim on the same tick each time (2,094,
+  2,099, 2,098, 2,097 and 2,094 ticks).  The model counts those ticks on
+  all ten runs and follows each square for square.
 - Suggested live test: incumbent once as control, then the candidate;
   33-second runs.
 - Result: _not yet tested in the game_.
@@ -1182,10 +1227,14 @@ way to them (see REJECTED_APPROACHES.md).
   run, (1) in 35 of 400 passes and (3)'s two steps three times in every
   world, so the trimmed program takes another route there; it ends every
   world as the record does, with the same item count.
-- Evidence (2026-12-05; the model alone: this level's runs vary, so no
-  run on the game's own code can be set beside it): in 1000 plain and
-  1000 shuffled worlds the record wins every run at a mean of 10.747 s,
-  the trimmed program every run at 10.742 s; item counts 65.7 and 65.7.
+- Evidence (2026-12-15): over 5000 plain and 5000 shuffled worlds both
+  win every run, the record at a mean of 10.780 s plain and 10.778 s
+  shuffled, the trimmed program at 10.775 s and 10.772 s; item counts
+  65.8 and 65.8.  On the game's own code, each run begun on one world's
+  cube numbers, both complete in the five worlds tried: the record after
+  746, 687, 722, 632 and 635 ticks, the trim after 746, 685, 722, 632
+  and 635.  The model counts those ticks on all ten runs and follows
+  each square for square.
 - Suggested live test: incumbent once as control, then the candidate;
   11-second runs.
 - Result: _not yet tested in the game_.
@@ -1199,13 +1248,18 @@ way to them (see REJECTED_APPROACHES.md).
   rungs `if mem3 < 54:` / `mem3 = set 54` / `else:` / `if mem3 < 63:` /
   `mem3 = set 63` / `else:` / `mem3 = set 72` become the one command
   `mem3 = set 54`.
-- Why it can go: `mem3` does not come that high.  In 200 worlds the
+- Why it can go: `mem3` seldom comes that high.  In 200 worlds the
   record's workers came to `if mem3 < 54:` 19 times and it held each
-  time; the rungs for 63 and 72 never ran.
-- Evidence (2026-12-05; the model alone: this level's runs vary, so no
-  run on the game's own code can be set beside it): in 1000 plain and
-  1000 shuffled worlds the record wins every run at a mean of 5.760 s,
-  the trimmed program every run at 5.760 s; item counts 15.0 and 15.0.
+  time; the rungs for 63 and 72 never ran.  Over 5000 worlds the trimmed
+  program loses five, each of them a world where the record's rung for
+  63 does run and the trim sets 54.
+- Evidence (2026-12-15): over 5000 plain and 5000 shuffled worlds the
+  record wins every run at a mean of 5.764 s, the trimmed program 4,995
+  and 4,995 at 5.763 s; item counts 15.0 and 15.0.  On the game's own
+  code, each run begun on one world's cube numbers, both complete in the
+  five worlds tried, the record and the trim on the same tick each time
+  (364, 358, 360, 368 and 351 ticks).  The model counts those ticks on
+  all ten runs and follows each square for square.
 - Suggested live test: incumbent once as control, then the candidate;
   5-second runs.
 - Result: _not yet tested in the game_.
@@ -1221,17 +1275,16 @@ way to them (see REJECTED_APPROACHES.md).
   / `endfor` / `pickup se` / `endif`.  The whole block goes.  (2) The
   test `if mem1 < mem2 and mem3 < mem1 and mem3 < mem1:` goes (the one
   with `comment 6` under it); what stood under it stays.
-- Why they can go: (1) that pickup does not come up empty: of 789 passes
+- Why they can go: (1) that pickup seldom comes up empty: of 789 passes
   in 100 worlds none entered the block.  (2) The branch tested before it
   ends in a jump, and a worker that comes to this test had the ordering
   it asks for in all 880 passes.  Neither is ruled out for good: where
-  one of them would have mattered the trimmed program loses the round, 3
-  worlds in 1000.
-- Evidence (2026-12-05; the model alone: this level's runs vary, so no
-  run on the game's own code can be set beside it): in 1000 plain and
-  1000 shuffled worlds the record wins 1000 and 1000 runs at a mean of
-  55.077 s plain and 55.085 s shuffled, the trimmed program 997 and 997
-  at 55.006 s and 55.002 s; item counts 303.7 and 303.7.
+  the pickup of (1) does come up empty the trimmed program loses the
+  round, 29 worlds in 5000 that the record wins.
+- Evidence (2026-12-15; the model alone so far): over 5000 plain and
+  5000 shuffled worlds the record wins 4,998 and 4,998 runs at a mean of
+  55.016 s plain and 55.017 s shuffled, the trimmed program 4,969 and
+  4,969 at 54.950 s and 54.946 s; item counts 303.0 and 303.1.
 - Caution (2026-12-12): the model counts this room's row as sorted while
   a cube is still in a worker's hands, at that worker's column, or lies
   outside the row.  On a whole run of the Year 60 size record on the
@@ -1239,7 +1292,7 @@ way to them (see REJECTED_APPROACHES.md).
   last tick, but the game counted the row sorted 880 ticks after the
   model did.  So the seconds above may be read early too, for the record
   and the trim alike; by how much is not known, nor what the game's
-  count would make of the trim's 997 wins.
+  count would make of the trim's wins.
 - Suggested live test: incumbent once as control, then the candidate;
   runs of about a minute.
 - Result: _not yet tested in the game_.
@@ -1254,15 +1307,21 @@ way to them (see REJECTED_APPROACHES.md).
   One `mem1 = set myitem` goes: the one that follows a `pickup s` right
   before `endif` / `else:` / `if mem1 > mem2 and mem2 < mem4 and mem2 <
   mem3:`.
-- Why they can go: (1) asks for three equal numbers, which did not come
+- Why they can go: (1) asks for three equal numbers, which seldom come
   up: the test failed in all 215 passes in 200 worlds.  (2) is measured,
   not derived: the record runs it (134 times in those worlds), and
-  without it every world ends as before, with the same item count.
-- Evidence (2026-12-05; the model alone: this level's runs vary, so no
-  run on the game's own code can be set beside it): in 1000 plain worlds
-  each wins every run, the record at a mean of 11.221 s and the trimmed
-  program at 11.218 s; in 1000 shuffled worlds the record wins 799 and
-  the trimmed program 809; item counts 47.5 and 47.5.
+  without it each of those worlds ends as before, with the same item
+  count.  Over 5000 plain worlds the trimmed program loses three that
+  the record wins; in two of them the three equal numbers of (1) do come
+  up.
+- Evidence (2026-12-15): over 5000 plain worlds the record wins every
+  run at a mean of 11.151 s and the trimmed program 4,997 at 11.148 s;
+  over 5000 shuffled worlds the record wins 4,033 and the trimmed
+  program 4,077; item counts 47.2 and 47.2 on the plain screen.  On the
+  game's own code, each run begun on one world's cube numbers, both
+  complete in the five worlds tried, the record and the trim on the same
+  tick each time (810, 777, 778, 665 and 665 ticks).  The model counts
+  those ticks on all ten runs and follows each square for square.
 - Suggested live test: incumbent once as control, then the candidate;
   11-second runs.
 - Result: _not yet tested in the game_.
