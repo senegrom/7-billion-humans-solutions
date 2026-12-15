@@ -574,7 +574,11 @@ and a fallback at 135: the 123 and the 125 queued on 2026-12-05 win
 main table, and stay in the entry marked so; the 140 and the 141 gave
 way to the new pair (see REJECTED_APPROACHES.md).  Year 60's entry has
 the new figures but no run on the game's own code yet: its room's count
-of the sorted row is still open (see its caution).
+of the sorted row is still open (see its caution).  The rooms of Years
+61, 66 and 67, which gave no verdict on the game's own code here, run
+there since the same day: the Year 61 and Year 66 tie-breaks complete on
+the model's ticks, beside records that complete on their published ones,
+and the five parked Year 67 files do not complete (see the entries).
 
 ### [ ] Year 23 - Sorting Hall - paste test for a command the editor lacks at size 2 📋
 
@@ -988,13 +992,14 @@ of the sorted row is still open (see its caution).
   commands in the record's order.  A look takes 33 ticks where the
   remembered test took one; the five workers that look have that time to
   spare, and the run's last command is taken up on the same tick.
-- Evidence (2026-12-05; the model alone: this room does not run on the
-  game's own code here, where the record's own control run does not
-  complete): the model runs the record in 994 frames, its published
-  15.904 s, and the 229 and the 230 in the same 994, in every one of
-  1000 plain runs each; with the workers' turns shuffled each of the
-  three wins every one of 1000 runs as well.  16 s begins at 1,000
-  frames.
+- Evidence (2026-12-05): the model runs the record in 994 frames, its
+  published 15.904 s, and the 229 and the 230 in the same 994, in every
+  one of 1000 plain runs each; with the workers' turns shuffled each of
+  the three wins every one of 1000 runs as well.  Since 2026-12-15 this
+  room runs on the game's own code here, where the record's control run
+  had not completed before: the record completes there after 994 ticks,
+  its published time, and the 229 and the 230 after 994 each.  16 s
+  begins at 1,000 frames.
 - Suggested live test: incumbent once as control, then the 229; if it
   shows 16, the 230; 15-second runs.
 - Result: _not yet tested in the game_.
@@ -1053,15 +1058,16 @@ of the sorted row is still open (see its caution).
   (24.74 s) against the record's 1,544 (24.704 s, the time the table it
   came from gives), with the same item count (128), and 340 shuffled
   wins in 1000 against the record's 358.  The next shown second is 16
-  frames away.  This room does not run on the game's own code here, so
-  the model's count stands alone.  Re-measured 2026-12-03: the plain
-  figures stand, frame for frame, and shuffled it wins 184 runs in 1000
-  against the record's 185.  A drop or a pickup that comes up on the
-  tick another worker lifts or sets down the cube on its square is now
-  settled in its own worker's turn, as in the game, and the shuffled
-  screen deals the turns afresh every frame, so both programs lose about
-  half their shuffled wins and the candidate stays level with its
-  incumbent.
+  frames away.  Re-measured 2026-12-03: the plain figures stand, frame
+  for frame, and shuffled it wins 184 runs in 1000 against the record's
+  185.  A drop or a pickup that comes up on the tick another worker
+  lifts or sets down the cube on its square is now settled in its own
+  worker's turn, as in the game, and the shuffled screen deals the turns
+  afresh every frame, so both programs lose about half their shuffled
+  wins and the candidate stays level with its incumbent.  Since
+  2026-12-15 this room runs on the game's own code here: the record
+  completes there after 1,544 ticks, its published time, and the
+  candidate after 1,546, the model's counts.
 - Suggested live test: incumbent once as control, then the candidate;
   24-second runs.
 - Result: _not yet tested in the game_.
@@ -2006,6 +2012,9 @@ Nothing below this line needs game time.
   count again.  Every rung deletes the first tell.  On the game's own code
   the 209 rung fails this way, and the review's corrected model wins the
   incumbent 20 times in 20 and every rung in none of 20.
+  Run again on 2026-12-15 on the game's own code, with the room's machine
+  counting the presses itself: the record completes after 2,602 ticks, its
+  published 41.632 s, and none of the five rungs completes in 2,800 ticks.
 - Suggested live test: none.  Screen any future Year 67 speed edit on the
   corrected model first.
 - Result: _not tested in the game_.
