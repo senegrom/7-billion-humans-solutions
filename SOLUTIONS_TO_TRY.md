@@ -476,11 +476,11 @@ in a figure its entry quotes.
    Year 29 at 199, Year 30 at 213 (then 214, 215, 216), Year 41 at 42
    (then 43), Year 61 at 229 (then 230), Year 68 at 150 (then 151, 152),
    Year 66 at 231; then the seven found on levels whose runs vary, the
-   largest saving first: Year 42 at 115 (then 130, 139), Year 36 at 179
-   (then 182), Year 52 at 200, Year 37 at 233, Year 55 at 228, Year 60
-   at 139, Year 62 at 212; then Year 40 at 93 (yifeixuer's 2018 program,
-   which the model now reads level with the incumbent, 36 s by the
-   game's rule).
+   largest saving first: Year 42 at 115 (then 130, 139), Year 36 at 176
+   (then 179, 182), Year 52 at 200, Year 37 at 233, Year 55 at 228, Year
+   60 at 139, Year 62 at 212; then Year 40 at 93 (yifeixuer's 2018
+   program, which the model now reads level with the incumbent, 36 s by
+   the game's rule).
 4. Optional control: the Year 15 community six, already the Solutions50+
    row on public evidence (16/25 live); about 68% here.  Skip it if the
    Year 15 five in item 2 completes.
@@ -566,14 +566,15 @@ the game's ticks on every run but in Year 38's room, which it calls won
 plain and 5000 shuffled worlds, where 1000 and 1000 had hidden or
 understated the worlds some trims lose; the entries give the new figures
 and say which worlds those are.  Two entries changed their programs.
-Year 36 leads with a 179 made by hand from the scan's results, with the
-182 as its fallback.  Year 38 leads with a 134 and a fallback at 135:
-the 123 and the 125 queued on 2026-12-05 win 97.8% and 98.4% of their
-plain worlds, under the README's 99% for the main table, and stay in the
-entry marked so; the 140 and the 141 gave way to the new pair (see
-REJECTED_APPROACHES.md).  Year 60's entry has the new figures but no run
-on the game's own code yet: its room's count of the sorted row is still
-open (see its caution).
+Year 36 leads with a 176 made by hand from the scan's results, with
+fallbacks at 179 and 182; the 176 adds one look whose answer was read
+from the game's own code before it was queued.  Year 38 leads with a 134
+and a fallback at 135: the 123 and the 125 queued on 2026-12-05 win
+97.8% and 98.4% of their plain worlds, under the README's 99% for the
+main table, and stay in the entry marked so; the 140 and the 141 gave
+way to the new pair (see REJECTED_APPROACHES.md).  Year 60's entry has
+the new figures but no run on the game's own code yet: its room's count
+of the sorted row is still open (see its caution).
 
 ### [ ] Year 23 - Sorting Hall - paste test for a command the editor lacks at size 2 📋
 
@@ -789,9 +790,12 @@ open (see its caution).
   10.031 s, and the 123 4,888 and 4,880 (97.8% and 97.6%) at 9.846 s and
   9.847 s; over 1000 worlds they had read 988 and 985.  On the game's
   own code both complete in the five worlds, after 631, 730, 665, 657
-  and 638 ticks each, with the model's count 20 under as above.  At that
-  rate they cannot replace the record's row; they could stand as a
-  Solutions50+ row beside a main row at 134 or 135.
+  and 638 ticks each, with the model's count 20 under as above.  For
+  comparison, the record wins 99.8% of those worlds and this level's
+  published size row 98.0% (4,901 of 5000 on either screen).  By the
+  README's rule a trim at 98% is a Solutions50+ row beside a main row at
+  134 or 135, not a replacement for the record's row; a live run cannot
+  tell 98% from 99.8%, so that placement rests on these figures.
 - Suggested live test: incumbent once as control, then the 134; if it
   does not hold the 9-10, the 135; 10-second runs.  The 123 and the 125
   only if a Solutions50+ row is wanted.
@@ -1139,21 +1143,27 @@ open (see its caution).
   does not hold the 72-74, the 130, then the 139; 73-second runs.
 - Result: _not yet tested in the game_.
 
-### [ ] Year 36 - Seek and Destroy 2 - speed tie-break at size 179 (fallback 182)
+### [ ] Year 36 - Seek and Destroy 2 - speed tie-break at size 176 (fallbacks 179, 182)
 
-- **Paste-ready program:** [SolutionsToTry/Year 36 - Seek and Destroy 2 - speed tie-break at size 179.txt](<SolutionsToTry/Year 36 - Seek and Destroy 2 - speed tie-break at size 179.txt>)
-- **Fallback (size 182):** [SolutionsToTry/Year 36 - Seek and Destroy 2 - speed tie-break at size 182.txt](<SolutionsToTry/Year 36 - Seek and Destroy 2 - speed tie-break at size 182.txt>)
+- **Paste-ready program:** [SolutionsToTry/Year 36 - Seek and Destroy 2 - speed tie-break at size 176.txt](<SolutionsToTry/Year 36 - Seek and Destroy 2 - speed tie-break at size 176.txt>)
+- **Fallback (size 179):** [SolutionsToTry/Year 36 - Seek and Destroy 2 - speed tie-break fallback at size 179.txt](<SolutionsToTry/Year 36 - Seek and Destroy 2 - speed tie-break fallback at size 179.txt>)
+- **Second fallback (size 182):** [SolutionsToTry/Year 36 - Seek and Destroy 2 - speed tie-break at size 182.txt](<SolutionsToTry/Year 36 - Seek and Destroy 2 - speed tie-break at size 182.txt>)
 - Goal: retain the displayed 46-47 while reducing the size from 210 to
-  **179**.
-- Exact edit, two places; the 182 makes only (1).  (1) Under the label
-  `d:`, after its `step n`, the record has a block `if mem4 == nothing:`
-  ... `endif` of 28 commands: two passes that look at the nearest cube
-  and sort it into the three remembered ones, and five steps north.  The
-  whole block goes.  The comment that stood in it stays where the block
-  was, so the file keeps its three comments.  (2) In the part after
-  `comment 1`, `if mem2 == wall:` / `pickup mem1` / `else:` go, and so
-  does the `endif` that closed them, the one right before the second
-  `mem4 = nearest shredder`; what stood under the `else:` stays.
+  **176**.
+- Exact edit, four places; the 182 makes only (1) and the 179 (1) and
+  (2).  (1) Under the label `d:`, after its `step n`, the record has a
+  block `if mem4 == nothing:` ... `endif` of 28 commands: two passes
+  that look at the nearest cube and sort it into the three remembered
+  ones, and five steps north.  The whole block goes.  The comment that
+  stood in it stays where the block was, so the file keeps its three
+  comments.  (2) In the part after `comment 1`, `if mem2 == wall:` /
+  `pickup mem1` / `else:` go, and so does the `endif` that closed them,
+  the one right before the second `mem4 = nearest shredder`; what stood
+  under the `else:` stays.  (3) Under the label `f:`, the inner test `if
+  mem4 == nothing:` goes with its `jump f` and its `endif`, and so does
+  the label `f:`.  (4) `jump b` goes, right after `pickup n` and `mem2 =
+  set mem1`, and so does the label `b:` in front of the first `mem4 =
+  nearest shredder`.
 - What changes.  (1) Nothing: `mem4` is never empty there.  In 200
   worlds the record's workers came to that test 1,200 times, six in
   every world, and it failed each time: the block never ran.  (2) Only
@@ -1165,22 +1175,51 @@ open (see its caution).
   passes the deleted test once: the 179 is a tick or two sooner than the
   record in every one of 5,000 worlds (the 182 a tick sooner in 3,369
   and never later).  The look at the wall is one item action more in
-  every world.  As in the record, a worker that has shredded its
-  column's last cube gives once more with empty hands and goes into its
-  shredder: the room asks only for the cubes.  In the runs on the game's
-  own code four to seven of the eight workers are still there at the
-  win, the same number for the record and each trim in every world.
+  every world.  (3) A worker that had stepped onto a bare square of its
+  column looked north again at once; now it goes through the sorting
+  tests first, with the nothing it saw.  That fills no slot (4,200 times
+  in 200 worlds) but once in every world: the seventh worker's third
+  slot is still empty when it stands on the bare square in the middle of
+  its column, and it fills it there with the nearest cube, with a cube
+  one square away on each of its four sides.  It has to be the northern
+  one, the cube the record's worker takes a step later: with another,
+  the worker can end its walk remembering one cube twice or a
+  neighbour's cube.  The model takes the northern one in every world,
+  and so does the game's own code on the deals run for it (see the
+  evidence).  (4) The record picks a last cube that is the smallest up
+  with `pickup n` and jumps past `pickup mem1`.  Without the jump the
+  worker comes to `pickup mem1` with the cube already in its hands,
+  which the game refuses, a second and a half (70 times in 200 worlds).
+  Where that worker is the last to be done the run is longer for it: the
+  176 is a frame sooner than the record in 2,444 of 5,000 worlds, on its
+  frame in 2,522 and later in 34, by up to 94 frames.  As in the record,
+  a worker that has shredded its column's last cube gives once more with
+  empty hands and goes into its shredder: the room asks only for the
+  cubes.  In the runs on the game's own code three to seven of the eight
+  workers are still there at the win, the same number for the record and
+  each trim in every world.
 - Evidence (2026-12-15): over 5000 plain and 5000 shuffled worlds all
-  three programs win every run, the record at a mean of 47.685 s, the
-  182 at 47.674 s and the 179 at 47.658 s, the same on both screens;
-  item counts 220.5, 220.5 and 221.5.  On the game's own code, each run
-  begun on one world's cube numbers, all three complete in the five
-  worlds tried: the record after 2,999, 2,740, 2,987, 3,028 and 2,981
-  ticks, the 182 after 2,999, 2,739, 2,986, 3,028 and 2,981 and the 179
-  after 2,998, 2,738, 2,985, 3,027 and 2,980.  The model counts those
-  ticks on all fifteen runs and follows each square for square.
-- Suggested live test: incumbent once as control, then the 179; if it
-  does not hold the 46-47, the 182; 47-second runs.
+  four programs win every run, the record at a mean of 47.685 s, the 182
+  at 47.674 s, the 179 at 47.658 s and the 176 at 47.682 s, the same on
+  both screens; item counts 220.5, 220.5, 221.5 and 221.3.  On the
+  game's own code, each run begun on one world's cube numbers, all four
+  complete in the five worlds tried: the record after 2,999, 2,740,
+  2,987, 3,028 and 2,981 ticks, the 182 after 2,999, 2,739, 2,986, 3,028
+  and 2,981, the 179 after 2,998, 2,738, 2,985, 3,027 and 2,980 and the
+  176 after 2,998, 2,740, 2,987, 3,027 and 2,980; the record takes the
+  shortcut of (4) in two of the five.  For (3) the game's own code was
+  asked directly on three deals, one of them a deal where the pick
+  decides: the worker stands on the centre of the bare square, and its
+  look answers with the northern cube each time.  The 176 and the record
+  were also run whole on three deals where it decides, found among forty
+  of the game's own: with the southern cube the worker would end its
+  walk remembering one cube twice on all three, with the western a
+  neighbour's cube on two of them and with the eastern on two.  The 176
+  completes there after 3,039, 3,040 and 3,000 ticks, the record after
+  3,039, 3,041 and 3,001.  The model counts the game's ticks on all
+  twenty-six runs and follows each square for square.
+- Suggested live test: incumbent once as control, then the 176; if it
+  does not hold the 46-47, the 179, then the 182; 47-second runs.
 - Result: _not yet tested in the game_.
 
 ### [ ] Year 52 - The Mode Code - speed tie-break at size 200
