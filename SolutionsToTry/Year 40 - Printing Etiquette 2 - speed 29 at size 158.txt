@@ -1,0 +1,167 @@
+-- 7 Billion Humans (2235) --
+-- 40: Printing Etiquette 2 --
+-- Size 158 Speed 29s --
+
+mem2 = nearest wall
+mem3 = nearest worker
+step s
+mem4 = nearest wall
+mem1 = nearest worker
+if mem2 == mem4:
+	step w
+	if sw == printer:
+		mem1 = nearest printer
+		takefrom mem1
+		step e
+		step e
+		write 1
+		step se
+		drop
+		takefrom mem1
+		step e
+		step nw
+		write 2
+		drop
+		takefrom mem1
+		step ne
+		step n
+		step n
+		write 3
+		drop
+		step s
+		step s
+		step s
+		takefrom mem1
+		step e
+		write 4
+		step s
+		step w
+		drop
+		takefrom mem1
+		step ne
+		step ne
+		jump a
+	endif
+	mem1 = nearest printer
+	step se
+	step e
+	step e
+	step se
+	step se
+	takefrom mem1
+	step e
+	step ne
+	write 1
+	drop
+	takefrom mem1
+	step ne
+	step ne
+	write 2
+	drop
+	step e
+	takefrom mem1
+	step e
+	step s
+	step s
+	write 3
+	drop
+	takefrom mem1
+	step se
+	step e
+	write 4
+	drop
+	takefrom mem1
+else:
+	if mem3 != mem1:
+		mem1 = nearest printer
+		takefrom mem1
+		step e
+		step w
+		step sw
+		write 1
+		drop
+		takefrom mem1
+		step nw
+		step w
+		write 2
+		drop
+		step e
+		step e
+		step se
+		takefrom mem1
+		step e
+		step e
+		write 3
+		drop
+		takefrom mem1
+		step ne
+		write 4
+		drop
+		takefrom mem1
+		step w
+		step w
+	else:
+		mem1 = nearest printer
+		takefrom mem1
+		mem4 = nearest worker
+		if mem3 == mem4:
+			step w
+			step se
+			step ne
+			step n
+			step nw
+			write 1
+			drop
+			takefrom mem1
+			step ne
+			write 2
+			step n
+			drop
+			step e
+			step s
+			takefrom mem1
+			step e
+			step se
+			step s
+			write 3
+			drop
+			takefrom mem1
+			step sw
+			step se
+			write 4
+			drop
+			takefrom mem1
+			step e
+			step e
+			step n
+			a:
+			step ne
+		else:
+			step ne
+			step e
+			step e
+			write 1
+			drop
+			takefrom mem1
+			step e
+			write 2
+			drop
+			takefrom mem1
+			write 3
+			step e
+			step se
+			step ne
+			drop
+			takefrom mem1
+			step e
+			step n
+			step nw
+			write 4
+			drop
+			takefrom mem1
+			step nw
+		endif
+	endif
+endif
+write 5
+drop

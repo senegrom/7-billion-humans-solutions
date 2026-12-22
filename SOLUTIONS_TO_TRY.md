@@ -1,75 +1,94 @@
 # Solutions to Try in the Real Game
 
 Programs that should take a row of the record table and only need the
-game to confirm it.  The play list opens with a size record; after it
-come the speed rows, from the shortest run to the longest.  Each line
-links the program to paste, and the entry further down says what was
-changed and why it should hold.
+game to confirm it. Five new records stand first, in the order to try
+them. The other twenty-five show a record's seconds with fewer commands.
 
-Rejected and superseded experiments are in
-[REJECTED_APPROACHES.md](REJECTED_APPROACHES.md).  The dated notes on how
-the figures below came about, one model update after another, are in
-[QUEUE_HISTORY.md](QUEUE_HISTORY.md).
+## First: the five new records
+
+|  # | Level | Paste this | The game should show | The record now | Note |
+|---:|:------|:-----------|:---------------------|:---------------|:-----|
+| 1 | Year 44 - Unique Fashion Party | [4 commands](<SolutionsToTry/Year 44 - Unique Fashion Party - size 4.txt>) | **4 commands**, 11 s | 5 commands, 10 s | a size record, one short run |
+| 2 | Year 30 - Fill the Floor | [63 s](<SolutionsToTry/Year 30 - Fill the Floor - speed 63 at size 193.txt>) | **63 s**, 193 commands | 81 s, 218 commands | the largest gain |
+| 3 | Year 39 - Printing Etiquette 1 | [27 s](<SolutionsToTry/Year 39 - Printing Etiquette 1 - speed 27 at size 203.txt>) | **27 s**, 203 commands | 35 s, 115 commands |  |
+| 4 | Year 40 - Printing Etiquette 2 | [29 s](<SolutionsToTry/Year 40 - Printing Etiquette 2 - speed 29 at size 158.txt>) | **29 s**, 158 commands | 36 s, 126 commands | **an exception:** it wins every normal run, but only 73 of 200 with the workers' turns shuffled; the record wins all 200 |
+| 5 | Year 29 - Biometric Access | [51 s](<SolutionsToTry/Year 29 - Biometric Access - speed 51 at size 240.txt>) | **51 s**, 240 commands | 52 s, 200 commands | the longest paste, 251 of 255 lines |
+
+Year 44 comes first because its run is over in eleven seconds. The speed
+records follow from the largest gain to the smallest. Years 30, 39 and
+40 share one new idea, a quicker change of workers at the printer, and
+Year 30 leans on exact timing the least. All five runs together take
+three minutes, the game's 25 random rounds aside. None needs a control
+run: what the panel shows decides.
+
+Checked on 2026-12-22 on the very files linked here: the game's own
+paste check takes each one in its level. None uses a command that its
+level lacks, and none is over the 255 lines a paste may hold. Each wins
+every plain run in the model, and on the game's own code it completes in
+the time given.
+
+Only if one of the speed records falls short, try the level's second
+choice. It shows the present record's seconds with fewer commands, so it
+needs a control run, as the second list does.
+
+- Year 30, 81 s: [212 commands](<SolutionsToTry/Year 30 - Fill the Floor - speed tie-break at size 212.txt>)
+- Year 39, 35 s: [102 commands](<SolutionsToTry/Year 39 - Printing Etiquette 1 - speed tie-break at size 102.txt>)
+- Year 40, 36 s: [76 commands](<SolutionsToTry/Year 40 - Printing Etiquette 2 - yifeixuer speed at size 76.txt>), then [93](<SolutionsToTry/Year 40 - Printing Etiquette 2 - yifeixuer speed at size 93.txt>), then [120](<SolutionsToTry/Year 40 - Printing Etiquette 2 - speed tie-break at size 120.txt>)
+- Year 29, 52 s: [153 commands](<SolutionsToTry/Year 29 - Biometric Access - speed tie-break at size 153.txt>)
 
 ## How to test one
 
 1. Copy the level's present program out first, with the editor's copy
    button: a paste replaces it.
-2. Run the record (the README's row) once and note the speed it shows.
-   That is the control.
-3. Open the candidate's file, select all, copy, and paste it into the
-   level's editor.  The editor must show the size the file's name gives.
-4. Run it, and after the win let the game play its 25 random rounds.  The
-   completion counts once the panel records size and speed.  The candidate
-   takes the row if the speed shown is no slower than the control's; if it
-   shows more, try the next one in the line.
-5. After a failed round go back to the elevator before the next try: until
-   you leave the level the game replays the room that failed.
-6. Note the size, the speed, completion or failure and the number of the
+2. Open the program's file, select all, copy, and paste it into the
+   level's editor. The editor must show the number of commands that the
+   list gives.
+3. Run it, and after the win let the game play its 25 random rounds. The
+   completion counts once the panel records size and speed.
+4. After a failed round go back to the elevator before the next try:
+   until you leave the level the game replays the room that failed.
+5. Note the size, the speed, completion or failure and the number of the
    attempt, best with a screenshot of the panel.
 
+The rows of the second list need a control: before step 2 run the record
+(the README's row) once and note the speed it shows. The candidate takes
+the row if the speed it shows is no slower than that; if it shows more,
+try the next one in the line.
+
 The game stops a run after 1,400 seconds, so a run still going then has
-failed.  A win here is evidence, not proof: a candidate leaves this file
+failed. A win here is evidence, not proof: a candidate leaves this file
 when the game keeps a completion, or when it fails live.
 
-## Play list
+## Then: the same seconds with fewer commands
 
-Four new records first (Year 44 by size, Years 30, 39 and 29 by speed),
-then twenty-six speed rows that keep the record's shown speed with fewer
-commands, from the shortest run to the longest. Every candidate was run
-beside its record in the model, plain and with the workers' turns
-shuffled, over 5,000 worlds where the runs vary; the entry says what it
-did on the game's own code. The runs add up to about fourteen minutes,
-and as much again for the controls. A new record needs none: what its
-panel shows decides. The cuts of one or two commands (Years 26, 41, 43,
-53 and 54) can wait.
+From the shortest run to the longest. Every candidate was run beside its
+record in the model, plain and with the workers' turns shuffled, over
+5,000 worlds where the runs vary; the entry says what it did on the
+game's own code. The runs add up to about ten minutes, and as much again
+for the controls. The cuts of one or two commands (Years 26, 41, 43, 53
+and 54) can wait.
 
 |  # | Level | The record | Try | If it shows more | Mark |
 |---:|:------|:-----------|:----|:-----------------|:-----|
-| 1 | Year 44 - Unique Fashion Party | 5 commands (size), 10 s | [4](<SolutionsToTry/Year 44 - Unique Fashion Party - size 4.txt>) | - |  |
-| 2 | Year 30 - Fill the Floor | 218 commands, 81 s (speed) | [193](<SolutionsToTry/Year 30 - Fill the Floor - speed 63 at size 193.txt>) | [212](<SolutionsToTry/Year 30 - Fill the Floor - speed tie-break at size 212.txt>) keeps 81 s |  |
-| 3 | Year 39 - Printing Etiquette 1 | 115 commands, 35 s (speed) | [203](<SolutionsToTry/Year 39 - Printing Etiquette 1 - speed 27 at size 203.txt>) | [102](<SolutionsToTry/Year 39 - Printing Etiquette 1 - speed tie-break at size 102.txt>) keeps 35 s |  |
-| 4 | Year 29 - Biometric Access | 200 commands, 52 s (speed) | [240](<SolutionsToTry/Year 29 - Biometric Access - speed 51 at size 240.txt>) | [153](<SolutionsToTry/Year 29 - Biometric Access - speed tie-break at size 153.txt>) keeps 52 s |  |
-| 5 | Year 58 - Good Neighbors | 99 commands, 2 s | [77](<SolutionsToTry/Year 58 - Good Neighbors - speed tie-break at size 77.txt>) | - |  |
-| 6 | Year 55 - Data Flowers | 234 commands, 5 s | [222](<SolutionsToTry/Year 55 - Data Flowers - speed tie-break at size 222.txt>) | - |  |
-| 7 | Year 41 - Image Decrypter | 44 commands, 6 s | [42](<SolutionsToTry/Year 41 - Image Decrypter - speed tie-break at size 42.txt>) | [43](<SolutionsToTry/Year 41 - Image Decrypter - speed tie-break fallback at size 43.txt>) |  |
-| 8 | Year 59 - Glory Hole | 134 commands, 6 s | [77](<SolutionsToTry/Year 59 - Glory Hole - speed tie-break at size 77.txt>) | - |  |
-| 9 | Year 64 - Binary Counter | 98 commands, 8 s | [92](<SolutionsToTry/Year 64 - Binary Counter - speed tie-break at size 92.txt>) | - |  |
-| 10 | Year 38 - Seek and Destroy 3 | 142 commands, 9-10 s | [125](<SolutionsToTry/Year 38 - Seek and Destroy 3 - speed tie-break at size 125.txt>) | - |  |
-| 11 | Year 37 - Dangerous Spreadsheeting | 243 commands, 10-11 s | [224](<SolutionsToTry/Year 37 - Dangerous Spreadsheeting - speed tie-break at size 224.txt>) | - | 📋 |
-| 12 | Year 62 - The Sorting Floor | 216 commands, 9-12 s | [193](<SolutionsToTry/Year 62 - The Sorting Floor - speed tie-break at size 193.txt>) | - |  |
-| 13 | Year 65 - Defrag Ordered | 119 commands, 11 s | [114](<SolutionsToTry/Year 65 - Defrag Ordered - speed tie-break at size 114.txt>) | - |  |
-| 14 | Year 57 - Neighborly Sweeper | 223 commands, 12 s | [210](<SolutionsToTry/Year 57 - Neighborly Sweeper - speed tie-break at size 210.txt>) | - |  |
-| 15 | Year 61 - Lazy Pathways | 231 commands, 15 s | [225](<SolutionsToTry/Year 61 - Lazy Pathways - speed tie-break at size 225.txt>) | - |  |
-| 16 | Year 68 - Goodbye Humans | 153 commands, 16 s | [136](<SolutionsToTry/Year 68 - Goodbye Humans - speed tie-break at size 136.txt>) | - |  |
-| 17 | Year 21 - Big Data | 41 commands, 16-22 s | [32](<SolutionsToTry/Year 21 - Big Data - speed tie-break at size 32.txt>) | - |  |
-| 18 | Year 43 - Multiplication Table | 225 commands, 20 s | [223](<SolutionsToTry/Year 43 - Multiplication Table - speed tie-break at size 223.txt>) | - |  |
-| 19 | Year 66 - Decimal Counter | 232 commands, 24 s | [222](<SolutionsToTry/Year 66 - Decimal Counter - speed tie-break at size 222.txt>) | - |  |
-| 20 | Year 53 - 100 Cubes on the Floor | 241 commands, 24 s | [240](<SolutionsToTry/Year 53 - 100 Cubes on the Floor - speed tie-break at size 240.txt>) | - |  |
-| 21 | Year 32 - Creative Writhing | 128 commands, 30 s | [66](<SolutionsToTry/Year 32 - Creative Writhing - speed tie-break at size 66.txt>) | - |  |
-| 22 | Year 31 - Checkerboard Organization | 183 commands, 31 s | [174](<SolutionsToTry/Year 31 - Checkerboard Organization - speed tie-break at size 174.txt>) | - |  |
-| 23 | Year 52 - The Mode Code | 213 commands, 33 s | [185](<SolutionsToTry/Year 52 - The Mode Code - speed tie-break at size 185.txt>) | - |  |
-| 24 | Year 40 - Printing Etiquette 2 | 126 commands, 36 s | [76](<SolutionsToTry/Year 40 - Printing Etiquette 2 - yifeixuer speed at size 76.txt>) | [93](<SolutionsToTry/Year 40 - Printing Etiquette 2 - yifeixuer speed at size 93.txt>), then [120](<SolutionsToTry/Year 40 - Printing Etiquette 2 - speed tie-break at size 120.txt>) |  |
+| 6 | Year 58 - Good Neighbors | 99 commands, 2 s | [77](<SolutionsToTry/Year 58 - Good Neighbors - speed tie-break at size 77.txt>) | - |  |
+| 7 | Year 55 - Data Flowers | 234 commands, 5 s | [222](<SolutionsToTry/Year 55 - Data Flowers - speed tie-break at size 222.txt>) | - |  |
+| 8 | Year 41 - Image Decrypter | 44 commands, 6 s | [42](<SolutionsToTry/Year 41 - Image Decrypter - speed tie-break at size 42.txt>) | [43](<SolutionsToTry/Year 41 - Image Decrypter - speed tie-break fallback at size 43.txt>) |  |
+| 9 | Year 59 - Glory Hole | 134 commands, 6 s | [77](<SolutionsToTry/Year 59 - Glory Hole - speed tie-break at size 77.txt>) | - |  |
+| 10 | Year 64 - Binary Counter | 98 commands, 8 s | [92](<SolutionsToTry/Year 64 - Binary Counter - speed tie-break at size 92.txt>) | - |  |
+| 11 | Year 38 - Seek and Destroy 3 | 142 commands, 9-10 s | [125](<SolutionsToTry/Year 38 - Seek and Destroy 3 - speed tie-break at size 125.txt>) | - |  |
+| 12 | Year 37 - Dangerous Spreadsheeting | 243 commands, 10-11 s | [224](<SolutionsToTry/Year 37 - Dangerous Spreadsheeting - speed tie-break at size 224.txt>) | - | 📋 |
+| 13 | Year 62 - The Sorting Floor | 216 commands, 9-12 s | [193](<SolutionsToTry/Year 62 - The Sorting Floor - speed tie-break at size 193.txt>) | - |  |
+| 14 | Year 65 - Defrag Ordered | 119 commands, 11 s | [114](<SolutionsToTry/Year 65 - Defrag Ordered - speed tie-break at size 114.txt>) | - |  |
+| 15 | Year 57 - Neighborly Sweeper | 223 commands, 12 s | [210](<SolutionsToTry/Year 57 - Neighborly Sweeper - speed tie-break at size 210.txt>) | - |  |
+| 16 | Year 61 - Lazy Pathways | 231 commands, 15 s | [225](<SolutionsToTry/Year 61 - Lazy Pathways - speed tie-break at size 225.txt>) | - |  |
+| 17 | Year 68 - Goodbye Humans | 153 commands, 16 s | [136](<SolutionsToTry/Year 68 - Goodbye Humans - speed tie-break at size 136.txt>) | - |  |
+| 18 | Year 21 - Big Data | 41 commands, 16-22 s | [32](<SolutionsToTry/Year 21 - Big Data - speed tie-break at size 32.txt>) | - |  |
+| 19 | Year 43 - Multiplication Table | 225 commands, 20 s | [223](<SolutionsToTry/Year 43 - Multiplication Table - speed tie-break at size 223.txt>) | - |  |
+| 20 | Year 66 - Decimal Counter | 232 commands, 24 s | [222](<SolutionsToTry/Year 66 - Decimal Counter - speed tie-break at size 222.txt>) | - |  |
+| 21 | Year 53 - 100 Cubes on the Floor | 241 commands, 24 s | [240](<SolutionsToTry/Year 53 - 100 Cubes on the Floor - speed tie-break at size 240.txt>) | - |  |
+| 22 | Year 32 - Creative Writhing | 128 commands, 30 s | [66](<SolutionsToTry/Year 32 - Creative Writhing - speed tie-break at size 66.txt>) | - |  |
+| 23 | Year 31 - Checkerboard Organization | 183 commands, 31 s | [174](<SolutionsToTry/Year 31 - Checkerboard Organization - speed tie-break at size 174.txt>) | - |  |
+| 24 | Year 52 - The Mode Code | 213 commands, 33 s | [185](<SolutionsToTry/Year 52 - The Mode Code - speed tie-break at size 185.txt>) | - |  |
 | 25 | Year 67 - Decimal Doubler | 221 commands, 40 s | [208](<SolutionsToTry/Year 67 - Decimal Doubler - speed tie-break at size 208.txt>) | - |  |
 | 26 | Year 54 - Terrain Leveler | 101 commands, 42 s | [99](<SolutionsToTry/Year 54 - Terrain Leveler - speed tie-break at size 99.txt>) | - | 📋 |
 | 27 | Year 36 - Seek and Destroy 2 | 210 commands, 46-47 s | [173](<SolutionsToTry/Year 36 - Seek and Destroy 2 - speed tie-break at size 173.txt>) | - |  |
@@ -85,7 +104,8 @@ panel shows decides. The cuts of one or two commands (Years 26, 41, 43,
 - *Plain* runs keep the workers' turns in the game's own order.  *Shuffled*
   runs redraw that order every frame: they show how much a program leans on
   exact timing, and a candidate must not do much worse there than its
-  record.  Rates are measured at the game's 1,400 s limit.
+  record.  Year 40 has the exceptions, as its entries say.  Rates are
+  measured at the game's 1,400 s limit.
 - *On the game's own code* means that the level's room, with the numbers the
   game itself deals, was run on the code of the installed game.  The model
   counts the same ticks on nearly all of those runs; where it does not, the
@@ -95,6 +115,11 @@ panel shows decides. The cuts of one or two commands (Years 26, 41, 43,
   gives a printer's first sheet the number the game gives it, and counts
   Seek and Destroy 1's last cube as the shredder does. Older entries
   keep the dates of their figures.
+
+Rejected and superseded experiments are in
+[REJECTED_APPROACHES.md](REJECTED_APPROACHES.md). The dated notes on how
+the figures came about, one model update after another, are in
+[QUEUE_HISTORY.md](QUEUE_HISTORY.md).
 
 ## How the short programs were made
 
@@ -110,7 +135,7 @@ after another in the model and keeps those that still win in time.  The
 choreography is the record's, so its authors keep the credit for it.  The
 programs are pasted, not typed: they jump a good deal.
 
-## The entries of the play list
+## The entries, in the order of the lists
 
 ### [ ] Year 44 - Unique Fashion Party - size 4
 
@@ -223,6 +248,105 @@ programs are pasted, not typed: they jump a good deal.
 - In the model (2026-12-22) it wins every plain run and 3 of 200
   shuffled ones; the record also every plain run, and 9 of 200.
 - On the game's own code it completes after 2,244 ticks.
+- Result: _not yet tested in the game_.
+
+### [ ] Year 40 - Printing Etiquette 2 - speed 29 at size 158
+
+- **Paste-ready program:** [SolutionsToTry/Year 40 - Printing Etiquette 2 - speed 29 at size 158.txt](<SolutionsToTry/Year 40 - Printing Etiquette 2 - speed 29 at size 158.txt>)
+- Goal: a speed record, **29 s** where the row stands at 36
+  (commonnickname and senegrom's program of 126 commands).
+- **An exception.** With the workers' turns shuffled it wins only 73 of
+  200 runs, where the record wins all 200, and CLAUDE.md's rule on
+  shuffled runs keeps such a program out of this file. It is here by the
+  maintainer's choice, because it wins every normal run: the game takes
+  the workers' turns in one fixed order, that of the plain runs.
+- What is new: the way the workers change at the printer, the one of the
+  Year 39 entry above. The next worker already stands on the square in
+  front while the one before is still being served, so 20 of the 24
+  sheets after the first leave 65 or 66 ticks after the one before; the
+  record needs 86 for each.
+- Why shuffled turns hurt it: two workers wait beside the printer's
+  front at the same time, and the order of the turns decides which of
+  them is served first. If the wrong one is, the sheets no longer go
+  where the program sends them.
+- The run: 1,861 ticks, 29.78 s; up to 1,874 show 29. The record takes
+  2,292, 36.67 s. Nothing is left to chance, so every round takes the
+  same time.
+- In the model (2026-12-22) it wins every plain run. On the game's own
+  code it completes after 1,861 ticks.
+- Its fallbacks, the next three entries, keep the record's 36 s with
+  fewer commands.
+- Result: _not yet tested in the game_.
+
+### [ ] Year 40 - Printing Etiquette 2 - yifeixuer's speed program at size 76
+
+- **Paste-ready program:** [SolutionsToTry/Year 40 - Printing Etiquette 2 - yifeixuer speed at size 76.txt](<SolutionsToTry/Year 40 - Printing Etiquette 2 - yifeixuer speed at size 76.txt>)
+- Goal: keep the shown 36 s and cut the size from 126 to **76**. It is
+  yifeixuer's program of 93 commands (the next entry), shortened, so a
+  kept completion takes the row with yifeixuer's credit.
+- The run: 2,308 ticks, 36.93 s; the record takes 2,292, 36.67 s, and
+  the next second begins after 2,312.
+- In the model (2026-12-22) it wins every plain run and 50 of 200
+  shuffled ones, about as its source does (223 of 1,000); the record
+  wins them all. Both lean on exact timing, which the game's fixed order
+  gives them.
+- On the game's own code it completes after 2,308 ticks.
+- Result: _not yet tested in the game_.
+
+### [ ] Year 40 - Printing Etiquette 2 - yifeixuer's speed program at size 93
+
+- **Paste-ready program:** [SolutionsToTry/Year 40 - Printing Etiquette 2 - yifeixuer speed at size 93.txt](<SolutionsToTry/Year 40 - Printing Etiquette 2 - yifeixuer speed at size 93.txt>)
+- Goal: retain the displayed 36 while reducing the size from 126 to
+  **93**.  It stands before the 120 and the 123 since it would beat them
+  too: the README ranks equal shown speeds by size.
+- Source: yifeixuer's Steam post "Year 40 36s" of 2018-10-06
+  ([thread](https://steamcommunity.com/app/792100/discussions/0/1728711392737304334/)),
+  from game version 2145.  The same day commonnickname withdrew the
+  176-command edit (upstream pull request #92) in its favour: "Solution
+  by yifeixuer looks much better and he got it first."  It never reached
+  either repository.  A kept completion takes the row with yifeixuer's
+  credit.
+- Evidence (2026-12-22): on the game's own code it completes after 2,311
+  ticks (36.976 s), beside the record's 2,292 and the 120's 2,309.  That
+  is the model's count, and a tick and a half short of 37 s.  The model
+  wins 1000/1000 plain runs, all in 2,311 frames, but with the workers'
+  turns shuffled only 223 in 1000, where the record wins every one: the
+  program leans on exact timing, which the game's fixed order gives it.
+  Older models read it up to 3 s slower than the record (see
+  QUEUE_HISTORY.md).
+- Suggested live test: the record once as control, then this program; if
+  it shows 37, go on to the 120 of the next entry; 37-second runs.
+- Result: _not yet tested in the game_.
+
+### [ ] Year 40 - Printing Etiquette 2 - speed tie-break at size 120 (fallback 123)
+
+- **Paste-ready program:** [SolutionsToTry/Year 40 - Printing Etiquette 2 - speed tie-break at size 120.txt](<SolutionsToTry/Year 40 - Printing Etiquette 2 - speed tie-break at size 120.txt>)
+- **Fallback (size 123):** [SolutionsToTry/Year 40 - Printing Etiquette 2 - speed tie-break fallback at size 123.txt](<SolutionsToTry/Year 40 - Printing Etiquette 2 - speed tie-break fallback at size 123.txt>)
+- Goal: retain the displayed 36 while reducing the size from 126 to
+  **120** (commonnickname and senegrom's program).
+- Exact edit: six steps go, each of which only places a worker before
+  it takes a sheet or sets one down: the `step ne` and `step e` between
+  the first `drop` and the `takefrom mem1` after it; the `step ne`
+  between `drop` and `takefrom mem1` under `if c == nothing:`; the
+  `step nw` before `step n` and the label `a:`; the first of the three
+  `step n` before `write 3`; and the `step e` between `drop` and
+  `takefrom mem1` just above the label `c:`.  The fallback deletes only
+  the first three.
+- Why they can go: the level lets a sheet lie anywhere on the floor,
+  and a `takefrom mem1` walks its worker to the printer by itself.
+- Evidence (2026-11-23): the model runs the incumbent in 2,292 frames,
+  36.672 s, the time the table it came from gives.  The 120-command
+  program wins 1000/1000 plain at 2,309 frames (36.94 s) and 1000/1000
+  shuffled, with the same item count (91): 3.5 frames short of 37 s.
+  The fallback wins 1000/1000 on both screens at 2,296 frames plain
+  (36.74 s).  On the game's own code the incumbent, the 120 and the
+  fallback complete after 2,292, 2,309 and 2,296 ticks, the model's
+  counts.  The six steps are not independent: the
+  workers queue at one printer, and other subsets of them run seconds
+  slower or lose a sheet (without that `step n` alone every run is
+  lost), so paste the files as they are.
+- Suggested live test: incumbent once as control, then the 120; if it
+  shows 37, the 123; 36-second runs.
 - Result: _not yet tested in the game_.
 
 ### [ ] Year 29 - Biometric Access - speed 51 at size 240
@@ -508,77 +632,6 @@ programs are pasted, not typed: they jump a good deal.
   2,094 ticks.
 - Result: _not yet tested in the game_.
 
-### [ ] Year 40 - Printing Etiquette 2 - yifeixuer's speed program at size 76
-
-- **Paste-ready program:** [SolutionsToTry/Year 40 - Printing Etiquette 2 - yifeixuer speed at size 76.txt](<SolutionsToTry/Year 40 - Printing Etiquette 2 - yifeixuer speed at size 76.txt>)
-- Goal: keep the shown 36 s and cut the size from 126 to **76**. It is
-  yifeixuer's program of 93 commands (the next entry), shortened, so a
-  kept completion takes the row with yifeixuer's credit.
-- The run: 2,308 ticks, 36.93 s; the record takes 2,292, 36.67 s, and
-  the next second begins after 2,312.
-- In the model (2026-12-22) it wins every plain run and 50 of 200
-  shuffled ones, about as its source does (223 of 1,000); the record
-  wins them all. Both lean on exact timing, which the game's fixed order
-  gives them.
-- On the game's own code it completes after 2,308 ticks.
-- Result: _not yet tested in the game_.
-
-### [ ] Year 40 - Printing Etiquette 2 - yifeixuer's speed program at size 93
-
-- **Paste-ready program:** [SolutionsToTry/Year 40 - Printing Etiquette 2 - yifeixuer speed at size 93.txt](<SolutionsToTry/Year 40 - Printing Etiquette 2 - yifeixuer speed at size 93.txt>)
-- Goal: retain the displayed 36 while reducing the size from 126 to
-  **93**.  It stands before the 120 and the 123 since it would beat them
-  too: the README ranks equal shown speeds by size.
-- Source: yifeixuer's Steam post "Year 40 36s" of 2018-10-06
-  ([thread](https://steamcommunity.com/app/792100/discussions/0/1728711392737304334/)),
-  from game version 2145.  The same day commonnickname withdrew the
-  176-command edit (upstream pull request #92) in its favour: "Solution
-  by yifeixuer looks much better and he got it first."  It never reached
-  either repository.  A kept completion takes the row with yifeixuer's
-  credit.
-- Evidence (2026-12-22): on the game's own code it completes after 2,311
-  ticks (36.976 s), beside the record's 2,292 and the 120's 2,309.  That
-  is the model's count, and a tick and a half short of 37 s.  The model
-  wins 1000/1000 plain runs, all in 2,311 frames, but with the workers'
-  turns shuffled only 223 in 1000, where the record wins every one: the
-  program leans on exact timing, which the game's fixed order gives it.
-  Older models read it up to 3 s slower than the record (see
-  QUEUE_HISTORY.md).
-- Suggested live test: the record once as control, then this program; if
-  it shows 37, go on to the 120 of the next entry; 37-second runs.
-- Result: _not yet tested in the game_.
-
-### [ ] Year 40 - Printing Etiquette 2 - speed tie-break at size 120 (fallback 123)
-
-- **Paste-ready program:** [SolutionsToTry/Year 40 - Printing Etiquette 2 - speed tie-break at size 120.txt](<SolutionsToTry/Year 40 - Printing Etiquette 2 - speed tie-break at size 120.txt>)
-- **Fallback (size 123):** [SolutionsToTry/Year 40 - Printing Etiquette 2 - speed tie-break fallback at size 123.txt](<SolutionsToTry/Year 40 - Printing Etiquette 2 - speed tie-break fallback at size 123.txt>)
-- Goal: retain the displayed 36 while reducing the size from 126 to
-  **120** (commonnickname and senegrom's program).
-- Exact edit: six steps go, each of which only places a worker before
-  it takes a sheet or sets one down: the `step ne` and `step e` between
-  the first `drop` and the `takefrom mem1` after it; the `step ne`
-  between `drop` and `takefrom mem1` under `if c == nothing:`; the
-  `step nw` before `step n` and the label `a:`; the first of the three
-  `step n` before `write 3`; and the `step e` between `drop` and
-  `takefrom mem1` just above the label `c:`.  The fallback deletes only
-  the first three.
-- Why they can go: the level lets a sheet lie anywhere on the floor,
-  and a `takefrom mem1` walks its worker to the printer by itself.
-- Evidence (2026-11-23): the model runs the incumbent in 2,292 frames,
-  36.672 s, the time the table it came from gives.  The 120-command
-  program wins 1000/1000 plain at 2,309 frames (36.94 s) and 1000/1000
-  shuffled, with the same item count (91): 3.5 frames short of 37 s.
-  The fallback wins 1000/1000 on both screens at 2,296 frames plain
-  (36.74 s).  On the game's own code the incumbent, the 120 and the
-  fallback complete after 2,292, 2,309 and 2,296 ticks, the model's
-  counts.  The six steps are not independent: the
-  workers queue at one printer, and other subsets of them run seconds
-  slower or lose a sheet (without that `step n` alone every run is
-  lost), so paste the files as they are.
-- Suggested live test: incumbent once as control, then the 120; if it
-  shows 37, the 123; 36-second runs.
-- Result: _not yet tested in the game_.
-
 ### [ ] Year 67 - Decimal Doubler - speed tie-break at size 208
 
 - **Paste-ready program:** [SolutionsToTry/Year 67 - Decimal Doubler - speed tie-break at size 208.txt](<SolutionsToTry/Year 67 - Decimal Doubler - speed tie-break at size 208.txt>)
@@ -651,7 +704,7 @@ programs are pasted, not typed: they jump a good deal.
   4,372 ticks.
 - Result: _not yet tested in the game_.
 
-## Optional, after the play list
+## Optional, after the lists
 
 - The Year 15 community six, the Year 38 community speed 6-7 and the Year
   30 probabilistic four are published rows that stand on their authors' own
@@ -913,7 +966,7 @@ variant turns up.  Nothing below this line needs game time.
 - **Paste-ready program:** [SolutionsToTry/Year 44 - Unique Fashion Party - low-percent size 4.txt](<SolutionsToTry/Year 44 - Unique Fashion Party - low-percent size 4.txt>)
 - Goal: live-confirm the new size-4 SolutionsLowPercent entry below the
   size-5 main record.  Overtaken as soon as the game keeps the size 4 that
-  heads the play list.
+  heads the first list.
 - Public evidence: abfipes12 reports positive real-game wins in the
   [original posting](https://github.com/abfipes12/7-Billion-Humans-Solutions/blob/main/Test%20Solutions/low%25/Year%2044%20-%20Unique%20Fashion%20Party),
   whose header reads "failed 40 out of 50 => 10% successful": 40 failures in
