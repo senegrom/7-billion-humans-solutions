@@ -863,7 +863,9 @@ the slow levels, so Years 30 and 58 were re-run before counting):
   `takefrom s` + nearest-shredder family — the live-rejected
   direct-south choreography riding the instructor-shred false
   positive.  Nothing else at size 3.
-- Year 44: void, see below.
+- Year 44: void, see below.  (Lifted: the model has dealt the level's
+  numbers as the game does since 2026-10-18, and a search by hand found a
+  4 that wins every run on 2026-12-22; it heads the queue.)
 
 The all-levels size-1/2 exhaustive sweep (straight pairs, label-jump
 loops, one-line if-blocks, one-body foreachdir assignments, and the
@@ -883,6 +885,9 @@ SIZE ROW ONLY: the level models fine (speed row 50/50), but the size-7
 record leans on comparison semantics of a nearest-result register
 (`c < mem1`, `mem1 == something`) the emulator gets wrong.  Never
 seed or screen candidates from either until those are settled live.
+(Both are settled in the model since 2026-10-18: it wins the Year 44
+records and the Year 34 size row, so candidates of either can be
+screened.)
 
 Also closed: a frame-minimizing mutation search over the Year 15 speed
 row (96,000 mutants at size <=42, full-win gate) found nothing below
@@ -1510,3 +1515,16 @@ nothing`, step at the shredders, give empty-handed and are dead after
 129 ticks, as in the live run; with Year 21's setting the same program
 shreds the last cube after 2,548, the model's count.  So the refutation
 stands, its cause is known, and a `myitem` test is no use on Years 2-20.
+
+## Year 21 - speed tie-break at size 40 (withdrawn 2026-12-22)
+
+The candidate dropped the first `if myitem < 50:` of the record's 41
+commands, because "a fresh printer's first sheet is always a 0".  That is
+wrong: the game builds each printer with a number already rolled from the
+level's range, and the first sheet carries it.  About half of the first
+sheets are 50 or more; the record keeps those and the candidate throws
+them away.  With the first number rolled, 2,000 worlds give the record a
+mean of 19.8 s and the candidate 21.6 s, plain and shuffled alike, and
+both win every run.  The run on the game's own code that agreed with the
+candidate had been made with printers that start at 0.  The paste file is
+deleted.

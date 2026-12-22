@@ -1,9 +1,10 @@
 # Solutions to Try in the Real Game
 
 Programs that should take a row of the record table and only need the
-game to confirm it.  The play list runs from the shortest run to the
-longest; each line links the program to paste, and the entry further
-down says what was changed and why it should hold.
+game to confirm it.  The play list opens with a size record; after it
+come the speed rows, from the shortest run to the longest.  Each line
+links the program to paste, and the entry further down says what was
+changed and why it should hold.
 
 Rejected and superseded experiments are in
 [REJECTED_APPROACHES.md](REJECTED_APPROACHES.md).  The dated notes on how
@@ -33,24 +34,25 @@ when the game keeps a completion, or when it fails live.
 
 ## Play list
 
-Eighteen speed rows, each at the record's shown speed with fewer
-commands.  Every candidate was run beside its record in the model, over at
-least 1,000 worlds plain and 1,000 with the workers' turns shuffled, and on
-the game's own code.  The runs add up to about nine minutes, and as much
-again for the controls.
+One new size record, and seventeen speed rows that keep the record's shown
+speed with fewer commands.  Every candidate was run beside its record in
+the model, over at least 1,000 worlds plain and 1,000 with the workers'
+turns shuffled, and on the game's own code.  The runs add up to about nine
+minutes, and as much again for the controls (the first line needs none: a
+completion at 4 commands is the record, whatever it shows).
 
 |  # | Level | The record | Try | If it shows more | Mark |
 |---:|:------|:-----------|:----|:-----------------|:-----|
-| 1 | Year 58 - Good Neighbors | 99 commands, 2 s | [97](<SolutionsToTry/Year 58 - Good Neighbors - speed tie-break at size 97.txt>) | [98](<SolutionsToTry/Year 58 - Good Neighbors - speed tie-break fallback at size 98.txt>) |  |
-| 2 | Year 55 - Data Flowers | 234 commands, 5 s | [228](<SolutionsToTry/Year 55 - Data Flowers - speed tie-break at size 228.txt>) | - |  |
-| 3 | Year 41 - Image Decrypter | 44 commands, 6 s | [42](<SolutionsToTry/Year 41 - Image Decrypter - speed tie-break at size 42.txt>) | [43](<SolutionsToTry/Year 41 - Image Decrypter - speed tie-break fallback at size 43.txt>) |  |
-| 4 | Year 59 - Glory Hole | 134 commands, 6 s | [124](<SolutionsToTry/Year 59 - Glory Hole - speed tie-break at size 124.txt>) | [126](<SolutionsToTry/Year 59 - Glory Hole - speed tie-break fallback at size 126.txt>), then [130](<SolutionsToTry/Year 59 - Glory Hole - speed tie-break fallback at size 130.txt>) |  |
-| 5 | Year 38 - Seek and Destroy 3 | 142 commands, 9-10 s | [134](<SolutionsToTry/Year 38 - Seek and Destroy 3 - speed tie-break at size 134.txt>) | [135](<SolutionsToTry/Year 38 - Seek and Destroy 3 - speed tie-break fallback at size 135.txt>) |  |
-| 6 | Year 37 - Dangerous Spreadsheeting | 243 commands, 10-11 s | [233](<SolutionsToTry/Year 37 - Dangerous Spreadsheeting - speed tie-break at size 233.txt>) | - | 📋 |
-| 7 | Year 62 - The Sorting Floor | 216 commands, 9-12 s | [212](<SolutionsToTry/Year 62 - The Sorting Floor - speed tie-break at size 212.txt>) | - |  |
-| 8 | Year 61 - Lazy Pathways | 231 commands, 15 s | [229](<SolutionsToTry/Year 61 - Lazy Pathways - speed tie-break at size 229.txt>) | [230](<SolutionsToTry/Year 61 - Lazy Pathways - speed tie-break fallback at size 230.txt>) |  |
-| 9 | Year 68 - Goodbye Humans | 153 commands, 16 s | [150](<SolutionsToTry/Year 68 - Goodbye Humans - speed tie-break at size 150.txt>) | [151](<SolutionsToTry/Year 68 - Goodbye Humans - speed tie-break fallback at size 151.txt>), then [152](<SolutionsToTry/Year 68 - Goodbye Humans - speed tie-break fallback at size 152.txt>) |  |
-| 10 | Year 21 - Big Data | 41 commands, 16-22 s | [40](<SolutionsToTry/Year 21 - Big Data - speed tie-break at size 40.txt>) | - |  |
+| 1 | Year 44 - Unique Fashion Party | 5 commands (size), 10 s | [4](<SolutionsToTry/Year 44 - Unique Fashion Party - size 4.txt>) | - |  |
+| 2 | Year 58 - Good Neighbors | 99 commands, 2 s | [97](<SolutionsToTry/Year 58 - Good Neighbors - speed tie-break at size 97.txt>) | [98](<SolutionsToTry/Year 58 - Good Neighbors - speed tie-break fallback at size 98.txt>) |  |
+| 3 | Year 55 - Data Flowers | 234 commands, 5 s | [228](<SolutionsToTry/Year 55 - Data Flowers - speed tie-break at size 228.txt>) | - |  |
+| 4 | Year 41 - Image Decrypter | 44 commands, 6 s | [42](<SolutionsToTry/Year 41 - Image Decrypter - speed tie-break at size 42.txt>) | [43](<SolutionsToTry/Year 41 - Image Decrypter - speed tie-break fallback at size 43.txt>) |  |
+| 5 | Year 59 - Glory Hole | 134 commands, 6 s | [124](<SolutionsToTry/Year 59 - Glory Hole - speed tie-break at size 124.txt>) | [126](<SolutionsToTry/Year 59 - Glory Hole - speed tie-break fallback at size 126.txt>), then [130](<SolutionsToTry/Year 59 - Glory Hole - speed tie-break fallback at size 130.txt>) |  |
+| 6 | Year 38 - Seek and Destroy 3 | 142 commands, 9-10 s | [134](<SolutionsToTry/Year 38 - Seek and Destroy 3 - speed tie-break at size 134.txt>) | [135](<SolutionsToTry/Year 38 - Seek and Destroy 3 - speed tie-break fallback at size 135.txt>) |  |
+| 7 | Year 37 - Dangerous Spreadsheeting | 243 commands, 10-11 s | [233](<SolutionsToTry/Year 37 - Dangerous Spreadsheeting - speed tie-break at size 233.txt>) | - | 📋 |
+| 8 | Year 62 - The Sorting Floor | 216 commands, 9-12 s | [212](<SolutionsToTry/Year 62 - The Sorting Floor - speed tie-break at size 212.txt>) | - |  |
+| 9 | Year 61 - Lazy Pathways | 231 commands, 15 s | [229](<SolutionsToTry/Year 61 - Lazy Pathways - speed tie-break at size 229.txt>) | [230](<SolutionsToTry/Year 61 - Lazy Pathways - speed tie-break fallback at size 230.txt>) |  |
+| 10 | Year 68 - Goodbye Humans | 153 commands, 16 s | [150](<SolutionsToTry/Year 68 - Goodbye Humans - speed tie-break at size 150.txt>) | [151](<SolutionsToTry/Year 68 - Goodbye Humans - speed tie-break fallback at size 151.txt>), then [152](<SolutionsToTry/Year 68 - Goodbye Humans - speed tie-break fallback at size 152.txt>) |  |
 | 11 | Year 66 - Decimal Counter | 232 commands, 24 s | [231](<SolutionsToTry/Year 66 - Decimal Counter - speed tie-break at size 231.txt>) | - |  |
 | 12 | Year 52 - The Mode Code | 213 commands, 33 s | [200](<SolutionsToTry/Year 52 - The Mode Code - speed tie-break at size 200.txt>) | - |  |
 | 13 | Year 40 - Printing Etiquette 2 | 126 commands, 36 s | [93](<SolutionsToTry/Year 40 - Printing Etiquette 2 - yifeixuer speed at size 93.txt>) | [120](<SolutionsToTry/Year 40 - Printing Etiquette 2 - speed tie-break at size 120.txt>), then [123](<SolutionsToTry/Year 40 - Printing Etiquette 2 - speed tie-break fallback at size 123.txt>) |  |
@@ -80,6 +82,35 @@ again for the controls.
   three do move, and are to be measured again.
 
 ## The entries of the play list
+
+### [ ] Year 44 - Unique Fashion Party - size 4
+
+- **Paste-ready program:** [SolutionsToTry/Year 44 - Unique Fashion Party - size 4.txt](<SolutionsToTry/Year 44 - Unique Fashion Party - size 4.txt>)
+- Goal: a size record of **4** for the main table, where the row stands at
+  5 (dmr's program).  The low-percent table's 4 wins about one run in
+  fourteen; this one wins every run.
+- The program: `a:` / one `if` of seven terms around `mem1 = calc 0 / 0` /
+  `pickup s` / `jump a`.
+- Why it works: the level deals the numbers 0 to 6 to the five cubes of
+  the first column and the top two of the second, so the seven workers
+  who pick those up must live and the other 38 must go.  A list of terms
+  is read from left to right.  The last one, `w != wall`, spares the first
+  column.  Everybody else goes as soon as the neighbour to the north-west
+  or the south-west is gone, or when the one to the south-east is gone
+  while the one to the north-east still stands; that clears the room in
+  waves from its edges.  The two of the second column stay: their western
+  neighbours belong to the first column, and to their east the northern
+  neighbour always goes before the southern one.  For the upper of the two
+  that takes the first pair of terms: a cube to the north and none to the
+  south marks the row below the first, as the workers of the first row go
+  before they pick theirs up.
+- Evidence (2026-12-22): in the model it wins 1000/1000 plain and
+  1000/1000 shuffled, always after 691 frames (11.06 s, shown as 11; the
+  record's 5 commands take 641, shown as 10).  On the game's own code it
+  completes after the same 691 ticks on both deals of numbers tried.
+- Suggested live test: paste, run, let the 25 rounds play; a completion at
+  4 commands takes the size row.
+- Result: _not yet tested in the game_.
 
 ### [ ] Year 58 - Good Neighbors - speed tie-break at size 97 (fallback 98)
 
@@ -426,31 +457,6 @@ again for the controls.
   game.  These three keep that command.
 - Suggested live test: incumbent once as control, then the 150; if it
   shows 17, the 151, then the 152; 16-second runs.
-- Result: _not yet tested in the game_.
-
-### [ ] Year 21 - Big Data - speed tie-break at size 40
-
-- **Paste-ready program:** [SolutionsToTry/Year 21 - Big Data - speed tie-break at size 40.txt](<SolutionsToTry/Year 21 - Big Data - speed tie-break at size 40.txt>)
-- Goal: retain the displayed 16-22 while reducing the size from 41 to
-  **40** (commonnickname and abfipes12's program).
-- Exact edit: delete the first `if myitem < 50:` and its `endif`, right
-  after the opening `step s`, `takefrom s` and `if myitem == datacube:`;
-  the four commands it guarded (`step ne`, `drop`, `step s`, `jump a`)
-  stay.
-- Why the test is never needed: that first take gives a sheet only to
-  the worker standing north of its printer, and a fresh printer's first
-  sheet is always a 0 (a sheet carries the number rolled at the serve
-  before it), so the test holds every time it is reached.
-- Emulator evidence (2026-11-22): 1000/1000 plain and 1000/1000
-  shuffled, as the incumbent.  On the plain screen every world ends
-  exactly one frame sooner than the incumbent's, the deleted test's own
-  frame (1,354 frames on average against 1,355, 21.66 s against 21.68),
-  with the same item count (63.1).  On the game's own code
-  (2026-11-23), on one deal of the room's sheets, it completes after
-  1,110 ticks, a tick sooner than the incumbent's 1,111 on that deal.
-- Suggested live test: incumbent once as control, then the candidate;
-  20-second runs.  A kept completion at 40 commands inside the
-  incumbent's range takes the row.
 - Result: _not yet tested in the game_.
 
 ### [ ] Year 66 - Decimal Counter - speed tie-break at size 231
@@ -1094,7 +1100,8 @@ variant turns up.  Nothing below this line needs game time.
 
 - **Paste-ready program:** [SolutionsToTry/Year 44 - Unique Fashion Party - low-percent size 4.txt](<SolutionsToTry/Year 44 - Unique Fashion Party - low-percent size 4.txt>)
 - Goal: live-confirm the new size-4 SolutionsLowPercent entry below the
-  size-5 main record.
+  size-5 main record.  Overtaken as soon as the game keeps the size 4 that
+  heads the play list.
 - Public evidence: abfipes12 reports positive real-game wins in the
   [original posting](https://github.com/abfipes12/7-Billion-Humans-Solutions/blob/main/Test%20Solutions/low%25/Year%2044%20-%20Unique%20Fashion%20Party),
   whose header reads "failed 40 out of 50 => 10% successful": 40 failures in
