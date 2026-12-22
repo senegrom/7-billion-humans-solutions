@@ -34,33 +34,35 @@ when the game keeps a completion, or when it fails live.
 
 ## Play list
 
-One new size record, and seventeen speed rows that keep the record's shown
-speed with fewer commands.  Every candidate was run beside its record in
-the model, over at least 1,000 worlds plain and 1,000 with the workers'
-turns shuffled, and on the game's own code.  The runs add up to about nine
-minutes, and as much again for the controls (the first line needs none: a
-completion at 4 commands is the record, whatever it shows).
+One new size record, and eighteen speed rows that keep the record's
+shown speed with fewer commands. Every candidate was run beside its
+record in the model, over at least 1,000 worlds plain and 1,000 with the
+workers' turns shuffled; the entry says what it did on the game's own
+code. The runs add up to about nine minutes, and as much again for the
+controls (the first line needs none: a completion at 4 commands is the
+record, whatever it shows).
 
 |  # | Level | The record | Try | If it shows more | Mark |
 |---:|:------|:-----------|:----|:-----------------|:-----|
 | 1 | Year 44 - Unique Fashion Party | 5 commands (size), 10 s | [4](<SolutionsToTry/Year 44 - Unique Fashion Party - size 4.txt>) | - |  |
-| 2 | Year 58 - Good Neighbors | 99 commands, 2 s | [97](<SolutionsToTry/Year 58 - Good Neighbors - speed tie-break at size 97.txt>) | [98](<SolutionsToTry/Year 58 - Good Neighbors - speed tie-break fallback at size 98.txt>) |  |
+| 2 | Year 58 - Good Neighbors | 99 commands, 2 s | [77](<SolutionsToTry/Year 58 - Good Neighbors - speed tie-break at size 77.txt>) | - |  |
 | 3 | Year 55 - Data Flowers | 234 commands, 5 s | [228](<SolutionsToTry/Year 55 - Data Flowers - speed tie-break at size 228.txt>) | - |  |
 | 4 | Year 41 - Image Decrypter | 44 commands, 6 s | [42](<SolutionsToTry/Year 41 - Image Decrypter - speed tie-break at size 42.txt>) | [43](<SolutionsToTry/Year 41 - Image Decrypter - speed tie-break fallback at size 43.txt>) |  |
-| 5 | Year 59 - Glory Hole | 134 commands, 6 s | [124](<SolutionsToTry/Year 59 - Glory Hole - speed tie-break at size 124.txt>) | [126](<SolutionsToTry/Year 59 - Glory Hole - speed tie-break fallback at size 126.txt>), then [130](<SolutionsToTry/Year 59 - Glory Hole - speed tie-break fallback at size 130.txt>) |  |
+| 5 | Year 59 - Glory Hole | 134 commands, 6 s | [78](<SolutionsToTry/Year 59 - Glory Hole - speed tie-break at size 78.txt>) | - |  |
 | 6 | Year 38 - Seek and Destroy 3 | 142 commands, 9-10 s | [134](<SolutionsToTry/Year 38 - Seek and Destroy 3 - speed tie-break at size 134.txt>) | [135](<SolutionsToTry/Year 38 - Seek and Destroy 3 - speed tie-break fallback at size 135.txt>) |  |
 | 7 | Year 37 - Dangerous Spreadsheeting | 243 commands, 10-11 s | [233](<SolutionsToTry/Year 37 - Dangerous Spreadsheeting - speed tie-break at size 233.txt>) | - | 📋 |
 | 8 | Year 62 - The Sorting Floor | 216 commands, 9-12 s | [212](<SolutionsToTry/Year 62 - The Sorting Floor - speed tie-break at size 212.txt>) | - |  |
 | 9 | Year 61 - Lazy Pathways | 231 commands, 15 s | [229](<SolutionsToTry/Year 61 - Lazy Pathways - speed tie-break at size 229.txt>) | [230](<SolutionsToTry/Year 61 - Lazy Pathways - speed tie-break fallback at size 230.txt>) |  |
 | 10 | Year 68 - Goodbye Humans | 153 commands, 16 s | [150](<SolutionsToTry/Year 68 - Goodbye Humans - speed tie-break at size 150.txt>) | [151](<SolutionsToTry/Year 68 - Goodbye Humans - speed tie-break fallback at size 151.txt>), then [152](<SolutionsToTry/Year 68 - Goodbye Humans - speed tie-break fallback at size 152.txt>) |  |
 | 11 | Year 66 - Decimal Counter | 232 commands, 24 s | [231](<SolutionsToTry/Year 66 - Decimal Counter - speed tie-break at size 231.txt>) | - |  |
-| 12 | Year 52 - The Mode Code | 213 commands, 33 s | [200](<SolutionsToTry/Year 52 - The Mode Code - speed tie-break at size 200.txt>) | - |  |
-| 13 | Year 40 - Printing Etiquette 2 | 126 commands, 36 s | [93](<SolutionsToTry/Year 40 - Printing Etiquette 2 - yifeixuer speed at size 93.txt>) | [120](<SolutionsToTry/Year 40 - Printing Etiquette 2 - speed tie-break at size 120.txt>), then [123](<SolutionsToTry/Year 40 - Printing Etiquette 2 - speed tie-break fallback at size 123.txt>) |  |
-| 14 | Year 36 - Seek and Destroy 2 | 210 commands, 46-47 s | [176](<SolutionsToTry/Year 36 - Seek and Destroy 2 - speed tie-break at size 176.txt>) | [179](<SolutionsToTry/Year 36 - Seek and Destroy 2 - speed tie-break fallback at size 179.txt>), then [182](<SolutionsToTry/Year 36 - Seek and Destroy 2 - speed tie-break at size 182.txt>) |  |
-| 15 | Year 29 - Biometric Access | 200 commands, 52 s | [199](<SolutionsToTry/Year 29 - Biometric Access - speed tie-break at size 199.txt>) | - |  |
-| 16 | Year 60 - Understaffed Sorting | 145 commands, 54-62 s | [139](<SolutionsToTry/Year 60 - Understaffed Sorting - speed tie-break at size 139.txt>) | - |  |
-| 17 | Year 42 - Important Email Organization | 145 commands, 72-74 s | [115](<SolutionsToTry/Year 42 - Important Email Organization - speed tie-break at size 115.txt>) | [130](<SolutionsToTry/Year 42 - Important Email Organization - speed tie-break fallback at size 130.txt>), then [139](<SolutionsToTry/Year 42 - Important Email Organization - speed tie-break fallback at size 139.txt>) |  |
-| 18 | Year 30 - Fill the Floor | 218 commands, 81 s | [213](<SolutionsToTry/Year 30 - Fill the Floor - speed tie-break at size 213.txt>) | [214](<SolutionsToTry/Year 30 - Fill the Floor - speed tie-break fallback at size 214.txt>), then [215](<SolutionsToTry/Year 30 - Fill the Floor - speed tie-break fallback at size 215.txt>), then [216](<SolutionsToTry/Year 30 - Fill the Floor - speed tie-break fallback at size 216.txt>) |  |
+| 12 | Year 32 - Creative Writhing | 128 commands, 30 s | [66](<SolutionsToTry/Year 32 - Creative Writhing - speed tie-break at size 66.txt>) | - |  |
+| 13 | Year 52 - The Mode Code | 213 commands, 33 s | [200](<SolutionsToTry/Year 52 - The Mode Code - speed tie-break at size 200.txt>) | - |  |
+| 14 | Year 40 - Printing Etiquette 2 | 126 commands, 36 s | [93](<SolutionsToTry/Year 40 - Printing Etiquette 2 - yifeixuer speed at size 93.txt>) | [120](<SolutionsToTry/Year 40 - Printing Etiquette 2 - speed tie-break at size 120.txt>), then [123](<SolutionsToTry/Year 40 - Printing Etiquette 2 - speed tie-break fallback at size 123.txt>) |  |
+| 15 | Year 36 - Seek and Destroy 2 | 210 commands, 46-47 s | [176](<SolutionsToTry/Year 36 - Seek and Destroy 2 - speed tie-break at size 176.txt>) | [179](<SolutionsToTry/Year 36 - Seek and Destroy 2 - speed tie-break fallback at size 179.txt>), then [182](<SolutionsToTry/Year 36 - Seek and Destroy 2 - speed tie-break at size 182.txt>) |  |
+| 16 | Year 29 - Biometric Access | 200 commands, 52 s | [199](<SolutionsToTry/Year 29 - Biometric Access - speed tie-break at size 199.txt>) | - |  |
+| 17 | Year 60 - Understaffed Sorting | 145 commands, 54-62 s | [139](<SolutionsToTry/Year 60 - Understaffed Sorting - speed tie-break at size 139.txt>) | - |  |
+| 18 | Year 42 - Important Email Organization | 145 commands, 72-74 s | [115](<SolutionsToTry/Year 42 - Important Email Organization - speed tie-break at size 115.txt>) | [130](<SolutionsToTry/Year 42 - Important Email Organization - speed tie-break fallback at size 130.txt>), then [139](<SolutionsToTry/Year 42 - Important Email Organization - speed tie-break fallback at size 139.txt>) |  |
+| 19 | Year 30 - Fill the Floor | 218 commands, 81 s | [213](<SolutionsToTry/Year 30 - Fill the Floor - speed tie-break at size 213.txt>) | [214](<SolutionsToTry/Year 30 - Fill the Floor - speed tie-break fallback at size 214.txt>), then [215](<SolutionsToTry/Year 30 - Fill the Floor - speed tie-break fallback at size 215.txt>), then [216](<SolutionsToTry/Year 30 - Fill the Floor - speed tie-break fallback at size 216.txt>) |  |
 
 ## How to read the entries
 
@@ -80,6 +82,20 @@ completion at 4 commands is the record, whatever it shows).
   of the play list comes near one: closing them changes no win and no frame
   of it.  The rates of the Year 15 community six and of the parked Year 22
   three do move, and are to be measured again.
+
+## How the short programs were made
+
+Labels, jumps, `else` and `endif` take no time in the game, but a `jump`
+and an `else` count as commands.  So a program can be laid out again with
+fewer of them and still run tick for tick as before.  Beyond that, workers
+who do the same things in the same order can share the commands for them,
+two steps or a step and a pickup can become one command, and a command or
+a test that nobody needs can go, as long as the run stays inside the
+second the record shows.  The entries dated 2026-12-22 were made from the
+records' own programs in that way, by a search that tries one such change
+after another in the model and keeps those that still win in time.  The
+choreography is the record's, so its authors keep the credit for it.  The
+programs are pasted, not typed: they jump a good deal.
 
 ## The entries of the play list
 
@@ -112,34 +128,18 @@ completion at 4 commands is the record, whatever it shows).
   4 commands takes the size row.
 - Result: _not yet tested in the game_.
 
-### [ ] Year 58 - Good Neighbors - speed tie-break at size 97 (fallback 98)
+### [ ] Year 58 - Good Neighbors - speed tie-break at size 77
 
-- **Paste-ready program:** [SolutionsToTry/Year 58 - Good Neighbors - speed tie-break at size 97.txt](<SolutionsToTry/Year 58 - Good Neighbors - speed tie-break at size 97.txt>)
-- **Fallback (size 98):** [SolutionsToTry/Year 58 - Good Neighbors - speed tie-break fallback at size 98.txt](<SolutionsToTry/Year 58 - Good Neighbors - speed tie-break fallback at size 98.txt>)
-- Goal: retain the displayed speed record of 2 while reducing the size
-  from 99 to **97** (commonnickname's program).
-- Exact edit: delete the test `if mem4 != worker:` with its `endif`,
-  and the test `if mem4 == worker:` with its `endif`; the commands each
-  guarded stay, a tab to the left.  The fallback deletes only the first
-  pair.
-- What changes: five workers reach the two tests.  For three the test
-  holds, and they run a tick sooner.  The other two are surplus workers
-  that the record sends straight to its closing division; without the
-  tests they run the guarded commands instead (one walks at the thing
-  it remembers, the other takes two steps and tries a pickup that is
-  refused), and both are still alive, with empty hands, when the room
-  completes.
-- Evidence (2026-11-23): on the game's own code the 97-command program
-  completes after 185 ticks (2.96 s), a tick sooner than the record's
-  186, and stays complete; the fallback takes 185 there too.  The
-  model agrees to the tick: 1000/1000 plain and 1000/1000 shuffled at
-  185 frames, the record 186 on both screens, the fallback 185.  Its
-  count of non-step effects differs from the record's, 36 against 38:
-  the surplus workers' two divisions and one glance are never reached,
-  and one pickup is added.
-- Suggested live test: incumbent once as control, then the candidate;
-  2-second runs; discard it on any displayed-speed regression.
+- **Paste-ready program:** [SolutionsToTry/Year 58 - Good Neighbors - speed tie-break at size 77.txt](<SolutionsToTry/Year 58 - Good Neighbors - speed tie-break at size 77.txt>)
+- Goal: keep the shown 2 s and cut the size from 99 to **77**
+  (commonnickname's program, shortened).
+- The run: 185 ticks, 2.96 s; the record takes 186, 2.98 s, and the next
+  second begins after 187.
+- In the model (2026-12-22) it wins 1000 of 1000 plain and 1000 of 1000
+  shuffled runs; the record 1000 and 1000.
+- On the game's own code it completes after 185 ticks.
 - Result: _not yet tested in the game_.
+
 
 ### [ ] Year 55 - Data Flowers - speed tie-break at size 228
 
@@ -199,50 +199,18 @@ completion at 4 commands is the record, whatever it shows).
   shows 7, the 43; 6-second runs.
 - Result: _not yet tested in the game_.
 
-### [ ] Year 59 - Glory Hole - speed tie-break at size 124 (fallbacks 126, 130)
+### [ ] Year 59 - Glory Hole - speed tie-break at size 78
 
-- **Paste-ready program:** [SolutionsToTry/Year 59 - Glory Hole - speed tie-break at size 124.txt](<SolutionsToTry/Year 59 - Glory Hole - speed tie-break at size 124.txt>)
-- **Fallback (size 126):** [SolutionsToTry/Year 59 - Glory Hole - speed tie-break fallback at size 126.txt](<SolutionsToTry/Year 59 - Glory Hole - speed tie-break fallback at size 126.txt>)
-- **Second fallback (size 130):** [SolutionsToTry/Year 59 - Glory Hole - speed tie-break fallback at size 130.txt](<SolutionsToTry/Year 59 - Glory Hole - speed tie-break fallback at size 130.txt>)
-- Goal: retain the displayed 6 while reducing the size from 134 to
-  **124** (commonnickname's program).
-- Exact edit, four changes.  (1) At the top, the tests `if mem1 == 3:`
-  and `if mem1 == 4:` are joined into `if mem1 == 3 or mem1 == 4:` over
-  `jump a`; the first test's `else:`, the second test and its `jump b`
-  go, three commands, and with them the label `b:` and one `endif`.
-  (2) Of the two `step w` that followed the label `b:`, one goes.
-  (3) In the `mem1 = foreachdir n:` block that follows the label `c:`,
-  the tests `if mem1 == 1:` and `if mem1 == 2:` are joined into
-  `if mem1 == 1 or mem1 == 2:` over the second branch's body
-  (`step ne`, `step n`, `step e`); one test, the first branch's two
-  steps and its `else:` go, four commands.  (4) The last `else:`
-  branch of that block is `step nw`, `step nw`, `step w`; the two
-  `step nw` go.  The fallback at 126 makes the first three changes,
-  the one at 130 only the third.
-- Why they can go: (1, 2) one worker reads a 4, and it stands a square
-  east of the last worker that reads a 3.  Sent down the 3s' branch it
-  makes that neighbour's moves a column further east (a step south, a
-  look, a step north-west, then the steps the label `b:` led to) and
-  walks into the same hole with one `step w`, 6 ticks later than on
-  its own branch.  The neighbour is in the hole before either
-  `step w`, and nobody else comes that way.  (3) One worker takes each
-  of the two branches, from squares side by side, and both walk into
-  the same hole, the first with `step ne`, `step n`, the second with
-  `step ne`, `step n`, `step e`.  In the joined branch the first worker
-  is gone before the third step comes up.  (4) One worker takes the
-  last branch.  Without the two steps it steps west, leaves the block
-  and runs on into the section under the label `d:`, whose first two
-  `step nw` take it into the same hole, three strides either way.
-- Evidence (2026-12-05): on the game's own code the 124 completes
-  after 435 ticks (6.96 s), the 126 after 432 (6.912 s) and the 130
-  after 429, the record's own count (6.864 s, the time the table it
-  came from gives).  The model agrees to the tick, and each of the
-  three wins 1000/1000 plain and 1000/1000 shuffled.  The 124 is
-  2.5 frames short of 7 s and the 126 5.5; the 130 runs in the
-  record's time.
-- Suggested live test: incumbent once as control, then the 124; if it
-  shows 7, the 126, then the 130; 6-second runs.
+- **Paste-ready program:** [SolutionsToTry/Year 59 - Glory Hole - speed tie-break at size 78.txt](<SolutionsToTry/Year 59 - Glory Hole - speed tie-break at size 78.txt>)
+- Goal: keep the shown 6 s and cut the size from 134 to **78**
+  (commonnickname's program, shortened).
+- The run: 437 ticks, 6.99 s; the record takes 429, 6.86 s, and the next
+  second begins after 437.
+- In the model (2026-12-22) it wins 1000 of 1000 plain and 1000 of 1000
+  shuffled runs; the record 1000 and 1000.
+- On the game's own code it completes after 437 ticks.
 - Result: _not yet tested in the game_.
+
 
 ### [ ] Year 38 - Seek and Destroy 3 - speed tie-break at size 134 (fallback 135; under 99%: 123, 125)
 
@@ -487,6 +455,19 @@ completion at 4 commands is the record, whatever it shows).
 - Suggested live test: incumbent once as control, then the candidate;
   24-second runs.
 - Result: _not yet tested in the game_.
+
+### [ ] Year 32 - Creative Writhing - speed tie-break at size 66
+
+- **Paste-ready program:** [SolutionsToTry/Year 32 - Creative Writhing - speed tie-break at size 66.txt](<SolutionsToTry/Year 32 - Creative Writhing - speed tie-break at size 66.txt>)
+- Goal: keep the shown 30 s and cut the size from 128 to **66**
+  (n05ucc4u's program, shortened).
+- The run: 1,935 ticks, 30.96 s; the record takes 1,934, 30.94 s, and
+  the next second begins after 1,937.
+- In the model (2026-12-22) it wins 1000 of 1000 plain and 1000 of 1000
+  shuffled runs; the record 1000 and 1000.
+- On the game's own code it completes after 1,935 ticks.
+- Result: _not yet tested in the game_.
+
 
 ### [ ] Year 52 - The Mode Code - speed tie-break at size 200
 

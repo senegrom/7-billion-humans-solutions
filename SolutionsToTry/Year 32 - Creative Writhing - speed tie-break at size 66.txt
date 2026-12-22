@@ -1,0 +1,76 @@
+-- 7 Billion Humans (2145) --
+-- 32: Creative Writhing --
+-- Size 66 Speed 30s --
+
+pickup s
+write 99
+drop
+step s
+if sw != datacube:
+	pickup s
+	write 99
+	drop
+	step e
+	jump a
+endif
+pickup w
+if myitem == datacube:
+	write 99
+	drop
+	step w
+	pickup s
+	write 99
+	drop
+	step s
+	pickup s
+	write 99
+	drop
+	step e
+	b:
+	pickup s
+	write 99
+	drop
+	step s
+	a:
+	pickup s
+	write 99
+	drop
+	step s
+	pickup s
+	write 99
+	drop
+	step s
+endif
+pickup s
+write 99
+drop
+step w
+pickup s
+write 99
+drop
+step s
+pickup s
+write 99
+drop
+d:
+step s
+pickup s
+write 99
+drop
+pickup se
+if myitem == datacube:
+	step e
+	write 99
+	drop
+	step s
+	pickup s
+	write 99
+	drop
+	step s
+	pickup s
+	write 99
+	drop
+	step w
+	jump b
+endif
+jump d

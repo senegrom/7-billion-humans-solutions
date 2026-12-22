@@ -853,3 +853,15 @@ they read until then.
 - Suggested live test: five alternating fresh runs of the incumbent and this
   candidate; compare medians and timeout count.
 - Result: _not yet tested in the game_.
+
+## Shorter programs that replaced earlier trims
+
+Until 2026-12-22 the queue carried speed tie-breaks cut by hand or by a
+scan for commands that can be left out, each with fallbacks.  The search
+of 2026-12-22 found shorter programs for the same shown second, and these
+left the queue with their files.  None had been tried in the game.
+
+| Left | Replaced by |
+|:-----|:------------|
+| Year 58 - Good Neighbors at 97, 98 | 77 |
+| Year 59 - Glory Hole at 124, 126, 130 | 78 |

@@ -1,0 +1,127 @@
+-- 7 Billion Humans (2214M) --
+-- 58: Good Neighbors --
+-- Size 77 Speed 2s --
+
+mem1 = nearest datacube
+mem2 = nearest worker
+jump a
+mem3 = foreachdir se:
+	a:
+	if mem1 != 5 or mem3 != nothing:
+		if mem2 != mem3 or mem1 != 3:
+			if mem1 == 5:
+				jump b
+			endif
+			jump d
+		endif
+		step sw
+		m:
+		aa:
+		pickup sw
+		jump f
+	endif
+	mem3 = nearest worker
+	step mem1
+	mem4 = nearest worker
+	jump g
+	mem4 = foreachdir nw:
+		b:
+		if mem3 == wall:
+			step mem1
+			pickup nw
+		else:
+			step ne
+			step n
+			pickup ne
+		endif
+	endfor
+	jump h
+	mem1 = foreachdir s:
+		mem4 = foreachdir n:
+			mem4 = foreachdir ne:
+				l:
+				if mem1 != worker and mem4 != worker:
+					step nw
+					mem1 = nearest datacube
+					step mem1
+					q:
+					pickup nw
+					jump i
+				endif
+				if mem1 != worker:
+					step se
+					v:
+					step e
+					pickup se
+					jump j
+				endif
+				p:
+				step ne
+				t:
+				step e
+				o:
+				r:
+				pickup ne
+				jump k
+			endfor
+			mem2 = foreachdir nw:
+				mem3 = foreachdir sw:
+					d:
+					if mem2 == nothing and mem3 == nothing and mem4 == nothing:
+						jump l
+					endif
+					if mem2 == worker:
+						if mem3 == datacube:
+							step s
+							u:
+							step w
+							jump m
+						endif
+						step ne
+						step ne
+						jump o
+					endif
+					jump p
+				endfor
+			endfor
+			y:
+			if mem1 == 5:
+				if mem4 != 3:
+					if mem2 != nothing:
+						jump q
+					endif
+					jump r
+				endif
+				if mem2 == nothing:
+					jump t
+				endif
+				jump u
+			endif
+			if mem1 == 8:
+				jump v
+			endif
+			pickup n
+			i:
+			j:
+			k:
+		endfor
+		f:
+		h:
+		z:
+		mem1 = calc 0 / 0
+		jump x
+		mem2 = foreachdir w:
+			g:
+			if mem1 != 8 or mem2 != 5:
+				jump y
+			endif
+			step mem1
+			if mem3 == mem4:
+				pickup s
+				jump z
+			endif
+			jump aa
+		endfor
+	endfor
+endfor
+x:
