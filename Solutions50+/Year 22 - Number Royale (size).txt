@@ -1,0 +1,20 @@
+-- 7 Billion Humans (2235) --
+-- 22: Number Royale --
+-- Size 4 Speed ~279s --
+-- author: abfipes
+-- success: 60/100
+-- times: 295.000 293.804 247.763
+
+pickup s
+a:
+if myitem < 93 and
+ se != wall or
+ w >= myitem or
+ e >= myitem or
+ n >= myitem or
+ nw >= myitem or
+ myitem < 84 or
+ s != hole:
+	step w,n,s,ne,e
+endif
+jump a

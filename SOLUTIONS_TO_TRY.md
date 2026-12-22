@@ -1061,7 +1061,8 @@ variant turns up.  Nothing below this line needs game time.
 ### [ ] Year 22 - Number Royale - survivor low-percent size 3 📋
 
 - **Paste-ready program:** [SolutionsToTry/Year 22 - Number Royale - survivor low-percent size 3.txt](<SolutionsToTry/Year 22 - Number Royale - survivor low-percent size 3.txt>)
-- Goal: improve the existing size-4 SolutionsLowPercent entry to size 3.
+- Goal: a size-3 row for the under-50% table; the shortest program in the
+  50% table has 4 commands.
 - Mechanism: every worker takes its own cube, then performs an independent
   north/south random walk until falling through the disposal hole.  The level
   wins when all non-maximum holders have died while at least one maximum holder

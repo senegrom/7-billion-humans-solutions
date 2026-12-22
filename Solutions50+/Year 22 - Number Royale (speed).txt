@@ -1,0 +1,29 @@
+-- 7 Billion Humans (2235) --
+-- 22: Number Royale --
+-- Size 9 Speed 2s --
+-- author: abfipes
+-- author: eiTTio
+-- contributor: motlin
+-- success: 50/100
+-- times : 2.672 2.484 2.317 2.243 2.418 2.354 2.574 2.517 2.323 2.357
+-- notes: abfipes: expected successrate of "82 93 combo" is 59.2465% (see see Other/Number_Royale.cpp)
+-- notes: abfipes: "91 95 combo" is expected to give around 50.3673% (it feels like less because the game really wants 0.52% (13/25) from you to complete a year)
+
+if s < 91 or
+ sw > s or
+ se > s:
+	jump a
+endif
+pickup s
+if myitem < 95:
+	if myitem == myitem:
+		if myitem == myitem:
+			if w == e:
+			endif
+		endif
+	endif
+	a:
+	b:
+	step s
+	jump b
+endif
