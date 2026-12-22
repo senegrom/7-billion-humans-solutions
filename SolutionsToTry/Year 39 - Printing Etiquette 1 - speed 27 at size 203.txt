@@ -1,0 +1,212 @@
+-- 7 Billion Humans (2059) --
+-- 39: Printing Etiquette 1 --
+-- Size 203 Speed 27s --
+
+mem2 = nearest wall
+mem3 = nearest worker
+step s
+mem4 = nearest wall
+mem1 = nearest worker
+if mem2 == mem4:
+	step w
+	if sw == printer:
+		mem1 = nearest printer
+		takefrom mem1
+		step n
+		step nw
+		drop
+		step e
+		step se
+		step s
+		takefrom mem1
+		step e
+		step se
+		step se
+		drop
+		step n
+		step nw
+		step w
+		takefrom mem1
+		step n
+		step ne
+		step ne
+		drop
+		step s
+		step s
+		step sw
+		takefrom mem1
+		step e
+		step se
+		step e
+		drop
+		step nw
+		step nw
+		step w
+		takefrom mem1
+		step n
+		step w
+		step sw
+		jump a
+	endif
+	mem1 = nearest printer
+	step se
+	step e
+	step e
+	mem3 = set 1
+	mem3 = set 1
+	mem3 = set 1
+	mem3 = set 1
+	mem3 = set 1
+	mem3 = set 1
+	mem3 = set 1
+	mem3 = set 1
+	step se
+	step se
+	takefrom mem1
+	step e
+	step se
+	drop
+	step n
+	step nw
+	step w
+	takefrom mem1
+	step n
+	step w
+	step sw
+	drop
+	step ne
+	step ne
+	step se
+	step s
+	takefrom mem1
+	step e
+	step e
+	step e
+	drop
+	step w
+	step nw
+	step w
+	takefrom mem1
+	step n
+	step w
+	step nw
+	drop
+	step e
+	step e
+	step se
+	step s
+	takefrom mem1
+else:
+	if mem3 != mem1:
+		mem1 = nearest printer
+		takefrom mem1
+		step e
+		step ne
+		drop
+		step w
+		step w
+		takefrom mem1
+		step n
+		step nw
+		step nw
+		drop
+		step se
+		step e
+		step se
+		step s
+		takefrom mem1
+		step e
+		step s
+		drop
+		step ne
+		step nw
+		step w
+		takefrom mem1
+		step n
+		step n
+		step nw
+		drop
+		step se
+		step se
+		step s
+		takefrom mem1
+		step e
+		step s
+		step se
+	else:
+		mem1 = nearest printer
+		takefrom mem1
+		mem4 = nearest worker
+		if mem3 == mem4:
+			step w
+			mem3 = set 1
+			mem3 = set 1
+			mem3 = set 1
+			step ne
+			step n
+			drop
+			step s
+			takefrom mem1
+			step n
+			step e
+			step ne
+			drop
+			step sw
+			step s
+			takefrom mem1
+			step e
+			step e
+			step ne
+			drop
+			step w
+			step w
+			step w
+			takefrom mem1
+			step n
+			step ne
+			step n
+			drop
+			step s
+			step s
+			step s
+			takefrom mem1
+			step e
+			step s
+			a:
+			step s
+		else:
+			step n
+			step ne
+			drop
+			step s
+			step s
+			takefrom mem1
+			step e
+			step e
+			drop
+			step nw
+			step w
+			takefrom mem1
+			step n
+			step n
+			step n
+			drop
+			step s
+			step se
+			step s
+			takefrom mem1
+			step e
+			step ne
+			step ne
+			drop
+			step w
+			step sw
+			step w
+			takefrom mem1
+			step n
+			step w
+			step w
+		endif
+	endif
+endif
+drop
