@@ -63,7 +63,11 @@ steeply.
   the game's, 2026-11-09, the same readings and 59 such wins).  So a
   candidate whose `speed` line reads slower than its incumbent's is
   dropped, but a modelled tie or gain does NOT establish displayed
-  speed; only a live incumbent-vs-candidate A/B does.
+  speed; only the live game does.  Where every run takes the same time
+  (a level that always starts the same, a program without a random step)
+  the panel of one kept completion settles it, and the incumbent need
+  not be run again; where the runs vary, it takes a live
+  incumbent-vs-candidate A/B.
 - **Diagonal step substitutions are dead as a speed tool**: collapsing two
   cardinal steps into one diagonal regressed 36 to 41 live on two levels.
 - Machines serve from their front square only: a take from a printer is
@@ -105,6 +109,11 @@ steeply.
   lose far more runs shuffled than plain: Year 24's speed record wins
   every plain run and no shuffled one, and the Year 15 community six
   about 68% plain and 40% shuffled.
+- **Exception to the jitter rule (2026-12-22):** in a level that always
+  starts the same, a candidate that wins every plain run and also
+  completes on the game's own code may be queued although it does worse
+  shuffled than its incumbent.  Its entry must give both shuffled win
+  rates (Year 40 at 29 s is the first: 73 of 200 against 200).
 
 ## Machine and list rules (learned live, 2026-08-17 to 2026-09-06)
 
@@ -150,12 +159,16 @@ steeply.
 - The editor gives `step` several directions only from Year 30, and
   never gives them to `pickup`, `giveto`, `takefrom` or `set`; such
   lists still work pasted in, on any level.  `myitem` is offered from
-  Year 21; a pasted `myitem` on Year 15 did not work, so never queue a
-  `myitem` program for Years 2-20.  Compound conditions (`and`/`or`)
-  work wherever `if` does.
+  Year 21; pasted into an earlier level it is accepted but always reads
+  as a blank, so `== nothing` never holds and `== something` always does
+  (decoded 2026-12-22, the reason a Year 15 program failed live).  Never
+  queue a `myitem` program for Years 2-20.  Compound conditions
+  (`and`/`or`) work wherever `if` does.
 - A command missing from the level's palette (the table in COMMANDS.md)
-  is a limit too: such a program can only be pasted in, and whether a
-  paste keeps the command is the open Year 23 question.
-- A README row carries 📋 exactly when its program breaks one of these
-  limits; `check_readme.py` enforces it, and for the queue's headings
-  too.  COMMANDS.md has the details.
+  is another matter: the game refuses the whole paste (settled
+  2026-12-22), so such a program cannot be brought in at all.  Never
+  queue one; `check_readme.py` fails a row or a queued program that uses
+  such a command.
+- A README row carries 📋 exactly when its program can only be pasted
+  in; `check_readme.py` enforces it, and for the queue's headings too.
+  COMMANDS.md has the details.
