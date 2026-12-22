@@ -34,35 +34,48 @@ when the game keeps a completion, or when it fails live.
 
 ## Play list
 
-One new size record, and eighteen speed rows that keep the record's
-shown speed with fewer commands. Every candidate was run beside its
-record in the model, over at least 1,000 worlds plain and 1,000 with the
-workers' turns shuffled; the entry says what it did on the game's own
-code. The runs add up to about nine minutes, and as much again for the
-controls (the first line needs none: a completion at 4 commands is the
-record, whatever it shows).
+Two new records first (Year 44 by size, Year 29 by speed), then
+twenty-eight speed rows that keep the record's shown speed with fewer
+commands, from the shortest run to the longest. Every candidate was run
+beside its record in the model, plain and with the workers' turns
+shuffled, over 5,000 worlds where the runs vary; the entry says what it
+did on the game's own code. The runs add up to about fourteen minutes,
+and as much again for the controls. A new record needs none: what its
+panel shows decides. The cuts of one or two commands (Years 26, 41, 43,
+53 and 54) can wait.
 
 |  # | Level | The record | Try | If it shows more | Mark |
 |---:|:------|:-----------|:----|:-----------------|:-----|
 | 1 | Year 44 - Unique Fashion Party | 5 commands (size), 10 s | [4](<SolutionsToTry/Year 44 - Unique Fashion Party - size 4.txt>) | - |  |
-| 2 | Year 58 - Good Neighbors | 99 commands, 2 s | [77](<SolutionsToTry/Year 58 - Good Neighbors - speed tie-break at size 77.txt>) | - |  |
-| 3 | Year 55 - Data Flowers | 234 commands, 5 s | [228](<SolutionsToTry/Year 55 - Data Flowers - speed tie-break at size 228.txt>) | - |  |
-| 4 | Year 41 - Image Decrypter | 44 commands, 6 s | [42](<SolutionsToTry/Year 41 - Image Decrypter - speed tie-break at size 42.txt>) | [43](<SolutionsToTry/Year 41 - Image Decrypter - speed tie-break fallback at size 43.txt>) |  |
-| 5 | Year 59 - Glory Hole | 134 commands, 6 s | [78](<SolutionsToTry/Year 59 - Glory Hole - speed tie-break at size 78.txt>) | - |  |
-| 6 | Year 38 - Seek and Destroy 3 | 142 commands, 9-10 s | [134](<SolutionsToTry/Year 38 - Seek and Destroy 3 - speed tie-break at size 134.txt>) | [135](<SolutionsToTry/Year 38 - Seek and Destroy 3 - speed tie-break fallback at size 135.txt>) |  |
-| 7 | Year 37 - Dangerous Spreadsheeting | 243 commands, 10-11 s | [233](<SolutionsToTry/Year 37 - Dangerous Spreadsheeting - speed tie-break at size 233.txt>) | - | 📋 |
-| 8 | Year 62 - The Sorting Floor | 216 commands, 9-12 s | [212](<SolutionsToTry/Year 62 - The Sorting Floor - speed tie-break at size 212.txt>) | - |  |
-| 9 | Year 61 - Lazy Pathways | 231 commands, 15 s | [229](<SolutionsToTry/Year 61 - Lazy Pathways - speed tie-break at size 229.txt>) | [230](<SolutionsToTry/Year 61 - Lazy Pathways - speed tie-break fallback at size 230.txt>) |  |
-| 10 | Year 68 - Goodbye Humans | 153 commands, 16 s | [150](<SolutionsToTry/Year 68 - Goodbye Humans - speed tie-break at size 150.txt>) | [151](<SolutionsToTry/Year 68 - Goodbye Humans - speed tie-break fallback at size 151.txt>), then [152](<SolutionsToTry/Year 68 - Goodbye Humans - speed tie-break fallback at size 152.txt>) |  |
-| 11 | Year 66 - Decimal Counter | 232 commands, 24 s | [231](<SolutionsToTry/Year 66 - Decimal Counter - speed tie-break at size 231.txt>) | - |  |
-| 12 | Year 32 - Creative Writhing | 128 commands, 30 s | [66](<SolutionsToTry/Year 32 - Creative Writhing - speed tie-break at size 66.txt>) | - |  |
-| 13 | Year 52 - The Mode Code | 213 commands, 33 s | [200](<SolutionsToTry/Year 52 - The Mode Code - speed tie-break at size 200.txt>) | - |  |
-| 14 | Year 40 - Printing Etiquette 2 | 126 commands, 36 s | [93](<SolutionsToTry/Year 40 - Printing Etiquette 2 - yifeixuer speed at size 93.txt>) | [120](<SolutionsToTry/Year 40 - Printing Etiquette 2 - speed tie-break at size 120.txt>), then [123](<SolutionsToTry/Year 40 - Printing Etiquette 2 - speed tie-break fallback at size 123.txt>) |  |
-| 15 | Year 36 - Seek and Destroy 2 | 210 commands, 46-47 s | [176](<SolutionsToTry/Year 36 - Seek and Destroy 2 - speed tie-break at size 176.txt>) | [179](<SolutionsToTry/Year 36 - Seek and Destroy 2 - speed tie-break fallback at size 179.txt>), then [182](<SolutionsToTry/Year 36 - Seek and Destroy 2 - speed tie-break at size 182.txt>) |  |
-| 16 | Year 29 - Biometric Access | 200 commands, 52 s | [199](<SolutionsToTry/Year 29 - Biometric Access - speed tie-break at size 199.txt>) | - |  |
-| 17 | Year 60 - Understaffed Sorting | 145 commands, 54-62 s | [139](<SolutionsToTry/Year 60 - Understaffed Sorting - speed tie-break at size 139.txt>) | - |  |
-| 18 | Year 42 - Important Email Organization | 145 commands, 72-74 s | [115](<SolutionsToTry/Year 42 - Important Email Organization - speed tie-break at size 115.txt>) | [130](<SolutionsToTry/Year 42 - Important Email Organization - speed tie-break fallback at size 130.txt>), then [139](<SolutionsToTry/Year 42 - Important Email Organization - speed tie-break fallback at size 139.txt>) |  |
-| 19 | Year 30 - Fill the Floor | 218 commands, 81 s | [213](<SolutionsToTry/Year 30 - Fill the Floor - speed tie-break at size 213.txt>) | [214](<SolutionsToTry/Year 30 - Fill the Floor - speed tie-break fallback at size 214.txt>), then [215](<SolutionsToTry/Year 30 - Fill the Floor - speed tie-break fallback at size 215.txt>), then [216](<SolutionsToTry/Year 30 - Fill the Floor - speed tie-break fallback at size 216.txt>) |  |
+| 2 | Year 29 - Biometric Access | 200 commands, 52 s (speed) | [240](<SolutionsToTry/Year 29 - Biometric Access - speed 51 at size 240.txt>) | [153](<SolutionsToTry/Year 29 - Biometric Access - speed tie-break at size 153.txt>) keeps 52 s |  |
+| 3 | Year 58 - Good Neighbors | 99 commands, 2 s | [77](<SolutionsToTry/Year 58 - Good Neighbors - speed tie-break at size 77.txt>) | - |  |
+| 4 | Year 55 - Data Flowers | 234 commands, 5 s | [222](<SolutionsToTry/Year 55 - Data Flowers - speed tie-break at size 222.txt>) | - |  |
+| 5 | Year 41 - Image Decrypter | 44 commands, 6 s | [42](<SolutionsToTry/Year 41 - Image Decrypter - speed tie-break at size 42.txt>) | [43](<SolutionsToTry/Year 41 - Image Decrypter - speed tie-break fallback at size 43.txt>) |  |
+| 6 | Year 59 - Glory Hole | 134 commands, 6 s | [77](<SolutionsToTry/Year 59 - Glory Hole - speed tie-break at size 77.txt>) | - |  |
+| 7 | Year 64 - Binary Counter | 98 commands, 8 s | [92](<SolutionsToTry/Year 64 - Binary Counter - speed tie-break at size 92.txt>) | - |  |
+| 8 | Year 38 - Seek and Destroy 3 | 142 commands, 9-10 s | [125](<SolutionsToTry/Year 38 - Seek and Destroy 3 - speed tie-break at size 125.txt>) | - |  |
+| 9 | Year 37 - Dangerous Spreadsheeting | 243 commands, 10-11 s | [224](<SolutionsToTry/Year 37 - Dangerous Spreadsheeting - speed tie-break at size 224.txt>) | - | 📋 |
+| 10 | Year 62 - The Sorting Floor | 216 commands, 9-12 s | [193](<SolutionsToTry/Year 62 - The Sorting Floor - speed tie-break at size 193.txt>) | - |  |
+| 11 | Year 65 - Defrag Ordered | 119 commands, 11 s | [114](<SolutionsToTry/Year 65 - Defrag Ordered - speed tie-break at size 114.txt>) | - |  |
+| 12 | Year 57 - Neighborly Sweeper | 223 commands, 12 s | [210](<SolutionsToTry/Year 57 - Neighborly Sweeper - speed tie-break at size 210.txt>) | - |  |
+| 13 | Year 61 - Lazy Pathways | 231 commands, 15 s | [225](<SolutionsToTry/Year 61 - Lazy Pathways - speed tie-break at size 225.txt>) | - |  |
+| 14 | Year 68 - Goodbye Humans | 153 commands, 16 s | [136](<SolutionsToTry/Year 68 - Goodbye Humans - speed tie-break at size 136.txt>) | - |  |
+| 15 | Year 21 - Big Data | 41 commands, 16-22 s | [32](<SolutionsToTry/Year 21 - Big Data - speed tie-break at size 32.txt>) | - |  |
+| 16 | Year 43 - Multiplication Table | 225 commands, 20 s | [223](<SolutionsToTry/Year 43 - Multiplication Table - speed tie-break at size 223.txt>) | - |  |
+| 17 | Year 66 - Decimal Counter | 232 commands, 24 s | [222](<SolutionsToTry/Year 66 - Decimal Counter - speed tie-break at size 222.txt>) | - |  |
+| 18 | Year 53 - 100 Cubes on the Floor | 241 commands, 24 s | [240](<SolutionsToTry/Year 53 - 100 Cubes on the Floor - speed tie-break at size 240.txt>) | - |  |
+| 19 | Year 32 - Creative Writhing | 128 commands, 30 s | [66](<SolutionsToTry/Year 32 - Creative Writhing - speed tie-break at size 66.txt>) | - |  |
+| 20 | Year 31 - Checkerboard Organization | 183 commands, 31 s | [174](<SolutionsToTry/Year 31 - Checkerboard Organization - speed tie-break at size 174.txt>) | - |  |
+| 21 | Year 52 - The Mode Code | 213 commands, 33 s | [185](<SolutionsToTry/Year 52 - The Mode Code - speed tie-break at size 185.txt>) | - |  |
+| 22 | Year 39 - Printing Etiquette 1 | 115 commands, 35 s | [102](<SolutionsToTry/Year 39 - Printing Etiquette 1 - speed tie-break at size 102.txt>) | - |  |
+| 23 | Year 40 - Printing Etiquette 2 | 126 commands, 36 s | [76](<SolutionsToTry/Year 40 - Printing Etiquette 2 - yifeixuer speed at size 76.txt>) | [93](<SolutionsToTry/Year 40 - Printing Etiquette 2 - yifeixuer speed at size 93.txt>), then [120](<SolutionsToTry/Year 40 - Printing Etiquette 2 - speed tie-break at size 120.txt>) |  |
+| 24 | Year 67 - Decimal Doubler | 221 commands, 40 s | [208](<SolutionsToTry/Year 67 - Decimal Doubler - speed tie-break at size 208.txt>) | - |  |
+| 25 | Year 54 - Terrain Leveler | 101 commands, 42 s | [99](<SolutionsToTry/Year 54 - Terrain Leveler - speed tie-break at size 99.txt>) | - | 📋 |
+| 26 | Year 36 - Seek and Destroy 2 | 210 commands, 46-47 s | [173](<SolutionsToTry/Year 36 - Seek and Destroy 2 - speed tie-break at size 173.txt>) | - |  |
+| 27 | Year 60 - Understaffed Sorting | 145 commands, 54-62 s | [132](<SolutionsToTry/Year 60 - Understaffed Sorting - speed tie-break at size 132.txt>) | - |  |
+| 28 | Year 26 - Budget Brigade 2 | 54 commands, 60 s | [53](<SolutionsToTry/Year 26 - Budget Brigade 2 - speed tie-break at size 53.txt>) | - |  |
+| 29 | Year 42 - Important Email Organization | 145 commands, 72-74 s | [103](<SolutionsToTry/Year 42 - Important Email Organization - speed tie-break at size 103.txt>) | - |  |
+| 30 | Year 30 - Fill the Floor | 218 commands, 81 s | [212](<SolutionsToTry/Year 30 - Fill the Floor - speed tie-break at size 212.txt>) | - |  |
 
 ## How to read the entries
 
@@ -77,11 +90,11 @@ record, whatever it shows).
   game itself deals, was run on the code of the installed game.  The model
   counts the same ticks on nearly all of those runs; where it does not, the
   entry says so.
-- The model leaves open a few squares that a room's furniture and the
-  manager's desk close to the workers (found on 2026-12-22).  No candidate
-  of the play list comes near one: closing them changes no win and no frame
-  of it.  The rates of the Year 15 community six and of the parked Year 22
-  three do move, and are to be measured again.
+- The figures dated 2026-12-22 are the present model's. It now closes
+  the squares that a room's furniture and the manager's desk take up,
+  gives a printer's first sheet the number the game gives it, and counts
+  Seek and Destroy 1's last cube as the shredder does. Older entries
+  keep the dates of their figures.
 
 ## How the short programs were made
 
@@ -128,6 +141,40 @@ programs are pasted, not typed: they jump a good deal.
   4 commands takes the size row.
 - Result: _not yet tested in the game_.
 
+### [ ] Year 29 - Biometric Access - speed 51 at size 240
+
+- **Paste-ready program:** [SolutionsToTry/Year 29 - Biometric Access - speed 51 at size 240.txt](<SolutionsToTry/Year 29 - Biometric Access - speed 51 at size 240.txt>)
+- Goal: a speed record, **51 s** where the row stands at 52 (motlin's
+  program of 200 commands).
+- What is new: in the record five workers make their last delivery
+  within 17 ticks of each other, while the rest stand idle for 47 to 398
+  ticks. Here about ten of the 69 cubes are fetched by another worker
+  than there, several workers take theirs in another order, and the last
+  delivery comes 34 ticks sooner. The opening, by which the workers tell
+  themselves apart, and most trips are the record's.
+- The run: 3,243 ticks, 51.89 s; up to 3,249 ticks show 51. The record
+  takes 3,277, 52.43 s. No worker looks at a number and nothing else is
+  left to chance, so every round takes the same time.
+- In the model (2026-12-22) it wins every plain run and 200 of 200
+  shuffled ones, at a mean of 54.2 s there; the record 200 of 200 at
+  55.2 s. On the game's own code it completes after 3,243 ticks.
+- It fills 251 of the 255 lines a paste may hold.
+- Its fallback, the next entry, keeps the record's 52 s with fewer
+  commands.
+- Result: _not yet tested in the game_.
+
+### [ ] Year 29 - Biometric Access - speed tie-break at size 153
+
+- **Paste-ready program:** [SolutionsToTry/Year 29 - Biometric Access - speed tie-break at size 153.txt](<SolutionsToTry/Year 29 - Biometric Access - speed tie-break at size 153.txt>)
+- Goal: keep the shown 52 s and cut the size from 200 to **153**
+  (motlin's program, shortened).
+- The run: 3,278 ticks, 52.45 s; the record takes 3,277, 52.43 s, and
+  the next second begins after 3,312.
+- In the model (2026-12-22) it wins every plain run and 200 of 200
+  shuffled ones; the record also every plain run, and 200 of 200.
+- On the game's own code it completes after 3,278 ticks.
+- Result: _not yet tested in the game_.
+
 ### [ ] Year 58 - Good Neighbors - speed tie-break at size 77
 
 - **Paste-ready program:** [SolutionsToTry/Year 58 - Good Neighbors - speed tie-break at size 77.txt](<SolutionsToTry/Year 58 - Good Neighbors - speed tie-break at size 77.txt>)
@@ -140,30 +187,16 @@ programs are pasted, not typed: they jump a good deal.
 - On the game's own code it completes after 185 ticks.
 - Result: _not yet tested in the game_.
 
+### [ ] Year 55 - Data Flowers - speed tie-break at size 222
 
-### [ ] Year 55 - Data Flowers - speed tie-break at size 228
-
-- **Paste-ready program:** [SolutionsToTry/Year 55 - Data Flowers - speed tie-break at size 228.txt](<SolutionsToTry/Year 55 - Data Flowers - speed tie-break at size 228.txt>)
-- Goal: retain the displayed 5 while reducing the size from 234 to
-  **228** (commonnickname's program).
-- Exact edit: in the ladder that raises `mem3` by nines, the last three
-  rungs `if mem3 < 54:` / `mem3 = set 54` / `else:` / `if mem3 < 63:` /
-  `mem3 = set 63` / `else:` / `mem3 = set 72` become the one command
-  `mem3 = set 54`.
-- Why it can go: `mem3` seldom comes that high.  In 200 worlds the
-  record's workers came to `if mem3 < 54:` 19 times and it held each
-  time; the rungs for 63 and 72 never ran.  Over 5000 worlds the trimmed
-  program loses five, each of them a world where the record's rung for
-  63 does run and the trim sets 54.
-- Evidence (2026-12-15): over 5000 plain and 5000 shuffled worlds the
-  record wins every run at a mean of 5.764 s, the trimmed program 4,995
-  and 4,995 at 5.763 s; item counts 15.0 and 15.0.  On the game's own
-  code, each run begun on one world's cube numbers, both complete in the
-  five worlds tried, the record and the trim on the same tick each time
-  (364, 358, 360, 368 and 351 ticks).  The model counts those ticks on
-  all ten runs and follows each square for square.
-- Suggested live test: incumbent once as control, then the candidate;
-  5-second runs.
+- **Paste-ready program:** [SolutionsToTry/Year 55 - Data Flowers - speed tie-break at size 222.txt](<SolutionsToTry/Year 55 - Data Flowers - speed tie-break at size 222.txt>)
+- Goal: keep the shown 5 s and cut the size from 234 to **222**
+  (commonnickname's program, shortened).
+- The runs vary.  Over 5000 worlds of the model (2026-12-22) it wins
+  4,985 plain and 4,985 shuffled at a mean of 5.76 and 5.76 s; the
+  record 5,000 and 5,000 at 5.76 and 5.76 s.
+- On the game's own code, on one deal of the room, it completes after
+  364 ticks.
 - Result: _not yet tested in the game_.
 
 ### [ ] Year 41 - Image Decrypter - speed tie-break at size 42 (fallback 43)
@@ -199,261 +232,160 @@ programs are pasted, not typed: they jump a good deal.
   shows 7, the 43; 6-second runs.
 - Result: _not yet tested in the game_.
 
-### [ ] Year 59 - Glory Hole - speed tie-break at size 78
+### [ ] Year 59 - Glory Hole - speed tie-break at size 77
 
-- **Paste-ready program:** [SolutionsToTry/Year 59 - Glory Hole - speed tie-break at size 78.txt](<SolutionsToTry/Year 59 - Glory Hole - speed tie-break at size 78.txt>)
-- Goal: keep the shown 6 s and cut the size from 134 to **78**
+- **Paste-ready program:** [SolutionsToTry/Year 59 - Glory Hole - speed tie-break at size 77.txt](<SolutionsToTry/Year 59 - Glory Hole - speed tie-break at size 77.txt>)
+- Goal: keep the shown 6 s and cut the size from 134 to **77**
   (commonnickname's program, shortened).
 - The run: 437 ticks, 6.99 s; the record takes 429, 6.86 s, and the next
   second begins after 437.
-- In the model (2026-12-22) it wins 1000 of 1000 plain and 1000 of 1000
-  shuffled runs; the record 1000 and 1000.
+- In the model (2026-12-22) it wins every plain run and 200 of 200
+  shuffled ones; the record also every plain run, and 1000 of 1000.
 - On the game's own code it completes after 437 ticks.
 - Result: _not yet tested in the game_.
 
+### [ ] Year 64 - Binary Counter - speed tie-break at size 92
 
-### [ ] Year 38 - Seek and Destroy 3 - speed tie-break at size 134 (fallback 135; under 99%: 123, 125)
-
-- **Paste-ready program:** [SolutionsToTry/Year 38 - Seek and Destroy 3 - speed tie-break at size 134.txt](<SolutionsToTry/Year 38 - Seek and Destroy 3 - speed tie-break at size 134.txt>)
-- **Fallback (size 135):** [SolutionsToTry/Year 38 - Seek and Destroy 3 - speed tie-break fallback at size 135.txt](<SolutionsToTry/Year 38 - Seek and Destroy 3 - speed tie-break fallback at size 135.txt>)
-- **Under the main table's 99% (size 123):** [SolutionsToTry/Year 38 - Seek and Destroy 3 - speed tie-break at size 123.txt](<SolutionsToTry/Year 38 - Seek and Destroy 3 - speed tie-break at size 123.txt>)
-- **Under the main table's 99% (size 125):** [SolutionsToTry/Year 38 - Seek and Destroy 3 - speed tie-break fallback at size 125.txt](<SolutionsToTry/Year 38 - Seek and Destroy 3 - speed tie-break fallback at size 125.txt>)
-- Goal: retain the displayed 9-10 while reducing the size from 142 to
-  **134** (abfipes12 and commonnickname's program).
-- Exact edit, four places; the 135 makes (1), (2) and (4).  (1) After
-  the opening `mem4 = nearest wall`, the test `if mem1 == 0:` goes with
-  its `pickup n` and `jump a`, and so does the label `a:` further down.
-  (2) Inside the second `if mem3 != mem4:` block the column walk goes
-  `step w`, five `step n`, `step e`, `step w`; the first `step w` goes.
-  (3) The `step e` of that walk goes.  (4) The record's last part has
-  five tests `if mem3 >= 0:` with nothing under them but an `else:` that
-  holds a label and a jump.  The last of the five goes, the one with
-  `x:` and `jump z`: the test, its `else:`, the jump and the `endif`.
-  Its label `x:` is kept and stands where the label `z:` stood, right
-  before `mem2 = nearest shredder`, and `z:` goes.
-- What changes: measured, not derived.  (1) is the record's shortcut for
-  a first cube that says 0: in 1,000 worlds the test held 3 times in
-  9,000 passes, and without it that worker finds its 0 on the ordinary
-  way.  (2) is a step at the wall, which the game refuses: one tick.
-  (3) The worker that starts in front of the shredder walks up the west
-  wall, steps a square east and back, waits and comes down again.
-  Without the `step e` the `step w` after it is refused, and the worker
-  is 41 ticks ahead from there on.  The others look at their nearest
-  worker as they go, so a few of them see something else: the 134 loses
-  6 worlds in 1,000 that the 135 wins, and is 0.18 s sooner on average.
-  (4) Each of the five tests sends a worker whose nearest worker holds
-  nothing straight to the give.  The first four stay, and their jumps
-  still end at the give.  A worker that comes to the fifth itself (649
-  times in 1,000 worlds, 67 of them with such a neighbour) takes the
-  record's last `step w` and look first.
-- Evidence (2026-12-15): over 5000 plain and 5000 shuffled worlds the
-  record wins 4,992 and 4,992 runs at a mean of 10.083 s and 10.082 s,
-  the 135 4,992 and 4,992 at 10.069 s and 10.074 s, and the 134 4,962
-  and 4,961 at 9.891 s and 9.896 s; item counts 19.3 each.  World by
-  world on the plain screen the 135 wins exactly the record's worlds and
-  is sooner in 4,638 of them, on the same frame in 341 and later in 13.
-  On the game's own code, each run begun on one world's cube numbers,
-  all three complete in the five worlds tried: the record after 632,
-  720, 676, 661 and 644 ticks, the 135 and the 134 after 631, 718, 674,
-  661 and 642 each.  The model follows the fifteen runs square for
-  square but for one worker's walk on the fourth world, in the record's
-  run and the trims' alike.  Its counts are 20 ticks under the game's on
-  every run: the model calls this room won when the smallest cube is
-  handed to the shredder, the game when the shredder has taken it in, 20
-  ticks later.  So every mean in this entry is 0.32 s early: the
-  record's is about 10.4 s.  With the 20 ticks added and the 5000 plain
-  worlds taken 25 at a time, as the game takes its rounds, the record's
-  mean shows 10 in 198 batches of 200 and 9 in 2, the 135's the same,
-  and the 134's 10 in 174 and 9 in 26.  (Until now this entry read the
-  trims at 9 against the record's 10: that second was the early count.)
-- Under the main table's 99%: the README asks 99% or more of a program
-  in the main table, and the two trims queued on 2026-12-05 do not reach
-  it.  The 125 makes edit (1) and cuts the record's last part short: of
-  its last three looks for the nearest worker only the first stays, with
-  its test `if mem3 < myitem:` / `jump u` (everything between that
-  test's `endif` and `mem2 = nearest shredder` goes except the label
-  `v:`, and so does the label `w:` in front of `jump u`), seventeen
-  commands in all.  The 123 makes (2) and (3) as well.  Over the same
-  worlds the 125 wins 4,918 and 4,911 runs (98.4% and 98.2%) at
-  10.031 s, and the 123 4,888 and 4,880 (97.8% and 97.6%) at 9.846 s and
-  9.847 s; over 1000 worlds they had read 988 and 985.  On the game's
-  own code both complete in the five worlds, after 631, 730, 665, 657
-  and 638 ticks each, with the model's count 20 under as above.  For
-  comparison, the record wins 99.8% of those worlds and this level's
-  published size row 98.0% (4,901 of 5000 on either screen).  By the
-  README's rule a trim at 98% is a Solutions50+ row beside a main row at
-  134 or 135, not a replacement for the record's row; a live run cannot
-  tell 98% from 99.8%, so that placement rests on these figures.
-- Suggested live test: incumbent once as control, then the 134; if it
-  does not hold the 9-10, the 135; 10-second runs.  The 123 and the 125
-  only if a Solutions50+ row is wanted.
-- Note (2026-11-24): the abfipes12 table has had this row at 139
-  commands since 2026-11-23, timed there at about 10.5 s (ten batches,
-  each of which shows 10).  The model wins that program 1000/1000 on
-  both screens at 10.2 s on average, against 10.05 s for the incumbent
-  and 9.9 s for the 140 queued then.  It is three commands smaller than
-  the incumbent but reads slower than its 9-10, so by this table's
-  ranking it does not replace the row, and this entry stands.
+- **Paste-ready program:** [SolutionsToTry/Year 64 - Binary Counter - speed tie-break at size 92.txt](<SolutionsToTry/Year 64 - Binary Counter - speed tie-break at size 92.txt>)
+- Goal: keep the shown 8 s and cut the size from 98 to **92**
+  (commonnickname's program, shortened).
+- The run: 561 ticks, 8.98 s; the record takes 561, 8.98 s, and the next
+  second begins after 562.
+- In the model (2026-12-22) it wins every plain run and 9 of 200
+  shuffled ones; the record also every plain run, and 28 of 1000.
+- On the game's own code it completes after 561 ticks.
 - Result: _not yet tested in the game_.
 
-### [ ] Year 37 - Dangerous Spreadsheeting - speed tie-break at size 233 📋
+### [ ] Year 38 - Seek and Destroy 3 - speed tie-break at size 125
 
-- **Paste-ready program:** [SolutionsToTry/Year 37 - Dangerous Spreadsheeting - speed tie-break at size 233.txt](<SolutionsToTry/Year 37 - Dangerous Spreadsheeting - speed tie-break at size 233.txt>)
-- Goal: retain the displayed 10-11 while reducing the size from 243 to
-  **233**.
-- Exact edit, three places.  (1) Near the top, `if mem1 == 9:` / `mem3 =
-  set 9` / `mem2 = set 0` / `else:` / `mem2 = set mem1` / `endif`
-  becomes the one command `mem2 = set mem1`.  (2) In the ladder that
-  raises `mem3` by nines, the last rung `if mem3 < 45:` / `mem3 = set
-  45` / `else:` / `mem3 = set 54` / `endif` becomes `mem3 = set 45`.
-  (3) In `if mem4 == 4:` / `pickup c` / `else:` / `step e` / `step e` /
-  `endif` the `else:` and its two steps go.
-- Why they can go: measured, not derived.  (2) is a rung the record does
-  not reach: in 200 worlds its workers came to `if mem3 < 45:` five
-  times and it held each time.  (1) and (3) are commands the record does
-  run, (1) in 35 of 400 passes and (3)'s two steps three times in every
-  world, so the trimmed program takes another route there; it ends every
-  world as the record does, with the same item count.
-- Evidence (2026-12-15): over 5000 plain and 5000 shuffled worlds both
-  win every run, the record at a mean of 10.780 s plain and 10.778 s
-  shuffled, the trimmed program at 10.775 s and 10.772 s; item counts
-  65.8 and 65.8.  On the game's own code, each run begun on one world's
-  cube numbers, both complete in the five worlds tried: the record after
-  746, 687, 722, 632 and 635 ticks, the trim after 746, 685, 722, 632
-  and 635.  The model counts those ticks on all ten runs and follows
-  each square for square.
-- Suggested live test: incumbent once as control, then the candidate;
-  11-second runs.
+- **Paste-ready program:** [SolutionsToTry/Year 38 - Seek and Destroy 3 - speed tie-break at size 125.txt](<SolutionsToTry/Year 38 - Seek and Destroy 3 - speed tie-break at size 125.txt>)
+- Goal: keep the shown 9-10 s and cut the size from 142 to **125**
+  (abfipes12 and commonnickname's program, shortened).
+- The runs vary.  Over 5000 worlds of the model (2026-12-22) it wins
+  4,996 plain and 4,997 shuffled at a mean of 10.38 and 10.38 s; the
+  record 4,996 and 4,997 at 10.40 and 10.40 s.
+- On the game's own code, on one deal of the room, it completes after
+  631 ticks.
 - Result: _not yet tested in the game_.
 
-### [ ] Year 62 - The Sorting Floor - speed tie-break at size 212
+### [ ] Year 37 - Dangerous Spreadsheeting - speed tie-break at size 224 📋
 
-- **Paste-ready program:** [SolutionsToTry/Year 62 - The Sorting Floor - speed tie-break at size 212.txt](<SolutionsToTry/Year 62 - The Sorting Floor - speed tie-break at size 212.txt>)
-- Goal: retain the displayed 9-12 while reducing the size from 216 to
-  **212** (commonnickname's program).
-- Exact edit, two places.  (1) `if mem2 == mem4 and mem2 == mem3:` /
-  `pickup se` / `else:` / `pickup s` / `endif` becomes `pickup s`.  (2)
-  One `mem1 = set myitem` goes: the one that follows a `pickup s` right
-  before `endif` / `else:` / `if mem1 > mem2 and mem2 < mem4 and mem2 <
-  mem3:`.
-- Why they can go: (1) asks for three equal numbers, which seldom come
-  up: the test failed in all 215 passes in 200 worlds.  (2) is measured,
-  not derived: the record runs it (134 times in those worlds), and
-  without it each of those worlds ends as before, with the same item
-  count.  Over 5000 plain worlds the trimmed program loses three that
-  the record wins; in two of them the three equal numbers of (1) do come
-  up.
-- Evidence (2026-12-15): over 5000 plain worlds the record wins every
-  run at a mean of 11.151 s and the trimmed program 4,997 at 11.148 s;
-  over 5000 shuffled worlds the record wins 4,033 and the trimmed
-  program 4,077; item counts 47.2 and 47.2 on the plain screen.  On the
-  game's own code, each run begun on one world's cube numbers, both
-  complete in the five worlds tried, the record and the trim on the same
-  tick each time (810, 777, 778, 665 and 665 ticks).  The model counts
-  those ticks on all ten runs and follows each square for square.
-- Suggested live test: incumbent once as control, then the candidate;
-  11-second runs.
+- **Paste-ready program:** [SolutionsToTry/Year 37 - Dangerous Spreadsheeting - speed tie-break at size 224.txt](<SolutionsToTry/Year 37 - Dangerous Spreadsheeting - speed tie-break at size 224.txt>)
+- Goal: keep the shown 10-11 s and cut the size from 243 to **224**
+  (senegrom's program, shortened).
+- The runs vary.  Over 5000 worlds of the model (2026-12-22) it wins
+  5,000 plain and 5,000 shuffled at a mean of 10.78 and 10.77 s; the
+  record 5,000 and 5,000 at 10.78 and 10.78 s.
+- On the game's own code, on one deal of the room, it completes after
+  746 ticks.
 - Result: _not yet tested in the game_.
 
-### [ ] Year 61 - Lazy Pathways - speed tie-break at size 229 (fallback 230)
+### [ ] Year 62 - The Sorting Floor - speed tie-break at size 193
 
-- **Paste-ready program:** [SolutionsToTry/Year 61 - Lazy Pathways - speed tie-break at size 229.txt](<SolutionsToTry/Year 61 - Lazy Pathways - speed tie-break at size 229.txt>)
-- **Fallback (size 230):** [SolutionsToTry/Year 61 - Lazy Pathways - speed tie-break fallback at size 230.txt](<SolutionsToTry/Year 61 - Lazy Pathways - speed tie-break fallback at size 230.txt>)
-- Goal: retain the displayed 15 while reducing the size from 231 to
-  **229** (commonnickname's program).
-- Exact edit, two places, each a remembered answer turned into a look.
-  (1) After `write 2` / `drop` / `step w` / `step w`, the pair `mem1 =
-  nearest datacube` / `if mem1 == 2:` becomes `if s == nothing:`.  (2)
-  Further down, the `mem3 = nearest datacube` between a `step s` and a
-  `step sw` goes, and the `if mem3 == 2:` two commands later becomes `if
-  s != worker:`.  The fallback at 230 makes only (2).
-- Why they can go: (1) two workers come to that test, side by side in
-  one row; the one whose nearest cube is a 2 has no cube to its south,
-  and the other has one.  (2) Three workers come to it, one below the
-  other in a column; the lowest, the one that remembered a 2, has no
-  worker to its south.  So each look parts the workers as the remembered
-  answer did, and every one of the sixteen runs the record's own
-  commands in the record's order.  A look takes 33 ticks where the
-  remembered test took one; the five workers that look have that time to
-  spare, and the run's last command is taken up on the same tick.
-- Evidence (2026-12-05): the model runs the record in 994 frames, its
-  published 15.904 s, and the 229 and the 230 in the same 994, in every
-  one of 1000 plain runs each; with the workers' turns shuffled each of
-  the three wins every one of 1000 runs as well.  Since 2026-12-15 this
-  room runs on the game's own code here, where the record's control run
-  had not completed before: the record completes there after 994 ticks,
-  its published time, and the 229 and the 230 after 994 each.  16 s
-  begins at 1,000 frames.
-- Suggested live test: incumbent once as control, then the 229; if it
-  shows 16, the 230; 15-second runs.
+- **Paste-ready program:** [SolutionsToTry/Year 62 - The Sorting Floor - speed tie-break at size 193.txt](<SolutionsToTry/Year 62 - The Sorting Floor - speed tie-break at size 193.txt>)
+- Goal: keep the shown 9-12 s and cut the size from 216 to **193**
+  (commonnickname's program, shortened).
+- The runs vary.  Over 5000 worlds of the model (2026-12-22) it wins
+  4,997 plain and 4,079 shuffled at a mean of 11.15 and 10.81 s; the
+  record 5,000 and 4,033 at 11.15 and 10.80 s.
+- On the game's own code, on one deal of the room, it completes after
+  810 ticks.
 - Result: _not yet tested in the game_.
 
-### [ ] Year 68 - Goodbye Humans - speed tie-break at size 150 (fallbacks 151, 152)
+### [ ] Year 65 - Defrag Ordered - speed tie-break at size 114
 
-- **Paste-ready program:** [SolutionsToTry/Year 68 - Goodbye Humans - speed tie-break at size 150.txt](<SolutionsToTry/Year 68 - Goodbye Humans - speed tie-break at size 150.txt>)
-- **Fallback (size 151):** [SolutionsToTry/Year 68 - Goodbye Humans - speed tie-break fallback at size 151.txt](<SolutionsToTry/Year 68 - Goodbye Humans - speed tie-break fallback at size 151.txt>)
-- **Second fallback (size 152):** [SolutionsToTry/Year 68 - Goodbye Humans - speed tie-break fallback at size 152.txt](<SolutionsToTry/Year 68 - Goodbye Humans - speed tie-break fallback at size 152.txt>)
-- Goal: retain the displayed 16 while reducing the size from 153 to
-  **150** (commonnickname's program).
-- Exact edit, three places.  (1) Near the top, under `if mem3 == nothing
-  or mem1 == nothing:`, the branch `step e` / `step s` / `step s` /
-  `jump c` loses one `step s`.  (2) Under `if e != wall:` / `if mem3 ==
-  nothing:`, the branch `step w` / `step n` / `jump x` loses its `step
-  n`.  (3) Under `if mem1 == worker:`, the `jump l` that follows two
-  `step s` goes, with its label `l:`, the first line inside the `mem1 =
-  foreachdir n:` right after it.  The fallback at 151 makes (1) and (2),
-  the one at 152 only (1).
-- What changes: none of the three is dead code; each moves a few workers
-  or their timing.  (1) Two workers run that branch: the first does not
-  move at either `step s`, so it only comes a tick earlier, and the
-  second walks one square less.  (2) Two workers run it, and each then
-  goes east a row lower.  (3) Ten workers take that jump; without it
-  each begins the `foreachdir n` at its head.  The three were found
-  together by search: (3) alone costs 22 ticks, beside (2) it costs one.
-- Evidence (2026-12-05): on the game's own code the record completes
-  after 1,058 ticks (16.928 s, the time the table it came from gives),
-  the 150 after 1,061, the 151 after 1,060 and the 152 after 1,059; the
-  model agrees to the tick on all four, in every one of 1000 plain runs
-  each, with the same item count (239).  The margin is thin: 1,062 is
-  the last count that shows 16.  The room leans on exact timing: with
-  the workers' turns shuffled neither the record nor any of the three
-  wins a run in 1000, so that screen tells nothing here.  A smaller
-  trim, the record less the `mem4 = set 0` between its two `tell`
-  commands, is refused by the game's own code, and since 2026-12-12 by
-  the model too, which won it until then: a worker whose fall begins
-  after the goodbye is delivered now counts as still standing, as in the
-  game.  These three keep that command.
-- Suggested live test: incumbent once as control, then the 150; if it
-  shows 17, the 151, then the 152; 16-second runs.
+- **Paste-ready program:** [SolutionsToTry/Year 65 - Defrag Ordered - speed tie-break at size 114.txt](<SolutionsToTry/Year 65 - Defrag Ordered - speed tie-break at size 114.txt>)
+- Goal: keep the shown 11 s and cut the size from 119 to **114** (motlin
+  and commonnickname's program, shortened).
+- The run: 748 ticks, 11.97 s; the record takes 748, 11.97 s, and the
+  next second begins after 750.
+- In the model (2026-12-22) it wins every plain run and 200 of 200
+  shuffled ones; the record also every plain run, and 200 of 200.
+- On the game's own code it completes after 748 ticks.
 - Result: _not yet tested in the game_.
 
-### [ ] Year 66 - Decimal Counter - speed tie-break at size 231
+### [ ] Year 57 - Neighborly Sweeper - speed tie-break at size 210
 
-- **Paste-ready program:** [SolutionsToTry/Year 66 - Decimal Counter - speed tie-break at size 231.txt](<SolutionsToTry/Year 66 - Decimal Counter - speed tie-break at size 231.txt>)
-- Goal: retain the displayed 24 while reducing the size from 232 to
-  **231** (commonnickname's program).
-- Exact edit: delete the `step w` that ends the branch `listenfor
-  ready`, `mem1 = set c`, `pickup nw`, `step e`, `step e`, `step w`.
-- What changes: one worker takes that branch, as the last thing it
-  does.  It now ends a square further east, on the square another
-  worker's closing `step s` is aimed at, so that worker trades places
-  with it, and the run ends two frames later.
-- Emulator evidence (2026-11-24): 1000/1000 plain at 1,546 frames
-  (24.74 s) against the record's 1,544 (24.704 s, the time the table it
-  came from gives), with the same item count (128), and 340 shuffled
-  wins in 1000 against the record's 358.  The next shown second is 16
-  frames away.  Re-measured 2026-12-03: the plain figures stand, frame
-  for frame, and shuffled it wins 184 runs in 1000 against the record's
-  185.  A drop or a pickup that comes up on the tick another worker
-  lifts or sets down the cube on its square is now settled in its own
-  worker's turn, as in the game, and the shuffled screen deals the turns
-  afresh every frame, so both programs lose about half their shuffled
-  wins and the candidate stays level with its incumbent.  Since
-  2026-12-15 this room runs on the game's own code here: the record
-  completes there after 1,544 ticks, its published time, and the
-  candidate after 1,546, the model's counts.
-- Suggested live test: incumbent once as control, then the candidate;
-  24-second runs.
+- **Paste-ready program:** [SolutionsToTry/Year 57 - Neighborly Sweeper - speed tie-break at size 210.txt](<SolutionsToTry/Year 57 - Neighborly Sweeper - speed tie-break at size 210.txt>)
+- Goal: keep the shown 12 s and cut the size from 223 to **210**
+  (commonnickname's program, shortened).
+- The run: 803 ticks, 12.85 s; the record takes 803, 12.85 s, and the
+  next second begins after 812.
+- In the model (2026-12-22) it wins every plain run and 200 of 200
+  shuffled ones; the record also every plain run, and 200 of 200.
+- On the game's own code it completes after 803 ticks.
+- Result: _not yet tested in the game_.
+
+### [ ] Year 61 - Lazy Pathways - speed tie-break at size 225
+
+- **Paste-ready program:** [SolutionsToTry/Year 61 - Lazy Pathways - speed tie-break at size 225.txt](<SolutionsToTry/Year 61 - Lazy Pathways - speed tie-break at size 225.txt>)
+- Goal: keep the shown 15 s and cut the size from 231 to **225**
+  (commonnickname's program, shortened).
+- The runs vary.  Over 5000 worlds of the model (2026-12-22) it wins
+  5,000 plain and 5,000 shuffled at a mean of 15.90 and 15.90 s; the
+  record 5,000 and 5,000 at 15.90 and 15.90 s.
+- On the game's own code, on one deal of the room, it completes after
+  994 ticks.
+- Result: _not yet tested in the game_.
+
+### [ ] Year 68 - Goodbye Humans - speed tie-break at size 136
+
+- **Paste-ready program:** [SolutionsToTry/Year 68 - Goodbye Humans - speed tie-break at size 136.txt](<SolutionsToTry/Year 68 - Goodbye Humans - speed tie-break at size 136.txt>)
+- Goal: keep the shown 16 s and cut the size from 153 to **136**
+  (commonnickname's program, shortened).
+- The run: 1,061 ticks, 16.98 s; the record takes 1,058, 16.93 s, and
+  the next second begins after 1,062.
+- In the model (2026-12-22) it wins every plain run and 0 of 200
+  shuffled ones; the record also every plain run, and 0 of 1000.
+- On the game's own code it completes after 1,061 ticks.
+- Result: _not yet tested in the game_.
+
+### [ ] Year 21 - Big Data - speed tie-break at size 32
+
+- **Paste-ready program:** [SolutionsToTry/Year 21 - Big Data - speed tie-break at size 32.txt](<SolutionsToTry/Year 21 - Big Data - speed tie-break at size 32.txt>)
+- Goal: keep the shown 16-22 s and cut the size from 41 to **32**
+  (commonnickname and abfipes12's program, shortened).
+- The runs vary.  Over 5000 worlds of the model (2026-12-22) it wins
+  5,000 plain and 5,000 shuffled at a mean of 19.89 and 19.92 s; the
+  record 5,000 and 5,000 at 19.89 and 19.80 s.
+- On the game's own code, on one deal of the room, it completes after
+  1,429 ticks.
+- Result: _not yet tested in the game_.
+
+### [ ] Year 43 - Multiplication Table - speed tie-break at size 223
+
+- **Paste-ready program:** [SolutionsToTry/Year 43 - Multiplication Table - speed tie-break at size 223.txt](<SolutionsToTry/Year 43 - Multiplication Table - speed tie-break at size 223.txt>)
+- Goal: keep the shown 20 s and cut the size from 225 to **223**
+  (motlin's program, shortened).
+- The runs vary.  Over 5000 worlds of the model (2026-12-22) it wins
+  5,000 plain and 1,218 shuffled at a mean of 20.83 and 20.83 s; the
+  record 5,000 and 1,218 at 20.83 and 20.83 s.
+- On the game's own code, on one deal of the room, it completes after
+  1,302 ticks.
+- Result: _not yet tested in the game_.
+
+### [ ] Year 66 - Decimal Counter - speed tie-break at size 222
+
+- **Paste-ready program:** [SolutionsToTry/Year 66 - Decimal Counter - speed tie-break at size 222.txt](<SolutionsToTry/Year 66 - Decimal Counter - speed tie-break at size 222.txt>)
+- Goal: keep the shown 24 s and cut the size from 232 to **222**
+  (commonnickname's program, shortened).
+- The run: 1,544 ticks, 24.70 s; the record takes 1,544, 24.70 s, and
+  the next second begins after 1,562.
+- In the model (2026-12-22) it wins every plain run and 38 of 200
+  shuffled ones; the record also every plain run, and 38 of 200.
+- On the game's own code it completes after 1,544 ticks.
+- Result: _not yet tested in the game_.
+
+### [ ] Year 53 - 100 Cubes on the Floor - speed tie-break at size 240
+
+- **Paste-ready program:** [SolutionsToTry/Year 53 - 100 Cubes on the Floor - speed tie-break at size 240.txt](<SolutionsToTry/Year 53 - 100 Cubes on the Floor - speed tie-break at size 240.txt>)
+- Goal: keep the shown 24 s and cut the size from 241 to **240**
+  (n05ucc4u's program, shortened).
+- The runs vary.  Over 5000 worlds of the model (2026-12-22) it wins
+  5,000 plain and 5,000 shuffled at a mean of 24.91 and 24.91 s; the
+  record 5,000 and 5,000 at 24.91 and 24.91 s.
+- On the game's own code, on one deal of the room, it completes after
+  1,557 ticks.
 - Result: _not yet tested in the game_.
 
 ### [ ] Year 32 - Creative Writhing - speed tie-break at size 66
@@ -468,31 +400,55 @@ programs are pasted, not typed: they jump a good deal.
 - On the game's own code it completes after 1,935 ticks.
 - Result: _not yet tested in the game_.
 
+### [ ] Year 31 - Checkerboard Organization - speed tie-break at size 174
 
-### [ ] Year 52 - The Mode Code - speed tie-break at size 200
+- **Paste-ready program:** [SolutionsToTry/Year 31 - Checkerboard Organization - speed tie-break at size 174.txt](<SolutionsToTry/Year 31 - Checkerboard Organization - speed tie-break at size 174.txt>)
+- Goal: keep the shown 31 s and cut the size from 183 to **174**
+  (motlin's program, shortened).
+- The run: 1,995 ticks, 31.92 s; the record takes 1,982, 31.71 s, and
+  the next second begins after 2,000.
+- In the model (2026-12-22) it wins every plain run and 200 of 200
+  shuffled ones; the record also every plain run, and 200 of 200.
+- On the game's own code it completes after 1,995 ticks.
+- Result: _not yet tested in the game_.
 
-- **Paste-ready program:** [SolutionsToTry/Year 52 - The Mode Code - speed tie-break at size 200.txt](<SolutionsToTry/Year 52 - The Mode Code - speed tie-break at size 200.txt>)
-- Goal: retain the displayed 33 while reducing the size from 213 to
-  **200** (commonnickname's program).
-- Exact edit: the record has a long test that begins `if mem3 <= 16 or
-  mem1 == worker and mem3 <= 17`, with `mem3 = set 20` under it and an
-  `else:` branch of eleven commands that ends in `mem3 = calc mem3 +
-  mem1`.  The test and its `else:` branch go; `mem3 = set 20` stays in
-  their place.
-- Why it can go: the record's workers seldom come to that test (twice in
-  100 worlds), and it held both times.  Where it fails, the trimmed
-  program sets 20 all the same and loses the round: 21 worlds in 5000,
-  in each of which the record's own run has the test fail.
-- Evidence (2026-12-15): over 5000 plain and 5000 shuffled worlds the
-  record wins every run at a mean of 33.498 s plain and 33.511 s
-  shuffled, the trimmed program 4,979 and 4,979 at 33.486 s and
-  33.499 s; item counts 18.0 and 18.0.  On the game's own code, each run
-  begun on one world's cube numbers, both complete in the five worlds
-  tried, the record and the trim on the same tick each time (2,094,
-  2,099, 2,098, 2,097 and 2,094 ticks).  The model counts those ticks on
-  all ten runs and follows each square for square.
-- Suggested live test: incumbent once as control, then the candidate;
-  33-second runs.
+### [ ] Year 52 - The Mode Code - speed tie-break at size 185
+
+- **Paste-ready program:** [SolutionsToTry/Year 52 - The Mode Code - speed tie-break at size 185.txt](<SolutionsToTry/Year 52 - The Mode Code - speed tie-break at size 185.txt>)
+- Goal: keep the shown 33 s and cut the size from 213 to **185**
+  (commonnickname's program, shortened).
+- The runs vary.  Over 5000 worlds of the model (2026-12-22) it wins
+  4,979 plain and 4,979 shuffled at a mean of 33.49 and 33.50 s; the
+  record 5,000 and 5,000 at 33.50 and 33.51 s.
+- On the game's own code, on one deal of the room, it completes after
+  2,094 ticks.
+- Result: _not yet tested in the game_.
+
+### [ ] Year 39 - Printing Etiquette 1 - speed tie-break at size 102
+
+- **Paste-ready program:** [SolutionsToTry/Year 39 - Printing Etiquette 1 - speed tie-break at size 102.txt](<SolutionsToTry/Year 39 - Printing Etiquette 1 - speed tie-break at size 102.txt>)
+- Goal: keep the shown 35 s and cut the size from 115 to **102**
+  (commonnickname's program, shortened).
+- The run: 2,244 ticks, 35.90 s; the record takes 2,220, 35.52 s, and
+  the next second begins after 2,250.
+- In the model (2026-12-22) it wins every plain run and 3 of 200
+  shuffled ones; the record also every plain run, and 9 of 200.
+- On the game's own code it completes after 2,244 ticks.
+- Result: _not yet tested in the game_.
+
+### [ ] Year 40 - Printing Etiquette 2 - yifeixuer's speed program at size 76
+
+- **Paste-ready program:** [SolutionsToTry/Year 40 - Printing Etiquette 2 - yifeixuer speed at size 76.txt](<SolutionsToTry/Year 40 - Printing Etiquette 2 - yifeixuer speed at size 76.txt>)
+- Goal: keep the shown 36 s and cut the size from 126 to **76**. It is
+  yifeixuer's program of 93 commands (the next entry), shortened, so a
+  kept completion takes the row with yifeixuer's credit.
+- The run: 2,308 ticks, 36.93 s; the record takes 2,292, 36.67 s, and
+  the next second begins after 2,312.
+- In the model (2026-12-22) it wins every plain run and 50 of 200
+  shuffled ones, about as its source does (223 of 1,000); the record
+  wins them all. Both lean on exact timing, which the game's fixed order
+  gives them.
+- On the game's own code it completes after 2,308 ticks.
 - Result: _not yet tested in the game_.
 
 ### [ ] Year 40 - Printing Etiquette 2 - yifeixuer's speed program at size 93
@@ -551,271 +507,88 @@ programs are pasted, not typed: they jump a good deal.
   shows 37, the 123; 36-second runs.
 - Result: _not yet tested in the game_.
 
-### [ ] Year 36 - Seek and Destroy 2 - speed tie-break at size 176 (fallbacks 179, 182)
+### [ ] Year 67 - Decimal Doubler - speed tie-break at size 208
 
-- **Paste-ready program:** [SolutionsToTry/Year 36 - Seek and Destroy 2 - speed tie-break at size 176.txt](<SolutionsToTry/Year 36 - Seek and Destroy 2 - speed tie-break at size 176.txt>)
-- **Fallback (size 179):** [SolutionsToTry/Year 36 - Seek and Destroy 2 - speed tie-break fallback at size 179.txt](<SolutionsToTry/Year 36 - Seek and Destroy 2 - speed tie-break fallback at size 179.txt>)
-- **Second fallback (size 182):** [SolutionsToTry/Year 36 - Seek and Destroy 2 - speed tie-break at size 182.txt](<SolutionsToTry/Year 36 - Seek and Destroy 2 - speed tie-break at size 182.txt>)
-- Goal: retain the displayed 46-47 while reducing the size from 210 to
-  **176**.
-- Exact edit, four places; the 182 makes only (1) and the 179 (1) and
-  (2).  (1) Under the label `d:`, after its `step n`, the record has a
-  block `if mem4 == nothing:` ... `endif` of 28 commands: two passes
-  that look at the nearest cube and sort it into the three remembered
-  ones, and five steps north.  The whole block goes.  The comment that
-  stood in it stays where the block was, so the file keeps its three
-  comments.  (2) In the part after `comment 1`, `if mem2 == wall:` /
-  `pickup mem1` / `else:` go, and so does the `endif` that closed them,
-  the one right before the second `mem4 = nearest shredder`; what stood
-  under the `else:` stays.  (3) Under the label `f:`, the inner test `if
-  mem4 == nothing:` goes with its `jump f` and its `endif`, and so does
-  the label `f:`.  (4) `jump b` goes, right after `pickup n` and `mem2 =
-  set mem1`, and so does the label `b:` in front of the first `mem4 =
-  nearest shredder`.
-- What changes.  (1) Nothing: `mem4` is never empty there.  In 200
-  worlds the record's workers came to that test 1,200 times, six in
-  every world, and it failed each time: the block never ran.  (2) Only
-  the worker whose column holds four cubes comes to the wall at that
-  test, once in every world.  Without the test it goes a rung further: a
-  `step n` that the wall refuses, a look at the wall, and the next test,
-  `if mem3 == wall:`, sends it to the same `pickup mem1` half a second
-  later.  That column is never the last to be done, and every worker
-  passes the deleted test once: the 179 is a tick or two sooner than the
-  record in every one of 5,000 worlds (the 182 a tick sooner in 3,369
-  and never later).  The look at the wall is one item action more in
-  every world.  (3) A worker that had stepped onto a bare square of its
-  column looked north again at once; now it goes through the sorting
-  tests first, with the nothing it saw.  That fills no slot (4,200 times
-  in 200 worlds) but once in every world: the seventh worker's third
-  slot is still empty when it stands on the bare square in the middle of
-  its column, and it fills it there with the nearest cube, with a cube
-  one square away on each of its four sides.  It has to be the northern
-  one, the cube the record's worker takes a step later: with another,
-  the worker can end its walk remembering one cube twice or a
-  neighbour's cube.  The model takes the northern one in every world,
-  and so does the game's own code on the deals run for it (see the
-  evidence).  (4) The record picks a last cube that is the smallest up
-  with `pickup n` and jumps past `pickup mem1`.  Without the jump the
-  worker comes to `pickup mem1` with the cube already in its hands,
-  which the game refuses, a second and a half (70 times in 200 worlds).
-  Where that worker is the last to be done the run is longer for it: the
-  176 is a frame sooner than the record in 2,444 of 5,000 worlds, on its
-  frame in 2,522 and later in 34, by up to 94 frames.  As in the record,
-  a worker that has shredded its column's last cube gives once more with
-  empty hands and goes into its shredder: the room asks only for the
-  cubes.  In the runs on the game's own code three to seven of the eight
-  workers are still there at the win, the same number for the record and
-  each trim in every world.
-- Evidence (2026-12-15): over 5000 plain and 5000 shuffled worlds all
-  four programs win every run, the record at a mean of 47.685 s, the 182
-  at 47.674 s, the 179 at 47.658 s and the 176 at 47.682 s, the same on
-  both screens; item counts 220.5, 220.5, 221.5 and 221.3.  On the
-  game's own code, each run begun on one world's cube numbers, all four
-  complete in the five worlds tried: the record after 2,999, 2,740,
-  2,987, 3,028 and 2,981 ticks, the 182 after 2,999, 2,739, 2,986, 3,028
-  and 2,981, the 179 after 2,998, 2,738, 2,985, 3,027 and 2,980 and the
-  176 after 2,998, 2,740, 2,987, 3,027 and 2,980; the record takes the
-  shortcut of (4) in two of the five.  For (3) the game's own code was
-  asked directly on three deals, one of them a deal where the pick
-  decides: the worker stands on the centre of the bare square, and its
-  look answers with the northern cube each time.  The 176 and the record
-  were also run whole on three deals where it decides, found among forty
-  of the game's own: with the southern cube the worker would end its
-  walk remembering one cube twice on all three, with the western a
-  neighbour's cube on two of them and with the eastern on two.  The 176
-  completes there after 3,039, 3,040 and 3,000 ticks, the record after
-  3,039, 3,041 and 3,001.  The model counts the game's ticks on all
-  twenty-six runs and follows each square for square.
-- Suggested live test: incumbent once as control, then the 176; if it
-  does not hold the 46-47, the 179, then the 182; 47-second runs.
+- **Paste-ready program:** [SolutionsToTry/Year 67 - Decimal Doubler - speed tie-break at size 208.txt](<SolutionsToTry/Year 67 - Decimal Doubler - speed tie-break at size 208.txt>)
+- Goal: keep the shown 40 s and cut the size from 221 to **208** (motlin
+  and commonnickname's program, shortened).
+- The run: 2,541 ticks, 40.66 s; the record takes 2,538, 40.61 s, and
+  the next second begins after 2,562.
+- In the model (2026-12-22) it wins every plain run and 0 of 200
+  shuffled ones; the record also every plain run, and 0 of 200.
+- On the game's own code it completes after 2,541 ticks.
 - Result: _not yet tested in the game_.
 
-### [ ] Year 29 - Biometric Access - speed tie-break at size 199
+### [ ] Year 54 - Terrain Leveler - speed tie-break at size 99 📋
 
-- **Paste-ready program:** [SolutionsToTry/Year 29 - Biometric Access - speed tie-break at size 199.txt](<SolutionsToTry/Year 29 - Biometric Access - speed tie-break at size 199.txt>)
-- Goal: retain the displayed 52 while reducing the size from 200 to
-  **199** (motlin's program).
-- Exact edit: delete the `step e` that stands right before `jump g`.
-- Why it can go: only one worker reaches that step, and it stands in
-  the two-square passage with a wall to its east, so the step is
-  refused and costs it one tick; it jumps on from the same square
-  either way.
-- Emulator evidence (2026-11-23): 1000/1000 plain and 1000/1000
-  shuffled, as the incumbent.  On the plain screen every world runs
-  3,278 frames against the incumbent's 3,277 (52.45 s against 52.43):
-  that worker is a tick ahead, the others meet it differently in the
-  passage, and the last cube is shredded one frame later.  The item
-  count is the same (141; both made 140 until 2026-12-03, when a step at
-  the slot that remembers a cube just fed to a shredder became over at
-  once in the model, as it is in the game, and that worker's next pickup
-  came sooner), and the next shown second is 34 frames away.  Shuffled,
-  the two average 55.4 s and 55.2 s (55.1 s for the incumbent until
-  2026-12-12).  On the game's own code they complete after 3,278 and
-  3,277 ticks, the model's counts.
-- Suggested live test: incumbent once as control, then the candidate;
-  52-second runs.
+- **Paste-ready program:** [SolutionsToTry/Year 54 - Terrain Leveler - speed tie-break at size 99.txt](<SolutionsToTry/Year 54 - Terrain Leveler - speed tie-break at size 99.txt>)
+- Goal: keep the shown 42 s and cut the size from 101 to **99**
+  (commonnickname's program, shortened).
+- The runs vary.  Over 5000 worlds of the model (2026-12-22) it wins
+  5,000 plain and 5,000 shuffled at a mean of 42.90 and 42.91 s; the
+  record 5,000 and 5,000 at 42.90 and 42.91 s.
+- On the game's own code, on one deal of the room, it completes after
+  2,681 ticks.
 - Result: _not yet tested in the game_.
 
-### [ ] Year 60 - Understaffed Sorting - speed tie-break at size 139
+### [ ] Year 36 - Seek and Destroy 2 - speed tie-break at size 173
 
-- **Paste-ready program:** [SolutionsToTry/Year 60 - Understaffed Sorting - speed tie-break at size 139.txt](<SolutionsToTry/Year 60 - Understaffed Sorting - speed tie-break at size 139.txt>)
-- Goal: retain the displayed 54-62 while reducing the size from 145 to
-  **139** (commonnickname's program).
-- Exact edit, two places.  (1) After a `pickup se` the record waits for
-  a cube if the pickup came up empty: `if myitem == nothing:` / `o:` /
-  `mem1 = foreachdir se:` / `if mem1 != datacube:` / `jump o` / `endif`
-  / `endfor` / `pickup se` / `endif`.  The whole block goes.  (2) The
-  test `if mem1 < mem2 and mem3 < mem1 and mem3 < mem1:` goes (the one
-  with `comment 6` under it); what stood under it stays.
-- Why they can go: (1) that pickup seldom comes up empty: of 789 passes
-  in 100 worlds none entered the block.  (2) The branch tested before it
-  ends in a jump, and a worker that comes to this test had the ordering
-  it asks for in all 880 passes.  Neither is ruled out for good: where
-  the pickup of (1) does come up empty the trimmed program loses the
-  round, 29 worlds in 5000 that the record wins.
-- Evidence (2026-12-15): over 5000 plain and 5000 shuffled worlds the
-  record wins 4,998 and 4,998 runs at a mean of 55.016 s plain and
-  55.017 s shuffled, the trimmed program 4,969 and 4,969 at 54.950 s and
-  54.946 s; item counts 303.0 and 303.1.  On the game's own code, each
-  run begun on one world's cube numbers, both complete in the five
-  worlds tried: the record after 3,166, 3,967, 3,702, 3,033 and 3,747
-  ticks, the trimmed program after 3,162, 3,962, 3,696, 3,031 and 3,743,
-  two to six ticks sooner each time.  The model follows all ten runs
-  square for square to the end, but calls the row sorted before the game
-  does (see the caution).
-- Caution (2026-12-12, measured 2026-12-15): the model counts this
-  room's row as sorted while a cube is still in a worker's hands, at
-  that worker's column, or lies outside the row.  On the ten runs above
-  the game counted the row sorted 54 to 217 ticks after the model did,
-  by the same margin, to a tick, for the record and the trim in each
-  world (on a whole run of the Year 60 size record, 880 ticks after).
-  So the seconds above are read early, by one to three and a half
-  seconds on those runs, for the record and the trim alike.  What the
-  game's count makes of the trim's wins over thousands of worlds is not
-  known yet: it takes a model that counts the row as the game does.
-- Suggested live test: incumbent once as control, then the candidate;
-  runs of about a minute.
+- **Paste-ready program:** [SolutionsToTry/Year 36 - Seek and Destroy 2 - speed tie-break at size 173.txt](<SolutionsToTry/Year 36 - Seek and Destroy 2 - speed tie-break at size 173.txt>)
+- Goal: keep the shown 46-47 s and cut the size from 210 to **173**
+  (senegrom's program, shortened).
+- The runs vary.  Over 5000 worlds of the model (2026-12-22) it wins
+  5,000 plain and 5,000 shuffled at a mean of 47.68 and 47.68 s; the
+  record 5,000 and 5,000 at 47.69 and 47.69 s.
+- On the game's own code, on one deal of the room, it completes after
+  2,998 ticks.
 - Result: _not yet tested in the game_.
 
-### [ ] Year 42 - Important Email Organization - speed tie-break at size 115 (fallbacks 130, 139)
+### [ ] Year 60 - Understaffed Sorting - speed tie-break at size 132
 
-- **Paste-ready program:** [SolutionsToTry/Year 42 - Important Email Organization - speed tie-break at size 115.txt](<SolutionsToTry/Year 42 - Important Email Organization - speed tie-break at size 115.txt>)
-- **Fallback (size 130):** [SolutionsToTry/Year 42 - Important Email Organization - speed tie-break fallback at size 130.txt](<SolutionsToTry/Year 42 - Important Email Organization - speed tie-break fallback at size 130.txt>)
-- **Second fallback (size 139):** [SolutionsToTry/Year 42 - Important Email Organization - speed tie-break fallback at size 139.txt](<SolutionsToTry/Year 42 - Important Email Organization - speed tie-break fallback at size 139.txt>)
-- Goal: retain the displayed 72-74 while reducing the size from 145 to
-  **115** (abfipes12's program).
-- Exact edit: three trims of one part, each made from the record.  After
-  its give the record remembers the nearest cube and walks north while
-  that cube stays the nearest: five times `step n` / `mem2 = nearest
-  datacube`, each further step under `if mem1 == mem2:`, then `jump f`.
-  Under the label `f:` one more `if mem1 == mem2:` holds two stages, up
-  to the label `g:`.  In each stage the workers of the outer columns
-  step diagonally (first under `if mem1 < 2 or mem1 > 7:`, then under
-  `if mem1 < 3 or mem1 > 6:`) and work out the number of the label they
-  now stand over, in two blocks like `if mem1 == 0:` / `mem1 = set 1` /
-  `else:` / `mem1 = set 2`; the others take the `step n` under the
-  stage's `else:`; and a look and a test follow, `mem2 = nearest
-  datacube` / `if mem1 == mem2:`, the second with `jump h` under it.
-  The 139 looks after every second step, six commands fewer: of the five
-  steps' commands the first, the third and the fifth `mem2 = nearest
-  datacube` go and the first and the third `if mem1 == mem2:`, and so
-  does the `if mem1 == mem2:` right under `f:`.  The 130 makes that edit
-  and takes nine commands from the second stage: its two blocks that
-  work out a number, and the `if mem1 == mem2:` above `jump h`, so that
-  the stage's step is followed by `mem2 = nearest datacube` / `jump h`
-  whatever the look finds.  The 115 makes the 130's edits and takes
-  fifteen more.  Ten: the first stage's two blocks that work out a
-  number, and the look and the test between the stages.  Two: the second
-  stage's `else:` and its `step n`.  Three by moving text: the two
-  stages stand inside the inner test, where `jump f` stood, so that
-  `jump f`, `f:`, `jump g` and `g:` go; and the label `h:` stands one
-  line higher, above the `mem2 = nearest datacube` in front of it, so
-  that the look before `jump h` goes.
-- What changes: measured, not derived, but for the moved text: the model
-  reads the 115 with and without the moves at the same mean, frame range
-  and item count.  (1) With a look after every second step a worker
-  takes its first, its third and its fifth step north without a fresh
-  look, a square further than the record wherever the record would have
-  turned off there (after the first step 8 times a world on average,
-  after the third 19 times and after the fifth once).  (2) After the
-  walk's last step the record tests its look, and where a data cube has
-  come nearer than the label (152 times in 200 worlds) it picks that
-  cube up at once.  The 130 and the 115 go on at `h:` either way, as the
-  record does when the label is still the nearest.  The commands under
-  `h:` tell a data cube from a label by themselves: a cube numbered
-  above 9 is picked up, any other is walked to and picked up only if no
-  shredder lies south of it.  So nothing reads the numbers the second
-  stage worked out, and a data cube found there is picked up a test or
-  two later.  (3) Without the look between the stages the 115's worker
-  takes its seventh step before it looks again, where the record turned
-  off 159 times in those worlds.  The second stage's tests then read the
-  label's number as it was before the first stage, and answer as they
-  did with the worked-out one: 0 and 1 became 1 and 2, all below 3, and
-  9 and 8 became 8 and 7, all above 6.  (4) The 115's workers of the
-  middle columns turn a row short of the record's, about once a world.
-  None of the three lost a world in the runs below.
-- Evidence (2026-12-14): in 5000 plain and 5000 shuffled worlds all four
-  programs win every run, the record at a mean of 73.114 s plain and
-  73.077 s shuffled, the 139 at 72.869 s and 72.851 s, the 130 at
-  72.882 s and 72.872 s and the 115 at 73.013 s and 73.010 s; item
-  counts on the plain screen 122.0 for the record and the 139, 122.1 for
-  the 130 and 122.6 for the 115.  On the game's own code, each run begun
-  on the cube numbers of one world, all three complete in the five
-  worlds tried: the record takes 4,694, 4,472, 4,781, 4,568 and 4,596
-  ticks there, the 115 4,369, 4,471, 4,588, 4,579 and 4,464, the 130
-  4,482, 4,482, 4,589, 4,577 and 4,464 and the 139 4,483, 4,482, 4,591,
-  4,577 and 4,464.  The model counts the game's ticks on all twenty runs
-  and follows them square for square, but for the three trims' runs on
-  the first world: there it parts from the game at one worker's walk, on
-  the same tick for all three, and still ends on the game's tick.  Five
-  worlds cannot rank the three for speed: the single worlds differ by
-  more than the means do.
-- Suggested live test: incumbent once as control, then the 115; if it
-  does not hold the 72-74, the 130, then the 139; 73-second runs.
+- **Paste-ready program:** [SolutionsToTry/Year 60 - Understaffed Sorting - speed tie-break at size 132.txt](<SolutionsToTry/Year 60 - Understaffed Sorting - speed tie-break at size 132.txt>)
+- Goal: keep the shown 54-62 s and cut the size from 145 to **132**
+  (commonnickname's program, shortened).
+- The runs vary.  Over 5000 worlds of the model (2026-12-22) it wins
+  4,969 plain and 4,969 shuffled at a mean of 57.48 and 57.47 s; the
+  record 4,998 and 4,998 at 57.55 and 57.55 s.
+- On the game's own code, on one deal of the room, it completes after
+  3,162 ticks.
 - Result: _not yet tested in the game_.
 
-### [ ] Year 30 - Fill the Floor - speed tie-break at size 213 (fallbacks 214, 215, 216)
+### [ ] Year 26 - Budget Brigade 2 - speed tie-break at size 53
 
-- **Paste-ready program:** [SolutionsToTry/Year 30 - Fill the Floor - speed tie-break at size 213.txt](<SolutionsToTry/Year 30 - Fill the Floor - speed tie-break at size 213.txt>)
-- **Fallback (size 214):** [SolutionsToTry/Year 30 - Fill the Floor - speed tie-break fallback at size 214.txt](<SolutionsToTry/Year 30 - Fill the Floor - speed tie-break fallback at size 214.txt>)
-- **Second fallback (size 215):** [SolutionsToTry/Year 30 - Fill the Floor - speed tie-break fallback at size 215.txt](<SolutionsToTry/Year 30 - Fill the Floor - speed tie-break fallback at size 215.txt>)
-- **Third fallback (size 216):** [SolutionsToTry/Year 30 - Fill the Floor - speed tie-break fallback at size 216.txt](<SolutionsToTry/Year 30 - Fill the Floor - speed tie-break fallback at size 216.txt>)
-- Goal: retain the displayed 81 while reducing the size from 218 to
-  **213** (commonnickname's program).
-- Exact edit, four changes.  (1) The record sets a flag, `if e ==
-  nothing:` / `mem2 = nearest wall` / `endif`, and tests it once the
-  worker's next cube is down, with `if mem2 != wall:`.  The flag's two
-  commands go, and the test becomes `if e == datacube:`.  (2, 3) Two
-  steps go, each standing between a `takefrom mem4` and a `step mem2`:
-  the first `step se` so placed and the last `step ne` so placed.  (4) A
-  second flag goes the same way: the `mem3 = nearest wall` under `if w
-  == nothing:` is deleted (the `if` stays, with only its `else:`
-  branch), and the later test `if mem3 == wall:` becomes `if n ==
-  nothing:`.  The fallback at 214 makes (1) to (3), the one at 215 makes
-  (1) and deletes the `step se`, and the one at 216 makes only (1).
-- Why they can go: (1) three workers come this way one behind the other,
-  and each sets a cube down in one row and its next cube in another, the
-  first of them furthest east both times.  The flag marks that first
-  worker: when its cube is down the square to its east is empty, where
-  each of the other two finds the cube of the worker before it.  Once
-  the next cube is down the same holds again, so the look `e ==
-  datacube` tells the three apart as the flag did.  (2, 3) Each step
-  only places its worker before a `step mem2`, which walks it to the
-  cube it remembers either way.  (4) Two workers come to that test on
-  the same square, one after the other, late in the run.  The first, the
-  one the flag marked, finds the square to its north empty and steps
-  onto it; the second finds a cube there.  The look takes 33 ticks where
-  the flag's test took one; both workers have that time to spare.
-- Evidence (2026-12-05): on the game's own code the 216 completes after
-  5,120 ticks, the record's own count (81.92 s, the time the table it
-  came from gives), the 215 after 5,121, and the 214 and the 213 after
-  5,123 each.  The model agrees to the tick on all four, in every one of
-  1000 plain runs each; shuffled, the 216, the 215, the 214 and the 213
-  win 780, 784, 778 and 781 runs in 1000 against the record's 777 (the
-  216 won 777 until 2026-12-12).  The margin is thin: 82 s begins at
-  5,125 frames, five past the record itself.
-- Suggested live test: incumbent once as control, then the 213; if it
-  shows 82, the 214, then the 215, then the 216; 81-second runs.
+- **Paste-ready program:** [SolutionsToTry/Year 26 - Budget Brigade 2 - speed tie-break at size 53.txt](<SolutionsToTry/Year 26 - Budget Brigade 2 - speed tie-break at size 53.txt>)
+- Goal: keep the shown 60 s and cut the size from 54 to **53** (psam's
+  program, shortened).
+- The run: 3,812 ticks, 60.99 s; the record takes 3,812, 60.99 s, and
+  the next second begins after 3,812.
+- In the model (2026-12-22) it wins every plain run and 200 of 200
+  shuffled ones; the record also every plain run, and 200 of 200.
+- On the game's own code it completes after 3,812 ticks.
+- Result: _not yet tested in the game_.
+
+### [ ] Year 42 - Important Email Organization - speed tie-break at size 103
+
+- **Paste-ready program:** [SolutionsToTry/Year 42 - Important Email Organization - speed tie-break at size 103.txt](<SolutionsToTry/Year 42 - Important Email Organization - speed tie-break at size 103.txt>)
+- Goal: keep the shown 72-74 s and cut the size from 145 to **103**
+  (abfipes12's program, shortened).
+- The runs vary.  Over 5000 worlds of the model (2026-12-22) it wins
+  5,000 plain and 5,000 shuffled at a mean of 73.13 and 73.12 s; the
+  record 5,000 and 5,000 at 73.11 and 73.08 s.
+- On the game's own code, on one deal of the room, it completes after
+  4,372 ticks.
+- Result: _not yet tested in the game_.
+
+### [ ] Year 30 - Fill the Floor - speed tie-break at size 212
+
+- **Paste-ready program:** [SolutionsToTry/Year 30 - Fill the Floor - speed tie-break at size 212.txt](<SolutionsToTry/Year 30 - Fill the Floor - speed tie-break at size 212.txt>)
+- Goal: keep the shown 81 s and cut the size from 218 to **212**
+  (commonnickname's program, shortened).
+- The run: 5,123 ticks, 81.97 s; the record takes 5,120, 81.92 s, and
+  the next second begins after 5,125.
+- In the model (2026-12-22) it wins every plain run and 156 of 200
+  shuffled ones; the record also every plain run, and 162 of 200.
+- On the game's own code it completes after 5,123 ticks.
 - Result: _not yet tested in the game_.
 
 ## Optional, after the play list
@@ -838,15 +611,13 @@ programs are pasted, not typed: they jump a good deal.
   audit; it was never in our tables).
 - Public evidence: abfipes12 reports 16/25 real-game wins (64%) at about
   950 seconds.
-- Measured here (2026-11-06, unchanged by the model updates since):
-  **146/200 plain** (691/1000; 68.8% of 8,000 runs), about 61,900 frames,
-  a completion kept on about two attempts in three; and 75/200 shuffled
-  (160/400), since its `giveto s` can find a worker below, and the two
-  then meet on a tick that depends on the order they take their turns.  On
-  the game's own code the model follows all four of the game's runs of it
-  tick for tick.  The model leaves open the four squares that the
-  manager's desk takes up in this room (found on 2026-12-22), so its rate
-  is to be measured again.
+- Measured here (2026-12-22, with the four squares closed that the
+  manager's desk takes up in this room): **709/1,000 plain**, 968 s on
+  average, a completion kept on about two attempts in three; and 426/1,000
+  shuffled, since its `giveto s` can find a worker below, and the two then
+  meet on a tick that depends on the order they take their turns.  On the
+  game's own code the model follows all four of the game's runs of it tick
+  for tick.
 - Mechanism: a random seven-direction walk with a guarded pickup/give; the
   give lands on the south shredder row.
 - Expected editor size: **6**; paste-only (multi-direction random step).
@@ -1185,10 +956,10 @@ variant turns up.  Nothing below this line needs game time.
   maximum for more than a second; losing the last maximum cube ends the run.
 - Emulator evidence (2026-10-18, with the game's own goal and its deal of
   ten different numbers): 93/1,000 plain and 95/1,000 shuffled, winning runs
-  averaging 1,018 frames (about 16 s); 84/1,000 before.  Re-measured
-  2026-11-03: still 93/1,000 plain and 95/1,000 shuffled, the winning
-  runs now averaging 1,033 frames plain (16 s by the game's rule) and
-  1,064 shuffled (17 s).  Every win completes far before the deadline.
+  averaging 1,018 frames (about 16 s).  Re-measured
+  2026-12-22, with the room's furniture in place: 181/2,000 plain and
+  154/2,000 shuffled, the winning runs averaging 15.2 and 16.0 s.  Every
+  win completes far before the deadline.
 - Expected editor size: **3**.
 - Entry method: paste the text because `step n,s` is a random multi-direction
   command unavailable from the normal editor controls.

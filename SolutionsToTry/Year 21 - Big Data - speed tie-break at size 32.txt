@@ -1,0 +1,48 @@
+-- 7 Billion Humans (2214M) --
+-- 21: Big Data --
+-- Size 32 Speed 16-22s --
+
+step s
+takefrom s
+if myitem == datacube:
+	if myitem < 50:
+		step ne
+		drop
+		step s
+		f:
+		takefrom sw
+		a:
+		if myitem < 50:
+			step w
+			giveto s
+			d:
+			takefrom se
+			jump a
+		endif
+	endif
+else:
+	step sw
+	takefrom se
+	if myitem != datacube:
+		step s
+		if se != printer:
+			step s
+			takefrom se
+			if myitem >= 50:
+				jump b
+			endif
+			step w
+			drop
+		endif
+		jump d
+	endif
+	if myitem < 50:
+		step e
+		drop
+		jump f
+	endif
+endif
+b:
+g:
+step n
+jump g

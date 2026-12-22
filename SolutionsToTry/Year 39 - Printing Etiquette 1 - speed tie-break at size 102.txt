@@ -1,0 +1,112 @@
+-- 7 Billion Humans (2059) --
+-- 39: Printing Etiquette 1 --
+-- Size 102 Speed 35s --
+
+mem1 = nearest printer
+takefrom mem1
+step w
+step s
+if c != nothing:
+	step s
+	if c != nothing:
+		step e
+		if c == nothing:
+			drop
+			takefrom mem1
+			step sw
+			step sw
+			drop
+			step nw
+			takefrom mem1
+			step se
+			step e
+			drop
+			takefrom mem1
+			step w
+			step nw
+			drop
+			takefrom mem1
+			jump a
+		endif
+		step e
+		if c != nothing:
+			step n
+			drop
+			step n
+			takefrom mem1
+			step se
+			step se
+			drop
+			step ne
+			takefrom mem1
+			step ne
+			step nw
+			drop
+			takefrom mem1
+			step e
+			step e
+			step e
+			drop
+			step nw
+			step nw
+			takefrom mem1
+		endif
+		drop
+		step n
+		step n
+		takefrom mem1
+		step sw
+		step w
+		step w
+		drop
+		takefrom mem1
+		step w
+		step nw
+		step w
+		drop
+		takefrom mem1
+		step nw
+		drop
+		takefrom mem1
+		step w
+	endif
+else:
+	drop
+	step se
+	step ne
+	step n
+	takefrom mem1
+	step w
+	step w
+	step w
+	drop
+	takefrom mem1
+	b:
+	step e
+	drop
+	step ne
+	takefrom mem1
+	step ne
+	step e
+	drop
+	takefrom mem1
+	step e
+endif
+drop
+step e
+a:
+step ne
+step n
+takefrom mem1
+step w
+step w
+drop
+step nw
+takefrom mem1
+step w
+step sw
+drop
+drop
+takefrom mem1
+step e
+jump b

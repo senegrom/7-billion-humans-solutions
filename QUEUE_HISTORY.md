@@ -865,3 +865,17 @@ left the queue with their files.  None had been tried in the game.
 |:-----|:------------|
 | Year 58 - Good Neighbors at 97, 98 | 77 |
 | Year 59 - Glory Hole at 124, 126, 130 | 78 |
+| Year 29 - Biometric Access at 199 | 153 |
+| Year 30 - Fill the Floor at 213, 214, 215, 216 | 212 |
+| Year 36 - Seek and Destroy 2 at 176, 179, 182 | 173 |
+| Year 37 - Dangerous Spreadsheeting at 233 | 224 |
+| Year 38 - Seek and Destroy 3 at 123, 125, 134, 135 | 125 |
+| Year 42 - Important Email Organization at 115, 130, 139 | 103 |
+| Year 52 - The Mode Code at 200 | 185 |
+| Year 55 - Data Flowers at 228 | 222 |
+| Year 59 - Glory Hole at 78 | 77 |
+| Year 60 - Understaffed Sorting at 139 | 132 |
+| Year 61 - Lazy Pathways at 229, 230 | 225 |
+| Year 62 - The Sorting Floor at 212 | 193 |
+| Year 66 - Decimal Counter at 231 | 222 |
+| Year 68 - Goodbye Humans at 150, 151, 152 | 136 |

@@ -1,0 +1,307 @@
+-- 7 Billion Humans (2214M) --
+-- 62: The Sorting Floor --
+-- Size 193 Speed 9-12s --
+
+jump a
+mem1 = foreachdir n:
+	mem2 = foreachdir ne:
+		mem4 = foreachdir e:
+			y:
+			mem3 = nearest datacube
+			if mem1 <= mem2 and mem2 <= mem3 and mem3 <= mem4:
+			else:
+				if mem1 <= mem2 or mem1 <= mem4 and mem1 > mem3:
+					step mem3
+					if mem1 < mem2 and mem1 < mem4:
+						if mem2 <= mem4:
+							jump b
+						endif
+						h:
+						ka:
+						pickup e
+					else:
+						mem1 = set myitem
+						pickup n
+					endif
+				else:
+					if mem1 < mem3 and mem2 < mem3 and mem3 > mem4:
+						if mem1 <= mem4 and mem2 <= mem4:
+							mem1 = set myitem
+							f:
+							pickup e
+						else:
+							if mem1 >= mem2:
+								pickup n
+							else:
+								g:
+								pickup ne
+							endif
+						endif
+						d:
+						r:
+						mem1 = set myitem
+					else:
+						if mem1 < mem2 and mem3 >= mem4 or mem2 <= mem3:
+							if mem1 <= mem3 or mem3 >= mem4:
+								pickup mem3
+								jump d
+							endif
+							jump f
+						endif
+						if mem1 < mem2 and mem2 <= mem4 or mem3 >= mem4:
+							jump g
+						endif
+						if mem1 < mem2 or mem2 <= mem4:
+							jump h
+						endif
+						b:
+						pickup ne
+					endif
+				endif
+				m:
+				da:
+				la:
+				oa:
+				drop
+			endif
+			jump i
+		endfor
+	endfor
+	k:
+	ba:
+	if mem1 == worker:
+		jump j
+	endif
+endfor
+mem1 = foreachdir nw:
+	mem1 = foreachdir nw,n:
+	endfor
+endfor
+mem1 = set myitem
+if mem2 >= 0:
+	mem1 = foreachdir nw,sw,n,s,ne,e,se:
+		mem1 = foreachdir nw,n,ne,e,se:
+		endfor
+	endfor
+	mem1 = set myitem
+endif
+if mem2 >= 0 or mem4 >= 0:
+	mem1 = foreachdir nw:
+		mem1 = foreachdir nw,n:
+			mem1 = foreachdir nw,w,n,s,ne,e,se:
+			endfor
+		endfor
+	endfor
+	if mem2 >= 0 and mem4 >= 0:
+		mem1 = set myitem
+		mem1 = set myitem
+	endif
+endif
+tell everyone hi
+mem1 = calc [blank] / 0
+j:
+jump k
+mem1 = foreachdir w:
+	mem3 = foreachdir sw:
+		mem4 = foreachdir s:
+			v:
+			mem2 = nearest datacube
+			if mem1 <= mem2 and mem2 <= mem3 and mem3 <= mem4:
+				jump l
+			endif
+			if mem1 <= mem4 or mem3 <= mem4 and mem2 > mem4:
+				step mem2
+				if mem1 < mem4 and mem3 < mem4:
+					if mem1 <= mem3:
+						p:
+						pickup sw
+					else:
+						q:
+						pickup w
+					endif
+				else:
+					ma:
+					pickup s
+				endif
+				jump m
+			endif
+			if mem1 > mem2 and mem2 < mem4 and mem2 < mem3:
+				if mem1 <= mem3 and mem1 <= mem4:
+					pickup w
+					mem1 = set myitem
+				else:
+					if mem3 < mem4:
+						jump o
+					endif
+					pickup s
+				endif
+			else:
+				if mem1 < mem2 or mem2 > mem4 and mem2 > mem3:
+					if mem1 > mem3 or mem1 >= mem4 and mem1 <= mem2:
+						if mem1 > mem3 and mem1 >= mem4:
+							jump p
+						endif
+						jump q
+					endif
+					o:
+					pickup sw
+				else:
+					if mem1 < mem2 and mem1 > mem4:
+						pickup w
+					else:
+						pickup c
+					endif
+				endif
+			endif
+			jump r
+		endfor
+	endfor
+endfor
+t:
+z:
+mem1 = foreachdir n:
+	if mem1 == worker:
+	else:
+		jump t
+		mem2 = foreachdir w:
+			fa:
+			aa:
+			if mem1 != worker:
+				if mem2 != worker:
+					jump u
+				endif
+				jump v
+			endif
+			if mem2 == worker:
+				jump x
+			endif
+			jump y
+			mem3 = foreachdir e:
+				mem4 = foreachdir nw:
+					a:
+					if mem3 == hole:
+						step n
+						step n
+						jump z
+					endif
+				endfor
+			endfor
+			step n
+			step n
+			step n
+			na:
+			jump aa
+		endfor
+	endif
+endfor
+jump ba
+mem1 = foreachdir nw:
+	mem2 = foreachdir n:
+		mem3 = foreachdir w:
+			x:
+			mem4 = nearest datacube
+			if mem1 <= mem2 and mem2 <= mem3 and mem3 <= mem4:
+				jump ca
+			endif
+			step mem4
+			if mem1 <= mem4 and mem2 <= mem4 and mem3 <= mem4:
+				step mem4
+				pickup c
+			else:
+				if mem1 > mem2 or mem2 == mem3 and mem1 >= mem3:
+					mem1 = set myitem
+					pickup nw
+				else:
+					if mem2 < mem3:
+						pickup w
+					else:
+						pickup n
+					endif
+				endif
+			endif
+		endfor
+	endfor
+endfor
+jump da
+mem1 = foreachdir n:
+	mem2 = foreachdir e:
+		mem3 = foreachdir s:
+			mem4 = foreachdir w:
+				i:
+				l:
+				ca:
+				ia:
+				if mem1 == hole or mem1 == worker and mem3 == datacube:
+					if mem2 != hole and mem2 != worker or mem4 != datacube:
+						jump ea
+					endif
+					step s
+				else:
+					if mem2 != hole and mem2 != worker or mem4 != datacube:
+						step ne
+					else:
+						step nw
+					endif
+				endif
+			endfor
+		endfor
+	endfor
+endfor
+jump fa
+mem1 = foreachdir sw:
+	ea:
+	step e
+	if mem1 != hole:
+		mem2 = nearest datacube
+		if mem1 < mem2:
+			pickup c
+			step sw
+			step w
+			drop
+		else:
+			step sw
+		endif
+	else:
+		jump ga
+		mem1 = foreachdir sw:
+			mem2 = foreachdir e:
+				ga:
+				if mem1 < mem2:
+					pickup sw
+					step e
+					drop
+				endif
+				step sw
+				jump ha
+				mem3 = foreachdir s:
+					mem4 = foreachdir se:
+						u:
+						mem1 = nearest datacube
+						if mem1 <= mem2 and mem2 <= mem3 and mem3 <= mem4:
+							jump ia
+						endif
+						step mem1
+						if mem1 <= mem2 and mem1 <= mem3 and mem1 <= mem4:
+							jump ja
+						endif
+						if mem2 < mem3 or mem3 > mem4:
+							if mem2 < mem4:
+								jump ka
+							endif
+							pickup se
+							jump la
+						endif
+						jump ma
+					endfor
+				endfor
+				ha:
+			endfor
+		endfor
+	endif
+endfor
+listenfor hi
+jump na
+ja:
+step mem1
+pickup c
+jump oa

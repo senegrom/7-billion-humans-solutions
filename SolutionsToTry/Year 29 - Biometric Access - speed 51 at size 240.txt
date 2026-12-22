@@ -1,0 +1,259 @@
+-- 7 Billion Humans (2214M) --
+-- 29: Biometric Access --
+-- Size 240 Speed 51s --
+
+mem1 = nearest shredder
+mem4 = nearest wall
+step n
+mem3 = nearest wall
+mem2 = nearest datacube
+if mem4 != mem3:
+	step w
+	mem4 = nearest shredder
+	step mem2
+	if mem4 == mem1:
+		pickup n
+		giveto mem1
+		step mem2
+		step nw
+		pickup n
+		giveto mem1
+		step mem2
+		step ne
+	else:
+		pickup n
+		giveto mem1
+		step mem2
+		pickup ne
+		giveto mem1
+		step mem2
+		step nw
+		step nw
+	endif
+	step n
+	jump a
+endif
+step n
+step n
+mem4 = nearest wall
+if mem3 == mem4:
+	step ne
+	mem4 = nearest shredder
+	if mem4 != mem1:
+		step n
+		step n
+		step nw
+		step nw
+		step nw
+		step nw
+		pickup nw
+		jump b
+	endif
+	step nw
+	mem4 = nearest shredder
+	if mem4 == mem1:
+		step w
+		mem3 = nearest shredder
+		step nw
+		mem4 = nearest shredder
+		if mem3 != mem4:
+			step n
+			step n
+			step nw
+			step nw
+			step nw
+			step nw
+			pickup nw
+			giveto mem1
+			step mem2
+			pickup n
+			giveto mem1
+			step mem2
+			step e
+			pickup ne
+			giveto mem1
+			step mem2
+			step n
+			pickup n
+			giveto mem1
+			step mem2
+			step n
+			step n
+			step n
+			pickup n
+			giveto mem1
+			step mem2
+			step e
+			step e
+			pickup e
+			jump d
+		endif
+		step w
+		mem4 = nearest shredder
+		step nw
+		mem3 = nearest shredder
+		if mem3 == mem4:
+			step w
+			mem4 = nearest shredder
+			if mem3 != mem4:
+				step mem2
+				step n
+				step ne
+				pickup e
+				giveto mem1
+				step mem2
+				step e
+				step e
+				pickup c
+				giveto mem1
+				step mem2
+				step nw
+				a:
+				step n
+				pickup nw
+				giveto mem1
+				step mem2
+				g:
+				step n
+				pickup n
+				d:
+				f:
+				giveto mem1
+				pickup mem2
+				b:
+				giveto mem1
+			endif
+			step mem2
+			pickup n
+			giveto mem1
+			step mem2
+			step n
+			step n
+			pickup n
+			giveto mem1
+			step mem2
+		else:
+			step mem2
+			step n
+			pickup n
+			giveto mem1
+			step mem2
+			pickup n
+			giveto mem1
+			step mem2
+			step n
+		endif
+		step n
+		pickup n
+		giveto mem1
+		step mem2
+		step n
+		step n
+	else:
+		step n
+		step n
+		step n
+		step n
+		step n
+		step n
+		pickup nw
+		giveto mem1
+		step mem2
+		step n
+		pickup nw
+		giveto mem1
+		step mem2
+		pickup n
+		giveto mem1
+		step mem2
+		step n
+		step n
+		pickup n
+		giveto mem1
+		step mem2
+		step nw
+		step nw
+	endif
+	step n
+else:
+	step w
+	mem4 = nearest shredder
+	if mem4 == mem1:
+		step nw
+		step w
+		step w
+		step w
+		pickup nw
+		giveto mem1
+		step mem2
+		step n
+		step n
+		step n
+		pickup ne
+		giveto mem1
+		step mem2
+		step n
+		pickup n
+		giveto mem1
+		step mem2
+		pickup n
+		giveto mem1
+		step mem2
+		step n
+		step n
+		pickup n
+		giveto mem1
+		step mem2
+		step nw
+		step nw
+		step nw
+		step w
+		pickup nw
+		giveto mem1
+		step mem2
+		step nw
+		step nw
+		step w
+		step w
+		pickup nw
+		jump f
+	endif
+	if n != wall:
+	endif
+	step nw
+	step w
+	step w
+	step w
+	pickup w
+	giveto mem1
+	step mem2
+	step w
+	step w
+	step nw
+	step nw
+	pickup nw
+	giveto mem1
+	step mem2
+	step n
+	step n
+	step n
+	pickup ne
+	giveto mem1
+	step mem2
+	step ne
+	pickup n
+	giveto mem1
+	step mem2
+	step n
+	step n
+	pickup n
+	giveto mem1
+	step mem2
+endif
+pickup n
+giveto mem1
+step mem2
+step n
+step n
+step n
+jump g

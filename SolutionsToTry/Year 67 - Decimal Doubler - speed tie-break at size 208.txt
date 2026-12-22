@@ -1,0 +1,241 @@
+-- 7 Billion Humans (2214M) --
+-- 67: Decimal Doubler --
+-- Size 208 Speed 40s --
+
+mem1 = set w
+if mem1 != datacube:
+	if mem1 != nothing:
+		mem2 = set myitem
+		if mem1 >= 0:
+			pickup s
+			step s
+			step s
+			drop
+			step e
+			step e
+			step e
+			pickup e
+			mem2 = calc [blank] + 0
+			mem1 = set myitem
+			drop
+			pickup n
+			jump a
+		endif
+		if mem1 >= 0:
+			pickup s
+			step se
+			step se
+			write 3
+			step e
+			mem2 = set myitem
+			mem2 = set myitem
+			drop
+			step nw
+			step e
+			pickup s
+			step w
+			drop
+			step e
+			pickup se
+			step w
+			step sw
+			jump b
+		endif
+		if mem1 >= 0:
+			pickup s
+			step se
+			step e
+			write 8
+			drop
+			pickup se
+			write 6
+			step e
+			step s
+			mem2 = set myitem
+			mem2 = set myitem
+			drop
+			step sw
+			pickup n
+			write 2
+			step n
+			mem1 = set myitem
+			drop
+			pickup w
+			o:
+			write 5
+			f:
+			drop
+			pickup c
+			if mem1 >= 5:
+				write 1
+				jump d
+			endif
+			write 0
+			jump f
+		endif
+		if mem1 >= 0:
+			pickup s
+			step se
+			step s
+			write 4
+			step e
+			drop
+			step e
+			pickup w
+			write 2
+			step w
+			drop
+			step e
+			pickup w
+			write 8
+			step w
+			drop
+			pickup w
+			g:
+			write 6
+			drop
+			pickup c
+			write 2
+			drop
+			pickup c
+			write 4
+			drop
+			pickup c
+			write 8
+			drop
+			pickup c
+			jump g
+		endif
+		if mem1 >= 0:
+			pickup s
+			step se
+			write 2
+			step s
+			drop
+			step n
+			pickup w
+			step s
+			mem2 = set myitem
+			drop
+			step n
+			pickup s
+			write 4
+			step s
+			drop
+			step n
+			pickup s
+			step w
+			step w
+			mem1 = set e
+			step w
+			step sw
+			write 1
+			i:
+			if mem1 == 6:
+				jump h
+			endif
+			jump i
+		endif
+		step se
+		step s
+		step s
+		step se
+		mem3 = set nw
+		step nw
+		step se
+		step nw
+		step se
+		step nw
+		step se
+		step nw
+		step e
+		step w
+		step se
+		step nw
+		step se
+		tell everyone hi
+		step nw
+		step s
+		tell nobody hi
+		j:
+		tell nobody hi
+		mem2 = set 0
+		mem2 = set 0
+		mem2 = set 0
+		mem2 = set 0
+		mem2 = set 0
+		step mem3
+		step e
+		tell everyone hi
+		jump j
+	endif
+	pickup s
+	step s
+	step s
+	b:
+	write 1
+	mem1 = set e
+	k:
+	if mem1 != 5:
+		jump k
+	endif
+else:
+	step sw
+	pickup n
+	drop
+	step sw
+	pickup ne
+	step n
+	pickup n
+	drop
+	step n
+	pickup se
+	step s
+	drop
+	step nw
+	step w
+	step w
+	step sw
+	pickup c
+	write 1
+	mem1 = set e
+	l:
+	if mem1 != 6:
+		jump l
+	endif
+endif
+mem2 = calc [blank] + 0
+d:
+h:
+m:
+drop
+pickup c
+if mem1 >= 5:
+	write 3
+	p:
+	drop
+	pickup c
+	if mem1 < 5:
+		write 6
+		jump m
+	endif
+	write 7
+else:
+	a:
+	write 2
+endif
+drop
+pickup c
+if mem1 >= 5:
+	jump o
+endif
+write 4
+q:
+drop
+pickup c
+if mem1 < 5:
+	write 8
+	jump p
+endif
+write 9
+jump q

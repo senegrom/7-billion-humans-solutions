@@ -1,0 +1,182 @@
+-- 7 Billion Humans (2214M) --
+-- 38: Seek and Destroy 3 --
+-- Size 125 Speed 9-10s --
+
+mem1 = nearest datacube
+mem2 = nearest worker
+mem3 = nearest wall
+step n
+mem4 = nearest wall
+step n
+if mem3 != mem4:
+	mem3 = nearest wall
+	if mem3 != mem4:
+		step n
+		step n
+		step n
+		step n
+		step n
+		step e
+		step w
+		pickup c
+		pickup c
+		pickup c
+		step e
+		step s
+		step s
+		step s
+		step s
+		step s
+		end
+	endif
+endif
+step n
+mem4 = nearest datacube
+if mem4 <= mem1:
+	if mem4 == 0:
+		b:
+		d:
+		f:
+		g:
+		h:
+		pickup mem4
+		jump a
+	endif
+	mem1 = nearest datacube
+endif
+step n
+mem4 = nearest datacube
+if mem4 <= mem1:
+	if mem4 == 0:
+		jump b
+	endif
+	mem1 = nearest datacube
+endif
+step n
+mem4 = nearest datacube
+if mem4 <= mem1:
+	if mem4 == 0:
+		jump d
+	endif
+	mem1 = nearest datacube
+endif
+step n
+mem4 = nearest datacube
+if mem4 <= mem1:
+	if mem4 == 0:
+		jump f
+	endif
+	mem1 = nearest datacube
+endif
+step n
+mem4 = nearest datacube
+if mem4 <= mem1:
+	if mem4 == 0:
+		jump g
+	endif
+	mem1 = nearest datacube
+endif
+step n
+mem4 = nearest datacube
+if mem4 <= mem1:
+	if mem4 == 0:
+		jump h
+	endif
+	mem1 = nearest datacube
+endif
+if n > mem1:
+	if mem1 > 32:
+		jump i
+	endif
+	step mem1
+	mem3 = nearest worker
+	if mem1 >= mem2 or mem1 >= mem3:
+		pickup c
+		i:
+		j:
+		l:
+		m:
+		o:
+		p:
+		q:
+		r:
+		t:
+		u:
+		v:
+		x:
+		y:
+		step ne
+		jump j
+	endif
+	pickup c
+	jump k
+endif
+pickup n
+if myitem != 0:
+	if myitem > 32:
+		jump l
+	endif
+	mem3 = nearest worker
+	k:
+	mem4 = nearest worker
+	if mem2 < myitem or mem3 < myitem or mem4 < myitem:
+		jump m
+	endif
+	step w
+	mem1 = nearest worker
+	if mem2 < myitem or mem4 < myitem or mem3 < myitem or mem1 < myitem:
+		jump o
+	endif
+	step sw
+	mem3 = nearest worker
+	if mem2 < myitem or mem4 < myitem or mem1 < myitem or mem3 < myitem:
+		jump p
+	endif
+	step w
+	mem4 = nearest worker
+	if mem2 < myitem or mem4 < myitem or mem3 < myitem or mem1 < myitem:
+		jump q
+	endif
+	mem1 = nearest shredder
+	step mem1
+	mem3 = nearest worker
+	if mem3 < myitem or mem2 < myitem or mem4 < myitem:
+		jump r
+	endif
+	if mem3 >= 0:
+		step e
+		mem3 = nearest worker
+		if mem3 < myitem:
+			jump t
+		endif
+		if mem3 >= 0:
+			step s
+			mem3 = nearest worker
+			if mem3 < myitem:
+				jump u
+			endif
+			if mem3 >= 0:
+				step ne
+				mem3 = nearest worker
+				if mem3 < myitem:
+					jump v
+				endif
+				if mem3 >= 0:
+					step w
+					mem3 = nearest worker
+					if mem3 < myitem:
+						jump x
+					endif
+					step w
+					mem3 = nearest worker
+					if mem3 < myitem:
+						jump y
+					endif
+				endif
+			endif
+		endif
+	endif
+endif
+a:
+mem2 = nearest shredder
+giveto mem2

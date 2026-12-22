@@ -1,0 +1,245 @@
+-- 7 Billion Humans (2145) --
+-- 57: Neighborly Sweeper --
+-- Size 210 Speed 12s --
+
+jump a
+mem1 = foreachdir w:
+	a:
+	if mem1 != wall:
+		jump b
+	endif
+	step e
+	jump d
+	r:
+	if mem1 != nothing:
+		jump f
+	endif
+	pickup nw
+	step nw
+	write 1
+	drop
+	step sw
+	pickup c
+	write 4
+	p:
+	drop
+	step w
+	pickup c
+	write 4
+	jump g
+	mem2 = foreachdir n:
+		mem3 = foreachdir nw:
+			t:
+			if mem1 == nothing:
+				step w
+				step w
+				pickup c
+				write 1
+				drop
+				step w
+				pickup c
+				write 1
+				drop
+				step n
+				pickup n
+				step n
+				write 4
+				drop
+				pickup ne
+				step ne
+				write 7
+				drop
+				step w
+				pickup c
+				write 6
+			else:
+				pickup c
+				if mem2 == nothing:
+					write 2
+					drop
+					step s
+					pickup c
+					write 4
+					drop
+					pickup nw
+					step nw
+					write 4
+					drop
+					step w
+					pickup c
+					write 3
+					drop
+					pickup n
+					step n
+					write 4
+					jump h
+				endif
+				if mem3 != nothing:
+					write 3
+					drop
+					step w
+					pickup c
+					write 5
+					drop
+					step w
+					pickup c
+					write 5
+					drop
+					pickup ne
+					step ne
+					write 8
+					drop
+					step e
+					pickup c
+					write 5
+					jump i
+				endif
+				write 4
+				drop
+				step w
+				pickup c
+				write 6
+				drop
+				step w
+				pickup c
+				write 5
+				drop
+				pickup nw
+				step nw
+				write 4
+				drop
+				pickup nw
+				step nw
+				write 1
+			endif
+			h:
+			i:
+		endfor
+	endfor
+	jump j
+	mem1 = foreachdir se:
+		d:
+		if mem1 == datacube:
+			step se
+			jump k
+		endif
+		step e
+		pickup c
+		mem1 = foreachdir e:
+			if mem1 != nothing:
+				write 2
+				drop
+				step e
+				pickup c
+				write 2
+				drop
+				step s
+				pickup c
+				write 3
+				drop
+				pickup se
+				step se
+				write 4
+				m:
+				drop
+				step e
+				pickup c
+				write 4
+				drop
+				step se
+				pickup c
+				write 5
+				drop
+				pickup ne
+				step ne
+				write 4
+			else:
+				write 1
+				drop
+				jump l
+				k:
+				if mem1 == datacube:
+					pickup c
+					write 1
+					drop
+					step e
+					pickup c
+					write 3
+					jump m
+				endif
+				step e
+				step e
+				pickup c
+				write 2
+				drop
+				step e
+				pickup c
+				write 3
+				drop
+				pickup ne
+				step ne
+				write 4
+				drop
+				pickup ne
+				step ne
+				write 4
+				drop
+				step n
+				pickup n
+				step n
+				write 3
+				jump o
+				mem1 = foreachdir ne:
+					l:
+					if mem1 == nothing:
+						step e
+						step e
+						pickup c
+						write 2
+						drop
+						step se
+						step e
+						pickup c
+						write 3
+						drop
+						step e
+						pickup c
+						write 3
+						g:
+						drop
+						pickup n
+						step n
+						write 3
+						jump p
+					endif
+					pickup ne
+					step ne
+					write 3
+					drop
+					step e
+					pickup e
+					step e
+					write 2
+					drop
+					step s
+					step se
+					step s
+					step s
+					pickup c
+					write 2
+				endfor
+			endif
+			o:
+		endfor
+	endfor
+	j:
+endfor
+drop
+jump q
+b:
+step w
+jump r
+f:
+step w
+jump t
+q:

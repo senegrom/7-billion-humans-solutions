@@ -1,0 +1,207 @@
+-- 7 Billion Humans (2214M) --
+-- 68: Goodbye, Humans! --
+-- Size 136 Speed 16s --
+
+jump a
+p:
+if mem1 != nothing and mem2 != nothing and mem3 != nothing and mem4 != nothing:
+	mem1 = set sw
+	mem2 = set se
+	if ne == nothing:
+		k:
+		step e
+		jump b
+	endif
+	if s != nothing or ne == wall:
+		jump d
+	endif
+	step s
+	if mem1 != nothing:
+		step e
+	endif
+	if mem2 != nothing:
+		step e
+	endif
+	step s
+	step s
+	f:
+	g:
+	l:
+	step w
+else:
+	if mem4 == nothing:
+		step n
+		step e
+		step se
+		jump f
+	endif
+	step s
+	step s
+	step s
+	step s
+	step s
+	if mem1 == nothing:
+		jump g
+	endif
+endif
+i:
+step w
+b:
+h:
+fa:
+step s
+jump h
+mem1 = foreachdir s:
+	aa:
+	if mem1 == nothing:
+		ba:
+		step s
+		jump i
+	endif
+endfor
+if sw == nothing:
+	t:
+	step sw
+else:
+	if e == wall:
+		u:
+		step sw
+	else:
+		m:
+		ca:
+		step s
+		step s
+		mem1 = foreachdir n:
+			jump j
+		endfor
+		j:
+		if mem1 != nothing:
+			if mem4 != nothing:
+				step sw
+				step n
+				step nw
+				x:
+				step e
+				y:
+				ea:
+				step e
+			endif
+			jump k
+		endif
+		step e
+		step e
+		step e
+		step e
+		step e
+		step s
+		z:
+		step w
+	endif
+	jump l
+	mem1 = foreachdir sw:
+		mem2 = foreachdir s:
+			mem3 = foreachdir se:
+				a:
+				if mem2 == nothing:
+					jump m
+				endif
+				jump o
+				mem4 = foreachdir e:
+					ga:
+					q:
+					jump p
+				endfor
+			endfor
+		endfor
+	endfor
+	o:
+	if mem3 != nothing and mem1 != nothing:
+		mem4 = set sw
+		if mem1 == worker and mem2 == worker and mem3 == worker:
+			if mem4 == nothing:
+				jump q
+			endif
+			mem1 = foreachdir nw,n:
+			endfor
+			mem1 = set myitem
+			jump r
+		endif
+		if mem1 != worker or mem2 != worker or mem3 != wall or mem4 != worker:
+			if w == nothing:
+				jump t
+			endif
+			if e != wall:
+				if mem3 != nothing:
+					if w != worker or sw != wall or s != worker:
+						tell everyone hi
+						tell everyone hi
+						if nw == hole or w == hole or sw == hole and n == worker:
+							step n
+						else:
+							if mem2 == wall and mem3 == wall:
+								step n
+							endif
+							if se == hole:
+								step sw
+								jump u
+							endif
+							mem1 = foreachdir nw,w,sw,n,s,ne,e,se:
+								tell everyone hi
+							endfor
+							if n != hole:
+								v:
+								step se
+								step s
+								step se
+								step se
+								tell everyone hi
+								mem4 = set 0
+								tell everyone goodbye
+								jump v
+							endif
+							step se
+						endif
+						jump x
+					endif
+				else:
+					step w
+				endif
+				jump y
+			endif
+			jump z
+		endif
+		jump aa
+	endif
+	step e
+endif
+jump ba
+mem1 = foreachdir nw:
+	d:
+	if mem1 == worker:
+		jump ca
+	endif
+	step n
+endfor
+da:
+mem1 = foreachdir w:
+	if mem1 != hole:
+		step w
+		jump da
+	endif
+endfor
+step s
+step s
+step s
+step s
+step e
+step s
+jump ea
+mem1 = foreachdir s:
+	r:
+	if mem1 == nothing:
+		step sw
+		jump fa
+	endif
+	mem1 = set c
+endfor
+jump ga

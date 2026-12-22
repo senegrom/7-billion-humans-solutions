@@ -1,0 +1,152 @@
+-- 7 Billion Humans (2214M) --
+-- 42: Important Email Organization --
+-- Size 103 Speed 72-74s --
+
+a:
+p:
+mem2 = nearest datacube
+mem1 = set mem2
+if mem1 <= 9:
+	step mem1
+	if s == shredder:
+		f:
+		mem1 = nearest datacube
+		step n
+		step n
+		mem2 = nearest datacube
+		if mem1 == mem2:
+			step n
+			step n
+			mem2 = nearest datacube
+			if mem1 == mem2:
+				step n
+				if mem1 >= 2 and mem1 <= 7:
+					step n
+				else:
+					if mem1 < 2:
+						step ne
+						b:
+						if mem1 < 3 or mem1 > 6:
+							if mem1 >= 3:
+								step nw
+							else:
+								step ne
+							endif
+						endif
+						jump a
+					endif
+					step nw
+				endif
+				jump b
+			endif
+		endif
+		mem1 = set mem2
+	endif
+endif
+pickup mem1
+if myitem == datacube:
+	if myitem < 50:
+		if mem3 == shredder:
+			step mem3
+			if myitem >= 30:
+				if myitem < 40:
+					k:
+					step e
+				else:
+					l:
+					step ne
+					step se
+				endif
+			else:
+				if myitem < 20:
+					if myitem < 10:
+						jump d
+					endif
+					m:
+					step w
+				endif
+			endif
+			h:
+			o:
+			mem1 = nearest shredder
+			giveto mem1
+			jump f
+		endif
+		if myitem >= 30:
+			if myitem < 40:
+				mem2 = set 3
+			else:
+				mem2 = set 4
+			endif
+		else:
+			if myitem >= 20:
+				mem2 = set 2
+			else:
+				if myitem >= 10:
+					mem2 = set 1
+				else:
+					mem2 = set 0
+				endif
+			endif
+		endif
+		j:
+		mem1 = nearest shredder
+		step mem1
+		g:
+		mem1 = nearest datacube
+		if mem1 == 2 or mem1 == 7:
+			if mem1 == 2:
+				mem3 = nearest shredder
+				i:
+				if mem2 != mem1:
+					if mem2 <= mem1:
+						step w
+					else:
+						step e
+					endif
+					jump g
+				endif
+				jump h
+			endif
+			mem4 = nearest shredder
+		endif
+		jump i
+	endif
+	if mem4 != shredder:
+		if myitem < 80:
+			if myitem >= 70:
+				mem2 = set 7
+			else:
+				if myitem < 60:
+					mem2 = set 5
+				else:
+					mem2 = set 6
+				endif
+			endif
+		else:
+			if myitem < 90:
+				mem2 = set 8
+			else:
+				mem2 = set 9
+			endif
+		endif
+		jump j
+	endif
+	step mem4
+	if myitem >= 80:
+		if myitem < 90:
+			jump k
+		endif
+		jump l
+	endif
+	if myitem < 70:
+		if myitem >= 60:
+			jump m
+		endif
+		d:
+		step nw
+		step sw
+	endif
+	jump o
+endif
+jump p

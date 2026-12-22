@@ -1,0 +1,97 @@
+-- 7 Billion Humans (2235) --
+-- 26: Budget Brigade 2 --
+-- Size 53 Speed 60s --
+
+if s != printer:
+	if n == worker:
+		if myitem != myitem:
+		endif
+		if myitem != myitem:
+		endif
+		if myitem != myitem:
+		endif
+		if myitem != myitem:
+		endif
+		if myitem != myitem:
+		endif
+		if myitem != myitem:
+		endif
+		if myitem != myitem:
+		endif
+		if myitem != myitem:
+		endif
+		f:
+		if nw == worker:
+			takefrom nw
+			takefrom nw
+			takefrom nw
+			takefrom nw
+			if myitem != myitem:
+			endif
+			if myitem != myitem:
+			endif
+			a:
+			takefrom s
+			if myitem > 49:
+				giveto ne
+			else:
+				giveto nw
+			endif
+			jump a
+		endif
+		d:
+		takefrom s
+		if myitem == something:
+			b:
+			if myitem == something:
+				jump b
+			endif
+			if myitem != myitem:
+			endif
+			if myitem != myitem:
+			endif
+			if myitem != myitem:
+			endif
+			if myitem != myitem:
+			endif
+			if myitem != myitem:
+			endif
+			if myitem != myitem:
+			endif
+			if myitem != myitem:
+			endif
+			jump d
+		endif
+		jump f
+	endif
+	if w != worker or e != worker:
+		g:
+		if myitem == something:
+			giveto s
+		endif
+		jump g
+	endif
+	j:
+	if myitem != nothing:
+		if myitem > 49:
+			h:
+			if myitem == something:
+				giveto e
+			endif
+			jump h
+		endif
+		i:
+		if myitem == something:
+			giveto w
+		endif
+		jump i
+	endif
+	jump j
+endif
+l:
+takefrom s
+k:
+if myitem != nothing:
+	jump k
+endif
+jump l

@@ -1,0 +1,89 @@
+-- 7 Billion Humans (2145) --
+-- 40: Printing Etiquette 2 by yifeixuer --
+
+mem2 = nearest worker
+mem4 = nearest printer
+takefrom mem4
+step n
+if mem2 >= 0:
+	if ne == nothing or e == nothing:
+		step e
+		if n == nothing:
+			step n
+			mem3 = set 1
+		endif
+		write 1
+		mem2 = set myitem
+		drop
+		jump a
+	endif
+	step w
+	if s == nothing:
+		step s
+	endif
+	write 1
+	mem2 = set myitem
+	drop
+	jump b
+endif
+step nw
+if ne == nothing or e == nothing:
+	if c == [blank]:
+		a:
+		takefrom mem4
+		step mem2
+		step e
+		write 2
+		step e
+		drop
+		takefrom mem4
+		step mem2
+		step e
+		step e
+		write 3
+		step ne
+		drop
+		takefrom mem4
+		step mem2
+		step e
+		write 4
+		drop
+		if mem3 != 1:
+			takefrom mem4
+			step e
+		else:
+			step w
+			takefrom mem4
+		endif
+		jump d
+	endif
+	mem2 = set myitem
+	write 1
+	drop
+	step sw
+	b:
+	takefrom mem4
+	step mem2
+	step sw
+	step sw
+	write 2
+	step w
+	drop
+	takefrom mem4
+	step mem2
+	step w
+	step sw
+	write 3
+	drop
+	takefrom mem4
+	step mem2
+endif
+step w
+write 4
+drop
+takefrom mem4
+step mem2
+step ne
+d:
+write 5
+drop
