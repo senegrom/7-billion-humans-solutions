@@ -83,11 +83,10 @@ fixed rules:
 - `everyone` exists only as a tell target.
 - `mem1`-`mem4` appear once memory commands are introduced.
 - **`myitem` unlocks at Big Data (Year 21) and stays available
-  afterwards.**  Before that level it cannot be typed, and no
-  published record uses it there.  Pasting it in does not seem to
-  help: the one live attempt, a Year 15 program gated on
-  `myitem == nothing`, failed the way it would if the test never
-  came true.
+  afterwards.**  Before that level it cannot be typed, and pasting it
+  in does not help: the game takes the paste but reads `myitem` there
+  as a blank, so `if myitem == nothing` never holds.  A Year 15
+  program gated on that test failed live for this reason.
 
 Practical rule for queue entries: use `myitem` only from Year 21
 onward.
@@ -105,10 +104,14 @@ The editor's direction picker takes one direction, except:
 A list the editor refuses still works when pasted in, on any level:
 several published records rely on one, and the Year 15 community
 six, a random multi-direction step, is reported at 16/25 live.
-Those rows carry the README's paste marker (📋), as does any row
-whose program uses a command its level's palette (the table above)
-lacks, and `check_readme.py` fails any row whose marker disagrees
-with these rules.
+Those rows carry the README's paste marker (📋), and
+`check_readme.py` fails any row whose marker disagrees with these
+rules.
+
+A command its level's palette (the table above) lacks is another
+matter.  The game refuses to paste a program that uses one ("It uses
+features that are not available in this room."), so no solution can,
+and `check_readme.py` fails a row or a queued program that does.
 
 A condition with several terms (the button on the right of an `if`,
 which joins them with `and`/`or`) is offered wherever `if` is;

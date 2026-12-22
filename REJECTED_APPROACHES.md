@@ -583,6 +583,8 @@ the new ones.
   empty-handed and are shredded.  The likeliest reading is that a
   pasted `myitem` does not work before Year 21, so this refutation
   stands and no `myitem` candidate goes in the queue for Years 2-20.
+  (Settled on 2026-12-22: it reads as a blank there; see the last
+  section.)
 - Corpus deletion sweep (2026-08-17, every published solution, singles +
   if/endif pairs + all-pairs on small size rows + greedy chains, 4→25→200
   emulator gates): survivors held back from the queue, with reasons —
@@ -1470,3 +1472,41 @@ the game's own code (2026-12-15, with the room's machine counting the
 presses itself) the 210-command program completes after 2,602 ticks, its
 published 41.632 s, while none of the five rungs completes in 2,800
 ticks.  Screen any future Year 67 speed edit on the model first.
+
+## What a paste cannot bring into a level (2026-12-22)
+
+**A command the level lacks.**  The game puts a pasted program through a
+check of its own, and one command that the level's palette (COMMANDS.md)
+does not list makes it refuse the whole paste: "It uses features that are
+not available in this room."  That check, run on the code of the
+installed game with each room's own list, refuses these three programs
+and takes each room's published size row.  They headed the queue as the
+Year 23 paste test and its two sequels, and leave it with their files:
+
+- Y23 size 2 (record 6): `pickup s` / `write 0`.  `write` comes with Year
+  32.  Every held cube then reads 0, and a row of equal numbers is in
+  order.
+- Y16 size 4 (record 6): Neural Pathways' four, `mem1 = nearest datacube`
+  / `pickup mem1` / `mem1 = nearest shredder` / `giveto mem1`.  `nearest`
+  comes with Year 25.
+- Y15 size 5 (record 8): the five of My First Shredding Memory, `mem2 =
+  nearest shredder` / `a:` / `mem1 = nearest datacube` / `pickup mem1` /
+  `giveto mem2` / `jump a`.  `nearest` again.
+
+In the model, with the palette lifted, each wins every run.  Two players
+remember pasting commands that a level lacks (forum posts of 2018 and
+2023); they may have had direction lists in mind, which do paste, or
+another build of the game.  Whoever sees the Year 23 program taken has a
+size record of 2.
+
+**`myitem` before Year 21.**  The paste is taken, but the game reads
+`myitem` as a blank on these levels, whatever the worker holds.  A test
+on it then always gives the same answer: `myitem == nothing` and `myitem
+!= datacube` never hold, `myitem == something` and `myitem != nothing`
+always do (four short runs on the game's own code, in the room of Year
+15).  The Year 15 seven refuted live on 2026-08-17 shows what comes of
+it.  With Year 15's setting all five workers pass over `if myitem ==
+nothing`, step at the shredders, give empty-handed and are dead after
+129 ticks, as in the live run; with Year 21's setting the same program
+shreds the last cube after 2,548, the model's count.  So the refutation
+stands, its cause is known, and a `myitem` test is no use on Years 2-20.

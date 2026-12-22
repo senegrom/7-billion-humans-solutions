@@ -430,11 +430,11 @@ def statement_command(statement: str) -> Optional[str]:
     return "listen" if word == "listenfor" else word
 
 
-def paste_only_reason(
-    year: int, statements: List[str], palette: Optional[Set[str]] = None
+def refused_reason(
+    year: int, statements: List[str], palette: Optional[Set[str]]
 ) -> Optional[str]:
     """
-    Finds the first statement of a solution that the game's editor will not build at the solution's level.
+    Finds the first statement of a solution whose command the solution's level lacks: the game refuses such a paste.
 
     Args:
         year: The level's Year number.
@@ -442,12 +442,27 @@ def paste_only_reason(
         palette: The commands the level's editor offers, if known.
 
     Returns:
-        Why that statement has to be pasted in, or None if the whole solution can be typed in the editor.
+        Why the game refuses the solution, or None if the level offers every command it uses.
     """
     for statement in statements:
         command = statement_command(statement)
         if palette is not None and command is not None and command not in palette:
-            return f"`{statement}` uses {command}, which the Year {year} editor does not offer"
+            return f"`{statement}` uses {command}, which Year {year} does not offer: the game refuses to paste it"
+    return None
+
+
+def paste_only_reason(year: int, statements: List[str]) -> Optional[str]:
+    """
+    Finds the first statement of a solution that the game's editor will not build at the solution's level.
+
+    Args:
+        year: The level's Year number.
+        statements: The solution's statements.
+
+    Returns:
+        Why that statement has to be pasted in, or None if the whole solution can be typed in the editor.
+    """
+    for statement in statements:
         if ONE_DIRECTION_COMMAND_LIST_PATTERN.match(statement):
             return f"`{statement}` names several directions, which the editor only allows on step and foreachdir"
         if (
@@ -465,7 +480,8 @@ def paste_only_reason(
 
 def check_paste_markers(rows: List[Row]) -> List[str]:
     """
-    Checks that a row carries the paste marker exactly when the editor cannot build its solution.
+    Checks that a row carries the paste marker exactly when the editor cannot build its solution, and that its level
+    offers every command the solution uses.
 
     Args:
         rows: The rows read from the README.
@@ -484,9 +500,11 @@ def check_paste_markers(rows: List[Row]) -> List[str]:
             problems.append(
                 f"{where}: COMMANDS.md has no command palette for {row.year}"
             )
-        reason = paste_only_reason(
-            int(year.group(1)), read_statements(row.path), palette
-        )
+        statements = read_statements(row.path)
+        refused = refused_reason(int(year.group(1)), statements, palette)
+        if refused:
+            problems.append(f"{where}: {refused}")
+        reason = paste_only_reason(int(year.group(1)), statements)
         if reason and not row.pasted:
             problems.append(
                 f"{where}: {reason}, so the row needs the {PASTE_MARKER} marker"
@@ -546,9 +564,10 @@ def check_queue() -> List[str]:
     Checks the live queue in SOLUTIONS_TO_TRY.md against its programs in SolutionsToTry/.
 
     Every link must resolve and every queue program must be linked; a queue program is a .txt file directly in
-    SolutionsToTry/ whose name starts with "Year NN - "; a program's labels must pair up with its jumps; a "size N"
-    in a program's file name must be its size; and an entry's heading, which names its Year, carries the paste
-    marker exactly when one of its programs has to be pasted in.  A checkout without the queue has nothing to check.
+    SolutionsToTry/ whose name starts with "Year NN - "; a program's labels must pair up with its jumps; its level must
+    offer every command it uses; a "size N" in a program's file name must be its size; and an entry's heading, which
+    names its Year, carries the paste marker exactly when one of its programs has to be pasted in.  A checkout without
+    the queue has nothing to check.
 
     Returns:
         A list of problem descriptions, empty if the queue is consistent.
@@ -610,10 +629,12 @@ def check_queue() -> List[str]:
             )
             continue
         number = int(year.group(1))
-        reasons = [
-            paste_only_reason(number, read_statements(path), palettes().get(number))
-            for path in paths
-        ]
+        programs = [read_statements(path) for path in paths]
+        for statements in programs:
+            refused = refused_reason(number, statements, palettes().get(number))
+            if refused:
+                problems.append(f"SOLUTIONS_TO_TRY.md:{line_number}: {refused}")
+        reasons = [paste_only_reason(number, statements) for statements in programs]
         reason = next((r for r in reasons if r), None)
         pasted = PASTE_MARKER in marks[line_number]
         if reason and not pasted:

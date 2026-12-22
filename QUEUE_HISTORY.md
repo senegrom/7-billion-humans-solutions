@@ -1,0 +1,855 @@
+# How the queue's figures came about
+
+These notes stood at the head of [SOLUTIONS_TO_TRY.md](SOLUTIONS_TO_TRY.md)
+until 2026-12-22, one for each time the model changed and the queued
+programs were measured again.  They are kept as they were written, oldest
+first; the entries of the queue carry the current figures.  Three entries
+that such notes name first, the paste tests of Years 23, 16 and 15, left the
+queue on 2026-12-22: the game refuses to paste them (see
+REJECTED_APPROACHES.md).
+
+**Speed-evidence downgrade (2026-08-15):** two live A/Bs (Years 39 and
+40) showed that frame-identical simulator evidence does NOT establish the
+displayed speed: diagonal step substitutions regressed 36 to 41 in both
+tests.  (The cause is not wall time, as first thought: the game counts a
+fixed 16 ms per tick, averaged over the 25 random rounds it plays after a
+visible win, so these were timings the model got wrong.)  Every speed
+tie-break below therefore requires a live incumbent control run first;
+discard the candidate on any displayed-speed regression.  Win/loss and
+size evidence is unaffected.  (Re-run on 2026-10-23, the corrected model
+reads all three refuted candidates slower than their incumbents, the
+Year 40 ones by about the live margins, so a candidate it reads slower
+is now dropped without a live run; one it reads tied or faster still
+needs the control.)  (Re-run on 2026-10-26, with the printer's serve
+timed as the game's, the model reads the Year 40 incumbent and its two
+refuted candidates at exactly their live 36, 38 and 41 s, but the Year
+39 stack as a tie with its incumbent, 35 against 35, where the game
+showed 41 against 36: a modelled tie still needs the control.)  (Re-run
+on 2026-11-06, with the walks timed as the game's, the model still reads
+the Year 40 three at 36, 38 and 41 s, and now the Year 39 stack slower
+than its incumbent, 36 against 35, as the game showed.)
+
+Rates are quoted at the live 1,400 s clock, measured plain and under the
+shuffled-dispatch screen (the worker dispatch order shuffled every
+frame).
+
+**Queue refresh (2026-09-28):** the search fleet stays stopped, and the
+list below runs from the cheapest attempt to the most expensive, with the
+optional items last.
+
+**Withdrawn for safety (2026-10-18):** the game cannot handle a take,
+give, pickup or set whose direction list gathers six or more things
+(walls, holes and cubes all count): it faults.  The Year 30 eight-sided
+take does that beside the printer in every run, so it is withdrawn and
+must not be pasted; the parked Year 06 eight-square pickup goes with it.
+(Decoded exactly on 2026-10-19; see CLAUDE.md: a list holds five
+things, and only some lists survive one wall, hole or cube past the
+fifth.  The corrected model crashes the Year 30 take in every world.)
+
+**Paste markers settled (2026-09-28):** the editor's limits are now
+known from the game itself (see COMMANDS.md): several directions on
+`step` only from Year 30, never on `pickup`, `giveto`, `takefrom` or
+`set`, and `myitem` from Year 21, one level earlier than these notes
+used to say.  So the housekeeping look at the editor is dropped, every
+entry below that has to be pasted now carries 📋, and the Year 23 paste
+test's reasoning is corrected: no operand or command missing from a
+level's editor had in fact been shown to survive a paste.
+
+**Goal checks corrected (2026-10-16):** several of the model's goal
+checks were corrected, and three entries change with them.  Injection
+Sites counts a row only when it is whole, Injection Sites and Good
+Neighbors stay open while anybody still holds a cube, and Local Maximums
+wants every shredded number to be the largest some group started with.
+So the Year 13 six, the Year 56 tier check and the Year 58 four (now
+0/1000, with its published Solutions50+ row) are withdrawn; see
+REJECTED_APPROACHES.md.
+
+**Model re-measured (2026-10-18, after a review of the emulator against
+the game's own code):** every queued program was measured again on the
+corrected model, and the entries below quote the new figures.  Two
+working rules change with it (see CLAUDE.md and the 2026-10-18 section of
+REJECTED_APPROACHES.md): no give or take list falls through, so a give
+list that names a printer goes to the printer, and an empty-handed give
+or take at a shredder kills in every room.  The Year 62 list merge at 213
+is withdrawn: it now does materially worse than its incumbent.  The Year
+44 transient-survivor three leaves the parked long shots.
+
+**Two speed ladders parked (2026-10-20):** a second review of the
+emulator against the game's own code shows that the Year 67 ladder's
+deleted tells are the presser's clock rather than padding, and that the
+Year 68 ladder can never get the passing control run it needs.  Both now
+sit with the parked long shots at the end, and neither needs game time.
+(Both have since left the queue, overtaken by rows taken from another
+table: the Year 68 ladder on 2026-11-22 and the Year 67 ladder on
+2026-12-15; see REJECTED_APPROACHES.md.)
+
+**Completions count only once kept (2026-10-21):** after a visible win
+the game plays 25 fresh random rounds and keeps the completion only if at
+least 14 of them win; otherwise it says the solution failed more than 50
+percent of the random tests and saves nothing.  This holds on every level
+from Year 09 on, and on the earlier ones once Year 09 is beaten.
+CLAUDE.md's floor is therefore now a 35% win rate per run (about one kept
+completion per 100 attempts), and the low-percent leads, all well below
+it, now sit with the parked long shots.  After any failed round the game
+replays that room until you leave the level, so go back to the elevator
+before counting another attempt.
+
+**Model re-measured again (2026-10-23, after the second review's fixes
+landed):** every queued program was measured again; the entries quote
+the new figures where they moved.  The Year 62 ladder is withdrawn: both
+rungs now win 779 runs in 1000 against the incumbent's 980.  The Year 23
+low-percent speed tie-break comes back from the parked long shots: its
+size-21 rung wins 43% of runs, a kept completion about once in 17
+attempts.  Yifeixuer's Year 40 program now runs in the model, which
+reads it about 2 s slower than the incumbent, and the Year 15 community
+six reads 67%, near its public 64%.  A candidate of our own that the
+model reads slower than its incumbent is now dropped without a live run
+(CLAUDE.md); none of the remaining tie-breaks does.
+
+**Model re-measured for the game's hand-off (2026-10-26):** the model
+now hands a cube from one worker to another as the game does (the giver
+or taker meets its partner, then a throw, the cube's flight and a
+catch), hands a printer's sheet over a tick sooner, grades the shredding
+rooms on the cubes left in them, and keeps a worker that reaches into a
+shredder on its square until the shredder has it.  Every queued program
+was measured again, and four entries move.  The Year 15 community six
+now wins 76% of plain runs and the Year 30 probabilistic four 76% on
+both screens; yifeixuer's Year 40 program reads 3 s slower than the
+incumbent, which the model now reads at its live 36; the Year 30
+alternate five still reads about 8 s faster than the size-5 row plain,
+but slower shuffled.  A give to a worker, or a take from one, meets its
+partner on a tick that depends on the order the two take their turns,
+which the shuffled screen redraws every frame and the game never does,
+so a program that hands cubes between workers can lose far more runs
+shuffled than plain: the Year 15 six wins about 45% there (see
+CLAUDE.md's jitter rule).
+
+**Model re-measured for the trade (2026-10-28):** a walker in the model
+now trades places with a worker standing idle at its pin's stop, as in
+the game, and pushes a worker aside from the tick its program reaches
+its end.  Every queued program was measured again, and two entries move,
+by little: the Year 30 probabilistic four wins 154/200 plain and 151/200
+shuffled (301/400 on both screens), and yifeixuer's Year 40 program runs
+a frame faster, still 3 s slower than the incumbent by the game's rule.
+The Year 15 community six keeps its figures.
+
+**Model re-measured for the approach square (2026-10-31):** a giver or
+taker walking up to its partner in the model now heads, stride by
+stride, for the floor square beside the partner nearest it, whoever
+stands there, as the game does.  It waits for a worker it cannot push
+aside, where it used to walk round to another square, and a worker
+waiting there on the same partner holds all three until a fourth
+worker's walk trades squares with the walker.  Every queued program was
+measured again, and two entries move: the Year 30 probabilistic four
+wins 131/200 plain and 130/200 shuffled (250/400 and 243/400 over 400
+runs), and the Year 15 community six 142/200 plain and 93/200 shuffled
+(730/1000 and 185/400).  On the game's own code, on the real levels, the
+walk takes the new square wherever the old and new walks part, 20 times
+in 20, and stands still in the same shapes.  Both programs stay above
+the floor and keep their places in the list.
+
+**Model re-measured for the look (2026-11-01):** a take aimed by direction
+that finds a printer in the model now looks at its squares first and
+walks to the printer's front only once the look is over, as the game
+does; it used to set off at once and pay what was left of the look on
+arrival.  Every queued program was measured again, and one entry moves:
+the Year 30 probabilistic four wins 119/200 plain and 125/200 shuffled
+(238/400 and 243/400 over 400 runs).  The fall over 200 runs is the
+seeds, not the change: over 2,000 runs it wins 1,262 plain, against
+1,273 before.  On the game's own code, on the real levels, each of the
+222 printer takes by direction in its runs of eight published programs
+ends its look 33 ticks after it came up, before the worker moves.  The
+four stays above the floor and keeps its place in the list.
+
+**Model re-measured for the list draw (2026-11-02):** a step naming several
+directions in the model now picks its square at random as the game
+does, passing over a square with a body or a claim on it, and gives way
+to a walker it blocks while it waits, keeping the square it picked; a
+step at a remembered thing gives way too once it has set out; and the
+model draws the game's random numbers for a look aimed by several
+directions, and twice at a printer's serve, as the game does.  Every
+queued program was measured again, and four entries above the parked
+long shots move.  The Year 15 community six wins 146/200 plain and
+77/200 shuffled (698/1000 and 165/400), 68.5% of 8,000 plain runs
+against 74.3% before; the Year 30 probabilistic four 115/200 and
+123/200 (240/400 and 215/400; 1,198/2,000 plain against 1,262);
+yifeixuer's Year 40 program now reads level with the incumbent, 36 s by
+the game's rule; and the Year 30 alternate five reads slower than the
+size-5 row over 200 worlds on both screens but faster over 1,000.  On
+the game's own code, on the real levels, the model now follows all four
+runs of the Year 15 six tick for tick, every square it draws included,
+and the three whole runs of the Year 30 four for 1,617 to 9,527 ticks.
+No entry falls below the floor, and the order stands.  Four parked long
+shots move a little.
+
+**Model re-measured for the bodies' paths (2026-11-03):** a worker's
+body in the model now takes the game's path through a stride.  A
+direction step that swings round a floor cube curves out through the
+game's points, and one rising diagonally onto a cube climbs through the
+square straight above the one it leaves; a walk along a route steers
+each stride's body through its points and leaves it short of a square's
+centre where a stride ends in the middle of the route, walking it on to
+the centre while the next stride is refused; and a `foreachdir` look
+finds whoever stood on its square as the game's tick began.  Every
+queued program was measured again, and six entries above the parked long
+shots move, by little.  The Year 15 community six wins 147/200 plain and
+76/200 shuffled (691/1000 and 162/400), 68.8% of 8,000 plain runs
+against 68.5%; the Year 30 probabilistic four 125/200 and 106/200
+(249/400 and 208/400), 60.1% of 8,000 plain runs as before but 2,065 of
+4,000 shuffled against 2,194, and about 1 run in 70 now crashes (see its
+warning); the Year 38 speed tie-break wins 989/1000, and its fallback
+and the incumbent 997/1000, from 992 and 998; the Year 40 incumbent now
+runs a frame faster than yifeixuer's program, both still 36 s by the
+game's rule; the Year 38 community six-seven averages 438 frames, from
+437; and the Year 30 alternate five reads 4 s faster than the size-5 row
+over 1,000 plain worlds and level with it shuffled.  Every rate and
+average over 200 to 1,000 runs moves within noise.  On the game's own
+code, on the real levels, the model still follows all four runs of the
+Year 15 six tick for tick, and the three whole runs of the Year 30 four
+now for 1,617 to 19,923 ticks.  No entry falls below the floor, and the
+order stands.  One parked long shot moves a little.
+
+**Model re-measured for the walks' timing (2026-11-06):** the model now
+times a worker's walks as the game does.  A walk along a route that ends
+short of its last square's centre leaves the next walk a tick late; a
+step at a remembered worker that ends beside it once its stride is
+refused, and an errand given up where it stands, forget the refused
+stride, so the worker stands and walkers go round it; every item command
+that walks to its thing sets out a tick after it comes up, and a feed
+hands its cube to the shredder a tick or two sooner; a worker that lands
+from a direction step, or from a step at a remembered thing on its
+walk's last square, stands on its square to the other workers' routes
+from the tick it lands, unless another direction step comes next; and a
+walk refused while its body stands short of its square's centre walks
+the body on to the centre first, claiming its next square only once the
+body is there.  Every queued program was measured again, and six entries
+above the parked long shots move.  The Year 15 community six wins
+146/200 plain and 75/200 shuffled (691/1000 and 160/400), 68.8% of 8,000
+plain runs as before; the Year 30 probabilistic four 120/200 and 106/200
+(228/400 and 214/400), 58.4% of 8,000 plain runs against 60.1%, and
+about 1 run in 53 now crashes, against 1 in 70 (see its warning); the
+Year 38 speed tie-break wins 988/1000 plain and 989 shuffled, and its
+fallback and the incumbent 997/1000 as before; yifeixuer's Year 40
+program runs 2,298 frames and wins 223/1000 shuffled, from 263, while
+the incumbent runs 2,295, as on the game's own code, both still 36 s by
+the game's rule; the Year 38 community six-seven averages 437 frames,
+from 438; and the Year 30 alternate five now reads faster than the
+size-5 row on both screens over 200 and over 1,000 worlds, within noise.
+Every other rate and average over 200 to 1,000 runs moves within noise.
+The model now reads the Year 39 diagonal stack slower than its
+incumbent, as the game showed (see the speed note above).  On the game's
+own code, on the real levels, the model now follows all three whole runs
+of the Year 30 four and the Year 40 incumbent's run to their ends, and
+matches every worker's hands in the four runs of the Year 15 six too.
+No entry falls below the floor, and the order stands.  Two parked long
+shots move a little.
+
+**Model re-measured for the first stride and the bodies' reads
+(2026-11-09):** the model now follows six more of the game's rules.  A
+shredder counts a cube as its blades take it in, 20 ticks after the
+hand-over, and a room graded on how many cubes its shredders took is won
+then; a walker asks for its next square only with its first stride, so a
+walk taken up and not yet set out trades places with nobody and gives
+way to nobody, and chooses its first square as it sets out; a walker's
+fall into a hole begins as its body nears the hole's middle, two ticks
+before a straight stride into it ends, and frees its squares then; a
+step at a remembered worker looks for that worker where its body is;
+`nearest worker` measures every worker's body where it is, as the bodies
+stand at the reader's turn in the tick it takes the command up; and a
+calc that divides by zero kills its worker 79 ticks after it is taken
+up, the worker staying in the room while it dies.  Every queued program
+was measured again, and seven entries above the parked long shots move.
+The Year 38 speed tie-break wins 994/1000 plain and 995 shuffled at 617
+frames, and its fallback and the incumbent 997/1000 at 627 to 628, still
+9 s against 10; the Year 59 tie-break runs 444 frames against its
+incumbent's 429, 7 s against 6 by the game's rule, the incumbent at its
+live 6, so the model now reads it a second slower, and it leaves the
+queue (CLAUDE.md's speed rule; see REJECTED_APPROACHES.md); the Year 58
+list merge and its incumbent run 187 frames, 2 s by the game's rule, the
+record's live speed, and both win 844/1000 shuffled, the same runs, from
+1000; yifeixuer's Year 40 program runs 2,311 frames, where its last cube
+lands on the game's own code, 16 frames behind the incumbent, both still
+36 s by the game's rule; the Year 38 community six-seven wins 670/1000
+at 439 frames; the Year 30 probabilistic four 117/200 plain and 106/200
+shuffled (228/400 and 219/400), 58.3% of 8,000 plain runs against 58.4%,
+and still about 1 run in 53 crashes (see its warning); and the Year 30
+alternate five still reads faster than the size-5 row on both screens
+over 200 and over 1,000 worlds, now by 1 to 12 seconds, within noise.
+The Year 15 community six keeps its figures.  On the game's own code, on
+the real levels, the model still follows all three whole runs of the
+Year 30 four, the Year 40 incumbent's run and the four runs of the Year
+15 six to their ends, and now the Year 59 speed record's run too.  No
+entry falls below the floor, and the order of the rest stands.  Three
+parked long shots move: the Year 44 four and three a few runs in 1,000,
+and the Year 68 ladder's incumbent, which the model now wins every plain
+run at its live 16 s.
+
+**Model re-measured for the trades, the walk-ups and the glances
+(2026-11-13):** the model now follows thirteen more of the game's rules.
+A walker with a route that a swap, a give-way or a rotation moves
+strides as on a walk of its own, from where its body stands, and lands
+as after a stride of its own, settling a tick before it acts again and
+still wanting the square it was bound for; the walker whose step closes
+a swap or a rotation sets off on that tick, whatever it was doing, and
+the others on their next turns; a printer serves every sheet it is asked
+for, in a room graded on what its shredders took too; a step at a
+remembered thing is over on the tick its walk lands where it finds its
+thing; a step that gives way round a floor cube, its own square still to
+walk on to, lands at the last point before the centre and walks on from
+there; a direction stride's points are laid from the square the worker
+held as it set out; a give's or a take's walk up to its partner heads
+for the floor square beside the partner nearest the walker's body, asks
+for its first square only as it sets out, and stands to the other
+workers' routes from the tick it lands; a `foreachdir` glance at a
+square where a worker stands with no cube names the worker, and a glance
+reads its square's floor a tick sooner, so it still finds a cube that a
+worker earlier in the turn lifts as the glance is taken up; and a memory
+slot reads a cube's number wherever the cube is, in a falling worker's
+hands or in the air between two workers.  Every queued program was
+measured again, and two entries above the parked long shots move, both
+on Year 30 and both within noise.  The probabilistic four wins 111/200
+plain and 120/200 shuffled (223/400 and 232/400), 58.4% of 8,000 plain
+runs against 58.3%, and about 1 run in 58 crashes, against 1 in 53 (see
+its warning); and the alternate five still reads faster than the size-5
+row on both screens over 200 and over 1,000 worlds, now by 2 to 15
+seconds.  Every other entry keeps its figures as quoted: the Year 15
+nearest loop five runs 994 frames, from 992, still about 15 s, and the
+Year 38 speed tie-break loses one run more in 2,000 on each screen,
+neither in its first 1,000.  On the game's own code, on the real levels,
+the model still follows all three whole runs of the Year 30 four, the
+Year 40 incumbent's run and the four runs of the Year 15 six to their
+ends, and now the Year 30 speed record's run, the Year 59 size record's
+and the Year 50 size record's too.  No entry falls below the floor, and
+the order stands.  No parked long shot moves.
+
+**Model re-measured for the take-up tick, the machines and the rooms'
+goals (2026-12-03):** the model now follows over twenty more of the
+game's rules.  A walk whose last stride stops short of its square's
+centre leaves the body resting there until its worker next walks:
+`nearest` measures from that body, for a cube, a wall, a hole or a
+machine as for a worker, and a cube thrown between two workers flies 8
+ticks, not 18, when their bodies stand at different heights.  An item
+command looks at the floor on the tick the game takes it up, in its
+worker's own turn, so a cube that a worker later in the turn lifts or
+sets down on that tick is still as it was; and a pickup aimed by
+direction is bound to the cube its look found: it waits while another
+worker holds that cube, and where the cube comes down on another square
+it is over with empty hands, and no pickup lifts that cube again.  A
+worker falling into a hole is still seen on the tick its fall begins,
+and its fall ends in its own turn; a calc reads its operands as it is
+taken up; and a command reached behind a `foreachdir` header's wait is
+taken up at once, an item command settling there what it is aimed at.  A
+give at a remembered worker that has left the room waits for good, and a
+take at a memory slot that names only a cube is the error bubble as it
+comes up.  A worker that tries to lift a printer or a shredder is found
+by nothing that looks at its square once it is at work on the machine; a
+cube handed to a shredder stays in the slot that remembers it through
+its 20-tick flight, and a step at that slot goes after it; and a step
+that names only the worker's own square takes no time.  On Cubical
+Communication a fed shredder is busy for 81 ticks; Budget Brigade 2's
+printer serves its fixed sheet, a 50, once a run; Uniquely Disposed
+judges a give as it is taken up and is won 82 ticks after the last
+hand-over; and on Biometric Access and Identify Yourselves a worker's
+explosion no longer ends the run.  Welcome, Transport Squad, Intro to
+Shredding and Number Royale want every worker still in the room to have
+finished its program, a worker counting as finished from the tick the
+game takes its `end` up; Collation Station is won once its line has
+stood for more than two seconds, or when every worker still in the room
+has finished; and Automated Pleasantries is won on the tick the last
+greeting is heard, each worker's first word at least half a second after
+its western neighbour's.  Every queued program was measured again, and
+four entries above the parked long shots move.  The Year 30
+probabilistic four still wins 111/200 plain and 120/200 shuffled
+(226/400 and 232/400), 58.6% of 8,000 plain runs against 58.4%, within
+noise, and still about 1 run in 58 crashes (see its warning); the
+alternate five still reads faster than the size-5 row on both screens
+over 200 and over 1,000 worlds, now by 1 to 15 seconds; the Year 29
+tie-break and its incumbent each make one item action more, 141, in the
+same frames; and the Year 66 tie-break wins 184 shuffled runs in 1,000,
+from 340, beside its incumbent's 185, from 358, both still winning every
+plain run: a drop or a pickup that comes up on the tick another worker
+lifts or sets down the cube on its square is now settled in its own
+worker's turn, as in the game, and the shuffled screen deals the turns
+afresh every frame.  Every other entry keeps its figures as quoted.
+Among the published rows, the model now wins the Year 43 speed row every
+plain run at 1,302 frames, its live 20 s, where it won none, and it
+reads the Year 02, Year 03, Year 07 size and Year 47 speed rows at their
+live 1, 2, 15 and 6 s, where it read 0, 1, 14 and 7.  And the
+Solutions50+ Year 62 size program wins 92.4% of 4,000 plain runs, from
+97.5%: a pickup takes its cube where another worker has just set it
+down, and a later pickup at that cube waits to the clock.  On the game's
+own code, on the real levels, the model still follows all three whole
+runs of the Year 30 four and the four runs of the Year 15 six to their
+ends, and now the whole run of the 241-command program that held the
+Year 43 speed row until 2026-11-22, the runs of the two that held Year
+26's rows, and eight runs of the two Year 62 size programs through that
+pickup, a refused drop or a ring of workers waiting on one another,
+three of them to the game's own 1,400 s, where the sort is still
+unfinished.  No entry falls below the floor, and the order stands.  No
+parked long shot moves in a figure its entry quotes.
+
+**Model re-measured for the errand's walk, the two rooms' wait and the
+pasted numbers (2026-12-12):** the model now follows ten more of the
+game's rules.  A pickup aimed at a remembered cube asks after that cube
+on every tick of its walk, in its worker's own turn: when another worker
+lifts the cube first, a slot that `nearest` filled looks again at once,
+and the walk turns to the next cube or stops where its body is, while a
+slot that still names the cube walks its stride out and gives up there.
+A worker left with its claim on a square its body does not stand on acts
+from where its body is, and its next walk takes the body to the claimed
+square first.  On Reverse Line and Understaffed Sorting a condition that
+compares a direction with a kind of thing waits while a worker is
+walking into the square it looks at, or while the worker on it is in the
+middle of a drop or of a condition of its own.  A worker whose command
+is over, with a direction step next, counts as under way to the others'
+routes, which no longer go round it.  A walker that a trade sent off its
+way keeps wanting the square it was refused and claims it once nobody
+holds it.  A last command that is over as it is taken up holds its
+worker two ticks before a walker may push it aside.  `nearest worker`
+measures a printer's customer where its body leans into the printer.
+Two memory slots that both hold things are compared by what they hold,
+so a memory of a worker standing on a cube equals a memory of that
+worker alone.  On Goodbye Humans a worker whose fall begins after the
+goodbye is delivered still counts as standing.  On Biometric Access a
+shredder killed by another worker's cube is out of sight from the 71st
+tick after the hand-over, and a give or a take at it fails or waits for
+good.  And a pasted number above 255 is kept as one byte (300 reads as
+44), a number pasted on a condition's left reads 0 against a number, and
+words between an assignment's target and its `=` are skipped.  Every
+queued program was measured again, and seven entries above the parked
+long shots move in a figure they quote.  The Year 30 probabilistic four
+wins 114/200 plain, from 111, and 120/200 shuffled as before (231/400
+and 228/400), 58.5% of 8,000 plain runs against 58.6%, within noise, and
+still about 1 run in 58 crashes (see its warning); the alternate five
+now reads level with the size-5 row over 1,000 plain worlds, 0.6 seconds
+slower where it read 3 faster, and still faster on the other three
+screens, all within noise; the Year 38 tie-break, its fallbacks and its
+record move in the third decimal of their mean seconds, the two newer
+trims by one shuffled win as well; the Year 42 tie-break and its record
+each run a little over a tenth of a second longer on average, the trim
+still 0.07 s sooner on the plain screen; the Year 29 tie-break's
+incumbent averages 55.2 s shuffled, from 55.1; the Year 30 speed
+tie-break's fallback at 216 wins 780 shuffled runs in 1,000, from 777;
+and the smaller trim named in the Year 68 entry, which the game's own
+code refuses, is now lost by the model too.  Every other entry keeps its
+figures as quoted.  Among the published rows, the model now reads the
+Year 20 size row at its live 11 s, where it read 15, and the Year 25
+size row at its live 139, where it read 138.  On the game's own code, on
+the real levels, the model now follows to their ends the whole runs of
+the Year 20, Year 25 and Year 29 size records, 731, 8,714 and 3,780
+ticks, and of the Year 25 speed record; five runs of the Year 42 speed
+record and three of its queued tie-break, each begun on the cube numbers
+of one world, end on the model's tick, seven of the eight followed
+square for square; and a whole run of the Year 60 size record, 36,519
+ticks, is followed through 273 waits.  That last run also shows a gap
+the model still has: it counts Understaffed Sorting's row as sorted
+while a cube is still in a worker's hands or lies outside the row, 880
+ticks before the game does on that run, so its seconds for Year 60
+programs may read early (see the caution in the Year 60 tie-break).  And
+the Year 29 trim that failed live with one worker left holding a cube
+(Y29 size 182 in REJECTED_APPROACHES.md), which the model used to win
+every plain run, it now loses every plain run the same way.  No entry
+falls below the floor, and the order stands.  No parked long shot moves
+in a figure its entry quotes.
+
+**Rows taken from another table (2026-11-22):** twenty-two rows of the
+record table now carry programs from the abfipes12 table, whose times
+are read from the game to the tick, and three entries leave this queue
+with them.  The Year 09 tie-break at size 14 is settled: that table
+lists this very program, its labels renamed, at 3.68 s, so it is the
+Year 09 speed row now.  The Year 58 list merge at 102 and the parked
+Year 68 ladder at 170 and 171 are overtaken by rows of 99 and 153
+commands (see REJECTED_APPROACHES.md).  Yifeixuer's Year 40 program now
+stands against a 126-command row.
+
+**Search resumed (2026-11-22):** a scan for speed rows at fewer commands
+runs again.  It trims each published speed program, one or two commands
+at a time, and keeps what the model runs in the same shown second,
+world for world, with the same item count and no worse shuffled.  Its
+first entry is the Year 21 tie-break at size 40 below; the Year 29
+tie-break at size 199 and the Year 58 and Year 40 ones followed on
+2026-11-23, the Year 59, Year 30 and Year 66 ones on 2026-11-24.
+Where a level's runs do not vary, a candidate is also run on the
+game's own code; the entries say where that has been done, and Year
+38's and Year 66's rest on the model alone.  On 2026-12-03 the scan ran
+again on the re-measured model, wider (any two commands, three in a
+short program), and found no further trim.  Since 2026-12-04 a second
+search rewrites the programs of the levels whose runs do not vary
+(a test changed, two branches joined, a command moved) and keeps what
+the model runs in the incumbent's frames or fewer; it led to the
+Year 59 tie-break.  Since 2026-12-05 the scan itself joins tests (two
+branches under one `or`, a nested pair under one `and`), and the Year
+59 tie-break at 124 is its first result.  The Year 30 tie-break at 214
+came from the second search the same day: a flag that the record sets
+and tests later gives way to a direct look.  The scan also had a blind
+spot until that day: of each level's trims it verified only the three
+smallest, so a sound trim behind three unsound ones was never looked
+at, and the "no further trim" of 2026-12-03 was wrong.  With that fixed
+it found the seven entries from Year 36 to Year 62 below, the newer of
+the two Year 38 trims and the Year 68 tie-break at 150.  The first
+eight are on levels whose runs vary, so they rest on the model alone
+(Year 68's runs do not vary, and its entry has the counts of the
+game's own code); where an entry says "measured, not derived", the
+record does run what is removed, and the claim is only that 1000 plain
+and 1000 shuffled worlds end as before.  The second search's pass
+over every level, the same day, gave three more: the Year 30 tie-break
+went from 214 to 213, and the Year 41 and Year 61 entries are new.  In
+each a worker looks at the board where the record had it remember an
+answer, and every worker still runs the record's commands in the
+record's order.  On 2026-12-13 both searches ran again on the model
+re-measured the day before.  The second search found what it had found
+before, and so did the scan on every level but two.  On Year 68 its
+smallest sound trim is now the 150 queued below: the smaller one that
+the game's own code refuses is no longer won by the model.  On Year 42
+it ended on trims of 122 to 130 commands whose item counts lie a few
+tenths above the record's, which its own rule does not pass; measured
+further, those tried lose a world in a thousand or so, or run slower
+than the record.  Read by hand they led further: most of what the
+record's walk north works out is read by one test only, and the Year
+42 entry is now a 115 for the record's 145, with fallbacks at 130 and
+139, each winning every one of 10,000 worlds and run on the game's own
+code on the cube numbers of five.  The 140 queued on 2026-12-05 gave
+way to them (see REJECTED_APPROACHES.md).
+
+**Runs on the game's own code for the levels whose runs vary
+(2026-12-15):** the entries of Years 36, 37, 38, 52, 55 and 62 no longer
+rest on the model alone.  Each record and each queued trim was run on
+the game's own code in five worlds, each run begun on one world's cube
+numbers.  Every program completes in every world, and the model counts
+the game's ticks on every run but in Year 38's room, which it calls won
+20 ticks early (see that entry).  Each pair was also measured over 5000
+plain and 5000 shuffled worlds, where 1000 and 1000 had hidden or
+understated the worlds some trims lose; the entries give the new figures
+and say which worlds those are.  Two entries changed their programs.
+Year 36 leads with a 176 made by hand from the scan's results, with
+fallbacks at 179 and 182; the 176 adds one look whose answer was read
+from the game's own code before it was queued.  Year 38 leads with a 134
+and a fallback at 135: the 123 and the 125 queued on 2026-12-05 win
+97.8% and 98.4% of their plain worlds, under the README's 99% for the
+main table, and stay in the entry marked so; the 140 and the 141 gave
+way to the new pair (see REJECTED_APPROACHES.md).  Year 60's entry got
+its runs on the game's own code later the same day: the record and the
+trim complete in five worlds each, the trim two to six ticks sooner, and
+the game counts the row sorted 54 to 217 ticks after the model does
+(see its caution).  The rooms of Years 61, 66 and 67, which gave no
+verdict on the game's own code here, run there since the same day: the
+Year 61 and Year 66 tie-breaks complete on the model's ticks, beside
+records that complete on their published ones (see the entries), and
+the five parked Year 67 files do not complete.
+
+**Year 67 speed row taken from another table (2026-12-15):** the record
+table's Year 67 speed row is now the abfipes12 table's 221-command
+program, motlin and commonnickname's, timed there at 40.608 s.  On the
+game's own code here it completes after 2,538 ticks, that very time, a
+second under the 41 s of the 210-command row it replaces.  The parked
+Year 67 ladder at 205 to 209 was cut from that 210-command program to
+keep its 41 s, so it can take no row any more, and on the game's own
+code none of its rungs completes.  It leaves the queue with its five
+files (see REJECTED_APPROACHES.md).
+
+## Entries with their readings through every model update
+
+These four entries were shortened in the queue on 2026-12-22.  This is how
+they read until then.
+
+### Year 40 - Printing Etiquette 2 - yifeixuer's speed program at size 93
+
+- **Paste-ready program:** [SolutionsToTry/Year 40 - Printing Etiquette 2 - yifeixuer speed at size 93.txt](<SolutionsToTry/Year 40 - Printing Etiquette 2 - yifeixuer speed at size 93.txt>)
+- Goal: match the speed record of 36 at size **93**, against the
+  incumbent's 126 (176 until 2026-11-22).
+- Source: yifeixuer's Steam post "Year 40 36s" of 2018-10-06
+  ([thread](https://steamcommunity.com/app/792100/discussions/0/1728711392737304334/)),
+  from game version 2145.  The same day commonnickname withdrew the
+  176-command edit (upstream pull request #92) in its favour: "Solution
+  by yifeixuer looks much better and he got it first."  It never reached
+  either repository.
+- Emulator evidence: until 2026-10-18 the model lost it every run.  With
+  the second review's fixes (2026-10-23) it wins 1000/1000 plain at 2,478
+  frames, 39 s by the game's rule, but only 262/1000 shuffled, while the
+  incumbent wins 1000/1000 on both screens at 2,322 frames (37 s; live
+  36).  So the model reads it about 2 s slower and far more fragile, and
+  under the speed rule a candidate of our own would be dropped.  With the
+  printer's serve timed as the game's (2026-10-26) it runs 2,457 frames,
+  still 39 s, and wins 263/1000 shuffled, while the incumbent runs 2,302
+  frames, 36 s, its live speed, and wins every run on both screens: 3 s
+  slower by the game's rule.  With walkers trading places with a worker
+  idle at its pin's stop (2026-10-28) it runs 2,456 frames, still 39 s,
+  and still wins 263/1000 shuffled.  With steps at a remembered thing
+  giving way once they have set out, as the game's do (2026-11-02), it
+  runs 2,292 frames, 36 s by the game's rule, against the incumbent's
+  2,302 frames, also 36 s, and still wins 263/1000 shuffled; on the
+  game's own code its last cube lands at about frame 2,311 (36.98 s).
+  With the bodies following the game's paths (2026-11-03) it still runs
+  2,292 frames and wins 263/1000 shuffled, while the incumbent now runs
+  2,291 frames, its walkers refused in the middle of a route walking on
+  toward their squares' centres as the game's do: a frame faster than
+  this program, both 36 s by the game's rule.  With the walks timed as
+  the game's (2026-11-06) it runs 2,298 frames and wins 223/1000
+  shuffled, its errands now setting out a tick after they come up, while
+  the incumbent runs 2,295 frames, as its run on the game's own code
+  does, which the model now follows to the end: 3 frames faster than
+  this program, both 36 s by the game's rule.  With the first stride and
+  the bodies' reads as the game's (2026-11-09) it runs 2,311 frames, the
+  frame its last cube lands at on the game's own code, and still wins
+  223/1000 shuffled, while the incumbent still runs 2,295 frames: 16
+  frames faster than this program, both 36 s by the game's rule.  Since
+  2026-11-22 the table's row is a 126-command program (commonnickname
+  and senegrom's, timed at 36.672 s in the game by the table it comes
+  from): the model runs it in 2,292 frames, that very time, and wins
+  every run on both screens, 19 frames faster than this program, both
+  36 s by the game's rule.  It stays queued at the maintainer's request
+  as the live test of the 36 s its author reported.
+- Suggested live test: run the incumbent once as the control, then this
+  program a few times; capture the completion panel, the displayed speed
+  and the editor size.  A completion at 36 s or faster takes the speed
+  row at size 93.
+- Result: _not yet tested in the game_.
+
+### Year 15 - Shred Lines - community size 6 📋
+
+- **Paste-ready program:** [SolutionsToTry/Year 15 - Shred Lines - community size 6.txt](<SolutionsToTry/Year 15 - Shred Lines - community size 6.txt>)
+- Goal: locally confirm abfipes12's public size-6 program, imported to
+  Solutions50+ below our size-8 main row (found in the 2026-08-17 source
+  audit; it was never in our tables).
+- Public evidence: abfipes12 reports 16/25 real-game wins (64%) at about
+  950 seconds.  Those wins were the anchor for the Year 15 machine
+  rules, settled in the game on 2026-09-06: a step aimed at a shredder
+  is a fence (the worker stays put), and an empty-handed give at a
+  shredder hands the worker over.  Our own Year 15 four and five, which
+  relied on the old model, failed live that day and are archived in
+  REJECTED_APPROACHES.md; this six is now the level's smallest published
+  program.
+- Measured here under the machine rules: **82.5%** at the live cap
+  (95.5% before them), about 54,600 frames; re-measured 2026-10-18 at
+  163/200 plain and 175/200 shuffled, and again after the same day's
+  review corrections at 162/200 plain and 165/200 shuffled, about 58,600
+  frames.  With the second review's fixes (2026-10-23) it wins **134/200
+  plain and 146/200 shuffled**, about 61,500 frames, near the public 64%;
+  a completion is kept on about 61% of attempts.  Three of the review's
+  corrections each cost it some runs: the directional `if` reading its
+  squares later, the look a give aimed by direction pays first, and
+  lists finding workers where their bodies are.  With the game's hand-off
+  (2026-10-26) it wins **152/200 plain** (756/1000), about 62,300 frames,
+  a completion kept on about 75% of attempts, but only **91/200
+  shuffled** (180/400; kept on about 9%): when its `giveto s` finds a
+  worker below, the two meet on a tick that depends on the order they
+  take their turns, which the shuffled screen redraws every frame and
+  the game never does.  With givers heading for the square beside the
+  receiver nearest them (2026-10-31) it wins **142/200 plain** (730/1000),
+  about 61,800 frames, a completion kept on about 69% of attempts (72%
+  over 1000 runs), and **93/200 shuffled** (185/400; kept on about 10%).
+  With its step drawing its square as the game does (2026-11-02) it wins
+  **146/200 plain** (698/1000), about 61,600 frames, a completion kept on
+  about 72% of attempts (67% over 1000 runs), and **77/200 shuffled**
+  (165/400; kept on about 2%).  The rise over 200 runs is the seeds: over
+  8,000 runs it wins 68.5%, against 74.3% before, more of its workers fed
+  to the shredders on the way.  On the game's own code, on the real
+  level, the model now follows all four of the game's runs of this
+  program tick for tick.  With the bodies following the game's paths
+  (2026-11-03) it wins **147/200 plain** (691/1000), about 61,900
+  frames, a completion kept on about 72% of attempts (65% over 1000
+  runs), and **76/200 shuffled** (162/400; kept on about 2%), within
+  noise of the figures before: over 8,000 plain runs it wins 68.8%,
+  against 68.5%.  On the game's own code the model still follows the
+  game's four runs of this program tick for tick.  With the walks timed
+  as the game's (2026-11-06) it wins **146/200 plain** (691/1000), about
+  61,900 frames, a completion kept on about 72% of attempts (65% over
+  1000 runs), and **75/200 shuffled** (160/400; kept on about 2%),
+  within noise: over 8,000 plain runs it wins 68.8%, as before.  On the
+  game's own code the model now matches every worker's hands in those
+  four runs too, where a feed used to let its cube go a tick or two
+  late.
+- Mechanism: a random seven-direction walk with a guarded pickup/give; the
+  give lands on the south shredder row.  No `myitem` anywhere, so the
+  refuted Year 15 gated-form class does not apply.
+- Expected editor size: **6**; paste-only (multi-direction random step).
+- The Solutions50+ row already rests on the public evidence, so a local
+  confirmation is optional — after the size candidates above.  A
+  mutation search for a five under the machine rules found nothing.
+- Result: _not tested locally; the row stands on public evidence_.
+
+### Year 30 - Fill the Floor - probabilistic size 4 📋
+
+- **Paste-ready program:** [SolutionsToTry/Year 30 - Fill the Floor - probabilistic size 4.txt](<SolutionsToTry/Year 30 - Fill the Floor - probabilistic size 4.txt>)
+- Goal: live-confirm the size-4 Solutions50+ row (already published at
+  ~1211) below the size-5 main entry.
+- The eight-sided four that superseded it on 2026-09-14 was withdrawn on
+  2026-10-18 (see REJECTED_APPROACHES.md: never paste it), so this is the
+  Year 30 four to run.
+- Machine-reach note: this program takes from printers diagonally
+  (`takefrom nw,sw,ne`), and its 15/25 public wins show that a diagonal
+  printer take is safe.  Year 21's givers died for another reason: their
+  diagonal shredder give walked them onto the shredder's front, where
+  their next `takefrom s` named the shredder.
+- Public evidence: abfipes12 and martinez8859 report 15/25 wins (60%).
+- Current emulator evidence: 114/200 plain and 120/200 shuffled
+  (2026-12-12, with a worker whose direction step is due counted as
+  under way by the others' routes, as in the game; 231/400 and 228/400
+  over 400 runs; 111/200 and 120/200 on 2026-12-03, with a sheet thrown
+  to or from a worker resting where its walk stopped short flying 8
+  ticks for 18, as in the game, 226/400 and 232/400 over 400 runs;
+  111/200 and 120/200 on 2026-11-13, with walkers that trade places
+  striding and landing as the game's do, 223/400 and 232/400 over 400
+  runs; 117/200 and 106/200 on 2026-11-09, with the first stride and the
+  bodies' reads as the game's, 228/400 and 219/400 over 400 runs;
+  120/200 and 106/200 on 2026-11-06, with the walks timed as the game's,
+  228/400 and 214/400 over 400 runs; 125/200 and 106/200 on 2026-11-03,
+  with the bodies following the game's paths, 249/400 and 208/400 over
+  400 runs; 115/200 and 123/200 on 2026-11-02, with its step drawing its
+  square as the game does and giving way while it waits, 240/400 and
+  215/400 over 400 runs; 119/200 and 125/200 on 2026-11-01, with a take
+  by direction at a printer looking before it walks to the front,
+  238/400 and 243/400 over 400 runs; 131/200 and 130/200 on 2026-10-31,
+  with takers heading for the square beside the partner nearest them and
+  waiting for it, 250/400 and 243/400 over 400 runs; 154/200 and 151/200
+  on 2026-10-28, with walkers trading places with a worker its take has
+  pinned, 301/400 on both screens over 400 runs; 152/200 and 152/200 on
+  2026-10-26, with the game's hand-off: its take also takes sheets from
+  other workers' hands, 301/400 and 309/400 over 400 runs; 146/200 and
+  133/200 on 2026-10-23, 147/200 and 149/200 on 2026-10-18, 618/1000 and
+  616/1000 on 2026-09-14), a completion kept on about 36% of attempts
+  (38% over 400 runs).  Over 2,000 runs the program wins 1,186 plain,
+  against 1,180 before (1,179 before 2026-12-03, 1,178 before
+  2026-11-13, 1,176 before 2026-11-09, 1,216 before 2026-11-06 and 1,262
+  before 2026-11-02), a completion kept on about 42% of attempts, and
+  58.5% of 8,000 runs, against 58.6%, within noise: the routes that now
+  pass a worker whose step is due deal some of its long runs afresh, 62
+  of the 8,000 lost and 60 gained, and it loses them in the kinds it
+  lost before.  That 58.6% stood against 58.4% on 2026-12-03, when the
+  shorter flights dealt some of its long runs afresh, 28 of the 8,000
+  lost and 41 gained; the 58.4% against 58.3% on 2026-11-13, when the
+  trades dealt its long runs afresh, 555 of the 8,000 lost and 565
+  gained, and the 58.3% against 58.4% on 2026-11-09, within noise each
+  time; that 58.4% fell from 60.1% on 2026-11-06: more of its runs end
+  in a standstill the game's own code shows on the real level too, a
+  worker walking up to its partner bound for a square held by a worker
+  waiting in its own take on that partner, and more of them crash
+  (below).  The 60.1% fell from 64.3% on 2026-11-02, more of its runs
+  ending with a worker on its step, holding a cube, waiting for a square
+  that a worker waiting in its own take on it holds, a standstill the
+  game's own code shows on the real level too.  Shuffled it wins 2,108
+  of 4,000 runs, against 2,127, 39 lost and 20 gained, which a second
+  4,000 did not repeat (2,135 against 2,128): 4,243 of 8,000 against
+  4,255, within noise (2,127 against 2,125 on 2026-12-03, 2,125 before
+  2026-11-13 too, 2,110 before 2026-11-09, 2,065 before 2026-11-06 and
+  2,194 before 2026-11-03).  Winning runs average about 1,171 s (1,156 s
+  over 400), so they often finish only just before the game deadline.
+- **Crash warning (2026-10-31, re-measured 2026-12-12), not tested by
+  the maintainer:** a walker on a rising diagonal onto a cube passes
+  through a third square for about ten ticks, so one square can hold two
+  bodies, and this program's `takefrom nw,sw,ne` can then reach six
+  things with no printer among the first five.  On the game's own code,
+  on the real level, that overruns the list at the take's first tick,
+  which would end the game.  This has not been run in the real game, and
+  what a crash would do to the save is unknown.  How often it happens is
+  a model figure: with a worker whose direction step is due counted as
+  under way by the others' routes (2026-12-12) it crashes 138 of 8,000
+  plain runs, about 1 in 58, as before, 137 of them the runs that
+  crashed before, and 58 of 4,000 shuffled, as before, 56 of them the
+  same runs, so about one attempt in four or five over the visible run
+  and its 25 rounds.  The rates above count those runs as lost, but the
+  kept figures do not allow for a crash ending the attempt.  (On
+  2026-10-31 a model whose bodies followed the game's swing forecast
+  about 1 run in 65, while the model then behind the rates, whose bodies
+  did not, read about 1 in 1,000; 7 of 8,000 plain runs on 2026-11-02,
+  115, about 1 in 70, on 2026-11-03, once the bodies followed the game's
+  paths, 150, with 52 of 4,000 shuffled, on 2026-11-06, with the walks
+  timed as the game's, 150, about 1 in 53, with 56 of 4,000 shuffled, on
+  2026-11-09, with the first stride and the bodies' reads as the game's,
+  139, about 1 in 58, with 56 of 4,000 shuffled, on 2026-11-13, with
+  walkers that trade places striding and landing as the game's do, and
+  139, with 58 of 4,000 shuffled, on 2026-12-03, with a sheet's flight
+  to or from a resting worker timed as the game's.)  The confirmation
+  only re-checks a row that is already published, so copy the save aside
+  first, or skip it.  CLAUDE.md's rule against a list that can crash was
+  written for one that crashes in every run; this entry stays queued
+  with this warning by the maintainer's choice.
+- Expected editor size: **4**; paste-only because of the multi-direction
+  `takefrom`.
+- Suggested live test: 10 uninterrupted runs, allowing every run to reach the
+  game's own deadline.
+- Result: _not yet tested locally in the game_.
+
+### Year 30 - Fill the Floor - alternate size 5
+
+- **Paste-ready program:** [SolutionsToTry/Year 30 - Fill the Floor - alternate size 5.txt](<SolutionsToTry/Year 30 - Fill the Floor - alternate size 5.txt>)
+- Goal: tie the size-5 record with a faster typical run.
+- Exact edit: in the size-5 record, change the step set
+  `nw,w,sw,s,ne,e,se` to `nw,sw,n,e,se`.
+- Emulator A/B evidence (frame-derived, so it cannot settle displayed
+  speed; the live A/B below decides), 300 worlds at the live clock: plain,
+  candidate 299/300 averaging 615 seconds against the incumbent's 299/300
+  at 649; shuffled, candidate 299/300 at 619 against 300/300 at 627.  The
+  win rates match on both screens, but the edge shrinks from about 33
+  seconds to about 8 under the shuffled screen, and the incumbent's actual
+  game score is about 588, so the improvement may not carry over.
+  Re-measured 2026-10-18 over 200 worlds: plain, candidate 197/200 at 616
+  seconds against the incumbent's 200/200 at 647; shuffled, 199/200 at
+  641 against 199/200 at 647, an edge of about 6 seconds.  Re-measured
+  2026-10-23 over 200 worlds: plain, candidate 199/200 at 607 seconds
+  against the incumbent's 200/200 at 617; shuffled, 199/200 at 609
+  against 198/200 at 629.  Re-measured 2026-10-26, with the printer's
+  serve timed as the game's: plain, candidate 200/200 at 617 seconds
+  against the incumbent's 200/200 at 625; shuffled, 200/200 at 621
+  against 198/200 at 599, so under the shuffled screen the incumbent
+  now runs faster.  Re-measured 2026-11-02, with list steps picking their
+  squares at random as the game does: plain, candidate
+  200/200 at 615 seconds against the incumbent's 200/200 at 603;
+  shuffled, 200/200 at 638 against 197/200 at 634, so over 200 worlds the
+  candidate now reads slower on both screens.  Over 1,000 worlds it reads
+  faster on both: plain 614 against 631 seconds, shuffled 618 against
+  632 (998/1000 on both screens, against 997 and 992).  The 200-world
+  difference is within noise: its standard error is about 17 seconds.
+  Re-measured 2026-11-03, with the bodies following the game's paths:
+  over 200 worlds, plain, candidate 200/200 at 624 seconds against the
+  incumbent's 198/200 at 615; shuffled, 198/200 at 623 against 199/200
+  at 614.  Over 1,000 worlds, plain, 998/1000 at 620 seconds against
+  995/1000 at 624; shuffled, 995/1000 at 623 against 991/1000 at 623.
+  Every difference is within noise (a standard error of about 17 seconds
+  over 200 worlds and 8 over 1,000).  Re-measured 2026-11-06, with the
+  walks timed as the game's: over 200 worlds, plain, candidate 200/200
+  at 622 seconds against the incumbent's 200/200 at 637; shuffled,
+  198/200 at 628 against 199/200 at 644.  Over 1,000 worlds, plain,
+  999/1000 at 613 seconds against 993/1000 at 627; shuffled, 994/1000 at
+  619 against 994/1000 at 632.  It now reads faster on both screens over
+  200 and over 1,000 worlds, by 13 to 16 seconds, each time within two
+  standard errors (about 18 seconds over 200 worlds and 8 over 1,000).
+  Re-measured 2026-11-09, with the first stride and the bodies' reads as
+  the game's: over 200 worlds, plain, candidate 199/200 at 608 seconds
+  against the incumbent's 199/200 at 619; shuffled, 199/200 at 620
+  against 199/200 at 627.  Over 1,000 worlds, plain, 997/1000 at 615
+  seconds against 993/1000 at 616; shuffled, 999/1000 at 616 against
+  998/1000 at 620.  It still reads faster on both screens over 200 and
+  over 1,000 worlds, now by 1 to 12 seconds, each time within one
+  standard error: the size-5 row now runs about 11 seconds faster over
+  1,000 plain worlds, the candidate about where it was.  Re-measured
+  2026-11-13, with walkers that trade places striding and landing as the
+  game's do: over 200 worlds, plain, candidate 200/200 at 609 seconds
+  against the incumbent's 199/200 at 623; shuffled, 199/200 at 628
+  against 199/200 at 630.  Over 1,000 worlds, plain, 998/1000 at 615
+  seconds against 993/1000 at 618; shuffled, 999/1000 at 616 against
+  996/1000 at 622.  It still reads faster on both screens over 200 and
+  over 1,000 worlds, now by 2 to 15 seconds, each time within one
+  standard error.  Re-measured 2026-12-03, with a sheet's flight to or
+  from a resting worker timed as the game's: the candidate's own runs do
+  not move, and the size-5 row's averages move by a second or less.
+  Over 200 worlds, plain, candidate 200/200 at 609 seconds against the
+  incumbent's 199/200 at 623; shuffled, 199/200 at 628 against 199/200
+  at 628, half a second apart.  Over 1,000 worlds, plain, 998/1000 at
+  615 seconds against 993/1000 at 618; shuffled, 999/1000 at 616 against
+  996/1000 at 622.  It still reads faster on both screens over 200 and
+  over 1,000 worlds, now by 1 to 15 seconds, each time within one
+  standard error.  Re-measured 2026-12-12, with a worker whose direction
+  step is due counted as under way by the others' routes, as in the
+  game: over 200 worlds, plain, candidate 200/200 at 615 seconds against
+  the incumbent's 197/200 at 618; shuffled, 200/200 at 618 against
+  198/200 at 633.  Over 1,000 worlds, plain, 998/1000 at 617 seconds
+  against 992/1000 at 616; shuffled, 1000/1000 at 618 against 996/1000
+  at 623.  Over 1,000 plain worlds it now reads 0.6 seconds slower than
+  the size-5 row, where it read 3 seconds faster, and on the other three
+  screens faster by 3 to 14 seconds, every difference within one
+  standard error (about 17 seconds over 200 worlds and 8 over 1,000).
+  It stays queued for now by the maintainer's choice (2026-11-02).
+- Suggested live test: five alternating fresh runs of the incumbent and this
+  candidate; compare medians and timeout count.
+- Result: _not yet tested in the game_.

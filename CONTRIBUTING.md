@@ -40,11 +40,11 @@ optimised, the one that is better in the other column wins, and if they tie in b
 
 ## Solutions that have to be pasted in
 
-Some solutions use a command the game's editor will not let you build at that level, or give a command several
-directions where the editor allows only one, so they can only be entered by pasting the text in. Those rows are marked
-with 📋 in the README so you can tell before you try to reproduce them.
+Some solutions give a command several directions where the game's editor allows only one, so they can only be entered
+by pasting the text in. Those rows are marked with 📋 in the README so you can tell before you try to reproduce them.
+A command that a level does not offer at all cannot be pasted there either: the game refuses the whole program.
 [COMMANDS.md](COMMANDS.md) lists what each level's editor offers and refuses, and
-`check_readme.py` checks every marker against it.
+`check_readme.py` checks every program and marker against it.
 
 If you submit a solution that has to be pasted in, please say so in your pull request and add the marker. If you spot
 a marker that looks wrong, open a pull request or post on the [Steam thread](https://steamcommunity.com/app/792100/discussions/0/1739968490573286109/) and say which command you could
