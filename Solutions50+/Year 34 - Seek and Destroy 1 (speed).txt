@@ -1,6 +1,12 @@
 -- 7 Billion Humans (2214M) --
 -- 34: Seek and Destroy 1 --
--- Size 53 Speed 7s --
+-- Size 51 Speed 7s --
+-- author: commonnickname
+-- author: abfipes
+-- contributor: motlin
+-- success: 79/100
+-- times: 7.925 7.940 7.940 7.930 7.926
+-- notes: calculated expected is 71.4%
 
 mem1 = nearest wall
 step n
@@ -13,10 +19,6 @@ if mem1 == mem2 and
 	mem2 = nearest datacube
 	step n
 	jump a
-endif
-if mem1 != mem2 and
- mem2 == mem3:
-	mem4 = set 4
 endif
 if mem1 == mem2 and
  mem2 != mem3:
