@@ -1,10 +1,10 @@
 # Solutions to Try in the Real Game
 
 Programs that should take a row of the record table and only need the
-game to confirm it. Five new records stand first, in the order to try
-them. The other twenty-six show a record's seconds with fewer commands.
+game to confirm it. Six new records stand first, in the order to try
+them. The other twenty-five show a record's seconds with fewer commands.
 
-## First: the five new records
+## First: the six new records
 
 |  # | Level | Paste this | The game should show | The record now | Note |
 |---:|:------|:-----------|:---------------------|:---------------|:-----|
@@ -13,19 +13,22 @@ them. The other twenty-six show a record's seconds with fewer commands.
 | 3 | Year 39 - Printing Etiquette 1 | [27 s](<SolutionsToTry/Year 39 - Printing Etiquette 1 - speed 27 at size 203.txt>) | **27 s**, 203 commands | 35 s, 115 commands |  |
 | 4 | Year 40 - Printing Etiquette 2 | [29 s](<SolutionsToTry/Year 40 - Printing Etiquette 2 - speed 29 at size 158.txt>) | **29 s**, 158 commands | 36 s, 126 commands | **an exception:** it wins every normal run, but only 73 of 200 with the workers' turns shuffled; the record wins all 200 |
 | 5 | Year 29 - Biometric Access | [51 s](<SolutionsToTry/Year 29 - Biometric Access - speed 51 at size 240.txt>) | **51 s**, 240 commands | 52 s, 200 commands | the longest paste, 251 of 255 lines |
+| 6 | Year 21 - Big Data | [16-20 s](<SolutionsToTry/Year 21 - Big Data - speed 18 at size 160.txt>) | **16-20 s**, 160 commands | 16-22 s, 41 commands | **the runs vary:** on average 18.7 s against the record's 19.9 s |
 
 Year 44 comes first because its run is over in eleven seconds. The speed
 records follow from the largest gain to the smallest. Years 30, 39 and
 40 share one new idea, a quicker change of workers at the printer, and
-Year 30 leans on exact timing the least. All five runs together take
-three minutes, the game's 25 random rounds aside. None needs a control
-run: what the panel shows decides.
+Year 30 leans on exact timing the least. The first five runs together
+take three minutes, the game's 25 random rounds aside. They need no
+control run: what the panel shows decides. Year 21 stands last because
+its runs vary: play it and the record three times each, and note every
+speed the panel shows. The lower average takes the row.
 
-Checked on 2026-12-22 on the very files linked here: the game's own
-paste check takes each one in its level. None uses a command that its
-level lacks, and none is over the 255 lines a paste may hold. Each wins
-every plain run in the model, and on the game's own code it completes in
-the time given.
+Checked on the very files linked here, the first five on 2026-12-22 and
+Year 21 on 2026-12-23: the game's own paste check takes each one in its
+level. None uses a command that its level lacks, and none is over the
+255 lines a paste may hold. Each wins every plain run in the model, and
+on the game's own code it completes on the model's tick.
 
 Only if one of the speed records falls short, try the level's second
 choice. It shows the present record's seconds with fewer commands.
@@ -34,6 +37,7 @@ choice. It shows the present record's seconds with fewer commands.
 - Year 39, 35 s: [102 commands](<SolutionsToTry/Year 39 - Printing Etiquette 1 - speed tie-break at size 102.txt>)
 - Year 40, 36 s: [76 commands](<SolutionsToTry/Year 40 - Printing Etiquette 2 - yifeixuer speed at size 76.txt>), then [93](<SolutionsToTry/Year 40 - Printing Etiquette 2 - yifeixuer speed at size 93.txt>), then [120](<SolutionsToTry/Year 40 - Printing Etiquette 2 - speed tie-break at size 120.txt>)
 - Year 29, 52 s: [153 commands](<SolutionsToTry/Year 29 - Biometric Access - speed tie-break at size 153.txt>)
+- Year 21, 16-22 s: [32 commands](<SolutionsToTry/Year 21 - Big Data - speed tie-break at size 32.txt>)
 
 ## How to test one
 
@@ -66,24 +70,23 @@ From the shortest run to the longest. Every candidate was run beside its
 record in the model, plain and with the workers' turns shuffled, over
 5,000 worlds where the runs vary; the entry says what it did on the
 game's own code. The runs add up to about twelve minutes, and the
-controls of the nine rows marked ± to four more. The cuts of one or two
+controls of the eight rows marked ± to four more. The cuts of one or two
 commands (Years 26, 41, 43, 53 and 54) can wait.
 
 |  # | Level | The record | Try | If it shows more | Mark |
 |---:|:------|:-----------|:----|:-----------------|:-----|
-| 6 | Year 58 - Good Neighbors | 99 commands, 2 s | [77](<SolutionsToTry/Year 58 - Good Neighbors - speed tie-break at size 77.txt>) | - |  |
-| 7 | Year 55 - Data Flowers | 234 commands, 5 s | [222](<SolutionsToTry/Year 55 - Data Flowers - speed tie-break at size 222.txt>) | - | ± |
-| 8 | Year 41 - Image Decrypter | 44 commands, 6 s | [42](<SolutionsToTry/Year 41 - Image Decrypter - speed tie-break at size 42.txt>) | [43](<SolutionsToTry/Year 41 - Image Decrypter - speed tie-break fallback at size 43.txt>) |  |
-| 9 | Year 59 - Glory Hole | 134 commands, 6 s | [77](<SolutionsToTry/Year 59 - Glory Hole - speed tie-break at size 77.txt>) | - |  |
-| 10 | Year 64 - Binary Counter | 98 commands, 8 s | [92](<SolutionsToTry/Year 64 - Binary Counter - speed tie-break at size 92.txt>) | - |  |
-| 11 | Year 38 - Seek and Destroy 3 | 142 commands, 9-10 s | [125](<SolutionsToTry/Year 38 - Seek and Destroy 3 - speed tie-break at size 125.txt>) | - | ± |
-| 12 | Year 37 - Dangerous Spreadsheeting | 243 commands, 10-11 s | [224](<SolutionsToTry/Year 37 - Dangerous Spreadsheeting - speed tie-break at size 224.txt>) | - | 📋 ± |
-| 13 | Year 62 - The Sorting Floor | 216 commands, 9-12 s | [193](<SolutionsToTry/Year 62 - The Sorting Floor - speed tie-break at size 193.txt>) | - | ± |
-| 14 | Year 65 - Defrag Ordered | 119 commands, 11 s | [114](<SolutionsToTry/Year 65 - Defrag Ordered - speed tie-break at size 114.txt>) | - |  |
-| 15 | Year 57 - Neighborly Sweeper | 223 commands, 12 s | [210](<SolutionsToTry/Year 57 - Neighborly Sweeper - speed tie-break at size 210.txt>) | - |  |
-| 16 | Year 61 - Lazy Pathways | 231 commands, 15 s | [225](<SolutionsToTry/Year 61 - Lazy Pathways - speed tie-break at size 225.txt>) | - |  |
-| 17 | Year 68 - Goodbye Humans | 153 commands, 16 s | [136](<SolutionsToTry/Year 68 - Goodbye Humans - speed tie-break at size 136.txt>) | - |  |
-| 18 | Year 21 - Big Data | 41 commands, 16-22 s | [32](<SolutionsToTry/Year 21 - Big Data - speed tie-break at size 32.txt>) | - | ± |
+| 7 | Year 58 - Good Neighbors | 99 commands, 2 s | [77](<SolutionsToTry/Year 58 - Good Neighbors - speed tie-break at size 77.txt>) | - |  |
+| 8 | Year 55 - Data Flowers | 234 commands, 5 s | [222](<SolutionsToTry/Year 55 - Data Flowers - speed tie-break at size 222.txt>) | - | ± |
+| 9 | Year 41 - Image Decrypter | 44 commands, 6 s | [42](<SolutionsToTry/Year 41 - Image Decrypter - speed tie-break at size 42.txt>) | [43](<SolutionsToTry/Year 41 - Image Decrypter - speed tie-break fallback at size 43.txt>) |  |
+| 10 | Year 59 - Glory Hole | 134 commands, 6 s | [77](<SolutionsToTry/Year 59 - Glory Hole - speed tie-break at size 77.txt>) | - |  |
+| 11 | Year 64 - Binary Counter | 98 commands, 8 s | [92](<SolutionsToTry/Year 64 - Binary Counter - speed tie-break at size 92.txt>) | - |  |
+| 12 | Year 38 - Seek and Destroy 3 | 142 commands, 9-10 s | [125](<SolutionsToTry/Year 38 - Seek and Destroy 3 - speed tie-break at size 125.txt>) | - | ± |
+| 13 | Year 37 - Dangerous Spreadsheeting | 243 commands, 10-11 s | [224](<SolutionsToTry/Year 37 - Dangerous Spreadsheeting - speed tie-break at size 224.txt>) | - | 📋 ± |
+| 14 | Year 62 - The Sorting Floor | 216 commands, 9-12 s | [193](<SolutionsToTry/Year 62 - The Sorting Floor - speed tie-break at size 193.txt>) | - | ± |
+| 15 | Year 65 - Defrag Ordered | 119 commands, 11 s | [114](<SolutionsToTry/Year 65 - Defrag Ordered - speed tie-break at size 114.txt>) | - |  |
+| 16 | Year 57 - Neighborly Sweeper | 223 commands, 12 s | [210](<SolutionsToTry/Year 57 - Neighborly Sweeper - speed tie-break at size 210.txt>) | - |  |
+| 17 | Year 61 - Lazy Pathways | 231 commands, 15 s | [225](<SolutionsToTry/Year 61 - Lazy Pathways - speed tie-break at size 225.txt>) | - |  |
+| 18 | Year 68 - Goodbye Humans | 153 commands, 16 s | [136](<SolutionsToTry/Year 68 - Goodbye Humans - speed tie-break at size 136.txt>) | - |  |
 | 19 | Year 43 - Multiplication Table | 225 commands, 20 s | [223](<SolutionsToTry/Year 43 - Multiplication Table - speed tie-break at size 223.txt>) | - |  |
 | 20 | Year 66 - Decimal Counter | 232 commands, 24 s | [222](<SolutionsToTry/Year 66 - Decimal Counter - speed tie-break at size 222.txt>) | - |  |
 | 21 | Year 53 - 100 Cubes on the Floor | 241 commands, 24 s | [240](<SolutionsToTry/Year 53 - 100 Cubes on the Floor - speed tie-break at size 240.txt>) | - |  |
@@ -385,6 +388,47 @@ programs are pasted, not typed: they jump a good deal.
 - On the game's own code it completes after 3,278 ticks.
 - Result: _not yet tested in the game_.
 
+### [ ] Year 21 - Big Data - speed 18 at size 160
+
+- **Paste-ready program:** [SolutionsToTry/Year 21 - Big Data - speed 18 at size 160.txt](<SolutionsToTry/Year 21 - Big Data - speed 18 at size 160.txt>)
+- Goal: a speed record. The runs vary; on average a round takes 18.7 s
+  where the record (commonnickname and abfipes12's 41 commands) takes
+  19.9.
+- What is new: in the record a worker carries a second bad sheet and
+  every later one to the shredder, and the last worker without a good
+  sheet, who draws alone, needs 210 ticks for each new one. Here every
+  worker has squares of its own round the printer for its first bad
+  sheets, chosen so that nobody waits for a free square and the printer
+  hardly ever stands idle while two or more still draw. The workers also
+  step away from the printer before they look at the sheet, a tick less
+  each time.
+- Over 3,000 rounds of the model (2026-12-23) both win every one, at a
+  mean of 18.70 and 19.89 s. With the workers' turns shuffled they also
+  win all 3,000, at 18.68 and 19.81 s.
+- The panel shows the mean of 25 rounds, so it varies too: by the model
+  mostly 16 to 20 s here and 17 to 21 for the record. In one try each
+  this program shows the lower number in six cases of ten and the same
+  in two; after three tries each it has the lower average in eight of
+  ten.
+- On the game's own code, on four deals of the room, it completes after
+  826, 1,008, 1,111 and 1,453 ticks, the model's very ticks on the same
+  deals.
+- Its fallback, the next entry, keeps the record's time with fewer
+  commands.
+- Result: _not yet tested in the game_.
+
+### [ ] Year 21 - Big Data - speed tie-break at size 32
+
+- **Paste-ready program:** [SolutionsToTry/Year 21 - Big Data - speed tie-break at size 32.txt](<SolutionsToTry/Year 21 - Big Data - speed tie-break at size 32.txt>)
+- Goal: keep the shown 16-22 s and cut the size from 41 to **32**
+  (commonnickname and abfipes12's program, shortened).
+- The runs vary.  Over 5000 worlds of the model (2026-12-22) it wins
+  5,000 plain and 5,000 shuffled at a mean of 19.89 and 19.92 s; the
+  record 5,000 and 5,000 at 19.89 and 19.80 s.
+- On the game's own code, on one deal of the room, it completes after
+  1,429 ticks.
+- Result: _not yet tested in the game_.
+
 ### [ ] Year 58 - Good Neighbors - speed tie-break at size 77
 
 - **Paste-ready program:** [SolutionsToTry/Year 58 - Good Neighbors - speed tie-break at size 77.txt](<SolutionsToTry/Year 58 - Good Neighbors - speed tie-break at size 77.txt>)
@@ -548,18 +592,6 @@ programs are pasted, not typed: they jump a good deal.
 - In the model (2026-12-22) it wins every plain run and 0 of 200
   shuffled ones; the record also every plain run, and 0 of 1000.
 - On the game's own code it completes after 1,061 ticks.
-- Result: _not yet tested in the game_.
-
-### [ ] Year 21 - Big Data - speed tie-break at size 32
-
-- **Paste-ready program:** [SolutionsToTry/Year 21 - Big Data - speed tie-break at size 32.txt](<SolutionsToTry/Year 21 - Big Data - speed tie-break at size 32.txt>)
-- Goal: keep the shown 16-22 s and cut the size from 41 to **32**
-  (commonnickname and abfipes12's program, shortened).
-- The runs vary.  Over 5000 worlds of the model (2026-12-22) it wins
-  5,000 plain and 5,000 shuffled at a mean of 19.89 and 19.92 s; the
-  record 5,000 and 5,000 at 19.89 and 19.80 s.
-- On the game's own code, on one deal of the room, it completes after
-  1,429 ticks.
 - Result: _not yet tested in the game_.
 
 ### [ ] Year 43 - Multiplication Table - speed tie-break at size 223

@@ -1,0 +1,210 @@
+-- 7 Billion Humans (2235) --
+-- 21: Big Data --
+-- Size 160 Speed 16-20s --
+
+step s
+takefrom s
+if myitem == datacube:
+	step n
+	if myitem < 50:
+		step n
+		drop
+		step sw
+		step s
+		takefrom se
+		step se
+		if myitem < 50:
+			drop
+			step n
+			takefrom sw
+			step n
+			if myitem < 50:
+				drop
+				step se
+				takefrom sw
+				step w
+				if myitem < 50:
+					giveto s
+					takefrom se
+					step w
+					if myitem < 50:
+						giveto s
+						takefrom se
+						jump a
+					endif
+				endif
+			endif
+			jump b
+		endif
+		jump c
+	endif
+	jump d
+endif
+step sw
+takefrom se
+if myitem == datacube:
+	step e
+	if myitem < 50:
+		drop
+		takefrom sw
+		step se
+		if myitem < 50:
+			step s
+			drop
+			takefrom nw
+			if myitem < 50:
+				giveto sw
+				takefrom se
+				if myitem < 50:
+					giveto sw
+					takefrom se
+					if myitem < 50:
+						giveto sw
+						takefrom se
+						jump e
+					endif
+					jump f
+				endif
+				jump g
+			endif
+			jump h
+		endif
+		jump i
+	endif
+	jump j
+endif
+step s
+if se == printer:
+	takefrom se
+	step nw
+	if myitem < 50:
+		drop
+		step s
+		takefrom se
+		step w
+		if myitem < 50:
+			giveto s
+			takefrom se
+			if myitem < 50:
+				drop
+				takefrom s
+				step w
+				if myitem < 50:
+					giveto s
+					takefrom se
+					if myitem < 50:
+						giveto sw
+						takefrom se
+						jump k
+					endif
+					jump l
+				endif
+				jump m
+			endif
+			jump n
+		endif
+	endif
+	jump o
+endif
+step s
+takefrom se
+step ne
+if myitem < 50:
+	drop
+	step s
+	takefrom sw
+	step w
+	if myitem < 50:
+		drop
+		takefrom se
+		if myitem < 50:
+			drop
+			takefrom s
+			if myitem < 50:
+				giveto sw
+				takefrom se
+				step w
+				if myitem < 50:
+					giveto s
+					step e
+					takefrom s
+					jump p
+				endif
+				jump q
+			endif
+		endif
+		jump r
+	endif
+	jump s
+endif
+jump t
+a:
+e:
+k:
+p:
+u:
+step w
+if myitem < 50:
+	giveto s
+	takefrom se
+	jump u
+endif
+jump v
+c:
+f:
+r:
+step n
+step n
+step n
+step n
+step n
+end
+b:
+g:
+j:
+step ne
+step n
+step n
+step n
+step n
+end
+h:
+step e
+step n
+step n
+step n
+step n
+end
+d:
+n:
+t:
+step w
+step n
+step n
+step n
+step n
+end
+l:
+step se
+end
+v:
+step n
+step n
+end
+i:
+m:
+q:
+s:
+step n
+step ne
+step n
+step n
+step n
+end
+o:
+step n
+step nw
+step n
+step n
+step n
+end
