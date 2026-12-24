@@ -14,9 +14,9 @@ try them. The other twelve show a record's seconds with fewer commands.
 | 4 | Year 60 - Understaffed Sorting | [46 s](<SolutionsToTry/Year 60 - Understaffed Sorting - speed 46 at size 201.txt>) | **46 s**, 201 commands | 54-62 s, 145 commands | the runs vary: by the model the panel shows 43 to 50 s here and 54 to 61 for the record; a long paste, 254 of 255 lines |
 | 5 | Year 39 - Printing Etiquette 1 | [27 s](<SolutionsToTry/Year 39 - Printing Etiquette 1 - speed 27 at size 203.txt>) | **27 s**, 203 commands | 35 s, 115 commands |  |
 | 6 | Year 40 - Printing Etiquette 2 | [29 s](<SolutionsToTry/Year 40 - Printing Etiquette 2 - speed 29 at size 158.txt>) | **29 s**, 158 commands | 36 s, 126 commands | **an exception:** it wins every normal run, but only 73 of 200 with the workers' turns shuffled; the record wins all 200 |
-| 7 | Year 42 - Important Email Organization | [68 s](<SolutionsToTry/Year 42 - Important Email Organization - speed 68 at size 211.txt>) | **68 s**, 211 commands | 72-74 s, 145 commands | the panel shows 67, 68 or 69 s, never as much as the record; a long paste, 254 of 255 lines |
-| 8 | Year 52 - The Mode Code | [29 s](<SolutionsToTry/Year 52 - The Mode Code - speed 29 at size 222.txt>) | **29 s**, 222 commands | 33 s, 213 commands | each round takes 29 or 30 s, 29.8 on average; a long paste, 254 of 255 lines |
-| 9 | Year 36 - Seek and Destroy 2 | [44 s](<SolutionsToTry/Year 36 - Seek and Destroy 2 - speed 44 at size 198.txt>) | **44 s**, 198 commands | 46-47 s, 210 commands | the panel shows 43 to 45 s, the record 46 to 48; a long paste, 251 of 255 lines |
+| 7 | Year 36 - Seek and Destroy 2 | [41 s](<SolutionsToTry/Year 36 - Seek and Destroy 2 - speed 41 at size 195.txt>) | **41 s**, 195 commands | 46-47 s, 210 commands | the panel shows 41 s, now and then 40 or 42, the record 46 to 48; a long paste, 254 of 255 lines |
+| 8 | Year 42 - Important Email Organization | [68 s](<SolutionsToTry/Year 42 - Important Email Organization - speed 68 at size 211.txt>) | **68 s**, 211 commands | 72-74 s, 145 commands | the panel shows 67, 68 or 69 s, never as much as the record; a long paste, 254 of 255 lines |
+| 9 | Year 52 - The Mode Code | [29 s](<SolutionsToTry/Year 52 - The Mode Code - speed 29 at size 222.txt>) | **29 s**, 222 commands | 33 s, 213 commands | each round takes 29 or 30 s, 29.8 on average; a long paste, 254 of 255 lines |
 | 10 | Year 54 - Terrain Leveler | [39 s](<SolutionsToTry/Year 54 - Terrain Leveler - speed 39 at size 232.txt>) | **39 s**, 232 commands | 42 s, 101 commands | a long paste, 251 of 255 lines |
 | 11 | Year 67 - Decimal Doubler | [38 s](<SolutionsToTry/Year 67 - Decimal Doubler - speed 38 at size 221.txt>) | **38 s**, 221 commands | 40 s, 221 commands | a long paste, 253 of 255 lines |
 | 12 | Year 37 - Dangerous Spreadsheeting | [9 s](<SolutionsToTry/Year 37 - Dangerous Spreadsheeting - speed 9 at size 246.txt>) | **9 s**, 246 commands | 10-11 s, 243 commands | the panel shows 9 s, the record 10 or 11; a paste of 255 lines, the most the game takes; 📋 can only be pasted in |
@@ -48,8 +48,7 @@ takes each one in its level. None uses a command that its level lacks,
 and none is over the 255 lines a paste may hold. Each wins every plain
 run in the model, Year 38 all but one in 150, Year 52 all but one in
 240, Year 60 all but one in 300, Year 62 all but one in 300, and on the
-game's own code it completes on the model's tick, except in one of Year
-36's two runs.
+game's own code it completes on the model's tick.
 
 Only if one of the speed records falls short, try the level's second
 choice. It shows the present record's seconds with fewer commands.
@@ -58,9 +57,9 @@ choice. It shows the present record's seconds with fewer commands.
 - Year 60, 54-62 s: [132 commands](<SolutionsToTry/Year 60 - Understaffed Sorting - speed tie-break at size 132.txt>)
 - Year 39, 35 s: [102 commands](<SolutionsToTry/Year 39 - Printing Etiquette 1 - speed tie-break at size 102.txt>)
 - Year 40, 36 s: [76 commands](<SolutionsToTry/Year 40 - Printing Etiquette 2 - yifeixuer speed at size 76.txt>), then [93](<SolutionsToTry/Year 40 - Printing Etiquette 2 - yifeixuer speed at size 93.txt>), then [120](<SolutionsToTry/Year 40 - Printing Etiquette 2 - speed tie-break at size 120.txt>)
+- Year 36, 46-47 s: [173 commands](<SolutionsToTry/Year 36 - Seek and Destroy 2 - speed tie-break at size 173.txt>)
 - Year 42, 72-74 s: [103 commands](<SolutionsToTry/Year 42 - Important Email Organization - speed tie-break at size 103.txt>)
 - Year 52, 33 s: [185 commands](<SolutionsToTry/Year 52 - The Mode Code - speed tie-break at size 185.txt>)
-- Year 36, 46-47 s: [173 commands](<SolutionsToTry/Year 36 - Seek and Destroy 2 - speed tie-break at size 173.txt>)
 - Year 54, 42 s: [99 commands](<SolutionsToTry/Year 54 - Terrain Leveler - speed tie-break at size 99.txt>) 📋
 - Year 67, 40 s: [208 commands](<SolutionsToTry/Year 67 - Decimal Doubler - speed tie-break at size 208.txt>)
 - Year 37, 10-11 s: [224 commands](<SolutionsToTry/Year 37 - Dangerous Spreadsheeting - speed tie-break at size 224.txt>) 📋
@@ -447,6 +446,47 @@ programs are pasted, not typed: they jump a good deal.
   shows 37, the 123; 36-second runs.
 - Result: _not yet tested in the game_.
 
+### [ ] Year 36 - Seek and Destroy 2 - speed 41 at size 195
+
+- **Paste-ready program:** [SolutionsToTry/Year 36 - Seek and Destroy 2 - speed 41 at size 195.txt](<SolutionsToTry/Year 36 - Seek and Destroy 2 - speed 41 at size 195.txt>)
+- Goal: a speed record, **41 s** where the row shows 46-47 (senegrom's
+  program of 210 commands).
+- What is new: the workers help each other. Every shredder must get the
+  smallest cube of its own column first and after that never a smaller
+  one than before, so each worker brings the cubes of its column down in
+  order. The two longest columns hold seven cubes and decide how long a
+  round takes. Here three workers with shorter columns first bring the
+  upper cubes of both down to the row in front of the shredders, where
+  the owners later only have to lift them.
+- The others bring the top cube of their own column along on the first
+  way down and set it down by the shredder, because their hands would be
+  empty anyway.
+- On the second walk up the record looks at every square. Here one look
+  serves for two, and what it leaves open the nearest cube tells for
+  nothing.
+- The runs vary with the numbers on the cubes: over 1,000 worlds of the
+  model (2026-12-24) it wins all, at a mean of 41.5 s, and the record
+  all 500 tried, at 47.6 s; shuffled it wins 300 of 300. By the model
+  the panel shows 41 s here in nine cases of ten, else 40 or 42, and 46
+  to 48 for the record, so one kept completion decides.
+- On the game's own code, on two deals of the room, it completes after
+  2,538 and 2,865 ticks, the model's very ticks on the same deals.
+- Its fallback, the next entry, keeps the record's time with 173
+  commands.
+- Result: _not yet tested in the game_.
+
+### [ ] Year 36 - Seek and Destroy 2 - speed tie-break at size 173
+
+- **Paste-ready program:** [SolutionsToTry/Year 36 - Seek and Destroy 2 - speed tie-break at size 173.txt](<SolutionsToTry/Year 36 - Seek and Destroy 2 - speed tie-break at size 173.txt>)
+- Goal: keep the shown 46-47 s and cut the size from 210 to **173**
+  (senegrom's program, shortened).
+- The runs vary.  Over 5000 worlds of the model (2026-12-22) it wins
+  5,000 plain and 5,000 shuffled at a mean of 47.68 and 47.68 s; the
+  record 5,000 and 5,000 at 47.69 and 47.69 s.
+- On the game's own code, on one deal of the room, it completes after
+  2,998 ticks.
+- Result: _not yet tested in the game_.
+
 ### [ ] Year 42 - Important Email Organization - speed 68 at size 211
 
 - **Paste-ready program:** [SolutionsToTry/Year 42 - Important Email Organization - speed 68 at size 211.txt](<SolutionsToTry/Year 42 - Important Email Organization - speed 68 at size 211.txt>)
@@ -536,48 +576,6 @@ programs are pasted, not typed: they jump a good deal.
   record 5,000 and 5,000 at 33.50 and 33.51 s.
 - On the game's own code, on one deal of the room, it completes after
   2,094 ticks.
-- Result: _not yet tested in the game_.
-
-### [ ] Year 36 - Seek and Destroy 2 - speed 44 at size 198
-
-- **Paste-ready program:** [SolutionsToTry/Year 36 - Seek and Destroy 2 - speed 44 at size 198.txt](<SolutionsToTry/Year 36 - Seek and Destroy 2 - speed 44 at size 198.txt>)
-- Goal: a speed record, **44 s** where the row shows 46-47 (senegrom's
-  program of 210 commands).
-- What is new: the workers help each other. Every shredder must get the
-  smallest cube of its own column first and after that never a smaller
-  one than before, so each worker brings the cubes of its column down in
-  order. The two longest columns hold seven cubes and decide how long a
-  round takes, while the worker of the shortest has only four. Here that
-  worker first carries the uppermost cubes of the two long columns down
-  to the row in front of the shredders, where their owners later only
-  have to lift them.
-- The others lose less time as well. On its first way down each brings
-  its own top cube along and sets it down by the shredder, because its
-  hands would be empty anyway.
-- A worker keeps the next three cubes in memory, sorted, and can lift
-  one of them even after a colleague has moved it.
-- The runs vary with the numbers on the cubes: over 500 worlds of the
-  model (2026-12-24) it wins all, at a mean of 44.5 s, and the record
-  all, at 47.6 s; shuffled it wins 150 of 150. By the model the panel
-  shows 43, 44 or 45 s here and 46 to 48 for the record, so one kept
-  completion decides.
-- On the game's own code, on two deals of the room, it completes after
-  2,685 and 2,864 ticks; the model counts 2,685 and 2,810 on the same
-  deals.
-- Its fallback, the next entry, keeps the record's time with 173
-  commands.
-- Result: _not yet tested in the game_.
-
-### [ ] Year 36 - Seek and Destroy 2 - speed tie-break at size 173
-
-- **Paste-ready program:** [SolutionsToTry/Year 36 - Seek and Destroy 2 - speed tie-break at size 173.txt](<SolutionsToTry/Year 36 - Seek and Destroy 2 - speed tie-break at size 173.txt>)
-- Goal: keep the shown 46-47 s and cut the size from 210 to **173**
-  (senegrom's program, shortened).
-- The runs vary.  Over 5000 worlds of the model (2026-12-22) it wins
-  5,000 plain and 5,000 shuffled at a mean of 47.68 and 47.68 s; the
-  record 5,000 and 5,000 at 47.69 and 47.69 s.
-- On the game's own code, on one deal of the room, it completes after
-  2,998 ticks.
 - Result: _not yet tested in the game_.
 
 ### [ ] Year 54 - Terrain Leveler - speed 39 at size 232
