@@ -547,6 +547,22 @@ keep its 41 s, so it can take no row any more, and on the game's own
 code none of its rungs completes.  It leaves the queue with its five
 files (see REJECTED_APPROACHES.md).
 
+**Two search nights (2026-12-22 to 24):** after the five new records of
+2026-12-22 the first night brought Year 21's and the second fifteen
+more: Years 12, 23, 25, 26, 36, 37, 38, 42, 52, 53, 54, 60, 61, 62 and
+67. They are new plans, not trims, so each entry says what is new in it.
+Two of them were queued in a slower form first and replaced before the
+morning, Year 36 at 44 s and Year 60 at 49 s. The speed rows for which
+the two nights found nothing are listed at the end of
+REJECTED_APPROACHES.md.
+
+The first Year 36 program won in the model and hung on the game's own
+code. It refreshed a remembered cube by copying a slot onto itself, and
+the game empties a slot that is copied onto itself unless it holds a
+number; the model kept the cube. Since 2026-12-24 the model empties it
+too. No published or queued program copies a slot onto itself, so no
+older figure changes.
+
 ## Entries with their readings through every model update
 
 These four entries were shortened in the queue on 2026-12-22.  This is how

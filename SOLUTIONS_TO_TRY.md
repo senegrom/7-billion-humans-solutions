@@ -288,8 +288,8 @@ programs are pasted, not typed: they jump a good deal.
   all but one case of three hundred, and hardly ever less than 54 for
   the record. So one kept completion decides, and no control run is
   needed.
-- On the game's own code, on one deal of the room, it completes after
-  3,055 ticks, the model's very tick on the same deal.
+- On the game's own code, on two deals of the room, it completes after
+  3,055 and 2,795 ticks, the model's very ticks on the same deals.
 - Its fallback, the next entry, keeps the record's time with 132
   commands.
 - Result: _not yet tested in the game_.
@@ -733,8 +733,8 @@ programs are pasted, not typed: they jump a good deal.
   cases of ten, else 60; the record shows 60 every time. The game keeps
   the best it has shown, so a second or third completion is worth
   playing.
-- On the game's own code, on one deal of the room, it completes after
-  3,736 ticks, the model's very tick on the same deal.
+- On the game's own code, on two deals of the room, it completes after
+  3,736 and 3,756 ticks, the model's very ticks on the same deals.
 - A take with two directions is why it can only be pasted in.
 - Its fallback, the next entry, keeps the record's 60 s with 53
   commands.
