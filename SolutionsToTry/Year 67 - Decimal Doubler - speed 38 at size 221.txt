@@ -1,0 +1,260 @@
+-- 7 Billion Humans (2235) --
+-- 67: Decimal Doubler --
+-- Size 221 Speed 38s --
+
+mem1 = set w
+if mem1 == datacube:
+step sw
+pickup n
+drop
+pickup c
+step s
+write 6
+mem3 = set n
+mem3 = set n
+step n
+drop
+step e
+pickup w
+write 5
+step nw
+mem3 = set 1
+mem3 = set 1
+step sw
+mem3 = set 1
+drop
+step nw
+pickup se
+jump a
+endif
+if mem1 == nothing:
+pickup s
+write 2
+step se
+step e
+step e
+step e
+step e
+mem3 = set n
+tell everyone ok
+step se
+drop
+step s
+pickup n
+step nw
+drop
+step se
+pickup nw
+step n
+mem1 = set 1
+jump b
+endif
+mem2 = set myitem
+if mem1 >= 0:
+pickup s
+write 1
+step se
+step se
+step se
+step ne
+mem3 = set n
+mem3 = set n
+drop
+step nw
+pickup se
+step e
+step sw
+drop
+step s
+pickup n
+mem3 = set n
+step ne
+jump c
+endif
+if mem1 >= 0:
+pickup s
+write 6
+step se
+step se
+step s
+mem3 = set n
+mem3 = calc mem3 + 0
+step ne
+drop
+step n
+mem3 = set n
+pickup se
+write 5
+step sw
+jump d
+endif
+if mem1 >= 0:
+pickup s
+write 8
+step se
+step e
+mem3 = set n
+mem3 = set n
+step se
+mem3 = set 1
+drop
+step e
+pickup w
+step nw
+mem3 = set n
+tell everyone ok
+step s
+drop
+step sw
+pickup ne
+write 1
+step w
+step nw
+mem1 = set e
+jump e
+endif
+if mem1 >= 0:
+pickup s
+write 4
+step se
+step e
+step s
+mem3 = set 1
+drop
+step sw
+pickup ne
+step nw
+step ne
+step se
+drop
+step s
+pickup nw
+step n
+drop
+step nw
+pickup se
+mem3 = calc mem3 + 0
+jump f
+endif
+if mem1 >= 0:
+pickup s
+write 2
+step se
+step s
+drop
+step e
+pickup w
+write 3
+step nw
+step sw
+drop
+step s
+pickup n
+write 2
+step nw
+drop
+step nw
+pickup se
+jump g
+endif
+step se
+step s
+step s
+step e
+tell everyone ok
+step w
+h:
+step se
+mem3 = set 1
+mem3 = set 1
+mem3 = set 1
+step nw
+if mem1 < 4:
+jump h
+endif
+step se
+mem3 = set 1
+mem3 = set 1
+mem3 = set 1
+step nw
+i:
+step ne
+step nw
+step se
+mem3 = set 1
+mem3 = set 1
+mem3 = set 1
+mem3 = set 1
+step sw
+jump i
+c:
+e:
+m:
+p:
+r:
+drop
+pickup c
+if mem1 >= 5:
+write 3
+jump j
+endif
+write 2
+b:
+n:
+drop
+pickup c
+if mem1 >= 5:
+write 5
+jump k
+endif
+write 4
+l:
+drop
+pickup c
+if mem1 >= 5:
+write 9
+jump l
+endif
+write 8
+j:
+drop
+pickup c
+if mem1 < 5:
+write 6
+jump m
+else:
+write 7
+jump n
+endif
+d:
+k:
+o:
+drop
+pickup c
+if mem1 < 5:
+write 0
+jump o
+else:
+write 1
+jump p
+endif
+a:
+f:
+g:
+write 1
+q:
+if s == worker or
+ s == datacube:
+step w
+jump q
+endif
+step s
+s:
+mem1 = set e
+if mem1 >= 5:
+tell everyone ok
+mem3 = set n
+mem3 = set n
+jump r
+endif
+jump s
