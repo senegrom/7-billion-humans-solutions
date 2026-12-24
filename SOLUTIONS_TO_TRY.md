@@ -11,7 +11,7 @@ them. The other thirteen show a record's seconds with fewer commands.
 | 1 | Year 12 - Unzip | [2 s](<SolutionsToTry/Year 12 - Unzip - speed 2 at size 43.txt>) | **2 s**, 43 commands | 3 s, 19 commands | the shortest run of all; 📋 can only be pasted in |
 | 2 | Year 44 - Unique Fashion Party | [4 commands](<SolutionsToTry/Year 44 - Unique Fashion Party - size 4.txt>) | **4 commands**, 11 s | 5 commands, 10 s | a size record, one short run |
 | 3 | Year 30 - Fill the Floor | [63 s](<SolutionsToTry/Year 30 - Fill the Floor - speed 63 at size 193.txt>) | **63 s**, 193 commands | 81 s, 218 commands | the largest gain |
-| 4 | Year 60 - Understaffed Sorting | [49 s](<SolutionsToTry/Year 60 - Understaffed Sorting - speed 49 at size 196.txt>) | **49 s**, 196 commands | 54-62 s, 145 commands | the runs vary: by the model the panel shows 46 to 52 s here and 54 to 61 for the record; a long paste, 253 of 255 lines |
+| 4 | Year 60 - Understaffed Sorting | [46 s](<SolutionsToTry/Year 60 - Understaffed Sorting - speed 46 at size 201.txt>) | **46 s**, 201 commands | 54-62 s, 145 commands | the runs vary: by the model the panel shows 43 to 50 s here and 54 to 61 for the record; a long paste, 254 of 255 lines |
 | 5 | Year 39 - Printing Etiquette 1 | [27 s](<SolutionsToTry/Year 39 - Printing Etiquette 1 - speed 27 at size 203.txt>) | **27 s**, 203 commands | 35 s, 115 commands |  |
 | 6 | Year 40 - Printing Etiquette 2 | [29 s](<SolutionsToTry/Year 40 - Printing Etiquette 2 - speed 29 at size 158.txt>) | **29 s**, 158 commands | 36 s, 126 commands | **an exception:** it wins every normal run, but only 73 of 200 with the workers' turns shuffled; the record wins all 200 |
 | 7 | Year 42 - Important Email Organization | [68 s](<SolutionsToTry/Year 42 - Important Email Organization - speed 68 at size 211.txt>) | **68 s**, 211 commands | 72-74 s, 145 commands | the panel shows 67, 68 or 69 s, never as much as the record; a long paste, 254 of 255 lines |
@@ -45,8 +45,8 @@ Years 12, 23, 25, 26, 36, 37, 38, 42, 52, 53, 60, 61 and 67 on
 2026-12-24 and the others on 2026-12-22: the game's own paste check
 takes each one in its level. None uses a command that its level lacks,
 and none is over the 255 lines a paste may hold. Each wins every plain
-run in the model, Year 52 all but one in 240, Year 60 all but one in
-200, Year 38 all but one in 150, and on the game's own code it completes
+run in the model, Year 38 all but one in 150, Year 52 all but one in
+240, Year 60 all but one in 300, and on the game's own code it completes
 on the model's tick, except in one of Year 36's two runs.
 
 Only if one of the speed records falls short, try the level's second
@@ -262,10 +262,10 @@ programs are pasted, not typed: they jump a good deal.
 - On the game's own code it completes after 5,123 ticks.
 - Result: _not yet tested in the game_.
 
-### [ ] Year 60 - Understaffed Sorting - speed 49 at size 196
+### [ ] Year 60 - Understaffed Sorting - speed 46 at size 201
 
-- **Paste-ready program:** [SolutionsToTry/Year 60 - Understaffed Sorting - speed 49 at size 196.txt](<SolutionsToTry/Year 60 - Understaffed Sorting - speed 49 at size 196.txt>)
-- Goal: a speed record, **49 s** where the row shows 54-62
+- **Paste-ready program:** [SolutionsToTry/Year 60 - Understaffed Sorting - speed 46 at size 201.txt](<SolutionsToTry/Year 60 - Understaffed Sorting - speed 46 at size 201.txt>)
+- Goal: a speed record, **46 s** where the row shows 54-62
   (commonnickname's program of 145 commands).
 - What is new: an opening before the sorting. Six workers sort twenty
   cubes in one row. The record sorts groups of three neighbours until
@@ -275,19 +275,20 @@ programs are pasted, not typed: they jump a good deal.
   three workers in the west pick the greatest of theirs and carry it
   about eleven squares east, the three in the east pick the least and
   carry it about as far west, and each sets it into a gap that another
-  one has left. In the eastern half a second, shorter exchange of the
-  same kind follows.
+  one has left. In each half a second, shorter exchange of the same kind
+  follows.
 - By then the row is roughly in order, and the record's own sorting, in
   the shorter form of the entry below, has much less to do.
-- The runs vary a lot with the numbers. Over 1,000 worlds of the model
-  (2026-12-24) it wins 995, at a mean of 49.3 s; the record wins all, at
-  57.6 s. With the workers' turns shuffled it wins 498 of 500 and the
-  record all.
-- The panel shows the mean of 25 rounds: by the model 46 to 52 s here in
-  all but one case of a hundred, and hardly ever less than 54 for the
-  record. So one kept completion decides, and no control run is needed.
+- The runs vary a lot with the numbers. Over 2,000 worlds of the model
+  (2026-12-24) it wins 1,994, at a mean of 46.9 s; the record wins all,
+  at 57.6 s. With the workers' turns shuffled it wins all 500 worlds
+  tried and the record all 300.
+- The panel shows the mean of 25 rounds: by the model 43 to 50 s here in
+  all but one case of three hundred, and hardly ever less than 54 for
+  the record. So one kept completion decides, and no control run is
+  needed.
 - On the game's own code, on one deal of the room, it completes after
-  3,294 ticks, the model's very tick on the same deal.
+  3,055 ticks, the model's very tick on the same deal.
 - Its fallback, the next entry, keeps the record's time with 132
   commands.
 - Result: _not yet tested in the game_.
