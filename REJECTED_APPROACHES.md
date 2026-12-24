@@ -1528,3 +1528,46 @@ mean of 19.8 s and the candidate 21.6 s, plain and shuffled alike, and
 both win every run.  The run on the game's own code that agreed with the
 candidate had been made with printers that start at 0.  The paste file is
 deleted.
+
+## Speed rows that two search nights left as they are (2026-12-22 to 24)
+
+Two nights went over nearly every speed row, looking for one displayed
+second less.  What was found stands in the queue; the rows below gave
+nothing.  A tick is 16 ms.  "Needed" is the longest run that still shows
+a second less, "at least" what the workers must spend by the count of
+their steps, lifts, looks and waits.  Most of these counts were made by
+hand: they are reasons not to search again in the same way, not proofs.
+
+| Year | Record | Needed | At least | Why |
+|-----:|-------:|-------:|---------:|:----|
+| 4 | 406 | 374 | | without a look all workers shift alike, and only three of the seven reach a hole in time |
+| 7 | 232 | 187 | 193 | six steps, a lift and a full drop |
+| 9 | 230 | 187 | | the way to the lowest square takes 160, which leaves no time for a look, and without one all five walk alike |
+| 10 | 810 | 749 | 754 | the way round both bends |
+| 11 | 361 | 312 | 328 | |
+| 13 | 370 | 312 | 325 | |
+| 15 | 747 | 687 | 699 | |
+| 16 | 459 | 437 | | one worker could feed the first cube in time, but only without the look that tells it from the other two |
+| 19 | 1,641 | 1,624 | | workers in pairs are slower than single ones |
+| 20 | 302 | 249 | | the two far cubes have seven columns to go; the best plan on paper is five ticks late |
+| 24 | 2,599 | 2,562 | 2,577 | one look, then 162 ticks for each cube down the line |
+| 31 | 1,982 | 1,937 | 1,948 | the printer serves a worker every 65 ticks at best |
+| 32 | 1,934 | 1,874 | | open: the best program found takes 1,878 |
+| 34 | 551 | 499 | 510 | a smallest cube that lies in the top row |
+| 41 | 435 | 374 | | waits that the level itself sets |
+| 43 | 1,302 | 1,249 | 1,265 | |
+| 47 | 437 | 374 | | waits that the level itself sets |
+| 48 | 294 | 249 | 250 | the print, the way back and the last worker's walk |
+| 51 | 156 | 124 | 145 | a look, a lift, a write, a step and a drop |
+| 55 | 360 | 312 | 260 | open: 52 ticks would be left for all looks and eight additions, the record uses 100 |
+| 56 | 794 | 749 | 753 | |
+| 57 | 803 | 749 | 750 | the best program found takes 760 |
+| 59 | 429 | 374 | 379 | five workers leave a pocket through one square |
+| 63 | 373 | 312 | 314 | three lifts, two full drops and seven steps for one worker |
+| 64 | 561 | 499 | | whoever switches the units needs a look for every number |
+| 65 | 748 | 687 | 694 | |
+| 66 | 1,544 | 1,499 | 1,532 | the units' two cubes need 145 ticks a turn |
+| 68 | 1,058 | 999 | 1,011 | 47 workers through one hole, 21 ticks each |
+
+Year 40 at 28 s has a plan that fits the time, but it needs 529 lines
+where a paste may hold 255.
