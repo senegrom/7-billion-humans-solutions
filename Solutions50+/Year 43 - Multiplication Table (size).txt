@@ -1,6 +1,6 @@
 -- 7 Billion Humans (2214M) --
 -- 43: Multiplication Table --
--- Size 8 Speed ~899s --
+-- Size 8 Speed 850-931s --
 
 a:
 if c == 0 and

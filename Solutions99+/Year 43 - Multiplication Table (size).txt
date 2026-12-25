@@ -1,6 +1,6 @@
 -- 7 Billion Humans (2214M) --
 -- 43: Multiplication Table --
--- Size 9 Speed ~449s --
+-- Size 9 Speed 426-458s --
 
 a:
 step n,s

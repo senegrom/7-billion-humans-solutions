@@ -27,7 +27,7 @@ win 50 to 99 percent of their rounds.
 | 15 | Year 53 - 100 Cubes on the Floor | [23 s](<SolutionsToTry/Year 53 - 100 Cubes on the Floor - speed 23 at size 167.txt>) | **23 s**, 167 commands | 24 s, 241 commands | 74 commands fewer as well; 📋 can only be pasted in |
 | 16 | Year 25 - My First Shredding Memory | [128 s](<SolutionsToTry/Year 25 - My First Shredding Memory - speed 128 at size 241.txt>) | **128 s**, 241 commands | 129 s, 32 commands | a long paste, 252 of 255 lines; it wins every normal run, but only 95 of 100 with the workers' turns shuffled, where the record wins all |
 | 17 | Year 29 - Biometric Access | [51 s](<SolutionsToTry/Year 29 - Biometric Access - speed 51 at size 240.txt>) | **51 s**, 240 commands | 52 s, 200 commands | a long paste too, 251 lines |
-| 18 | Year 43 - Multiplication Table | [7 commands](<SolutionsToTry/Year 43 - Multiplication Table - size 7.txt>) | **7 commands**, about 635 s | 9 commands, about 449 s | a size record; one run takes about ten minutes of game time |
+| 18 | Year 43 - Multiplication Table | [7 commands](<SolutionsToTry/Year 43 - Multiplication Table - size 7.txt>) | **7 commands**, about 635 s | 9 commands, 426-458 s | a size record; one run takes about ten minutes of game time |
 | 19 | Year 21 - Big Data | [16-20 s](<SolutionsToTry/Year 21 - Big Data - speed 18 at size 160.txt>) | **16-20 s**, 160 commands | 16-22 s, 41 commands | **the runs vary:** on average 18.7 s against the record's 19.9 s |
 | 20 | Year 23 - Sorting Hall | [16 s](<SolutionsToTry/Year 23 - Sorting Hall - speed 16 at size 20.txt>) | **16 s**, 20 commands | 15-17 s, 8 commands | **the runs vary:** on average 16.8 s against the record's 17.4 s |
 | 21 | Year 62 - The Sorting Floor | [10 s](<SolutionsToTry/Year 62 - The Sorting Floor - speed 10 at size 219.txt>) | **10 s**, 219 commands | 9-12 s, 216 commands | **the runs vary:** on average 10.4 s against the record's 11.2 s; a paste of 255 lines, the most the game takes |
@@ -915,8 +915,8 @@ programs are pasted, not typed: they jump a good deal.
 
 - **Paste-ready program:** [SolutionsToTry/Year 43 - Multiplication Table - size 7.txt](<SolutionsToTry/Year 43 - Multiplication Table - size 7.txt>)
 - Goal: a size record of **7** for the main table, where the row stands
-  at 9 (motlin's program, about 449 s). It also overtakes the 8 in the
-  table of 50 to 99 percent (dmr's, about 899 s).
+  at 9 (motlin's program, 426-458 s). It also overtakes the 8 in the
+  table of 50 to 99 percent (dmr's, 850-931 s).
 - What is new: write first, calculate afterwards. Each of the nine
   workers stays in its own column and walks up and down at random. Where
   the condition holds, it lifts the cube, writes the number it remembers
@@ -1363,7 +1363,7 @@ try.
 
 - **Paste-ready program:** [SolutionsToTry/Year 30 - Fill the Floor - probabilistic size 4.txt](<SolutionsToTry/Year 30 - Fill the Floor - probabilistic size 4.txt>)
 - Goal: live-confirm the size-4 Solutions50+ row (already published at
-  ~1211) below the size-5 main entry.
+  1127-1211) below the size-5 main entry.
 - The eight-sided four that superseded it on 2026-09-14 was withdrawn on
   2026-10-18 (see REJECTED_APPROACHES.md: never paste it), so this is the
   Year 30 four to run.

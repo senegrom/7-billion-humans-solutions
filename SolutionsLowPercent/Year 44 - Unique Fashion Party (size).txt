@@ -1,6 +1,6 @@
 -- 7 Billion Humans (2214M) --
 -- 44: Unique Fashion Party --
--- Size 4 Speed TBD --
+-- Size 4 Speed ~20s --
 
 pickup s
 if w != wall:

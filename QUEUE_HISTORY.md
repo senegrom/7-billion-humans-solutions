@@ -602,6 +602,29 @@ the same reason: the model wins 22,488 of 44,000 rounds with them,
 from the model. Two queued cuts of the Year 23 program lose their aim
 with that and leave the queue (see REJECTED_APPROACHES.md).
 
+**The tables' numbers checked against the model (2026-12-25):** every
+row with a fixed speed shows the model's very second. Twelve rows
+changed.
+
+Year 61's 8 commands stood at ~473 s, a slip of the pen: the abfipes12
+table notes 573 and 645 s for the same program, and in the model it
+takes 595 s on average. The mean of 25 rounds, which the game shows, did
+not fall below 487 s once in 200,000 draws.
+
+Ten rows showed one timed run where more are known. They now give the
+spread of all the speeds the game has shown, ours and those in the
+abfipes12 table's files: Year 10 size, Year 30 at 5 and 4 commands, Year
+38 at 8, Year 43 at 9 and 8, Year 52 size, Year 61 at 8 and 7, and Year
+22 at 4.
+
+The low-percent row of Year 54, 37 commands at ~10 s, is gone. In the
+model it wins 2,987 of 6,000 rounds, the very rounds that the row of 50
+to 99 percent wins with as many commands. No winning round takes less
+than 16.6 s, and it is a second slower than that row on average.
+
+Year 44's 4 commands had no speed yet. They win 444 of 6,000 rounds of
+the model, and such a round takes about 20 s.
+
 ## Entries with their readings through every model update
 
 These four entries were shortened in the queue on 2026-12-22.  This is how
