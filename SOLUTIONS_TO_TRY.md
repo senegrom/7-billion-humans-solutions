@@ -3,6 +3,8 @@
 Programs that should take a row of the record table and only need the
 game to confirm it. Twenty-one new records stand first, in the order to
 try them. The other twelve show a record's seconds with fewer commands.
+One more, at the end of the entries, is for the table of programs that
+win 50 to 99 percent of their rounds.
 
 ## First: the twenty-one new records
 
@@ -1217,6 +1219,47 @@ programs are pasted, not typed: they jump a good deal.
 - In the model (2026-12-22) it wins every plain run and 200 of 200
   shuffled ones; the record also every plain run, and 200 of 200.
 - On the game's own code it completes after 1,995 ticks.
+- Result: _not yet tested in the game_.
+
+## For the table of 50 to 99 percent
+
+One new program is faster than a row of the second record table, the one
+for programs that do not always win. It loses nearly every second round,
+and the game keeps a completion only if at least 14 of its 25 random
+rounds are won. By the model that is about one attempt in three, so a
+lost run or the message that it failed too often says nothing against
+it. After every failed round go back to the elevator before the next
+try.
+
+### [ ] Year 21 - Big Data - 50 percent speed 13 at size 157 📋
+
+- **Paste-ready program:** [SolutionsToTry/Year 21 - Big Data - 50 percent speed 13 at size 157.txt](<SolutionsToTry/Year 21 - Big Data - 50 percent speed 13 at size 157.txt>)
+- Goal: the speed row of the table of 50 to 99 percent, **13.7 s** on
+  average against 16.7 s for the row's program of 53 commands by
+  yifeixuer, commonnickname and abfipes12 (the row shows 14-17).
+- What is new: it gives up. Every group of four workers needs four
+  sheets of 50 or more, and the slowest of the three groups decides how
+  long a round takes. Rounds that are lost do not count for the speed,
+  so this program is made for the better half of the deals. Each worker
+  draws five sheets at most, and a clock ends what takes too long.
+- The clock: the first worker of a group that has its good sheet steps
+  aside and tries to take another one, five or six times over. With full
+  hands that does nothing but pass the time, two seconds a try. After
+  about 17 seconds, or 20 if only its second sheet was good, it drops
+  the sheet, and the round cannot be won any more.
+- Where the bad sheets go is new as well. A worker takes its first one
+  out of the way or to the shredder while the others queue. The third
+  goes down right at the printer: by then the worker is mostly alone
+  there, and nothing is quicker.
+- Over 12,000 worlds of the model (2026-12-25) it wins 55.2%, at a mean
+  of 13.7 s; the row's program wins 67.8% of 4,000, at 16.7 s. With the
+  workers' turns shuffled it wins 55.9% and the row's 66.9% of 3,000.
+- The panel shows the mean of the winning rounds among its 25, so it
+  varies: mostly 12 to 15 s.
+- On the game's own code, on six deals of the room, it does what the
+  model does: five wins, after 739, 794, 880, 921 and 1,132 ticks, and
+  one loss.
+- A take with two directions is why it can only be pasted in.
 - Result: _not yet tested in the game_.
 
 ## Optional, after the lists
