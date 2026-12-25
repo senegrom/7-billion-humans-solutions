@@ -625,6 +625,15 @@ than 16.6 s, and it is a second slower than that row on average.
 Year 44's 4 commands had no speed yet. They win 444 of 6,000 rounds of
 the model, and such a round takes about 20 s.
 
+**motlin named on nineteen rows (2026-12-25):** the rows taken from the
+abfipes12 table in November named that table's authors only. Its history
+shows that motlin made the present, shorter version of nineteen of them,
+Year 39's 115 commands from 173 for example, so those rows name motlin
+as well: the speed rows of Years 9, 26, 30, 39, 40, 41, 56 to 61, 63,
+64, 66 and 68, Year 66's size row, and Years 22 and 34 in the table of
+50 to 99 percent. Year 40 names abfipes12 too, whose 148 commands came
+between the 176 and motlin's 126.
+
 ## Entries with their readings through every model update
 
 These four entries were shortened in the queue on 2026-12-22.  This is how
