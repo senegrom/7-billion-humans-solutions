@@ -21,7 +21,7 @@ win 50 to 99 percent of their rounds.
 | 9 | Year 52 - The Mode Code | [29 s](<SolutionsToTry/Year 52 - The Mode Code - speed 29 at size 222.txt>) | **29 s**, 222 commands | 33 s, 213 commands | each round takes 29 or 30 s, 29.8 on average; a long paste, 254 of 255 lines |
 | 10 | Year 54 - Terrain Leveler | [39 s](<SolutionsToTry/Year 54 - Terrain Leveler - speed 39 at size 232.txt>) | **39 s**, 232 commands | 42 s, 101 commands | a long paste, 251 of 255 lines |
 | 11 | Year 67 - Decimal Doubler | [38 s](<SolutionsToTry/Year 67 - Decimal Doubler - speed 38 at size 221.txt>) | **38 s**, 221 commands | 40 s, 221 commands | a long paste, 253 of 255 lines |
-| 12 | Year 37 - Dangerous Spreadsheeting | [9 s](<SolutionsToTry/Year 37 - Dangerous Spreadsheeting - speed 9 at size 246.txt>) | **9 s**, 246 commands | 10-11 s, 243 commands | the panel shows 9 s, the record 10 or 11; a paste of 255 lines, the most the game takes; 📋 can only be pasted in |
+| 12 | Year 37 - Dangerous Spreadsheeting | [9 s](<SolutionsToTry/Year 37 - Dangerous Spreadsheeting - speed 9 at size 246.txt>) | **9 s**, 246 commands | 10-11 s, 243 commands | the panel shows 9 s, the record 10 or 11 and motlin's 243 commands (abfipes12 table) mostly 10; a paste of 255 lines, the most the game takes; 📋 can only be pasted in |
 | 13 | Year 26 - Budget Brigade 2 | [59 s](<SolutionsToTry/Year 26 - Budget Brigade 2 - speed 59 at size 139.txt>) | **59 s**, 139 commands | 60 s, 54 commands | the panel shows 59 s in seven cases of ten, else 60 like the record: if it shows 60, let it win once or twice more; a long paste, 248 of 255 lines; 📋 can only be pasted in |
 | 14 | Year 61 - Lazy Pathways | [14 s](<SolutionsToTry/Year 61 - Lazy Pathways - speed 14 at size 228.txt>) | **14 s**, 228 commands | 15 s, 231 commands | a long paste, 254 of 255 lines |
 | 15 | Year 53 - 100 Cubes on the Floor | [23 s](<SolutionsToTry/Year 53 - 100 Cubes on the Floor - speed 23 at size 167.txt>) | **23 s**, 167 commands | 24 s, 241 commands | 74 commands fewer as well; 📋 can only be pasted in |
@@ -44,6 +44,14 @@ shows decides, without a control run, but for Years 21, 23, 38 and 62:
 their runs vary so much that the two programs overlap. They stand last.
 Play each of them and its record three times and note every speed the
 panel shows. The lower average takes the row.
+
+**Years 36, 37 and 23 matter most:** our own rows there are not the
+fastest programs known. On the same rounds of the model our Year 36
+takes 47.7 s on average, commonnickname's 215 commands 46.8 s; our Year
+37 takes 10.8 s, motlin's 243 commands in the abfipes12 table 10.2 s;
+our Year 23 takes 17.4 s, eiTTio's 9 or 10 commands 17.0 s (measured
+2026-12-25). The programs queued here beat all of them: 41.6, 9.6 and
+16.8 s.
 
 Checked on the very files linked here, Years 21 and 54 on 2026-12-23,
 Years 12, 23, 25, 26, 36, 37, 38, 42, 52, 53, 60, 61, 62 and 67 on
