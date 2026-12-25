@@ -623,7 +623,8 @@ the new ones.
     timing is exactly what the live game disputes; not queued.
   Other outcomes from the same sweep: Y22 Solutions50+ speed 7→6 (demoted
   2026-10-19, see above) and Y23 speed 9→8 were published; Y09 speed
-  15→14 and Y23 low-percent speed 23→19 (fallback 21) remain queued.  Y54
+  15→14 and Y23 low-percent speed 23→19 (fallback 21) remained queued (until
+  2026-12-25, see the last section).  Y54
   Solutions50+ speed 37→36 was initially queued but later withdrawn under
   the item-action rule, as recorded above.
 
@@ -1579,3 +1580,19 @@ hand: they are reasons not to search again in the same way, not proofs.
 
 Year 40 at 28 s has a plan that fits the time, but it needs 529 lines
 where a paste may hold 255.
+
+## Year 23 speed cuts at 21 and 19 — overtaken by the move of their row (2026-12-25)
+
+n05ucc4u's speed program of 23 commands wins 22,488 of 44,000 rounds of
+the present model, 51.1%, so its row has moved from the low-percent
+table to that of 50 to 99 percent. The rate comes from the model; no
+count from the game is known.
+
+Two cuts of it were queued to keep the shown ~14 s with fewer commands.
+Without the re-check `if w > myitem: jump d / endif` in the branch above
+49 it has 21 commands, and without `if e < myitem: jump h / endif` in
+the other branch as well 19. They win 431 and 356 of 1,000 rounds. For
+the table of 50 to 99 percent that is too seldom, and a program in the
+low-percent table has to beat the row above it, not to tie with it. So
+neither can take a row any more. Nobody tried them in the game; their
+paste files are deleted.

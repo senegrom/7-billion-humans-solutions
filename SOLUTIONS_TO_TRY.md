@@ -1316,9 +1316,6 @@ try.
   minutes.
 - The Year 30 alternate five is an unpublished edit of the size-5 row whose
   only claim is a speed edge too small for the model to tell from noise.
-- The Year 23 low-percent speed row at 21, then at 19: in the model a
-  completion is kept about once in 17 attempts, and once in 95.  Stop at
-  the first shown speed above the row's.
 
 ### [ ] Year 15 - Shred Lines - community size 6 📋
 
@@ -1408,35 +1405,6 @@ try.
 - Suggested live test: five alternating fresh runs of the incumbent and this
   candidate; compare medians and timeout count.
 - Result: _not yet tested in the game_.
-### [ ] Year 23 - Sorting Hall - low-percent speed tie-break at size 19 (fallback 21)
-
-- **Paste-ready program:** [SolutionsToTry/Year 23 - Sorting Hall - low-percent speed tie-break at size 19.txt](<SolutionsToTry/Year 23 - Sorting Hall - low-percent speed tie-break at size 19.txt>)
-- **Fallback (size 21):** [SolutionsToTry/Year 23 - Sorting Hall - low-percent speed fallback at size 21.txt](<SolutionsToTry/Year 23 - Sorting Hall - low-percent speed fallback at size 21.txt>)
-- Goal: retain the low-percent speed row's displayed ~14 while reducing its
-  size from 23 to **19** (n05ucc4u's program; keep the credit).
-- Exact edits: delete the two three-line re-check tails — in the `> 49`
-  branch `if w > myitem: jump d / endif` and in the `else` branch
-  `if e < myitem: jump h / endif` — and the labels `d:` and `h:` they
-  leave unused (the game refuses a paste with a label no jump leads to;
-  labels are free, so the sizes stand).  The size-21 fallback deletes only
-  the first tail and `d:`.
-- Emulator evidence: 300-trial A/B on one model — incumbent 155 wins at
-  16.3 modelled seconds; size 21: 135 wins at 16.2; size 19: 114 wins at
-  16.2.  The win rate drops from about 52% to about 38-45% (still the
-  low-percent tier) with the speed distribution unchanged.  Re-measured
-  2026-10-18 over 1000 worlds: incumbent 508, size 21 426, size 19 355,
-  plain and shuffled alike, all at about 16 modelled seconds.
-  Re-measured 2026-10-23: incumbent 509, size 21 431, size 19 356 plain
-  (359 shuffled), all reading 15 s by the game's rule, so the live
-  control decides.  In the model a completion is kept about once in 5
-  attempts for the incumbent, once in 17 at size 21 and once in 95 at
-  size 19.
-- Suggested live test: the size-21 fallback first, repeated ~14-second
-  runs until the game keeps a completion (back to the elevator after
-  every failed round), then the size 19; capture the displayed speed and
-  editor size.
-- Result: _not yet tested in the game_.
-
 ## Parked long shots (kept less than once in 100 attempts)
 
 The game keeps a completion only when at least 14 of the 25 random

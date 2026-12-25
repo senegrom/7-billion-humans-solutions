@@ -596,8 +596,11 @@ the model's very number. Nobody has played this text in the game yet.
 
 The Year 53 program of 7 commands moves from the low-percent table to
 that of 50 to 99 percent: the present model wins 821 of 1,500 rounds
-with it. Year 23's low-percent speed row is just as close to the line,
-51.1% of 44,000 rounds, and stays where it is until that is decided.
+with it. n05ucc4u's 23 commands for the speed of Year 23 follow it for
+the same reason: the model wins 22,488 of 44,000 rounds with them,
+51.1%, more than four standard errors over one half. Both rates come
+from the model. Two queued cuts of the Year 23 program lose their aim
+with that and leave the queue (see REJECTED_APPROACHES.md).
 
 ## Entries with their readings through every model update
 
