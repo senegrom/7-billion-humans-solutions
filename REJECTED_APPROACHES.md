@@ -643,7 +643,9 @@ a wall, hole or worker before the cube means no cube.**  (Give lists do
 not fall through either: a give settles its target once, a printer
 before any worker; see the 2026-10-18 section.)  The model, which
 follows the corrected rule since 2026-10-18, loses the fusion every run.
-The Year 60 size row stays 9.
+The main table's Year 60 size row stays 9. (2026-12-25: a different
+program, OilyMac's of 2018, needs 8 commands but wins only about 55% of
+its runs; it has a row in the table of 50 to 99 percent.)
 
 ## Conditional-to-direction-list collapse (whole class) — closed 2026-08-17
 
@@ -1022,6 +1024,12 @@ noise.  Two hundred runs cannot separate 50% from 56%, so a tier
 decision needs 400 at minimum and 1000 to state, which is what the
 published row's own 49.1% rests on.  Year 53 at 7 sits on the bar, and
 nothing tried so far moves it off.
+
+(2026-12-25: in the present model the published seven wins 821 of 1,500
+runs, 54.7%, so the row has moved to the table of 50 to 99 percent. The
+counts from the game do not settle it: the abfipes12 table's file notes
+46 of 100 rounds won, and the 14 of 25 on nezhi's own result panel, at
+1,234 s, is the fewest a kept completion can show.)
 
 ## Year 15 — how much the repeated direction was worth (2026-09-02)
 

@@ -1,6 +1,6 @@
 -- 7 Billion Humans (2214M) --
 -- 53: 100 Cubes on the Floor --
--- Size 7 Speed ~1106s --
+-- Size 7 Speed 1106-1234s --
 
 a:
 step nw,w,sw,n,s,ne,e,se

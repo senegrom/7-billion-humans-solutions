@@ -563,6 +563,42 @@ number; the model kept the cube. Since 2026-12-24 the model empties it
 too. No published or queued program copies a slot onto itself, so no
 older figure changes.
 
+**Four rows changed after a look at the web (2026-12-24 and 25):** a
+search through GitHub, the game's Steam forum with most of the topics
+its list hides, the Steam guides, videos and pages in a dozen languages
+found two programs and one screenshot that beat a row here.
+
+Year 60 has a row in the table of 50 to 99 percent now: OilyMac's 8
+commands, posted on 2018-08-31 in a topic that the forum's list no
+longer shows
+([Year 60 in 8 commands](https://steamcommunity.com/app/792100/discussions/0/1735463620086580069/)).
+They worked for the author in two of eight attempts, once at 1,091 s,
+which the result panel shows, and once at 1,203 s; another player's test
+took 1,109 s with 9 of 25 rounds lost. The model wins 1,645 of 3,000
+rounds, at 1,141 s.
+
+The Year 21 speed row of the same table is now the abfipes12 table's
+program of 91 commands. It wins 50.7% of 30,000 rounds of the model at
+14.7 s on average, and on the game's own code it does on four deals what
+the model does. The 53 commands it replaces win more often, 68.4% of
+38,000 rounds, but take 16.5 s.
+
+The Year 65 size row keeps its 14 commands and drops from 369 to 365 s.
+The 369 s were dmr's program of January 2019, which commonnickname
+copied out from a picture for the table, so the row names dmr again in
+place of commonnickname. A screenshot of yifeixuer's from 2018-09-28
+([Year 65 14i](https://steamcommunity.com/sharedfiles/filedetails/?id=1524689934))
+shows 14 commands at 366 s and, behind the panel, the end of the
+program: a worker at the end of a line first walks back west and then
+steps down, where dmr's steps down first. In that order dmr's program
+takes 365 s, and on the game's own code it completes after 22,822 ticks,
+the model's very number. Nobody has played this text in the game yet.
+
+The Year 53 program of 7 commands moves from the low-percent table to
+that of 50 to 99 percent: the present model wins 821 of 1,500 rounds
+with it. Year 23's low-percent speed row is just as close to the line,
+51.1% of 44,000 rounds, and stays where it is until that is decided.
+
 ## Entries with their readings through every model update
 
 These four entries were shortened in the queue on 2026-12-22.  This is how

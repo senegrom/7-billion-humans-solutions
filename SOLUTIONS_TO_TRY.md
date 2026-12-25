@@ -1269,9 +1269,10 @@ try.
 ### [ ] Year 21 - Big Data - 50 percent speed 13 at size 157 📋
 
 - **Paste-ready program:** [SolutionsToTry/Year 21 - Big Data - 50 percent speed 13 at size 157.txt](<SolutionsToTry/Year 21 - Big Data - 50 percent speed 13 at size 157.txt>)
-- Goal: the speed row of the table of 50 to 99 percent, **13.7 s** on
-  average against 16.7 s for the row's program of 53 commands by
-  yifeixuer, commonnickname and abfipes12 (the row shows 14-17).
+- Goal: the speed row of the table of 50 to 99 percent. In the model it
+  takes **13.7 s** on average, the row's program of 91 commands by
+  abfipes12, commonnickname and yifeixuer 14.7 s (the row shows 12-15,
+  the two times its file notes).
 - What is new: it gives up. Every group of four workers needs four
   sheets of 50 or more, and the slowest of the three groups decides how
   long a round takes. Rounds that are lost do not count for the speed,
@@ -1287,10 +1288,15 @@ try.
   goes down right at the printer: by then the worker is mostly alone
   there, and nothing is quicker.
 - Over 12,000 worlds of the model (2026-12-25) it wins 55.2%, at a mean
-  of 13.7 s; the row's program wins 67.8% of 4,000, at 16.7 s. With the
-  workers' turns shuffled it wins 55.9% and the row's 66.9% of 3,000.
+  of 13.7 s; the row's program wins 50.7% of 30,000, at 14.7 s. With the
+  workers' turns shuffled it wins 55.9% and the row's 51.1% of 3,000.
 - The panel shows the mean of the winning rounds among its 25, so it
-  varies: mostly 12 to 15 s.
+  varies. By the model a kept completion shows 13 s here in nearly six
+  cases of ten, else mostly 14; the row's program shows 14 in half of
+  its kept ones, else mostly 15, and 13 in one of six. So the two
+  overlap: play each until the game has kept it three times and note
+  every speed. That takes about ten attempts here and sixteen for the
+  row's program. The lower average takes the row.
 - On the game's own code, on six deals of the room, it does what the
   model does: five wins, after 739, 794, 880, 921 and 1,132 ticks, and
   one loss.
@@ -1303,6 +1309,11 @@ try.
   30 probabilistic four are published rows that stand on their authors' own
   live runs; a completion here only confirms them.  Read the crash warning
   of the Year 30 four first.
+- The main table's Year 65 size row, 14 commands at 365 s, has its time
+  from the model and from a run on the game's own code; nobody has
+  played [this text](<Solutions99+/Year 65 - Defrag Ordered (size).txt>)
+  in the game yet. One kept completion confirms it, and a run takes six
+  minutes.
 - The Year 30 alternate five is an unpublished edit of the size-5 row whose
   only claim is a speed edge too small for the model to tell from noise.
 - The Year 23 low-percent speed row at 21, then at 19: in the model a

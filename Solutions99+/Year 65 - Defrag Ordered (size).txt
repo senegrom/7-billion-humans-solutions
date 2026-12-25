@@ -1,5 +1,7 @@
--- 7 Billion Humans (2214M) --
+-- 7 Billion Humans (2235) --
 -- 65: Defrag Ordered --
+-- Size 14 Speed 365s --
+-- dmr's program, with yifeixuer's way to the next line (screenshot of 2018): back west first, then down --
 
 mem1 = foreachdir nw,w,n,s,ne,e,se:
 	step n
@@ -14,12 +16,12 @@ if w != datacube and
 	mem2 = set myitem
 endif
 drop
-if e == hole:
-	step sw
+if e != hole:
+	step e
+else:
 	mem1 = foreachdir nw,w,n,ne,e,se:
 		step w
 	endfor
-else:
-	step e
+	step sw
 endif
 jump a
