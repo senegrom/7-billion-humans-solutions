@@ -7,16 +7,12 @@ if myitem < 50:
 	b:
 	if myitem < w:
 		step w
-		jump b
+		jump a
 	endif
-	c:
-	d:
-	if myitem > e:
-		step e
-		jump d
-	endif
-	jump a
 endif
-jump c
-
-
+c:
+if myitem > e:
+	step e
+	jump c
+endif
+jump b
