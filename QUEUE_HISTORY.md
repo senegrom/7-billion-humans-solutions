@@ -702,6 +702,21 @@ for the author in the game and win 42 of 1,000 in the model, at about
   2026-08-17 had written over the version their programs were copied
   from. They show the version of their source again, 2235 in most.
 
+**New records that the game has kept:** programs of the queue that the
+maintainer has played since 2026-12-26, with the seconds the panel
+showed and why they are faster or shorter.
+
+- **Year 12 - Unzip, speed** (2026-12-26): 43 commands, 2 s, where the
+  row stood at 19 commands and 3 s (n05ucc4u). In the old record four of
+  the twelve workers need a fourth question to find their place, and
+  there is time for three. Here the two at the ends, who know their
+  place after one question, leave their cube lying and walk off with
+  empty hands at once. The next two or three colleagues see them pass
+  and know one question earlier which way their own cube goes. At the
+  end the two turn back and lift a cube from the square beside them; the
+  cubes all look alike. The run takes 187 ticks, 2.99 s, the very last
+  that show 2, and every run takes the same time.
+
 ## Entries with their readings through every model update
 
 These four entries were shortened in the queue on 2026-12-22.  This is how
