@@ -769,6 +769,20 @@ showed and why they are faster or shorter.
   chains of seven cubes, laid so that each worker moves on to the square
   it has just cleared. The run takes 2,488 ticks, 39.81 s, or up to five
   ticks less.
+- **Year 60 - Understaffed Sorting, speed** (2026-12-26): 201 commands,
+  ~46 s, where the row stood at 145 commands and 54-62 s
+  (commonnickname, motlin). Six workers sort twenty cubes in one row.
+  The old record sorts groups of three neighbours until nothing changes
+  any more, and a small cube at the far end comes back only two squares
+  at a time. Here an opening comes first: each worker looks at three
+  cubes that lie side by side; the three in the west carry the greatest
+  of theirs about eleven squares east, the three in the east carry the
+  least about as far west, and each sets it into a gap that another one
+  has left. In each half a second, shorter exchange of the same kind
+  follows. By then the row is roughly in order, and the old record's own
+  sorting, in a shorter form, has much less to do. The runs vary with
+  the numbers: the panel showed 46 s, and by the model it shows 43 to
+  50. The model loses about one round in 300.
 
 ## Entries with their readings through every model update
 
