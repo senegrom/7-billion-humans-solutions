@@ -1,12 +1,12 @@
 # Solutions to Try in the Real Game
 
 Programs that should take a row of the record table and only need the
-game to confirm it. Seventeen new records stand first, in the order to
+game to confirm it. Sixteen new records stand first, in the order to
 try them. The other twelve show a record's seconds with fewer commands.
 One more, at the end of the entries, is for the table of programs that
 win 50 to 99 percent of their rounds.
 
-## First: the seventeen new records
+## First: the sixteen new records
 
 |  # | Level | Paste this | The game should show | The record now | Note |
 |---:|:------|:-----------|:---------------------|:---------------|:-----|
@@ -15,22 +15,21 @@ win 50 to 99 percent of their rounds.
 | 3 | Year 40 - Printing Etiquette 2 | [29 s](<SolutionsToTry/Year 40 - Printing Etiquette 2 - speed 29 at size 158.txt>) | **29 s**, 158 commands | 36 s, 93 commands | leans on exact timing, as the record does |
 | 4 | Year 36 - Seek and Destroy 2 | [41 s](<SolutionsToTry/Year 36 - Seek and Destroy 2 - speed 41 at size 195.txt>) | **41 s**, 195 commands | 46-47 s, 214 commands | the panel shows 41 s, now and then 40 or 42, the record 46 or 47; a long paste, 254 of 255 lines |
 | 5 | Year 42 - Important Email Organization | [68 s](<SolutionsToTry/Year 42 - Important Email Organization - speed 68 at size 211.txt>) | **68 s**, 211 commands | 72-74 s, 145 commands | the panel shows 67, 68 or 69 s, never as much as the record; a long paste, 254 of 255 lines |
-| 6 | Year 52 - The Mode Code | [29 s](<SolutionsToTry/Year 52 - The Mode Code - speed 29 at size 222.txt>) | **29 s**, 222 commands | 33 s, 213 commands | each round takes 29 or 30 s, 29.8 on average; a long paste, 254 of 255 lines |
-| 7 | Year 54 - Terrain Leveler | [39 s](<SolutionsToTry/Year 54 - Terrain Leveler - speed 39 at size 232.txt>) | **39 s**, 232 commands | 42 s, 101 commands | a long paste, 251 of 255 lines |
-| 8 | Year 67 - Decimal Doubler | [38 s](<SolutionsToTry/Year 67 - Decimal Doubler - speed 38 at size 221.txt>) | **38 s**, 221 commands | 40 s, 221 commands | a long paste, 253 of 255 lines |
-| 9 | Year 26 - Budget Brigade 2 | [59 s](<SolutionsToTry/Year 26 - Budget Brigade 2 - speed 59 at size 139.txt>) | **59 s**, 139 commands | 60 s, 54 commands | the panel shows 59 s in seven cases of ten, else 60 like the record: if it shows 60, let it win once or twice more; a long paste, 248 of 255 lines; 📋 can only be pasted in |
-| 10 | Year 61 - Lazy Pathways | [14 s](<SolutionsToTry/Year 61 - Lazy Pathways - speed 14 at size 228.txt>) | **14 s**, 228 commands | 15 s, 231 commands | a long paste, 254 of 255 lines |
-| 11 | Year 53 - 100 Cubes on the Floor | [23 s](<SolutionsToTry/Year 53 - 100 Cubes on the Floor - speed 23 at size 167.txt>) | **23 s**, 167 commands | 24 s, 241 commands | 74 commands fewer as well; 📋 can only be pasted in |
-| 12 | Year 25 - My First Shredding Memory | [128 s](<SolutionsToTry/Year 25 - My First Shredding Memory - speed 128 at size 241.txt>) | **128 s**, 241 commands | 129 s, 32 commands | a long paste, 252 of 255 lines; it wins every normal run, but only 95 of 100 with the workers' turns shuffled, where the record wins all |
-| 13 | Year 29 - Biometric Access | [51 s](<SolutionsToTry/Year 29 - Biometric Access - speed 51 at size 240.txt>) | **51 s**, 240 commands | 52 s, 200 commands | a long paste too, 251 lines |
-| 14 | Year 37 - Dangerous Spreadsheeting | [9 s](<SolutionsToTry/Year 37 - Dangerous Spreadsheeting - speed 9 at size 246.txt>) | **9 s**, 246 commands | 9-10 s, 243 commands | the panel shows 9 s here every time, the record 10 in five cases of six, else 9: let the game keep it three times; a paste of 255 lines, the most the game takes; 📋 can only be pasted in |
-| 15 | Year 21 - Big Data | [16-20 s](<SolutionsToTry/Year 21 - Big Data - speed 18 at size 160.txt>) | **16-20 s**, 160 commands | 16-22 s, 41 commands | **the runs vary:** on average 18.7 s against the record's 19.8 s |
-| 16 | Year 62 - The Sorting Floor | [10 s](<SolutionsToTry/Year 62 - The Sorting Floor - speed 10 at size 219.txt>) | **10 s**, 219 commands | 9-12 s, 216 commands | **the runs vary:** on average 10.4 s against the record's 11.2 s; a paste of 255 lines, the most the game takes |
-| 17 | Year 38 - Seek and Destroy 3 | [9 s](<SolutionsToTry/Year 38 - Seek and Destroy 3 - speed 9 at size 180.txt>) | **9 s**, 180 commands | 9-10 s, 135 commands | **the runs vary:** on average 9.9 s against the record's 10.3 s; a paste of 255 lines, the most the game takes |
+| 6 | Year 54 - Terrain Leveler | [39 s](<SolutionsToTry/Year 54 - Terrain Leveler - speed 39 at size 232.txt>) | **39 s**, 232 commands | 42 s, 101 commands | a long paste, 251 of 255 lines |
+| 7 | Year 67 - Decimal Doubler | [38 s](<SolutionsToTry/Year 67 - Decimal Doubler - speed 38 at size 221.txt>) | **38 s**, 221 commands | 40 s, 221 commands | a long paste, 253 of 255 lines |
+| 8 | Year 26 - Budget Brigade 2 | [59 s](<SolutionsToTry/Year 26 - Budget Brigade 2 - speed 59 at size 139.txt>) | **59 s**, 139 commands | 60 s, 54 commands | the panel shows 59 s in seven cases of ten, else 60 like the record: if it shows 60, let it win once or twice more; a long paste, 248 of 255 lines; 📋 can only be pasted in |
+| 9 | Year 61 - Lazy Pathways | [14 s](<SolutionsToTry/Year 61 - Lazy Pathways - speed 14 at size 228.txt>) | **14 s**, 228 commands | 15 s, 231 commands | a long paste, 254 of 255 lines |
+| 10 | Year 53 - 100 Cubes on the Floor | [23 s](<SolutionsToTry/Year 53 - 100 Cubes on the Floor - speed 23 at size 167.txt>) | **23 s**, 167 commands | 24 s, 241 commands | 74 commands fewer as well; 📋 can only be pasted in |
+| 11 | Year 25 - My First Shredding Memory | [128 s](<SolutionsToTry/Year 25 - My First Shredding Memory - speed 128 at size 241.txt>) | **128 s**, 241 commands | 129 s, 32 commands | a long paste, 252 of 255 lines; it wins every normal run, but only 95 of 100 with the workers' turns shuffled, where the record wins all |
+| 12 | Year 29 - Biometric Access | [51 s](<SolutionsToTry/Year 29 - Biometric Access - speed 51 at size 240.txt>) | **51 s**, 240 commands | 52 s, 200 commands | a long paste too, 251 lines |
+| 13 | Year 37 - Dangerous Spreadsheeting | [9 s](<SolutionsToTry/Year 37 - Dangerous Spreadsheeting - speed 9 at size 246.txt>) | **9 s**, 246 commands | 9-10 s, 243 commands | the panel shows 9 s here every time, the record 10 in five cases of six, else 9: let the game keep it three times; a paste of 255 lines, the most the game takes; 📋 can only be pasted in |
+| 14 | Year 21 - Big Data | [16-20 s](<SolutionsToTry/Year 21 - Big Data - speed 18 at size 160.txt>) | **16-20 s**, 160 commands | 16-22 s, 41 commands | **the runs vary:** on average 18.7 s against the record's 19.8 s |
+| 15 | Year 62 - The Sorting Floor | [10 s](<SolutionsToTry/Year 62 - The Sorting Floor - speed 10 at size 219.txt>) | **10 s**, 219 commands | 9-12 s, 216 commands | **the runs vary:** on average 10.4 s against the record's 11.2 s; a paste of 255 lines, the most the game takes |
+| 16 | Year 38 - Seek and Destroy 3 | [9 s](<SolutionsToTry/Year 38 - Seek and Destroy 3 - speed 9 at size 180.txt>) | **9 s**, 180 commands | 9-10 s, 135 commands | **the runs vary:** on average 9.9 s against the record's 10.3 s; a paste of 255 lines, the most the game takes |
 
 The speed records stand in the order of their gain, the largest first.
 Years 39 and 40 use the quicker change of workers at the printer that
-has already worked for Year 30 in the game. The seventeen runs together
+has already worked for Year 30 in the game. The sixteen runs together
 take under eleven minutes, the game's 25 random rounds aside. What the
 panel shows decides, without a control run, but for Years 21, 38 and 62:
 their runs vary so much that the two programs overlap. They stand last.
@@ -39,13 +38,12 @@ panel shows. The lower average takes the row. Year 37 needs three kept
 runs but no control: it should show 9 s each time.
 
 Checked on the very files linked here, Years 21 and 54 on 2026-12-23,
-Years 25, 26, 36, 37, 38, 42, 52, 53, 60, 61, 62 and 67 on 2026-12-24
-and the others on 2026-12-22: the game's own paste check takes each one
-in its level. None uses a command that its level lacks, and none is over
+Years 25, 26, 36, 37, 38, 42, 53, 60, 61, 62 and 67 on 2026-12-24 and
+the others on 2026-12-22: the game's own paste check takes each one in
+its level. None uses a command that its level lacks, and none is over
 the 255 lines a paste may hold. Each wins every plain run in the model,
-Year 38 all but one in 100, Year 52 all but one in 240, Year 60 all but
-one in 300, Year 62 all but one in 300, and on the game's own code it
-completes on the model's tick.
+Year 38 all but one in 100, Year 60 all but one in 300, Year 62 all but
+one in 300, and on the game's own code it completes on the model's tick.
 
 Only if one of the speed records falls short, try the level's second
 choice. It shows the present record's seconds with fewer commands.
@@ -54,7 +52,6 @@ choice. It shows the present record's seconds with fewer commands.
 - Year 39, 35 s: [102 commands](<SolutionsToTry/Year 39 - Printing Etiquette 1 - speed tie-break at size 102.txt>)
 - Year 40, 36 s: [76 commands](<SolutionsToTry/Year 40 - Printing Etiquette 2 - yifeixuer speed at size 76.txt>)
 - Year 42, 72-74 s: [103 commands](<SolutionsToTry/Year 42 - Important Email Organization - speed tie-break at size 103.txt>)
-- Year 52, 33 s: [185 commands](<SolutionsToTry/Year 52 - The Mode Code - speed tie-break at size 185.txt>)
 - Year 54, 42 s: [99 commands](<SolutionsToTry/Year 54 - Terrain Leveler - speed tie-break at size 99.txt>) 📋
 - Year 67, 40 s: [208 commands](<SolutionsToTry/Year 67 - Decimal Doubler - speed tie-break at size 208.txt>)
 - Year 26, 60 s: [53 commands](<SolutionsToTry/Year 26 - Budget Brigade 2 - speed tie-break at size 53.txt>)
@@ -102,18 +99,18 @@ commands (Years 41 and 43) can wait.
 
 |  # | Level | The record | Try | If it shows more | Mark |
 |---:|:------|:-----------|:----|:-----------------|:-----|
-| 18 | Year 58 - Good Neighbors | 99 commands, 2 s | [77](<SolutionsToTry/Year 58 - Good Neighbors - speed tie-break at size 77.txt>) | - |  |
-| 19 | Year 55 - Data Flowers | 234 commands, 5 s | [222](<SolutionsToTry/Year 55 - Data Flowers - speed tie-break at size 222.txt>) | - | ± |
-| 20 | Year 41 - Image Decrypter | 44 commands, 6 s | [42](<SolutionsToTry/Year 41 - Image Decrypter - speed tie-break at size 42.txt>) | [43](<SolutionsToTry/Year 41 - Image Decrypter - speed tie-break fallback at size 43.txt>) |  |
-| 21 | Year 59 - Glory Hole | 134 commands, 6 s | [77](<SolutionsToTry/Year 59 - Glory Hole - speed tie-break at size 77.txt>) | - |  |
-| 22 | Year 64 - Binary Counter | 98 commands, 8 s | [92](<SolutionsToTry/Year 64 - Binary Counter - speed tie-break at size 92.txt>) | - |  |
-| 23 | Year 65 - Defrag Ordered | 119 commands, 11 s | [114](<SolutionsToTry/Year 65 - Defrag Ordered - speed tie-break at size 114.txt>) | - |  |
-| 24 | Year 57 - Neighborly Sweeper | 223 commands, 12 s | [210](<SolutionsToTry/Year 57 - Neighborly Sweeper - speed tie-break at size 210.txt>) | - |  |
-| 25 | Year 68 - Goodbye Humans | 153 commands, 16 s | [136](<SolutionsToTry/Year 68 - Goodbye Humans - speed tie-break at size 136.txt>) | - |  |
-| 26 | Year 43 - Multiplication Table | 225 commands, 20 s | [223](<SolutionsToTry/Year 43 - Multiplication Table - speed tie-break at size 223.txt>) | - |  |
-| 27 | Year 66 - Decimal Counter | 232 commands, 24 s | [222](<SolutionsToTry/Year 66 - Decimal Counter - speed tie-break at size 222.txt>) | - |  |
-| 28 | Year 32 - Creative Writhing | 128 commands, 30 s | [66](<SolutionsToTry/Year 32 - Creative Writhing - speed tie-break at size 66.txt>) | - |  |
-| 29 | Year 31 - Checkerboard Organization | 183 commands, 31 s | [174](<SolutionsToTry/Year 31 - Checkerboard Organization - speed tie-break at size 174.txt>) | - |  |
+| 17 | Year 58 - Good Neighbors | 99 commands, 2 s | [77](<SolutionsToTry/Year 58 - Good Neighbors - speed tie-break at size 77.txt>) | - |  |
+| 18 | Year 55 - Data Flowers | 234 commands, 5 s | [222](<SolutionsToTry/Year 55 - Data Flowers - speed tie-break at size 222.txt>) | - | ± |
+| 19 | Year 41 - Image Decrypter | 44 commands, 6 s | [42](<SolutionsToTry/Year 41 - Image Decrypter - speed tie-break at size 42.txt>) | [43](<SolutionsToTry/Year 41 - Image Decrypter - speed tie-break fallback at size 43.txt>) |  |
+| 20 | Year 59 - Glory Hole | 134 commands, 6 s | [77](<SolutionsToTry/Year 59 - Glory Hole - speed tie-break at size 77.txt>) | - |  |
+| 21 | Year 64 - Binary Counter | 98 commands, 8 s | [92](<SolutionsToTry/Year 64 - Binary Counter - speed tie-break at size 92.txt>) | - |  |
+| 22 | Year 65 - Defrag Ordered | 119 commands, 11 s | [114](<SolutionsToTry/Year 65 - Defrag Ordered - speed tie-break at size 114.txt>) | - |  |
+| 23 | Year 57 - Neighborly Sweeper | 223 commands, 12 s | [210](<SolutionsToTry/Year 57 - Neighborly Sweeper - speed tie-break at size 210.txt>) | - |  |
+| 24 | Year 68 - Goodbye Humans | 153 commands, 16 s | [136](<SolutionsToTry/Year 68 - Goodbye Humans - speed tie-break at size 136.txt>) | - |  |
+| 25 | Year 43 - Multiplication Table | 225 commands, 20 s | [223](<SolutionsToTry/Year 43 - Multiplication Table - speed tie-break at size 223.txt>) | - |  |
+| 26 | Year 66 - Decimal Counter | 232 commands, 24 s | [222](<SolutionsToTry/Year 66 - Decimal Counter - speed tie-break at size 222.txt>) | - |  |
+| 27 | Year 32 - Creative Writhing | 128 commands, 30 s | [66](<SolutionsToTry/Year 32 - Creative Writhing - speed tie-break at size 66.txt>) | - |  |
+| 28 | Year 31 - Checkerboard Organization | 183 commands, 31 s | [174](<SolutionsToTry/Year 31 - Checkerboard Organization - speed tie-break at size 174.txt>) | - |  |
 
 ## How to read the entries
 
@@ -352,51 +349,6 @@ programs are pasted, not typed: they jump a good deal.
   record 5,000 and 5,000 at 73.11 and 73.08 s.
 - On the game's own code, on one deal of the room, it completes after
   4,372 ticks.
-- Result: _not yet tested in the game_.
-
-### [ ] Year 52 - The Mode Code - speed 29 at size 222
-
-- **Paste-ready program:** [SolutionsToTry/Year 52 - The Mode Code - speed 29 at size 222.txt](<SolutionsToTry/Year 52 - The Mode Code - speed 29 at size 222.txt>)
-- Goal: a speed record, **29 s** where the row stands at 33
-  (commonnickname's program of 213 commands).
-- What is new: the way. Six workers count one number each and step on
-  every one of the 64 cubes. In the record the way climbs the field row
-  by row and ends at the top, so everybody walks back down past it. Here
-  it is a closed round, up the left four columns, along the top and down
-  the right four, and each worker ends where it began, just above the
-  row of answers.
-- And since the way is closed, nobody walks to a common start. After two
-  steps north everyone stands on the bottom row; four of the six begin
-  to count right there, and stop one cube before the one they began
-  with. The first cube is counted after 51 ticks.
-- Nobody ever looks around: who they are, and where the round turns,
-  they tell from whether the nearest wall, or the nearest hole, is still
-  the same one after a step. That costs a tick at most.
-- The counting is the record's: four cubes at a time, and the sum from a
-  tree of tests. The tree ends at 20, so a round in which one number
-  lies more than 20 times in the field is lost, one in about 240.
-- The runs vary with the numbers: over 5,000 worlds of the model
-  (2026-12-24) it wins 4,979 plain and 4,979 shuffled ones, at a mean of
-  29.83 and 29.84 s, never more than 30.3 s; the record takes 33.49 s.
-  The mean of the 25 rounds decides what the panel shows, and it has to
-  stay under 30.
-- On the game's own code, on three deals of the room, it completes after
-  1,859, 1,861 and 1,869 ticks, the model's very ticks on the same
-  deals.
-- Its fallback, the next entry, keeps the record's 33 s with fewer
-  commands.
-- Result: _not yet tested in the game_.
-
-### [ ] Year 52 - The Mode Code - speed tie-break at size 185
-
-- **Paste-ready program:** [SolutionsToTry/Year 52 - The Mode Code - speed tie-break at size 185.txt](<SolutionsToTry/Year 52 - The Mode Code - speed tie-break at size 185.txt>)
-- Goal: keep the shown 33 s and cut the size from 213 to **185**
-  (commonnickname's program, shortened).
-- The runs vary.  Over 5000 worlds of the model (2026-12-22) it wins
-  4,979 plain and 4,979 shuffled at a mean of 33.49 and 33.50 s; the
-  record 5,000 and 5,000 at 33.50 and 33.51 s.
-- On the game's own code, on one deal of the room, it completes after
-  2,094 ticks.
 - Result: _not yet tested in the game_.
 
 ### [ ] Year 54 - Terrain Leveler - speed 39 at size 232

@@ -1638,3 +1638,5 @@ paste files are deleted and stand in this repository's history.
   dmr's program won 144 of 150 rounds in the game, at 850 to 931 s. The
   main table's row has 7 commands now that win every round, so its row
   goes.
+- Year 52 at 185 commands (2026-12-26): it showed the 33 s of the former
+  row with fewer commands than its 213. The new row shows 29 s.

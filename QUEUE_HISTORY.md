@@ -745,6 +745,18 @@ showed and why they are faster or shorter.
   the next visit the right number, the difference to the cube above. The
   walk is random, so the runs vary a lot; ~635 s is the model's average,
   and the panel's own number is not noted here yet.
+- **Year 52 - The Mode Code, speed** (2026-12-26): 222 commands, 29 s,
+  where the row stood at 213 commands and 33 s (commonnickname). Six
+  workers count one number each and step on every one of the 64 cubes.
+  In the old record their way climbs the field row by row and ends at
+  the top, so everybody walks back down past it. Here it is a closed
+  round, up the left four columns, along the top and down the right
+  four, and each worker ends where it began, just above the row of
+  answers. So nobody has to walk to a common start either: four of the
+  six begin to count on the bottom row, and stop one cube before the one
+  they began with. A round takes 29.8 s on average; the model loses
+  about one in 240, when one number lies more than 20 times in the
+  field.
 
 ## Entries with their readings through every model update
 
