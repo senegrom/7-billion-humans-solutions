@@ -755,7 +755,7 @@ showed and why they are faster or shorter.
   answers. So nobody has to walk to a common start either: four of the
   six begin to count on the bottom row, and stop one cube before the one
   they began with. A round takes 29.8 s on average; the model loses
-  about one in 240, when one number lies more than 20 times in the
+  about one in 170, when one number lies more than 20 times in the
   field.
 - **Year 54 - Terrain Leveler, speed** (2026-12-26): 232 commands, 39 s,
   where the row stood at 101 commands and 42 s (commonnickname). The
@@ -782,7 +782,7 @@ showed and why they are faster or shorter.
   follows. By then the row is roughly in order, and the old record's own
   sorting, in a shorter form, has much less to do. The runs vary with
   the numbers: the panel showed 46 s, and by the model it shows 43 to
-  50. The model loses about one round in 300.
+  50. The model loses about one round in 150.
 - **Year 26 - Budget Brigade 2, speed** (2026-12-26): 139 commands, ~59
   s, where the row stood at 54 commands and 60 s (psam, n05ucc4u,
   motlin). Nobody may walk here, so each of the twenty cubes goes from
