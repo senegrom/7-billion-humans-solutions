@@ -757,6 +757,18 @@ showed and why they are faster or shorter.
   they began with. A round takes 29.8 s on average; the model loses
   about one in 240, when one number lies more than 20 times in the
   field.
+- **Year 54 - Terrain Leveler, speed** (2026-12-26): 232 commands, 39 s,
+  where the row stood at 101 commands and 42 s (commonnickname). The
+  seven workers add up the 49 numbers without ever meeting. A worker
+  that has once looked at a colleague, or at the cube the colleague will
+  lift, can read the number in its hands from anywhere in the room. So
+  everyone writes the sum of its own seven cubes on the one it holds and
+  walks on, and whoever needs that sum adds it from afar. The average is
+  known after 1,581 ticks; in the old record, where one worker adds
+  eleven times in a row, after 1,743. The writing is quicker too: seven
+  chains of seven cubes, laid so that each worker moves on to the square
+  it has just cleared. The run takes 2,488 ticks, 39.81 s, or up to five
+  ticks less.
 
 ## Entries with their readings through every model update
 
