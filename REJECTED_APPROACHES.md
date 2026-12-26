@@ -90,7 +90,9 @@ the new ones.
 - Y22 public size 4: its header says 86 failures out of 150, which is 42.7%
   success rather than the claimed 57.3%; current emulator is 48/100.  It ties
   the existing LowPercent size-4 program while being far slower, so it is
-  dominated rather than a Solutions50+ candidate.
+  dominated rather than a Solutions50+ candidate.  (It has a row in the
+  table of 50 to 99 percent since 2026-12-22: its author counts 60 wins
+  in 100 now, and the present model wins 1,536 of 3,000.)
 - Y22 synthesized size-3 `step all; pickup c,w; jump` program: 29/1,200 wins
   (2.4%) at 116 seconds average.  It ties the retained survivor program's size
   3 but is dominated by that candidate's 84/1,000 wins and 14.4-second average.
@@ -1605,7 +1607,7 @@ The speed rows of these levels now hold better programs of others (see
 QUEUE_HISTORY.md). Five queued programs were measured against the old
 rows and cannot take the new ones. Nobody tried them in the game; their
 paste files are deleted and stand in this repository's history up to
-commit ed46539.
+commit 3d0eb3c.
 
 - Year 23 at 20 commands, with a first step taken without looking: 16.79
   s on average over 8,000 rounds of the model against 17.43 s for the

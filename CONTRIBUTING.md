@@ -38,6 +38,9 @@ considered equally fast, even though one may finish a fraction of a second soone
 difference, and there is no way to record it that a contributor could check. When two solutions tie on the value being
 optimised, the one that is better in the other column wins, and if they tie in both then the existing entry stays.
 
+Where the runs vary, two solutions can show the same range. Then the average over many rounds decides, but a longer
+solution takes the row only if the game would show its lead within about a dozen kept runs of each.
+
 ## Solutions that have to be pasted in
 
 Some solutions give a command several directions where the game's editor allows only one, so they can only be entered
