@@ -1634,3 +1634,7 @@ paste files are deleted and stand in this repository's history.
   round, so its row and its entry in the queue go.
 - Year 30 at 212 commands (2026-12-26): it showed the 81 s of the former
   row with fewer commands than its 218. The new row shows 63 s.
+- Year 43 at 8 commands in the table of 50 to 99 percent (2026-12-26):
+  dmr's program won 144 of 150 rounds in the game, at 850 to 931 s. The
+  main table's row has 7 commands now that win every round, so its row
+  goes.

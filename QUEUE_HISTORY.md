@@ -734,6 +734,17 @@ showed and why they are faster or shorter.
   east and fill the right side, three fill the left side from the
   corners of the front, each in rows of its own. The run takes 3,963
   ticks, 63.41 s, and every run takes the same time.
+- **Year 43 - Multiplication Table, size** (2026-12-26): 7 commands,
+  ~635 s, where the row stood at 9 commands and 426-458 s (motlin). It
+  writes first and calculates afterwards. Each of the nine workers walks
+  up and down its own column at random. Where the cube under it is
+  smaller than the one above, it lifts the cube, writes the number it
+  remembers, sets the cube down and only then works out the next number,
+  the cube above minus this one. So every cube but the first is written
+  twice: first the header's negative, which is wrong on purpose, and on
+  the next visit the right number, the difference to the cube above. The
+  walk is random, so the runs vary a lot; ~635 s is the model's average,
+  and the panel's own number is not noted here yet.
 
 ## Entries with their readings through every model update
 
