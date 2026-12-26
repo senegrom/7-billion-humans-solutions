@@ -725,6 +725,15 @@ showed and why they are faster or shorter.
   as a neighbour on one side is gone, which clears the room in waves
   from its edges, and the two of the second column stay because their
   neighbours do. Every run takes the same time.
+- **Year 30 - Fill the Floor, speed** (2026-12-26): 193 commands, 63 s,
+  where the row stood at 218 commands and 81 s (commonnickname, motlin).
+  The workers change more quickly at the printer: the next one already
+  stands on the square in front while the one before is still being
+  served, so a sheet leaves every 65 or 66 ticks where the old record
+  needs 86, and that 56 times in a row. Four workers come in from the
+  east and fill the right side, three fill the left side from the
+  corners of the front, each in rows of its own. The run takes 3,963
+  ticks, 63.41 s, and every run takes the same time.
 
 ## Entries with their readings through every model update
 

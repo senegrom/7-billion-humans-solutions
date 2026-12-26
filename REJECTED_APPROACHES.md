@@ -1632,3 +1632,5 @@ paste files are deleted and stand in this repository's history.
   program won 10 of 50 rounds in the game and about one in fourteen in
   the model. The main table's row has 4 commands now that win every
   round, so its row and its entry in the queue go.
+- Year 30 at 212 commands (2026-12-26): it showed the 81 s of the former
+  row with fewer commands than its 218. The new row shows 63 s.
