@@ -1,0 +1,11 @@
+-- 7 Billion Humans (2235) --
+-- 5: An Important Decision --
+
+a:
+if n == hole and
+ w == hole or
+ ne == nothing:
+	step e
+endif
+step w,e
+jump a

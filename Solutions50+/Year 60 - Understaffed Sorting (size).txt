@@ -1,0 +1,15 @@
+-- 7 Billion Humans (2087) --
+-- 60: Understaffed Sorting --
+
+step s
+a:
+if w > c and
+ w == worker:
+	pickup w
+endif
+if c == nothing:
+	pickup e
+	drop
+endif
+step w,e
+jump a

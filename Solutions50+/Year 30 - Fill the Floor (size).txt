@@ -1,0 +1,8 @@
+-- 7 Billion Humans (2235) --
+-- 30: Fill the Floor --
+
+a:
+step nw,w,sw,s,ne,e,se
+drop
+takefrom nw,sw,ne
+jump a
