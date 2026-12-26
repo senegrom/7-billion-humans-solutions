@@ -44,7 +44,9 @@ the new ones.
   9/200 and 10/200, against the six's 146/200 and 77/200; 2026-11-03,
   with the bodies' paths: 7/200 and 11/200, against the six's 147/200
   and 76/200; 2026-11-06, with the walks' timing: 8/200 and 11/200,
-  against the six's 146/200 and 75/200.)
+  against the six's 146/200 and 75/200.)  (2026-12-26: abfipes12 had
+  published this very program. It has a row in the table under 50
+  percent now; it wins 42 of 1,000 runs.)
 - Y16 size-4 random `step s,e` route: a finite three-cube path exists, but two
   buffered witness batches timed out without yielding a result and the static
   route probability is too low for a practical live test.  Retain as theory,
@@ -1596,3 +1598,24 @@ the table of 50 to 99 percent that is too seldom, and a program in the
 low-percent table has to beat the row above it, not to tie with it. So
 neither can take a row any more. Nobody tried them in the game; their
 paste files are deleted.
+
+## Years 23, 36, 37 and 40 — queued programs overtaken by better rows (2026-12-26)
+
+The speed rows of these levels now hold better programs of others (see
+QUEUE_HISTORY.md). Five queued programs were measured against the old
+rows and cannot take the new ones. Nobody tried them in the game; their
+paste files are deleted and stand in this repository's history up to
+commit ed46539.
+
+- Year 23 at 20 commands, with a first step taken without looking: 16.79
+  s on average over 8,000 rounds of the model against 17.43 s for the
+  old row and 17.02 s for the new one with 9 commands. For 0.22 s and 11
+  commands more the game would need about forty kept runs of each to
+  show who is faster.
+- Year 36 at 173 commands: 47.67 s, as the old row of 210; the new one
+  takes 46.84 s with 214.
+- Year 37 at 224 commands: 10.77 s, as the old row of 243; the new one
+  takes 10.15 s with 243.
+- Year 40 at 120 and at 123 commands: the old row of 126 without six or
+  three steps that only place a worker before it takes a sheet or sets
+  one down. They show its 36 s, but so does the new row with 93.

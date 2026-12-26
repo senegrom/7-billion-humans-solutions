@@ -1,143 +1,107 @@
--- 7 Billion Humans (2235) --
+-- 7 Billion Humans (2145) --
 -- 40: Printing Etiquette 2 --
--- Size 126 Speed 36s --
--- author: commonnickname
--- author: senegrom
--- contributor: abfipes
--- contributor: motlin
--- time: 36.672
+-- Size 93 Speed 36s --
 
-mem1 = nearest printer
-takefrom mem1
-step w
-step w
-write 1
-if nw == nothing:
-	step nw
-	drop
-	step ne
-	step e
-	takefrom mem1
-	step e
-	write 2
-	drop
-	takefrom mem1
-	step e
-	step e
-	write 3
-	step ne
-	drop
-	takefrom mem1
-	step n
-	step n
-	step n
-	write 4
-	drop
-	takefrom mem1
-	step sw
-	step sw
-	jump a
-endif
+mem4 = nearest printer
+mem2 = nearest worker
+takefrom mem4
 step n
-if c == nothing:
-	drop
-	step ne
-	takefrom mem1
-	step w
-	step w
-	write 2
-	step w
-	drop
-	takefrom mem1
-	step w
+if mem2 >= 0:
+	if ne == nothing or
+	 e == nothing:
+		step e
+		if n == nothing:
+			step n
+			mem3 = set 1
+		endif
+	else:
+		step w
+		if s == nothing:
+			step s
+		endif
+		jump a
+	endif
+else:
 	step nw
-	step n
-	write 3
+	if c == [blank]:
+	endif
+	if c == [blank]:
+	endif
+	write 1
+	mem2 = set myitem
 	drop
-	takefrom mem1
-	step e
-	step e
-	write 4
-	drop
-	takefrom mem1
-	step nw
-	step n
-	a:
+	step s
+	step s
 	jump b
 endif
-step e
-if c == nothing:
-	drop
-	step e
-	takefrom mem1
-	step sw
-	write 2
-	drop
-	step nw
-	pickup ne
-	step sw
-	drop
-	takefrom mem1
-	step w
-	step n
-	step n
-	step n
-	write 3
-	drop
-	takefrom mem1
-	step ne
-	step e
-	write 4
-	drop
-	takefrom mem1
-	step w
-	step w
-	b:
-	jump c
-endif
-step ne
-if c == nothing:
-	drop
-	takefrom mem1
-	step se
-	write 2
-	step sw
-	drop
-	takefrom mem1
-	step e
-	step e
-	step e
-	write 3
-	drop
-	takefrom mem1
-	step nw
-	write 4
-	drop
-	step e
-	takefrom mem1
-	step w
-	c:
-	jump d
-endif
-step e
+mem2 = set myitem
+write 1
 drop
-takefrom mem1
+takefrom mem4
+step mem2
 step e
-step s
+step e
+step e
+step e
 write 2
 drop
-step ne
-takefrom mem1
-step w
-step sw
+takefrom mem4
+step mem2
+step e
+step e
+step e
 write 3
 drop
-takefrom mem1
-step ne
+takefrom mem4
+step mem2
+step e
+step e
 write 4
 drop
+if mem3 == 1:
+	step w
+	step sw
+	step w
+	takefrom mem4
+	write 5
+	drop
+	end
+endif
+takefrom mem4
+step mem2
+step e
+write 5
+drop
+end
+a:
+mem2 = set myitem
+mem3 = set 5
+write 1
+drop
+b:
+takefrom mem4
+step mem2
 step w
-takefrom mem1
-d:
+step w
+step w
+step w
+write 2
+drop
+takefrom mem4
+step mem2
+step w
+step w
+step w
+write 3
+drop
+takefrom mem4
+step mem2
+step w
+step w
+write 4
+drop
+takefrom mem4
+step mem2
+step w
 write 5
 drop

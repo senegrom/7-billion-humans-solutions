@@ -1,6 +1,9 @@
 -- 7 Billion Humans (2214M) --
 -- 36: Seek and Destroy 2 --
--- Size 210 Speed 46-47s --
+-- Size 214 Speed 46-47s --
+-- author: commonnickname
+-- contributor: motlin
+-- times: 46 47
 
 mem1 = nearest wall
 step n
@@ -14,7 +17,8 @@ if mem1 == mem2:
 		if mem3 == mem4:
 			jump a
 		else:
-			if c == datacube:
+			mem1 = set c
+			if mem1 == datacube:
 				a:
 				comment 0
 				mem1 = nearest datacube
@@ -105,6 +109,8 @@ if mem1 == mem2:
 				endif
 			endif
 		endif
+	else:
+		mem4 = set nothing
 	endif
 else:
 	if mem2 == mem3:
@@ -113,7 +119,8 @@ else:
 		jump d
 	else:
 		step n
-		if c != datacube:
+		mem1 = set c
+		if mem1 != datacube:
 			step n
 		endif
 	endif

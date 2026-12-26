@@ -634,6 +634,54 @@ as well: the speed rows of Years 9, 26, 30, 39, 40, 41, 56 to 61, 63,
 50 to 99 percent. Year 40 names abfipes12 too, whose 148 commands came
 between the 176 and motlin's 126.
 
+**Six speed rows and a rare one change (2026-12-26):** every known
+program was run against our rows on the same rounds of the model, the
+old versions in the histories of both public tables and the programs
+posted on the game's forum included. Better ones take these rows, and
+for each the game's own time is known:
+
+- Year 36: commonnickname's program, shortened to 214 commands by
+  motlin, takes 46.84 s on average, senegrom's 210 commands so far 47.67
+  s (3,000 rounds).
+- Year 37: motlin and commonnickname's 243 commands take 10.15 s,
+  senegrom's 243 so far 10.77 s (3,000 rounds). The game showed the
+  authors 9.8 to 10.3 s. This one can be typed in the editor as well.
+- Year 23: eiTTio's program, shortened to 9 commands by abfipes12, takes
+  17.02 s, senegrom's 8 commands so far 17.43 s (8,000 rounds).
+- Year 38: abfipes12 and commonnickname's program, shortened to 135
+  commands by motlin, takes 10.28 s, the 142 so far 10.39 s. Both win
+  99.8% of their rounds. The abfipes12 table has gone on to 139
+  commands, which lose even fewer rounds but take 10.55 s; this table
+  takes everything from 99% on.
+- Year 40: yifeixuer's 93 commands of 2018
+  ([Year 40 36s](https://steamcommunity.com/app/792100/discussions/0/1728711392737304334/))
+  show the same 36 s as the 126 so far. They had waited in the queue for
+  a run of our own.
+- Year 22, 50 to 99 percent: eiTTio's 7 commands, which the original
+  table has always listed, show the same 2 s as the 9 commands so far.
+  Those are 0.4 s faster on average, but after three kept runs of each
+  the panel would mostly show no difference.
+
+The first four come from the abfipes12 table. On the game's own code
+they complete on the model's very tick: Year 36 after 3,000 and 2,731
+ticks, Year 37 after 727, 602 and 724, Year 23 after 1,110 and 1,046 and
+Year 38 after 631 and 697, each on another deal of the room.
+
+Where two programs show the same seconds, a longer one takes the row
+only if the game would show its lead within a few kept runs. So Year 21
+keeps its 41 commands: the abfipes12 table had 82 that are 0.41 s faster
+on average, but there the panel varies by several seconds from one kept
+run to the next, and it would take some ninety kept runs of each to see
+it. The same measure ends the queued Year 23 program: its 20 commands
+are 0.22 s faster than the new row's 9. It leaves the queue together
+with four others that the new rows overtake (see
+REJECTED_APPROACHES.md).
+
+The table under 50 percent has a new row, abfipes12's 5 commands for
+Year 15, one fewer than in the table above it. They won 3 of 25 rounds
+for the author in the game and win 42 of 1,000 in the model, at about
+1,170 s. The game itself never keeps so rare a success.
+
 **Corrections after a review (2026-12-26):**
 
 - Year 30's 4 commands stand at ~1127 s, the one time their authors note
