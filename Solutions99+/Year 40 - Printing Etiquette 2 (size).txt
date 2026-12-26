@@ -1,6 +1,6 @@
 -- 7 Billion Humans (2214M) --
 -- 40: Printing Etiquette 2 --
--- Size 7 Speed ~427s --
+-- Size 7 Speed 404-488s --
 
 a:
 step ne,se,s,sw,w

@@ -1,4 +1,4 @@
--- 7 Billion Humans (2214M) --
+-- 7 Billion Humans (2235) --
 -- 44: Unique Fashion Party --
 -- Size 4 Speed ~20s --
 

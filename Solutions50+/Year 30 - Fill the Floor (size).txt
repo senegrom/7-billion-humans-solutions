@@ -1,6 +1,6 @@
--- 7 Billion Humans (2214M) --
+-- 7 Billion Humans (2235) --
 -- 30: Fill the Floor --
--- Size 4 Speed 1127-1211s --
+-- Size 4 Speed ~1127s --
 
 a:
 step nw,w,sw,s,ne,e,se

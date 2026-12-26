@@ -1371,7 +1371,7 @@ try.
 
 - **Paste-ready program:** [SolutionsToTry/Year 30 - Fill the Floor - probabilistic size 4.txt](<SolutionsToTry/Year 30 - Fill the Floor - probabilistic size 4.txt>)
 - Goal: live-confirm the size-4 Solutions50+ row (already published at
-  1127-1211) below the size-5 main entry.
+  ~1127) below the size-5 main entry.
 - The eight-sided four that superseded it on 2026-09-14 was withdrawn on
   2026-10-18 (see REJECTED_APPROACHES.md: never paste it), so this is the
   Year 30 four to run.

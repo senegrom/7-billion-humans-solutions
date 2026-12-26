@@ -1,4 +1,4 @@
--- 7 Billion Humans (2214M) --
+-- 7 Billion Humans (2235) --
 -- 43: Multiplication Table --
 -- Size 8 Speed 850-931s --
 

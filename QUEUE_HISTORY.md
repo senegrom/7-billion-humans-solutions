@@ -606,16 +606,16 @@ with that and leave the queue (see REJECTED_APPROACHES.md).
 row with a fixed speed shows the model's very second. Twelve rows
 changed.
 
-Year 61's 8 commands stood at ~473 s, a slip of the pen: the abfipes12
-table notes 573 and 645 s for the same program, and in the model it
-takes 595 s on average. The mean of 25 rounds, which the game shows, did
-not fall below 487 s once in 200,000 draws.
+Year 61's 8 commands stood at ~473 s, which belonged to the 9 commands
+listed before them. The abfipes12 table notes 573 and 645 s for the 8,
+and in the model they take 595 s on average. The mean of 25 rounds,
+which the game shows, did not fall below 487 s once in 200,000 draws.
 
-Ten rows showed one timed run where more are known. They now give the
+Nine rows showed one timed run where more are known. They now give the
 spread of all the speeds the game has shown, ours and those in the
-abfipes12 table's files: Year 10 size, Year 30 at 5 and 4 commands, Year
-38 at 8, Year 43 at 9 and 8, Year 52 size, Year 61 at 8 and 7, and Year
-22 at 4.
+abfipes12 table's files: Year 10 size, Year 30 at 5 commands, Year 38 at
+8, Year 43 at 9 and 8, Year 52 size, Year 61 at 8 and 7, and Year 22 at
+4.
 
 The low-percent row of Year 54, 37 commands at ~10 s, is gone. In the
 model it wins 2,987 of 6,000 rounds, the very rounds that the row of 50
@@ -633,6 +633,20 @@ as well: the speed rows of Years 9, 26, 30, 39, 40, 41, 56 to 61, 63,
 64, 66 and 68, Year 66's size row, and Years 22 and 34 in the table of
 50 to 99 percent. Year 40 names abfipes12 too, whose 148 commands came
 between the 176 and motlin's 126.
+
+**Corrections after a review (2026-12-26):**
+
+- Year 30's 4 commands stand at ~1127 s, the one time their authors note
+  from the game. The 1211 s that stood beside it, and alone before, came
+  from an old state of the model.
+- Year 40's 7 commands show 404-488 s and Year 22's 4 commands 243-321
+  s: the abfipes12 table has more runs of both than the row showed.
+- Year 25's 5 commands are hingston's. A clean-up of the original table
+  in 2019 exchanged the names of its two rows. The 32 commands of the
+  speed row name abfipes12 as well, who cut them from 47.
+- Thirty-six files carried the game version 2214M, which a clean-up of
+  2026-08-17 had written over the version their programs were copied
+  from. They show the version of their source again, 2235 in most.
 
 ## Entries with their readings through every model update
 

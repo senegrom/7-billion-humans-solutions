@@ -1,4 +1,4 @@
--- 7 Billion Humans (2214M) --
+-- 7 Billion Humans (2145) --
 -- 34: Seek and Destroy 1 --
 -- Size 33 Speed 8s --
 
