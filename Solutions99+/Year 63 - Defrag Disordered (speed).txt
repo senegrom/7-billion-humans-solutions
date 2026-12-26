@@ -48,7 +48,6 @@ mem1 = foreachdir nw:
 						step sw
 						pickup sw
 						step n
-						step n
 					else:
 						pickup ne
 						step ne
@@ -59,8 +58,8 @@ mem1 = foreachdir nw:
 						drop
 						step sw
 						pickup s
-						step n
 					endif
+					step n
 				endif
 			endif
 		endfor

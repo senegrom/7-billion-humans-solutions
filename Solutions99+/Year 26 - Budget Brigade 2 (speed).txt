@@ -1,3 +1,6 @@
+-- 7 Billion Humans (2235) --
+-- 26: Budget Brigade 2 --
+
 if s == printer:
 	takefrom s
 	a:
@@ -74,14 +77,12 @@ if w == worker and
 		jump e
 	endif
 	if myitem > 49:
-		giveto e
 		f:
 		if myitem == something:
 			giveto e
 		endif
 		jump f
 	endif
-	giveto w
 	g:
 	if myitem == something:
 		giveto w
