@@ -1621,3 +1621,14 @@ commit 3d0eb3c.
 - Year 40 at 120 and at 123 commands: the old row of 126 without six or
   three steps that only place a worker before it takes a sheet or sets
   one down. They show its 36 s, but so does the new row with 93.
+
+## Overtaken by records that the game has kept (since 2026-12-26)
+
+Rows and queued programs that lost their aim when the game kept a new
+record of the queue. Nobody tried the queued ones in the game; their
+paste files are deleted and stand in this repository's history.
+
+- Year 44 at 4 commands under 50 percent (2026-12-26): abfipes12's
+  program won 10 of 50 rounds in the game and about one in fourteen in
+  the model. The main table's row has 4 commands now that win every
+  round, so its row and its entry in the queue go.

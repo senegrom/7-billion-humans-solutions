@@ -716,6 +716,15 @@ showed and why they are faster or shorter.
   end the two turn back and lift a cube from the square beside them; the
   cubes all look alike. The run takes 187 ticks, 2.99 s, the very last
   that show 2, and every run takes the same time.
+- **Year 44 - Unique Fashion Party, size** (2026-12-26): 4 commands, 11
+  s, where the row stood at 5 commands and 10 s (dmr). One question of
+  seven parts sorts out who may stay. The numbers 0 to 6 lie on the five
+  cubes of the first column and the top two of the second, so the seven
+  workers who pick those up must live and the other 38 must go. The last
+  part spares the first column by its wall. Everybody else goes as soon
+  as a neighbour on one side is gone, which clears the room in waves
+  from its edges, and the two of the second column stay because their
+  neighbours do. Every run takes the same time.
 
 ## Entries with their readings through every model update
 
