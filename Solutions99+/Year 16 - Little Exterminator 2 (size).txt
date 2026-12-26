@@ -7,9 +7,7 @@ if w == worker or
  sw == wall or
  s == hole:
 	step ne
-	pickup sw
 	giveto se
+	pickup sw
 endif
 jump a
-
-

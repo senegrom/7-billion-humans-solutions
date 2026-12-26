@@ -1,12 +1,12 @@
 -- 7 Billion Humans (2214M) --
 -- 21: Big Data --
 
-step s
 a:
+step s
 takefrom s,se
-if myitem < 50:
+if myitem < 50 or
+ myitem == nothing:
 	giveto sw
+	jump a
 endif
-jump a
-
 

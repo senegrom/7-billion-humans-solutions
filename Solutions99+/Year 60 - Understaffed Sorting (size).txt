@@ -2,16 +2,17 @@
 -- 60: Understaffed Sorting --
 
 a:
-pickup w
-step s
-drop
-step n
-step w,e
-if myitem != datacube and
+if sw == datacube or
+ se == datacube and
+ w == datacube or
  s > se and
- w != datacube:
+ w != worker:
 	pickup s
 	drop
+	pickup w
 	pickup se
 endif
+step s
+drop
+step nw,n,ne
 jump a

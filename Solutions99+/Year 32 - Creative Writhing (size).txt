@@ -1,11 +1,9 @@
--- 7 Billion Humans (2145) --
+-- 7 Billion Humans (2235) --
 -- 32: Creative Writhing --
 
 a:
-if c < 99:
-	pickup c
-	write 99
-	drop
-endif
-step w,n,s,e
+pickup c,s,e,se
+write 99
+drop
+step nw,sw,s,ne,e
 jump a
