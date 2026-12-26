@@ -783,6 +783,20 @@ showed and why they are faster or shorter.
   sorting, in a shorter form, has much less to do. The runs vary with
   the numbers: the panel showed 46 s, and by the model it shows 43 to
   50. The model loses about one round in 300.
+- **Year 26 - Budget Brigade 2, speed** (2026-12-26): 139 commands, ~59
+  s, where the row stood at 54 commands and 60 s (psam, n05ucc4u,
+  motlin). Nobody may walk here, so each of the twenty cubes goes from
+  hand to hand, up a column of four workers and then left or right along
+  a row to a shredder. The worker at the top of the column sets the pace
+  for the whole room, with 157 ticks a cube in the old record. Here the
+  neighbour on its left takes the small cubes out of its hands without
+  being asked. The one at the top can stand still for that, and a small
+  cube after a great one costs only 142 to 150 ticks. If the neighbour
+  has taken a cube for the other side, it goes back by way of a third
+  worker. The runs vary a little with the numbers printed: 59.97 s on
+  average, so by the model the panel shows 59 s in seven cases of ten
+  and else 60. A take with two directions is why it can only be pasted
+  in.
 
 ## Entries with their readings through every model update
 
