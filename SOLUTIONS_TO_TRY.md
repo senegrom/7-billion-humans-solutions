@@ -161,7 +161,7 @@ gets slow.
 |  # | Level | Paste this | The game should show | The row now | Kept |
 |---:|:------|:-----------|:---------------------|:------------|-----:|
 | 44 | Year 57 - Neighborly Sweeper | [8 commands](<SolutionsToTry/Year 57 - Neighborly Sweeper - 50 percent size 8.txt>) | **8 commands** | 9 commands in the main table, 514-663 s | 98 of 100 |
-| 45 | Year 62 - The Sorting Floor | [660-740 s](<SolutionsToTry/Year 62 - The Sorting Floor - 50 percent, 700 s at size 10.txt>) | **660-740 s**, 10 commands | 10 commands, 751-806 s | 97 of 100 |
+| 45 | Year 62 - The Sorting Floor | [660-740 s](<SolutionsToTry/Year 62 - The Sorting Floor - 50 percent size 10.txt>) | **660-740 s**, 10 commands | 10 commands, 751-806 s | 97 of 100 |
 | 46 | Year 56 - Local Maximums | [11 s](<SolutionsToTry/Year 56 - Local Maximums - 50 percent speed 11 at size 88.txt>) | **11 s**, 88 commands | 12 s in the main table, 61 commands | 59 of 100 |
 | 47 | Year 62 - The Sorting Floor | [9 s](<SolutionsToTry/Year 62 - The Sorting Floor - 50 percent speed 9 at size 221.txt>) | **9 s**, 221 commands | 9-12 s in the main table, 216 commands | 39 of 100 |
 | 48 | Year 60 - Understaffed Sorting | [41-46 s](<SolutionsToTry/Year 60 - Understaffed Sorting - 50 percent speed 43 at size 202.txt>) | **41-46 s**, 202 commands | ~46 s in the main table, 201 commands | 46 of 100 |
@@ -1521,9 +1521,9 @@ programs are pasted, not typed: they jump a good deal.
   27,845 ticks, the model's very tick.
 - Result: _not yet tested in the game_.
 
-### [ ] Year 62 - The Sorting Floor - 50 percent, 700 s at size 10
+### [ ] Year 62 - The Sorting Floor - 50 percent size 10
 
-- **Paste-ready program:** [SolutionsToTry/Year 62 - The Sorting Floor - 50 percent, 700 s at size 10.txt](<SolutionsToTry/Year 62 - The Sorting Floor - 50 percent, 700 s at size 10.txt>)
+- **Paste-ready program:** [SolutionsToTry/Year 62 - The Sorting Floor - 50 percent size 10.txt](<SolutionsToTry/Year 62 - The Sorting Floor - 50 percent size 10.txt>)
 - Goal: the row of 10 commands in the table of 50 to 99 percent in about
   **700 s** instead of 795. It wins 97 rounds of 100, the row's program
   92; for the main table (12 commands) it would have to win 99.
