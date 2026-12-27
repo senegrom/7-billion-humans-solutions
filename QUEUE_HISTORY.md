@@ -711,13 +711,16 @@ The first are size rows that keep their number of commands and get
 faster. Labels, `endif`, further terms of a condition and further
 directions of a list cost nothing in the size, so a blind search moves
 just these and lets the model time every program. It found the new forms
-of Years 12, 14, 16 and 63; the ones for Years 24, 33, 50, 52, 53, 55
-and 65 came from a closer look at what each command does.
+of Years 12, 14, 16 and 63; the ones for Years 24, 33, 50, 52, 53, 55,
+57 and 65 came from a closer look at what each command does.
 
 The second is the table of 50 to 99 percent. Lost rounds do not count
 for the time there, so a program may bet on the usual case or give up as
 soon as a round gets slow. The third are speed rows by a new plan: Year
-52 in pairs, Year 22 with an end.
+52 in pairs, Year 22 with an end, Year 54 where waiting a tick for every
+unit does the adding, Year 30 with an earlier change of places at the
+printer. Year 58 keeps its two seconds with 26 commands, because one
+long condition can tell several workers apart.
 
 Every new entry was run on the game's own code, and the model counts the
 same ticks on all of them. The one exception is Year 33: outside the
@@ -725,6 +728,10 @@ game its room stops at a `pickup` of the record's own program, so
 nothing can be said there. A program for Year 58 in one second was
 looked for and ruled out: no set of twenty cubes can be carried far
 enough apart in 124 ticks.
+
+Two programs left the queue again on the same day, overtaken by better
+ones, and nobody had tried them in the game: Year 58 at 77 commands, now
+26, and Year 52 at 220 commands for the 23 s, now 207.
 
 **New records that the game has kept:** programs of the queue that the
 maintainer has played since 2026-12-26, with the seconds the panel

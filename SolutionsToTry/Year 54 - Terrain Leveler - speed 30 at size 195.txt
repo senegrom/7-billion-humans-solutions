@@ -1,0 +1,259 @@
+-- 7 Billion Humans (2235) --
+-- 54: Terrain Leveler --
+-- Size 195 Speed 30s --
+
+mem4 = set nw,sw,ne,se
+if mem4 == wall:
+step n
+step n
+step n
+step n
+mem1 = set c
+step n
+mem2 = set n
+mem3 = set 90
+pickup c
+a:
+b:
+c:
+d:
+if mem1 < 14:
+tell mem3 hi
+tell mem3 hi
+tell mem3 hi
+tell mem3 hi
+tell mem3 hi
+tell mem3 hi
+if mem1 < 7:
+tell mem3 hi
+tell mem3 hi
+tell mem3 hi
+tell mem3 hi
+tell mem3 hi
+tell mem3 hi
+tell mem3 hi
+endif
+endif
+if mem1 < 6 or mem1 > 6 and mem1 < 13 or mem1 > 13 and mem1 < 20:
+if mem1 < 5 or mem1 > 6 and mem1 < 12 or mem1 > 13 and mem1 < 19:
+if mem1 < 4 or mem1 > 6 and mem1 < 11 or mem1 > 13 and mem1 < 18:
+if mem1 < 3 or mem1 > 6 and mem1 < 10 or mem1 > 13 and mem1 < 17:
+if mem1 < 2 or mem1 > 6 and mem1 < 9 or mem1 > 13 and mem1 < 16:
+if mem1 < 1 or mem1 > 6 and mem1 < 8 or mem1 > 13 and mem1 < 15:
+tell mem3 hi
+endif
+endif
+endif
+endif
+endif
+endif
+if mem2 == datacube:
+mem1 = set mem2
+mem2 = set mem3
+mem3 = set 99
+jump a
+endif
+if mem2 == 90:
+drop
+step n
+mem1 = set ne
+mem2 = set n
+mem3 = set 91
+jump b
+endif
+if mem2 == 91:
+step n
+step n
+mem1 = set c
+mem2 = set ne
+mem3 = set n
+jump c
+endif
+if mem2 == 99:
+step n
+mem1 = set n
+mem2 = set 2
+jump d
+endif
+g:
+if mem4 >= 0:
+jump e
+endif
+if mem2 == 11:
+mem2 = set 12
+endif
+if mem2 == 10:
+mem2 = set 11
+endif
+if mem2 == 9:
+mem2 = set 10
+endif
+if mem2 == 8:
+mem2 = set 9
+endif
+if mem2 == 7:
+mem2 = set 8
+endif
+if mem2 == 6:
+mem2 = set 7
+endif
+if mem2 == 5:
+mem2 = set 6
+endif
+if mem2 == 4:
+mem2 = set 5
+endif
+if mem2 == 3:
+mem2 = set 4
+endif
+if mem2 == 2:
+mem2 = set 3
+endif
+if mem4 >= 0:
+jump f
+endif
+mem3 = set n
+tell mem3 hi
+tell mem3 hi
+tell mem3 hi
+jump g
+e:
+f:
+tell everyone hi
+pickup c
+write mem2
+jump h
+endif
+step n
+step n
+mem1 = set n,sw
+if mem1 == worker:
+mem2 = set c
+else:
+step n
+mem2 = set n
+endif
+step n
+step n
+mem3 = set ne
+if mem3 == nothing:
+mem3 = set 97
+endif
+m:
+if mem4 >= 0:
+if mem4 > 6:
+tell mem3 hi
+tell mem3 hi
+tell mem3 hi
+tell mem3 hi
+tell mem3 hi
+tell mem3 hi
+if mem4 > 13:
+tell mem3 hi
+tell mem3 hi
+tell mem3 hi
+tell mem3 hi
+tell mem3 hi
+tell mem3 hi
+tell mem3 hi
+endif
+endif
+if mem4 > 0 and mem4 < 7 or mem4 > 7 and mem4 < 14 or mem4 > 14:
+if mem4 > 1 and mem4 < 7 or mem4 > 8 and mem4 < 14 or mem4 > 15:
+if mem4 > 2 and mem4 < 7 or mem4 > 9 and mem4 < 14 or mem4 > 16:
+if mem4 > 3 and mem4 < 7 or mem4 > 10 and mem4 < 14 or mem4 > 17:
+if mem4 > 4 and mem4 < 7 or mem4 > 11 and mem4 < 14 or mem4 > 18:
+if mem4 > 5 and mem4 < 7 or mem4 > 12 and mem4 < 14 or mem4 > 19:
+tell mem3 hi
+endif
+endif
+endif
+endif
+endif
+endif
+i:
+j:
+if mem1 > 6:
+tell mem3 hi
+tell mem3 hi
+tell mem3 hi
+tell mem3 hi
+tell mem3 hi
+tell mem3 hi
+if mem1 > 13:
+tell mem3 hi
+tell mem3 hi
+tell mem3 hi
+tell mem3 hi
+tell mem3 hi
+tell mem3 hi
+tell mem3 hi
+endif
+endif
+if mem1 > 0 and mem1 < 7 or mem1 > 7 and mem1 < 14 or mem1 > 14:
+if mem1 > 1 and mem1 < 7 or mem1 > 8 and mem1 < 14 or mem1 > 15:
+if mem1 > 2 and mem1 < 7 or mem1 > 9 and mem1 < 14 or mem1 > 16:
+if mem1 > 3 and mem1 < 7 or mem1 > 10 and mem1 < 14 or mem1 > 17:
+if mem1 > 4 and mem1 < 7 or mem1 > 11 and mem1 < 14 or mem1 > 18:
+if mem1 > 5 and mem1 < 7 or mem1 > 12 and mem1 < 14 or mem1 > 19:
+tell mem3 hi
+endif
+endif
+endif
+endif
+endif
+endif
+if mem2 < 90:
+mem1 = set mem2
+mem2 = set mem3
+mem3 = set 99
+jump i
+endif
+if mem2 == 97:
+mem3 = set c
+step ne
+step nw
+step n
+mem1 = set n
+mem2 = set s
+mem4 = set 0
+tell mem3 hi
+tell mem3 hi
+tell mem3 hi
+tell mem3 hi
+tell mem3 hi
+tell mem3 hi
+jump j
+endif
+pickup c
+if mem2 == 99 and mem4 == worker:
+drop
+step n
+step n
+step n
+mem1 = set n
+mem2 = set s
+mem3 = set 98
+jump k
+endif
+listenfor hi
+mem3 = set w
+mem2 = set 5
+write mem3
+h:
+mem3 = set myitem
+drop
+pickup n
+write mem3
+step n
+drop
+step s
+l:
+pickup s
+write mem3
+step s
+drop
+jump l
+endif
+k:
+jump m
