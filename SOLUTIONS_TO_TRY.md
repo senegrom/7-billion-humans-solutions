@@ -3,7 +3,7 @@
 Programs that should take a row of the record tables and only need the
 game to confirm it. Eighteen new records stand first, in the order to
 try them. Eleven more have as many commands as the row but are faster,
-and fourteen show a record's seconds with fewer commands. The last six
+and fourteen show a record's seconds with fewer commands. The last eight
 are for the table of programs that win 50 to 99 percent of their rounds.
 
 ## First: the eighteen new records
@@ -134,10 +134,10 @@ commands (Years 41 and 43) can wait.
 | 33 | Year 41 - Image Decrypter | 44 commands, 6 s | [42](<SolutionsToTry/Year 41 - Image Decrypter - speed tie-break at size 42.txt>) | [43](<SolutionsToTry/Year 41 - Image Decrypter - speed tie-break fallback at size 43.txt>) |  |
 | 34 | Year 59 - Glory Hole | 134 commands, 6 s | [73](<SolutionsToTry/Year 59 - Glory Hole - speed tie-break at size 73.txt>) | - |  |
 | 35 | Year 64 - Binary Counter | 98 commands, 8 s | [92](<SolutionsToTry/Year 64 - Binary Counter - speed tie-break at size 92.txt>) | - |  |
-| 36 | Year 65 - Defrag Ordered | 119 commands, 11 s | [114](<SolutionsToTry/Year 65 - Defrag Ordered - speed tie-break at size 114.txt>) | - |  |
-| 37 | Year 57 - Neighborly Sweeper | 223 commands, 12 s | [210](<SolutionsToTry/Year 57 - Neighborly Sweeper - speed tie-break at size 210.txt>) | - |  |
+| 36 | Year 65 - Defrag Ordered | 119 commands, 11 s | [113](<SolutionsToTry/Year 65 - Defrag Ordered - speed tie-break at size 113.txt>) | - |  |
+| 37 | Year 57 - Neighborly Sweeper | 223 commands, 12 s | [195](<SolutionsToTry/Year 57 - Neighborly Sweeper - speed tie-break at size 195.txt>) | - |  |
 | 38 | Year 68 - Goodbye Humans | 153 commands, 16 s | [136](<SolutionsToTry/Year 68 - Goodbye Humans - speed tie-break at size 136.txt>) | - |  |
-| 39 | Year 43 - Multiplication Table | 225 commands, 20 s | [223](<SolutionsToTry/Year 43 - Multiplication Table - speed tie-break at size 223.txt>) | - |  |
+| 39 | Year 43 - Multiplication Table | 225 commands, 20 s | [209](<SolutionsToTry/Year 43 - Multiplication Table - speed tie-break at size 209.txt>) | - |  |
 | 40 | Year 50 - Cubical Communication | 31 commands, 26 s | [14](<SolutionsToTry/Year 50 - Cubical Communication - speed tie-break at size 14.txt>) | - |  |
 | 41 | Year 32 - Creative Writhing | 128 commands, 30 s | [33](<SolutionsToTry/Year 32 - Creative Writhing - speed tie-break at size 33.txt>) | - |  |
 | 42 | Year 31 - Checkerboard Organization | 183 commands, 31 s | [174](<SolutionsToTry/Year 31 - Checkerboard Organization - speed tie-break at size 174.txt>) | - |  |
@@ -145,7 +145,7 @@ commands (Years 41 and 43) can wait.
 
 ## For the table of 50 to 99 percent
 
-Six new programs beat a row of the second record table, the one for
+Eight new programs beat a row of the second record table, the one for
 programs that do not always win, or give it a first row for their level.
 They lose a good part of their rounds, and the game keeps a completion
 only if at least 14 of its 25 random rounds are won. The last column
@@ -160,12 +160,14 @@ gets slow.
 
 |  # | Level | Paste this | The game should show | The row now | Kept |
 |---:|:------|:-----------|:---------------------|:------------|-----:|
-| 44 | Year 56 - Local Maximums | [11 s](<SolutionsToTry/Year 56 - Local Maximums - 50 percent speed 11 at size 88.txt>) | **11 s**, 88 commands | 12 s in the main table, 61 commands | 59 of 100 |
-| 45 | Year 62 - The Sorting Floor | [9 s](<SolutionsToTry/Year 62 - The Sorting Floor - 50 percent speed 9 at size 221.txt>) | **9 s**, 221 commands | 9-12 s in the main table, 216 commands | 39 of 100 |
-| 46 | Year 60 - Understaffed Sorting | [41-46 s](<SolutionsToTry/Year 60 - Understaffed Sorting - 50 percent speed 43 at size 202.txt>) | **41-46 s**, 202 commands | ~46 s in the main table, 201 commands | 46 of 100 |
-| 47 | Year 38 - Seek and Destroy 3 | [5 s](<SolutionsToTry/Year 38 - Seek and Destroy 3 - 50 percent speed 5 at size 106.txt>) | **5 s**, 106 commands | 6-7 s, 122 commands | 43 of 100 |
-| 48 | Year 54 - Terrain Leveler | [19-24 s](<SolutionsToTry/Year 54 - Terrain Leveler - 50 percent speed 22 at size 69.txt>) | **19-24 s**, 69 commands | 22-27 s, 37 commands | 33 of 100 |
-| 49 | Year 21 - Big Data | [13 s](<SolutionsToTry/Year 21 - Big Data - 50 percent speed 13 at size 157.txt>) | **13 s**, 157 commands | 12-15 s, 91 commands | 34 of 100 |
+| 44 | Year 57 - Neighborly Sweeper | [8 commands](<SolutionsToTry/Year 57 - Neighborly Sweeper - 50 percent size 8.txt>) | **8 commands** | 9 commands in the main table, 514-663 s | 98 of 100 |
+| 45 | Year 62 - The Sorting Floor | [660-740 s](<SolutionsToTry/Year 62 - The Sorting Floor - 50 percent, 700 s at size 10.txt>) | **660-740 s**, 10 commands | 10 commands, 751-806 s | 97 of 100 |
+| 46 | Year 56 - Local Maximums | [11 s](<SolutionsToTry/Year 56 - Local Maximums - 50 percent speed 11 at size 88.txt>) | **11 s**, 88 commands | 12 s in the main table, 61 commands | 59 of 100 |
+| 47 | Year 62 - The Sorting Floor | [9 s](<SolutionsToTry/Year 62 - The Sorting Floor - 50 percent speed 9 at size 221.txt>) | **9 s**, 221 commands | 9-12 s in the main table, 216 commands | 39 of 100 |
+| 48 | Year 60 - Understaffed Sorting | [41-46 s](<SolutionsToTry/Year 60 - Understaffed Sorting - 50 percent speed 43 at size 202.txt>) | **41-46 s**, 202 commands | ~46 s in the main table, 201 commands | 46 of 100 |
+| 49 | Year 38 - Seek and Destroy 3 | [5 s](<SolutionsToTry/Year 38 - Seek and Destroy 3 - 50 percent speed 5 at size 106.txt>) | **5 s**, 106 commands | 6-7 s, 122 commands | 43 of 100 |
+| 50 | Year 54 - Terrain Leveler | [19-24 s](<SolutionsToTry/Year 54 - Terrain Leveler - 50 percent speed 22 at size 69.txt>) | **19-24 s**, 69 commands | 22-27 s, 37 commands | 33 of 100 |
+| 51 | Year 21 - Big Data | [13 s](<SolutionsToTry/Year 21 - Big Data - 50 percent speed 13 at size 157.txt>) | **13 s**, 157 commands | 12-15 s, 91 commands | 34 of 100 |
 
 ## How to read the entries
 
@@ -1337,28 +1339,41 @@ programs are pasted, not typed: they jump a good deal.
 - On the game's own code it completes after 561 ticks.
 - Result: _not yet tested in the game_.
 
-### [ ] Year 65 - Defrag Ordered - speed tie-break at size 114
+### [ ] Year 65 - Defrag Ordered - speed tie-break at size 113
 
-- **Paste-ready program:** [SolutionsToTry/Year 65 - Defrag Ordered - speed tie-break at size 114.txt](<SolutionsToTry/Year 65 - Defrag Ordered - speed tie-break at size 114.txt>)
-- Goal: keep the shown 11 s and cut the size from 119 to **114** (motlin
-  and commonnickname's program, shortened).
-- The run: 748 ticks, 11.97 s; the record takes 748, 11.97 s, and the
-  next second begins after 750.
-- In the model (2026-12-22) it wins every plain run and 200 of 200
-  shuffled ones; the record also every plain run, and 200 of 200.
-- On the game's own code it completes after 748 ticks.
+- **Paste-ready program:** [SolutionsToTry/Year 65 - Defrag Ordered - speed tie-break at size 113.txt](<SolutionsToTry/Year 65 - Defrag Ordered - speed tie-break at size 113.txt>)
+- Goal: keep the shown 11 s and cut the size from 119 to **113**
+  (motlin's and commonnickname's program, shortened). It replaces the
+  114 commands that stood here before.
+- What is new: a blind search over small changes found it, from the
+  program that stood here before.
+- The run: 749 ticks, 11.98 s; the row's program takes 748, 11.97 s.
+  Every round takes the same time.
+- In the model (2026-12-27) it wins every plain run and all 200 shuffled
+  ones; the row's program wins every plain run and all 200 shuffled
+  ones.
+- On the game's own code it completes after 749 and 749 ticks, the
+  model's very ticks.
 - Result: _not yet tested in the game_.
 
-### [ ] Year 57 - Neighborly Sweeper - speed tie-break at size 210
+### [ ] Year 57 - Neighborly Sweeper - speed tie-break at size 195
 
-- **Paste-ready program:** [SolutionsToTry/Year 57 - Neighborly Sweeper - speed tie-break at size 210.txt](<SolutionsToTry/Year 57 - Neighborly Sweeper - speed tie-break at size 210.txt>)
-- Goal: keep the shown 12 s and cut the size from 223 to **210**
-  (commonnickname and motlin's program, shortened).
-- The run: 803 ticks, 12.85 s; the record takes 803, 12.85 s, and the
-  next second begins after 812.
-- In the model (2026-12-22) it wins every plain run and 200 of 200
-  shuffled ones; the record also every plain run, and 200 of 200.
-- On the game's own code it completes after 803 ticks.
+- **Paste-ready program:** [SolutionsToTry/Year 57 - Neighborly Sweeper - speed tie-break at size 195.txt](<SolutionsToTry/Year 57 - Neighborly Sweeper - speed tie-break at size 195.txt>)
+- Goal: keep the shown 12 s and cut the size from 223 to **195**
+  (commonnickname's and motlin's program, shortened). It replaces the
+  210 commands that stood here before.
+- What is new: the ten workers share more of their ways. Each number is
+  known beforehand, so the program is a list of `pickup`, `write`,
+  `drop` and steps for every worker. Where two of these lists go on
+  alike, the second now jumps into the first. A blind search over small
+  changes found the places.
+- The run: 803 ticks, 12.85 s; the row's program takes 803, 12.85 s.
+  Every round takes the same time.
+- In the model (2026-12-27) it wins every plain run and all 200 shuffled
+  ones; the row's program wins every plain run and all 200 shuffled
+  ones.
+- On the game's own code it completes after 803 ticks, the model's very
+  tick.
 - Result: _not yet tested in the game_.
 
 ### [ ] Year 68 - Goodbye Humans - speed tie-break at size 136
@@ -1373,16 +1388,22 @@ programs are pasted, not typed: they jump a good deal.
 - On the game's own code it completes after 1,061 ticks.
 - Result: _not yet tested in the game_.
 
-### [ ] Year 43 - Multiplication Table - speed tie-break at size 223
+### [ ] Year 43 - Multiplication Table - speed tie-break at size 209
 
-- **Paste-ready program:** [SolutionsToTry/Year 43 - Multiplication Table - speed tie-break at size 223.txt](<SolutionsToTry/Year 43 - Multiplication Table - speed tie-break at size 223.txt>)
-- Goal: keep the shown 20 s and cut the size from 225 to **223**
-  (motlin's program, shortened).
-- Every run takes the same time. In 5000 runs of the model (2026-12-22)
-  it wins 5,000 plain and 1,218 shuffled at a mean of 20.83 and 20.83 s;
-  the record 5,000 and 1,218 at 20.83 and 20.83 s.
-- On the game's own code, on one deal of the room, it completes after
-  1,302 ticks.
+- **Paste-ready program:** [SolutionsToTry/Year 43 - Multiplication Table - speed tie-break at size 209.txt](<SolutionsToTry/Year 43 - Multiplication Table - speed tie-break at size 209.txt>)
+- Goal: keep the shown 20 s and cut the size from 225 to **209**
+  (motlin's program, shortened). It replaces the 223 commands that stood
+  here before.
+- What is new: workers whose ways go on alike share the commands. A
+  blind search over small changes found the places, and a few pauses
+  that nobody needs.
+- The run: 1,302 ticks, 20.83 s; the row's program takes 1,302, 20.83 s.
+  Every round takes the same time.
+- In the model (2026-12-27) it wins every plain run and 257 of 1,000
+  shuffled runs; the row's program wins every plain run and 257 of 1,000
+  shuffled runs.
+- On the game's own code it completes after 1,302 ticks, the model's
+  very tick.
 - Result: _not yet tested in the game_.
 
 ### [ ] Year 66 - Decimal Counter - speed tie-break at size 222
@@ -1468,6 +1489,56 @@ programs are pasted, not typed: they jump a good deal.
   runs.
 - On the game's own code it completes after 2,617 ticks, the model's
   very tick.
+- Result: _not yet tested in the game_.
+
+### [ ] Year 57 - Neighborly Sweeper - 50 percent size 8
+
+- **Paste-ready program:** [SolutionsToTry/Year 57 - Neighborly Sweeper - 50 percent size 8.txt](<SolutionsToTry/Year 57 - Neighborly Sweeper - 50 percent size 8.txt>)
+- Goal: a first row for this level in the table of 50 to 99 percent, by
+  size: **8** commands where the main table's row has 9 (danrudmin's,
+  dmr's and abfipes12's program, 514-663 s). It wins 98 rounds of 100,
+  just short of the 99 that the main table asks for.
+- What is new: the count lives on the cube in the hand. In the row a
+  worker sets its count to 0 and then lifts, writes and sets down again
+  for every neighbour. Here it adds 1 to the number in its hand. At the
+  first neighbour the hand is still empty and counts as 0, so nothing
+  has to be set first, and the cube stays in the hand until all eight
+  sides are done.
+- The lost rounds are slow ones: the game stops a run after 1,400 s.
+- The runs vary. Over 300 rounds of the model (2026-12-27) it wins
+  98.0%, at a mean of 730.73 s; the row's program wins 99.3%, at 599.28
+  s. With the workers' turns shuffled it wins 59 of 60 and the row's all
+  60.
+- The panel shows the mean of the won rounds among its 25: by the model
+  this program shows mostly 663 to 799 s, and the row's program mostly
+  539 to 664 s. An attempt is kept in 98 cases of a hundred.
+- On the game's own code, on one deal of the room, it completes after
+  27,845 ticks, the model's very tick.
+- Result: _not yet tested in the game_.
+
+### [ ] Year 62 - The Sorting Floor - 50 percent, 700 s at size 10
+
+- **Paste-ready program:** [SolutionsToTry/Year 62 - The Sorting Floor - 50 percent, 700 s at size 10.txt](<SolutionsToTry/Year 62 - The Sorting Floor - 50 percent, 700 s at size 10.txt>)
+- Goal: the row of 10 commands in the table of 50 to 99 percent in about
+  **700 s** instead of 795. It wins 97 rounds of 100, the row's program
+  92; for the main table (12 commands) it would have to win 99.
+- What is new: three terms of its two conditions. A worker that wants
+  the cube to its east now makes sure that nobody stands to the
+  north-east, where the row's program looks to the south-east. It takes
+  an equal number from the west too, and it no longer asks about its own
+  hands. The way of the workers is the same: up through the grid,
+  comparing with the neighbours, and then five squares back at once.
+- Most of the lost rounds are lost because two workers reach for the
+  same cube: the one that comes too late waits for ever.
+- The runs vary. Over 1,000 rounds of the model (2026-12-27) it wins
+  97.1%, at a mean of 699.67 s; the row's program wins 92.0%, at 795.12
+  s. With the workers' turns shuffled it wins 193 of 200 and the row's
+  187 of 200.
+- The panel shows the mean of the won rounds among its 25: by the model
+  this program shows mostly 630 to 769 s, and the row's program mostly
+  715 to 876 s. An attempt is kept in 97 cases of a hundred.
+- On the game's own code, on one deal of the room, it completes after
+  15,185 ticks, the model's very tick.
 - Result: _not yet tested in the game_.
 
 ### [ ] Year 56 - Local Maximums - 50 percent speed 11 at size 88

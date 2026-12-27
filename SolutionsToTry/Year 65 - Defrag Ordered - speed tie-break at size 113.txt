@@ -1,6 +1,6 @@
--- 7 Billion Humans (2214M) --
+-- 7 Billion Humans (2235) --
 -- 65: Defrag Ordered --
--- Size 114 Speed 11s --
+-- Size 113 Speed 11s --
 
 jump a
 mem1 = foreachdir w:
@@ -33,7 +33,7 @@ mem1 = foreachdir w:
 				drop
 				step sw
 				pickup se
-				f:
+				d:
 				step w
 				step w
 				drop
@@ -57,7 +57,7 @@ mem1 = foreachdir w:
 			drop
 			pickup nw
 			step ne
-			jump d
+			jump c
 		endif
 		if mem2 != nothing:
 			step n
@@ -89,14 +89,12 @@ mem1 = foreachdir w:
 			step e
 			step e
 			step e
-			d:
+			c:
 			step ne
 			drop
 			pickup e
-			jump f
+			jump d
 		endif
-		mem3 = foreachdir nw,w,sw,n,ne,e,se:
-		endfor
 		step n
 		pickup n
 		step n
@@ -115,14 +113,14 @@ mem1 = foreachdir w:
 		step w
 		drop
 		step se
-		step se
-		pickup s
-		step ne
-		step ne
-		drop
-		step sw
-		pickup se
-		step nw
 	endfor
+	step se
+	pickup s
+	step ne
+	step ne
+	drop
+	step sw
+	pickup se
+	step nw
 endfor
 drop
