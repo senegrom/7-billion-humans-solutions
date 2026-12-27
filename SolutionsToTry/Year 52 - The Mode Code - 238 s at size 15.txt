@@ -1,0 +1,25 @@
+-- 7 Billion Humans (2235) --
+-- 52: The Mode Code --
+-- Size 15 Speed 238s --
+
+mem1 = nearest datacube
+b:
+if c == nothing or s == wall:
+	step n
+	a:
+	if e == datacube:
+		step e
+		jump a
+	endif
+	if w == worker and c == nothing or n == wall:
+		pickup mem1
+		write mem4
+		drop
+		mem3 = calc mem3 + 1
+	endif
+endif
+if c == mem3:
+	mem4 = calc mem4 + 1
+endif
+step w
+jump b

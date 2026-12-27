@@ -1,48 +1,54 @@
 # Solutions to Try in the Real Game
 
-Programs that should take a row of the record table and only need the
-game to confirm it. Twelve new records stand first, in the order to
-try them. The other twelve show a record's seconds with fewer commands.
-One more, at the end of the entries, is for the table of programs that
-win 50 to 99 percent of their rounds.
+Programs that should take a row of the record tables and only need the
+game to confirm it. Fifteen new records stand first, in the order to try
+them. Eight more have as many commands as the row but are faster, and
+fourteen show a record's seconds with fewer commands. The last five are
+for the table of programs that win 50 to 99 percent of their rounds.
 
-## First: the twelve new records
+## First: the fifteen new records
 
 |  # | Level | Paste this | The game should show | The record now | Note |
 |---:|:------|:-----------|:---------------------|:---------------|:-----|
-| 1 | Year 39 - Printing Etiquette 1 | [27 s](<SolutionsToTry/Year 39 - Printing Etiquette 1 - speed 27 at size 203.txt>) | **27 s**, 203 commands | 35 s, 115 commands |  |
-| 2 | Year 40 - Printing Etiquette 2 | [29 s](<SolutionsToTry/Year 40 - Printing Etiquette 2 - speed 29 at size 158.txt>) | **29 s**, 158 commands | 36 s, 93 commands | leans on exact timing, as the record does |
-| 3 | Year 36 - Seek and Destroy 2 | [41 s](<SolutionsToTry/Year 36 - Seek and Destroy 2 - speed 41 at size 195.txt>) | **41 s**, 195 commands | 46-47 s, 214 commands | the panel shows 41 s, now and then 40 or 42, the record 46 or 47; a long paste, 254 of 255 lines |
-| 4 | Year 42 - Important Email Organization | [68 s](<SolutionsToTry/Year 42 - Important Email Organization - speed 68 at size 211.txt>) | **68 s**, 211 commands | 72-74 s, 145 commands | the panel shows 67, 68 or 69 s, never as much as the record; a long paste, 254 of 255 lines |
-| 5 | Year 67 - Decimal Doubler | [38 s](<SolutionsToTry/Year 67 - Decimal Doubler - speed 38 at size 221.txt>) | **38 s**, 221 commands | 40 s, 221 commands | a long paste, 253 of 255 lines |
-| 6 | Year 61 - Lazy Pathways | [14 s](<SolutionsToTry/Year 61 - Lazy Pathways - speed 14 at size 228.txt>) | **14 s**, 228 commands | 15 s, 231 commands | a long paste, 254 of 255 lines |
-| 7 | Year 53 - 100 Cubes on the Floor | [23 s](<SolutionsToTry/Year 53 - 100 Cubes on the Floor - speed 23 at size 167.txt>) | **23 s**, 167 commands | 24 s, 241 commands | 74 commands fewer as well; 📋 can only be pasted in |
-| 8 | Year 25 - My First Shredding Memory | [128 s](<SolutionsToTry/Year 25 - My First Shredding Memory - speed 128 at size 241.txt>) | **128 s**, 241 commands | 129 s, 32 commands | a long paste, 252 of 255 lines; it wins every normal run, but only 95 of 100 with the workers' turns shuffled, where the record wins all |
-| 9 | Year 29 - Biometric Access | [51 s](<SolutionsToTry/Year 29 - Biometric Access - speed 51 at size 240.txt>) | **51 s**, 240 commands | 52 s, 200 commands | a long paste too, 251 lines |
-| 10 | Year 37 - Dangerous Spreadsheeting | [9 s](<SolutionsToTry/Year 37 - Dangerous Spreadsheeting - speed 9 at size 246.txt>) | **9 s**, 246 commands | 9-10 s, 243 commands | the panel shows 9 s here every time, the record 10 in five cases of six, else 9: let the game keep it three times; a paste of 255 lines, the most the game takes; 📋 can only be pasted in |
-| 11 | Year 21 - Big Data | [16-20 s](<SolutionsToTry/Year 21 - Big Data - speed 18 at size 160.txt>) | **16-20 s**, 160 commands | 16-22 s, 41 commands | **the runs vary:** on average 18.7 s against the record's 19.8 s |
-| 12 | Year 38 - Seek and Destroy 3 | [9 s](<SolutionsToTry/Year 38 - Seek and Destroy 3 - speed 9 at size 180.txt>) | **9 s**, 180 commands | 9-10 s, 135 commands | **the runs vary:** on average 9.9 s against the record's 10.3 s; a paste of 255 lines, the most the game takes |
+| 1 | Year 63 - Defrag Disordered | [9 commands](<SolutionsToTry/Year 63 - Defrag Disordered - size 9.txt>) | **9 commands** | 10 commands, 110 s | takes 149 s, longer than the row, but with a command less; 📋 can only be pasted in |
+| 2 | Year 39 - Printing Etiquette 1 | [27 s](<SolutionsToTry/Year 39 - Printing Etiquette 1 - speed 27 at size 203.txt>) | **27 s**, 203 commands | 35 s, 115 commands |  |
+| 3 | Year 40 - Printing Etiquette 2 | [29 s](<SolutionsToTry/Year 40 - Printing Etiquette 2 - speed 29 at size 158.txt>) | **29 s**, 158 commands | 36 s, 93 commands | leans on exact timing, as the record does |
+| 4 | Year 52 - The Mode Code | [23 s](<SolutionsToTry/Year 52 - The Mode Code - speed 23 at size 220.txt>) | **23 s**, 220 commands | 29 s, 222 commands | the panel shows 23 s in five cases of six, else 24; it wins every round; a long paste, 252 of 255 lines |
+| 5 | Year 36 - Seek and Destroy 2 | [41 s](<SolutionsToTry/Year 36 - Seek and Destroy 2 - speed 41 at size 195.txt>) | **41 s**, 195 commands | 46-47 s, 214 commands | the panel shows 41 s, now and then 40 or 42, the record 46 or 47; a long paste, 254 of 255 lines |
+| 6 | Year 42 - Important Email Organization | [68 s](<SolutionsToTry/Year 42 - Important Email Organization - speed 68 at size 211.txt>) | **68 s**, 211 commands | 72-74 s, 145 commands | the panel shows 67, 68 or 69 s, never as much as the record; a long paste, 254 of 255 lines |
+| 7 | Year 67 - Decimal Doubler | [38 s](<SolutionsToTry/Year 67 - Decimal Doubler - speed 38 at size 221.txt>) | **38 s**, 221 commands | 40 s, 221 commands | a long paste, 253 of 255 lines |
+| 8 | Year 61 - Lazy Pathways | [14 s](<SolutionsToTry/Year 61 - Lazy Pathways - speed 14 at size 228.txt>) | **14 s**, 228 commands | 15 s, 231 commands | a long paste, 254 of 255 lines |
+| 9 | Year 53 - 100 Cubes on the Floor | [23 s](<SolutionsToTry/Year 53 - 100 Cubes on the Floor - speed 23 at size 167.txt>) | **23 s**, 167 commands | 24 s, 241 commands | 74 commands fewer as well; 📋 can only be pasted in |
+| 10 | Year 25 - My First Shredding Memory | [128 s](<SolutionsToTry/Year 25 - My First Shredding Memory - speed 128 at size 241.txt>) | **128 s**, 241 commands | 129 s, 32 commands | a long paste, 252 of 255 lines; it wins every normal run, but only 95 of 100 with the workers' turns shuffled, where the record wins all |
+| 11 | Year 29 - Biometric Access | [51 s](<SolutionsToTry/Year 29 - Biometric Access - speed 51 at size 240.txt>) | **51 s**, 240 commands | 52 s, 200 commands | a long paste too, 251 lines |
+| 12 | Year 37 - Dangerous Spreadsheeting | [9 s](<SolutionsToTry/Year 37 - Dangerous Spreadsheeting - speed 9 at size 246.txt>) | **9 s**, 246 commands | 9-10 s, 243 commands | the panel shows 9 s here every time, the record 10 in five cases of six, else 9: let the game keep it three times; a paste of 255 lines, the most the game takes; 📋 can only be pasted in |
+| 13 | Year 22 - Number Royale | [5 s](<SolutionsToTry/Year 22 - Number Royale - speed 5.3 at size 26.txt>) | **5 s**, 26 commands | 5-6 s, 20 commands | **the runs vary:** on average 5.3 s against the record's 5.9 s |
+| 14 | Year 21 - Big Data | [16-20 s](<SolutionsToTry/Year 21 - Big Data - speed 18 at size 160.txt>) | **16-20 s**, 160 commands | 16-22 s, 41 commands | **the runs vary:** on average 18.7 s against the record's 19.8 s |
+| 15 | Year 38 - Seek and Destroy 3 | [9 s](<SolutionsToTry/Year 38 - Seek and Destroy 3 - speed 9 at size 180.txt>) | **9 s**, 180 commands | 9-10 s, 135 commands | **the runs vary:** on average 9.9 s against the record's 10.3 s; a paste of 255 lines, the most the game takes |
 
-The speed records stand in the order of their gain, the largest first.
-Years 39 and 40 use the quicker change of workers at the printer that
-has already worked for Year 30 in the game. The twelve runs together
-take under eight minutes, the game's 25 random rounds aside. What the
-panel shows decides, without a control run, but for Years 21 and 38:
-their runs vary so much that the two programs overlap. They stand last.
-Play each of the two and its record three times and note every speed the
-panel shows. The lower average takes the row. Year 37 needs three kept
-runs but no control: it should show 9 s each time.
+Year 63 has a command fewer than its row and stands first. The speed
+records follow in the order of their gain, the largest first. Years 39
+and 40 use the quicker change of workers at the printer that has already
+worked for Year 30 in the game. The fifteen runs together take under
+eleven minutes, the game's 25 random rounds aside. What the panel shows
+decides, without a control run, but for Years 21, 22 and 38: their runs
+vary so much that the two programs overlap. They stand last. Play each
+of the three and its record three times, Year 22 six times, and note
+every speed the panel shows. The lower average takes the row. Year 37
+needs three kept runs but no control: it should show 9 s each time.
 
 Checked on the very files linked here, Year 21 on 2026-12-23, Years 25,
-36, 37, 38, 42, 53, 61 and 67 on 2026-12-24 and the others on
-2026-12-22: the game's own paste check takes each one in its level. None
-uses a command that its level lacks, and none is over the 255 lines a
-paste may hold. Each wins every plain run in the model, Year 38 all but
-one in 100, and on the game's own code it completes on the model's tick.
+36, 37, 38, 42, 53, 61 and 67 on 2026-12-24, Years 22, 52 and 63 on
+2026-12-27 and the others on 2026-12-22: the game's own paste check
+takes each one in its level. None uses a command that its level lacks,
+and none is over the 255 lines a paste may hold. Each wins every plain
+run in the model, Year 38 all but one in 100, Year 22 all but one in
+140, and on the game's own code it completes on the model's tick.
 
 Only if one of the speed records falls short, try the level's second
 choice. It shows the present record's seconds with fewer commands.
 
+- Year 63, 10 commands: [96 s](<SolutionsToTry/Year 63 - Defrag Disordered - 96 s at size 10.txt>), as many commands as the row but faster
 - Year 39, 35 s: [102 commands](<SolutionsToTry/Year 39 - Printing Etiquette 1 - speed tie-break at size 102.txt>)
 - Year 40, 36 s: [76 commands](<SolutionsToTry/Year 40 - Printing Etiquette 2 - yifeixuer speed at size 76.txt>)
 - Year 42, 72-74 s: [103 commands](<SolutionsToTry/Year 42 - Important Email Organization - speed tie-break at size 103.txt>)
@@ -79,29 +85,73 @@ The game stops a run after 1,400 seconds, so a run still going then has
 failed. A win here is evidence, not proof: a candidate leaves this file
 when the game keeps a completion, or when it fails live.
 
+## Then: as many commands, but faster
+
+Eight size rows whose number of commands stays as it is: the program is
+another one, or the same with a word or two changed, and takes less
+time. The largest gain stands first. One kept completion decides,
+because no run of these programs comes near the time of its row. The
+runs add up to fourteen minutes; the long ones can wait for an evening.
+
+|  # | Level | Paste this | The game should show | The row now | Note |
+|---:|:------|:-----------|:---------------------|:------------|:-----|
+| 16 | Year 50 - Cubical Communication | [70 s](<SolutionsToTry/Year 50 - Cubical Communication - 70 s at size 5.txt>) | **70 s**, 5 commands | 174 s | 📋 can only be pasted in |
+| 17 | Year 14 - Intro to Shredding | [3 s](<SolutionsToTry/Year 14 - Intro to Shredding - 3 s at size 4.txt>) | **3 s**, 4 commands | 4 s | 📋 can only be pasted in |
+| 18 | Year 65 - Defrag Ordered | [281 s](<SolutionsToTry/Year 65 - Defrag Ordered - 281 s at size 14.txt>) | **281 s**, 14 commands | 365 s | now and then 282 s |
+| 19 | Year 33 - Data Backup Day | [13 s](<SolutionsToTry/Year 33 - Data Backup Day - 13 s at size 7.txt>) | **13 s**, 7 commands | 14-16 s | the panel shows 13 s in three cases of four, else 12; the row 15, sometimes 16; 📋 can only be pasted in |
+| 20 | Year 52 - The Mode Code | [237-240 s](<SolutionsToTry/Year 52 - The Mode Code - 238 s at size 15.txt>) | **237-240 s**, 15 commands | 280-282 s |  |
+| 21 | Year 55 - Data Flowers | [144 s](<SolutionsToTry/Year 55 - Data Flowers - 144 s at size 7.txt>) | **144 s**, 7 commands | 159 s | 📋 can only be pasted in |
+| 22 | Year 16 - Little Exterminator 2 | [24 s](<SolutionsToTry/Year 16 - Little Exterminator 2 - 24 s at size 6.txt>) | **24 s**, 6 commands | 26 s | 📋 can only be pasted in |
+| 23 | Year 24 - Budget Brigade 1 | [67 s](<SolutionsToTry/Year 24 - Budget Brigade 1 - 67 s at size 5.txt>) | **67 s**, 5 commands | 70 s | 📋 can only be pasted in |
+
 ## Then: the same seconds with fewer commands
 
 From the shortest run to the longest. Every candidate was run beside its
 record in the model, plain and with the workers' turns shuffled, over
 5,000 worlds where the runs vary; the entry says what it did on the
-game's own code. The runs add up to about three minutes, and the control
+game's own code. The runs add up to about four minutes, and the control
 of the one row marked ± to half a minute more. The cuts of one or two
 commands (Years 41 and 43) can wait.
 
 |  # | Level | The record | Try | If it shows more | Mark |
 |---:|:------|:-----------|:----|:-----------------|:-----|
-| 13 | Year 58 - Good Neighbors | 99 commands, 2 s | [77](<SolutionsToTry/Year 58 - Good Neighbors - speed tie-break at size 77.txt>) | - |  |
-| 14 | Year 55 - Data Flowers | 234 commands, 5 s | [222](<SolutionsToTry/Year 55 - Data Flowers - speed tie-break at size 222.txt>) | - | ± |
-| 15 | Year 41 - Image Decrypter | 44 commands, 6 s | [42](<SolutionsToTry/Year 41 - Image Decrypter - speed tie-break at size 42.txt>) | [43](<SolutionsToTry/Year 41 - Image Decrypter - speed tie-break fallback at size 43.txt>) |  |
-| 16 | Year 59 - Glory Hole | 134 commands, 6 s | [77](<SolutionsToTry/Year 59 - Glory Hole - speed tie-break at size 77.txt>) | - |  |
-| 17 | Year 64 - Binary Counter | 98 commands, 8 s | [92](<SolutionsToTry/Year 64 - Binary Counter - speed tie-break at size 92.txt>) | - |  |
-| 18 | Year 65 - Defrag Ordered | 119 commands, 11 s | [114](<SolutionsToTry/Year 65 - Defrag Ordered - speed tie-break at size 114.txt>) | - |  |
-| 19 | Year 57 - Neighborly Sweeper | 223 commands, 12 s | [210](<SolutionsToTry/Year 57 - Neighborly Sweeper - speed tie-break at size 210.txt>) | - |  |
-| 20 | Year 68 - Goodbye Humans | 153 commands, 16 s | [136](<SolutionsToTry/Year 68 - Goodbye Humans - speed tie-break at size 136.txt>) | - |  |
-| 21 | Year 43 - Multiplication Table | 225 commands, 20 s | [223](<SolutionsToTry/Year 43 - Multiplication Table - speed tie-break at size 223.txt>) | - |  |
-| 22 | Year 66 - Decimal Counter | 232 commands, 24 s | [222](<SolutionsToTry/Year 66 - Decimal Counter - speed tie-break at size 222.txt>) | - |  |
-| 23 | Year 32 - Creative Writhing | 128 commands, 30 s | [66](<SolutionsToTry/Year 32 - Creative Writhing - speed tie-break at size 66.txt>) | - |  |
-| 24 | Year 31 - Checkerboard Organization | 183 commands, 31 s | [174](<SolutionsToTry/Year 31 - Checkerboard Organization - speed tie-break at size 174.txt>) | - |  |
+| 24 | Year 58 - Good Neighbors | 99 commands, 2 s | [77](<SolutionsToTry/Year 58 - Good Neighbors - speed tie-break at size 77.txt>) | - |  |
+| 25 | Year 55 - Data Flowers | 234 commands, 5 s | [222](<SolutionsToTry/Year 55 - Data Flowers - speed tie-break at size 222.txt>) | - | ± |
+| 26 | Year 41 - Image Decrypter | 44 commands, 6 s | [42](<SolutionsToTry/Year 41 - Image Decrypter - speed tie-break at size 42.txt>) | [43](<SolutionsToTry/Year 41 - Image Decrypter - speed tie-break fallback at size 43.txt>) |  |
+| 27 | Year 59 - Glory Hole | 134 commands, 6 s | [77](<SolutionsToTry/Year 59 - Glory Hole - speed tie-break at size 77.txt>) | - |  |
+| 28 | Year 64 - Binary Counter | 98 commands, 8 s | [92](<SolutionsToTry/Year 64 - Binary Counter - speed tie-break at size 92.txt>) | - |  |
+| 29 | Year 65 - Defrag Ordered | 119 commands, 11 s | [114](<SolutionsToTry/Year 65 - Defrag Ordered - speed tie-break at size 114.txt>) | - |  |
+| 30 | Year 57 - Neighborly Sweeper | 223 commands, 12 s | [210](<SolutionsToTry/Year 57 - Neighborly Sweeper - speed tie-break at size 210.txt>) | - |  |
+| 31 | Year 68 - Goodbye Humans | 153 commands, 16 s | [136](<SolutionsToTry/Year 68 - Goodbye Humans - speed tie-break at size 136.txt>) | - |  |
+| 32 | Year 43 - Multiplication Table | 225 commands, 20 s | [223](<SolutionsToTry/Year 43 - Multiplication Table - speed tie-break at size 223.txt>) | - |  |
+| 33 | Year 66 - Decimal Counter | 232 commands, 24 s | [222](<SolutionsToTry/Year 66 - Decimal Counter - speed tie-break at size 222.txt>) | - |  |
+| 34 | Year 50 - Cubical Communication | 31 commands, 26 s | [14](<SolutionsToTry/Year 50 - Cubical Communication - speed tie-break at size 14.txt>) | - |  |
+| 35 | Year 32 - Creative Writhing | 128 commands, 30 s | [66](<SolutionsToTry/Year 32 - Creative Writhing - speed tie-break at size 66.txt>) | - |  |
+| 36 | Year 31 - Checkerboard Organization | 183 commands, 31 s | [174](<SolutionsToTry/Year 31 - Checkerboard Organization - speed tie-break at size 174.txt>) | - |  |
+| 37 | Year 24 - Budget Brigade 1 | 43 commands, 41 s | [31](<SolutionsToTry/Year 24 - Budget Brigade 1 - speed tie-break at size 31.txt>) | - |  |
+
+## For the table of 50 to 99 percent
+
+Five new programs beat a row of the second record table, the one for
+programs that do not always win, or give it a first row for their level.
+They lose a good part of their rounds, and the game keeps a completion
+only if at least 14 of its 25 random rounds are won. The last column
+says how many attempts in a hundred end with a kept completion, by the
+model; so a lost run or the message that it failed too often says
+nothing against a program. After every failed round go back to the
+elevator before the next try.
+
+Only won rounds count for the time that the panel shows. So a program
+for this table may bet on the usual case, or give up as soon as a round
+gets slow.
+
+|  # | Level | Paste this | The game should show | The row now | Kept |
+|---:|:------|:-----------|:---------------------|:------------|-----:|
+| 38 | Year 56 - Local Maximums | [11 s](<SolutionsToTry/Year 56 - Local Maximums - 50 percent speed 11 at size 88.txt>) | **11 s**, 88 commands | 12 s in the main table, 61 commands | 59 of 100 |
+| 39 | Year 62 - The Sorting Floor | [9 s](<SolutionsToTry/Year 62 - The Sorting Floor - 50 percent speed 9 at size 221.txt>) | **9 s**, 221 commands | 9-12 s in the main table, 216 commands | 39 of 100 |
+| 40 | Year 60 - Understaffed Sorting | [41-46 s](<SolutionsToTry/Year 60 - Understaffed Sorting - 50 percent speed 43 at size 202.txt>) | **41-46 s**, 202 commands | ~46 s in the main table, 201 commands | 46 of 100 |
+| 41 | Year 38 - Seek and Destroy 3 | [5 s](<SolutionsToTry/Year 38 - Seek and Destroy 3 - 50 percent speed 5 at size 106.txt>) | **5 s**, 106 commands | 6-7 s, 122 commands | 43 of 100 |
+| 42 | Year 21 - Big Data | [13 s](<SolutionsToTry/Year 21 - Big Data - 50 percent speed 13 at size 157.txt>) | **13 s**, 157 commands | 12-15 s, 91 commands | 34 of 100 |
 
 ## How to read the entries
 
@@ -143,6 +193,52 @@ choreography is the record's, so its authors keep the credit for it.  The
 programs are pasted, not typed: they jump a good deal.
 
 ## The entries, in the order of the lists
+
+### [ ] Year 63 - Defrag Disordered - size 9 📋
+
+- **Paste-ready program:** [SolutionsToTry/Year 63 - Defrag Disordered - size 9.txt](<SolutionsToTry/Year 63 - Defrag Disordered - size 9.txt>)
+- Goal: a size record of **9** for the main table, where the row stands
+  at 10 (commonnickname's and dmr's program, 110 s).
+- What is new: up once and down once. In the row a worker goes up its
+  column to lift, up again to set down, and then has a third loop that
+  only brings it back. Here it lifts on the way up, seven squares, and
+  sets its cube down on the way back, in the first gap from the top. So
+  the loop for the way back is gone.
+- On the way up it reaches out twice on every square, to the west and
+  north and then to the east. The second `pickup` costs one of the two
+  commands that the lost loop saves. It costs time too, because most of
+  these reaches find nothing.
+- The run: 9,327 ticks, 149.23 s; the row's program takes 6,875, 110.00
+  s. Every round takes the same time.
+- In the model (2026-12-27) it wins every plain run and all 200 shuffled
+  ones; the row's program wins every plain run and all 200 shuffled
+  ones.
+- On the game's own code it completes after 9,327 ticks, the model's
+  very tick.
+- It can only be pasted in, because `pickup w,n` names several
+  directions, which the editor only allows on step and foreachdir.
+- Result: _not yet tested in the game_.
+
+### [ ] Year 63 - Defrag Disordered - 96 s at size 10 📋
+
+- **Paste-ready program:** [SolutionsToTry/Year 63 - Defrag Disordered - 96 s at size 10.txt](<SolutionsToTry/Year 63 - Defrag Disordered - 96 s at size 10.txt>)
+- Goal: the second choice for the size row, if the 9 commands fall
+  short: as many commands as the row, 10, in **96 s** instead of 110
+  (commonnickname's and dmr's program with the start of its loop moved).
+- What is new: the jump at the end leads to the end of the first loop
+  instead of to its front, so the loop's first direction is left out.
+  From the second column on a worker starts one square higher up, and it
+  climbs and comes down one square less.
+- The run: 6,011 ticks, 96.18 s; the row's program takes 6,875, 110.00
+  s. Every round takes the same time.
+- In the model (2026-12-27) it wins every plain run and all 200 shuffled
+  ones; the row's program wins every plain run and all 200 shuffled
+  ones.
+- On the game's own code it completes after 6,011 ticks, the model's
+  very tick.
+- It can only be pasted in, because `pickup c,e` names several
+  directions, which the editor only allows on step and foreachdir.
+- Result: _not yet tested in the game_.
 
 ### [ ] Year 39 - Printing Etiquette 1 - speed 27 at size 203
 
@@ -224,6 +320,35 @@ programs are pasted, not typed: they jump a good deal.
   shuffled ones, about as the record does (223 of 1,000). Both lean on
   exact timing, which the game's fixed order gives them.
 - On the game's own code it completes after 2,308 ticks.
+- Result: _not yet tested in the game_.
+
+### [ ] Year 52 - The Mode Code - speed 23 at size 220
+
+- **Paste-ready program:** [SolutionsToTry/Year 52 - The Mode Code - speed 23 at size 220.txt](<SolutionsToTry/Year 52 - The Mode Code - speed 23 at size 220.txt>)
+- Goal: a speed record, **23 s** where the row stands at 29 (222
+  commands, kept by the game on 2026-12-26).
+- What is new: pairs. In the row each of the six workers counts one
+  number and steps on every one of the 64 cubes. Here two workers share
+  two numbers, and each walks a closed round over its half of the field,
+  32 cubes, and counts both numbers at once. The number in its hands
+  tells a worker which pair it belongs to, so one condition decides at
+  every cube whether it counts.
+- At the end the partners exchange what they know: each writes its part
+  of the other's number on the cube in its hands and steps beside the
+  partner, reads the number there, adds it to its own part and writes
+  the sum.
+- The counting goes by a tree of questions, a tick each. It knows the
+  numbers up to 12; beyond that it calculates, so no round is lost,
+  where the row loses about one in 170.
+- The runs vary. Over 3,000 rounds of the model (2026-12-27) it wins all
+  3,000, at a mean of 23.92 s; the row's program wins 99.7%, at 29.83 s.
+  With the workers' turns shuffled it wins all 500 and the row's 499 of
+  500.
+- The panel shows the mean of the won rounds among its 25: by the model
+  this program shows 23 s in five cases of six, else 24, and the row's
+  program 29 s nearly every time.
+- On the game's own code, on three deals of the room, it completes after
+  1,488, 1,485 and 1,500 ticks, the model's very ticks.
 - Result: _not yet tested in the game_.
 
 ### [ ] Year 36 - Seek and Destroy 2 - speed 41 at size 195
@@ -526,6 +651,30 @@ programs are pasted, not typed: they jump a good deal.
 - Looks at several squares are why it can only be pasted in.
 - Result: _not yet tested in the game_.
 
+### [ ] Year 22 - Number Royale - speed 5.3 at size 26
+
+- **Paste-ready program:** [SolutionsToTry/Year 22 - Number Royale - speed 5.3 at size 26.txt](<SolutionsToTry/Year 22 - Number Royale - speed 5.3 at size 26.txt>)
+- Goal: a speed record on the average, **5.3 s** against 5.9 s for
+  abfipes12's and martinez8859's 20 commands (the row shows 5-6).
+- What is new: it ends. The room is won when only workers with the
+  greatest number are left. If one of them is still busy, the game waits
+  another second to be sure; if all their programs are over, it is won
+  at once. In the record the last worker asks its neighbours for ever
+  and gives that second away. Here it looks around three times after its
+  walk and stops.
+- Every comparison looks at all eight neighbours, and whoever loses one
+  goes straight down into the hole.
+- The runs vary. Over 5,000 rounds of the model (2026-12-27) it wins
+  4,963 of 5,000 = 99.3%, at a mean of 5.26 s; the row's program wins
+  99.4%, at 5.85 s. With the workers' turns shuffled it wins 991 of
+  1,000 and the row's 991 of 1,000.
+- The panel shows the mean of the won rounds among its 25: by the model
+  this program shows 5 s in five cases of six, else 4, and the row's
+  program 5 s in three cases of four, else 6.
+- On the game's own code, on three deals of the room, it completes after
+  286, 208 and 348 ticks, the model's very ticks.
+- Result: _not yet tested in the game_.
+
 ### [ ] Year 21 - Big Data - speed 18 at size 160
 
 - **Paste-ready program:** [SolutionsToTry/Year 21 - Big Data - speed 18 at size 160.txt](<SolutionsToTry/Year 21 - Big Data - speed 18 at size 160.txt>)
@@ -614,6 +763,185 @@ programs are pasted, not typed: they jump a good deal.
   s.
 - On the game's own code, on one deal of the room, it completes after
   631 ticks.
+- Result: _not yet tested in the game_.
+
+### [ ] Year 50 - Cubical Communication - 70 s at size 5 📋
+
+- **Paste-ready program:** [SolutionsToTry/Year 50 - Cubical Communication - 70 s at size 5.txt](<SolutionsToTry/Year 50 - Cubical Communication - 70 s at size 5.txt>)
+- Goal: the size row's 5 commands in **70 s** instead of 174
+  (abfipes12's program with other numbers in its condition).
+- What is new: only the numbers. No two shredders may run at the same
+  time. Each of the four workers adds the number on its label, 1 to 4,
+  to a count whenever it has reached for a sheet, and feeds its shredder
+  when the count is one of those in the condition. So the condition is a
+  timetable for all four. A search over such timetables found one with
+  far less waiting between two shredders.
+- The run: 4,385 ticks, 70.16 s; the row's program takes 10,885, 174.16
+  s. Every round takes the same time.
+- In the model (2026-12-27) it wins every plain run and all 200 shuffled
+  ones; the row's program wins every plain run and all 200 shuffled
+  ones.
+- On the game's own code it completes after 4,385 ticks, the model's
+  very tick.
+- It can only be pasted in, because `takefrom sw,s` names several
+  directions, which the editor only allows on step and foreachdir.
+- Result: _not yet tested in the game_.
+
+### [ ] Year 14 - Intro to Shredding - 3 s at size 4 📋
+
+- **Paste-ready program:** [SolutionsToTry/Year 14 - Intro to Shredding - 3 s at size 4.txt](<SolutionsToTry/Year 14 - Intro to Shredding - 3 s at size 4.txt>)
+- Goal: the size row's 4 commands in **3 s** instead of 4 (hingston's
+  program in another order).
+- What is new: six workers stand before five cubes, and the one without
+  a cube used to hold up the room: it reached into the empty, then tried
+  to give nothing, 222 ticks in all. Here everybody first walks both
+  steps and then reaches for a cube to the north or the south. Five find
+  theirs behind them. The one that has none finds the shredder before it
+  and is drawn in, which takes 150. The level does not ask that all
+  survive.
+- The run: 193 ticks, 3.09 s; the row's program takes 265, 4.24 s. Every
+  round takes the same time.
+- In the model (2026-12-27) it wins every plain run and all 200 shuffled
+  ones; the row's program wins every plain run and all 200 shuffled
+  ones.
+- On the game's own code it completes after 193 ticks, the model's very
+  tick.
+- It can only be pasted in, because `pickup sw,n,c,s` names several
+  directions, which the editor only allows on step and foreachdir.
+- Result: _not yet tested in the game_.
+
+### [ ] Year 65 - Defrag Ordered - 281 s at size 14
+
+- **Paste-ready program:** [SolutionsToTry/Year 65 - Defrag Ordered - 281 s at size 14.txt](<SolutionsToTry/Year 65 - Defrag Ordered - 281 s at size 14.txt>)
+- Goal: the size row's 14 commands in **281 s** instead of 365 (dmr's
+  program with yifeixuer's way to the next line, laid out anew).
+- What is new: where the `drop` stands. In the row a worker tries to set
+  something down on every square it crosses, and with empty hands that
+  costs 95 ticks each time. Here the drop stands inside the block that
+  lifts, and the block serves twice: with empty hands at the next cube,
+  where it lifts and walks to the cube it set down last, and with a full
+  hand on a bare square, where the lift fails and the cube goes down.
+- One condition covers both cases, because `c != myitem` holds when
+  exactly one of the two, the square or the hand, has a number.
+- The runs vary. Over 60 rounds of the model (2026-12-27) it wins all
+  60, at a mean of 281.84 s; the row's program wins all 60, at 365.15 s.
+  With the workers' turns shuffled it wins all 60 and the row's all 60.
+- The panel shows the mean of the won rounds among its 25: by the model
+  this program shows mostly 281 to 282 s, and the row's program 365 s
+  nearly every time.
+- On the game's own code, on one deal of the room, it completes after
+  17,559 ticks, the model's very tick.
+- Result: _not yet tested in the game_.
+
+### [ ] Year 33 - Data Backup Day - 13 s at size 7 📋
+
+- **Paste-ready program:** [SolutionsToTry/Year 33 - Data Backup Day - 13 s at size 7.txt](<SolutionsToTry/Year 33 - Data Backup Day - 13 s at size 7.txt>)
+- Goal: the size row's 7 commands in **13 s** instead of 15
+  ($uppenbaer's and main-gi's program with one word more; the row shows
+  14-16).
+- What is new: `set c,e` in place of `set c`. A worker goes back and
+  forth between its two cubes until it happens to hold the greater one
+  and knows the lesser one's number. With one look at its own square and
+  the one beside it, it knows that number a visit earlier.
+- The runs vary. Over 3,000 rounds of the model (2026-12-27) it wins all
+  3,000, at a mean of 13.25 s; the row's program wins all 3,000, at
+  15.81 s. With the workers' turns shuffled it wins all 500 and the
+  row's all 500.
+- The panel shows the mean of the won rounds among its 25: by the model
+  this program shows 13 s in three cases of four, else 12, and the row's
+  program 15 s in five cases of six, else 16.
+- The game's own code could not be asked: the bench on which it runs
+  outside the game stops in this room at a `pickup` that the row's
+  program has as well, and that one wins in the game. So this entry
+  rests on the model alone, which gives the row's program the 14 to 16 s
+  it is known for.
+- It can only be pasted in, because `mem1 = set c,e` names several
+  directions, which the editor only allows on step and foreachdir.
+- Result: _not yet tested in the game_.
+
+### [ ] Year 52 - The Mode Code - 238 s at size 15
+
+- **Paste-ready program:** [SolutionsToTry/Year 52 - The Mode Code - 238 s at size 15.txt](<SolutionsToTry/Year 52 - The Mode Code - 238 s at size 15.txt>)
+- Goal: the size row's 15 commands in about **239 s** instead of 280
+  (dmr's program, laid out anew; the row shows 280-282).
+- What is new: in the row every worker asks three questions on every
+  square, among them whether it is time to go home and write. Here that
+  question stands inside the block for the end of a line, so it comes up
+  only there, and two questions a square are enough.
+- The same block brings the workers into the field at the start and adds
+  one to the number they look for.
+- The runs vary. Over 300 rounds of the model (2026-12-27) it wins all
+  300, at a mean of 238.81 s; the row's program wins all 300, at 280.40
+  s. With the workers' turns shuffled it wins all 100 and the row's all
+  100.
+- The panel shows the mean of the won rounds among its 25: by the model
+  this program shows mostly 237 to 240 s, and the row's program mostly
+  279 to 281 s.
+- On the game's own code, on one deal of the room, it completes after
+  14,776 ticks, the model's very tick.
+- Result: _not yet tested in the game_.
+
+### [ ] Year 55 - Data Flowers - 144 s at size 7 📋
+
+- **Paste-ready program:** [SolutionsToTry/Year 55 - Data Flowers - 144 s at size 7.txt](<SolutionsToTry/Year 55 - Data Flowers - 144 s at size 7.txt>)
+- Goal: the size row's 7 commands in **144 s** instead of 159
+  (n05ucc4u's program in another order).
+- What is new: the lift comes before the step. In the row a worker
+  leaves its own blank cube behind and climbs with empty hands, and
+  every `write` on its way fails, which costs 95 ticks. Here it takes
+  the blank cube along, and the writes work and cost 57.
+- The run: 9,062 ticks, 144.99 s; the row's program takes 9,955, 159.28
+  s. Every round takes the same time.
+- In the model (2026-12-27) it wins every plain run and all 100 shuffled
+  ones; the row's program wins every plain run and all 100 shuffled
+  ones.
+- On the game's own code it completes after 9,062 ticks, the model's
+  very tick.
+- It can only be pasted in, because `pickup c,s` names several
+  directions, which the editor only allows on step and foreachdir.
+- Result: _not yet tested in the game_.
+
+### [ ] Year 16 - Little Exterminator 2 - 24 s at size 6 📋
+
+- **Paste-ready program:** [SolutionsToTry/Year 16 - Little Exterminator 2 - 24 s at size 6.txt](<SolutionsToTry/Year 16 - Little Exterminator 2 - 24 s at size 6.txt>)
+- Goal: the size row's 6 commands in **24 s** instead of 26
+  (AlexMBrennan's, n05ucc4u's and abfipes12's program with one word
+  more).
+- What is new: `giveto n,se` in place of `giveto se`. On their way to
+  the shredder the workers try to give at every stop, and a try that
+  finds nobody costs 127 ticks. Beside the hole the list meets the hole
+  first, and the try is over after 33. The first worker arrives earlier,
+  and the others follow it.
+- The run: 1,549 ticks, 24.78 s; the row's program takes 1,643, 26.29 s.
+  Every round takes the same time.
+- In the model (2026-12-27) it wins every plain run and all 200 shuffled
+  ones; the row's program wins every plain run and all 200 shuffled
+  ones.
+- On the game's own code it completes after 1,549 ticks, the model's
+  very tick.
+- It can only be pasted in, because `giveto n,se` names several
+  directions, which the editor only allows on step and foreachdir.
+- Result: _not yet tested in the game_.
+
+### [ ] Year 24 - Budget Brigade 1 - 67 s at size 5 📋
+
+- **Paste-ready program:** [SolutionsToTry/Year 24 - Budget Brigade 1 - 67 s at size 5.txt](<SolutionsToTry/Year 24 - Budget Brigade 1 - 67 s at size 5.txt>)
+- Goal: the size row's 5 commands in **67 s** instead of 70 (n05ucc4u's
+  program with other conditions).
+- What is new: who does the work of handing on. In the row the workers
+  take the cubes out of each other's hands. Here only the second in the
+  line takes, from the one at the printer; all the others are given
+  theirs. A full hand that tries to take is a cheap way to wait for the
+  right moment. A search over the two conditions found the pair.
+- The run: 4,226 ticks, 67.62 s; the row's program takes 4,424, 70.78 s.
+  Every round takes the same time.
+- In the model (2026-12-27) it wins every plain run and all 200 shuffled
+  ones; the row's program wins every plain run and all 200 shuffled
+  ones.
+- On the game's own code it completes after 4,226 ticks, the model's
+  very tick.
+- It can only be pasted in, because `takefrom w,s` names several
+  directions, which the editor only allows on step and foreachdir.
 - Result: _not yet tested in the game_.
 
 ### [ ] Year 58 - Good Neighbors - speed tie-break at size 77
@@ -757,6 +1085,25 @@ programs are pasted, not typed: they jump a good deal.
 - On the game's own code it completes after 1,544 ticks.
 - Result: _not yet tested in the game_.
 
+### [ ] Year 50 - Cubical Communication - speed tie-break at size 14
+
+- **Paste-ready program:** [SolutionsToTry/Year 50 - Cubical Communication - speed tie-break at size 14.txt](<SolutionsToTry/Year 50 - Cubical Communication - speed tie-break at size 14.txt>)
+- Goal: keep the shown 26 s and cut the size from 31 to **14**
+  (n05ucc4u's row; a program of our own).
+- What is new: one word and one `listenfor` for all four workers. After
+  its own cube each is busy until the two next ones have spoken, with
+  its word, with a give that finds no hands, with the next print and a
+  step. So the next word it hears is the one of the worker before it,
+  and nobody needs to know who speaks.
+- The run: 1,674 ticks, 26.78 s; the row's program takes 1,669, 26.70 s.
+  Every round takes the same time.
+- In the model (2026-12-27) it wins every plain run and all 200 shuffled
+  ones; the row's program wins every plain run and none of 200 shuffled
+  runs.
+- On the game's own code it completes after 1,674 ticks, the model's
+  very tick.
+- Result: _not yet tested in the game_.
+
 ### [ ] Year 32 - Creative Writhing - speed tie-break at size 66
 
 - **Paste-ready program:** [SolutionsToTry/Year 32 - Creative Writhing - speed tie-break at size 66.txt](<SolutionsToTry/Year 32 - Creative Writhing - speed tie-break at size 66.txt>)
@@ -781,15 +1128,129 @@ programs are pasted, not typed: they jump a good deal.
 - On the game's own code it completes after 1,995 ticks.
 - Result: _not yet tested in the game_.
 
-## For the table of 50 to 99 percent
+### [ ] Year 24 - Budget Brigade 1 - speed tie-break at size 31
 
-One new program is faster than a row of the second record table, the one
-for programs that do not always win. It loses nearly every second round,
-and the game keeps a completion only if at least 14 of its 25 random
-rounds are won. By the model that is about one attempt in three, so a
-lost run or the message that it failed too often says nothing against
-it. After every failed round go back to the elevator before the next
-try.
+- **Paste-ready program:** [SolutionsToTry/Year 24 - Budget Brigade 1 - speed tie-break at size 31.txt](<SolutionsToTry/Year 24 - Budget Brigade 1 - speed tie-break at size 31.txt>)
+- Goal: keep the shown 41 s and cut the size from 43 to **31**
+  (n05ucc4u's program, shortened).
+- What is new: the first worker of the line sets the beat, 163 ticks a
+  cube; a worker in the middle needs 156 and the last one 157. They need
+  a pause of six or seven ticks, which the row's program has in many
+  places. Here each kind of worker has one loop, and the middle ones
+  enter it at the pause. The first worker needs no pause of its own: it
+  asks its hands until they are full.
+- The run: 2,617 ticks, 41.87 s; the row's program takes 2,599, 41.58 s.
+  Every round takes the same time.
+- In the model (2026-12-27) it wins every plain run and all 200 shuffled
+  ones; the row's program wins every plain run and none of 200 shuffled
+  runs.
+- On the game's own code it completes after 2,617 ticks, the model's
+  very tick.
+- Result: _not yet tested in the game_.
+
+### [ ] Year 56 - Local Maximums - 50 percent speed 11 at size 88
+
+- **Paste-ready program:** [SolutionsToTry/Year 56 - Local Maximums - 50 percent speed 11 at size 88.txt](<SolutionsToTry/Year 56 - Local Maximums - 50 percent speed 11 at size 88.txt>)
+- Goal: a first row for this level in the table of 50 to 99 percent, by
+  speed: **11 s** where the main table's row shows 12 (commonnickname's
+  program, shortened to 61 commands by motlin).
+- What is new: bets. The greatest number of each of the seven groups
+  must go into the one shredder, and the whole round waits for the first
+  cube there. One worker sees three of its group's eight cubes from the
+  start. If the best of them is 74 or more, it runs with it at once and
+  does not look at the rest. If not, a second worker does the same with
+  its own three from 62 up, and else they go the sure way.
+- The sure way is quicker as well. The first cube in the shredder need
+  not be the greatest of its group: the worker may write a colleague's
+  greatest number on it, which it reads from afar in the colleague's
+  hands.
+- The runs vary. Over 3,000 rounds of the model (2026-12-27) it wins
+  65.7%, at a mean of 11.92 s; the row's program wins all 3,000, at
+  12.70 s. With the workers' turns shuffled it wins 340 of 500 and the
+  row's all 500.
+- The panel shows the mean of the won rounds among its 25: by the model
+  this program shows 11 s in five cases of six, else 12, and the row's
+  program 12 s nearly every time. An attempt is kept in 59 cases of a
+  hundred, so a lost run or the message that it failed too often says
+  nothing against it.
+- On the game's own code, on three deals of the room, it completes after
+  728 and 759 ticks, the model's very ticks, and loses one as the model
+  does.
+- Result: _not yet tested in the game_.
+
+### [ ] Year 62 - The Sorting Floor - 50 percent speed 9 at size 221
+
+- **Paste-ready program:** [SolutionsToTry/Year 62 - The Sorting Floor - 50 percent speed 9 at size 221.txt](<SolutionsToTry/Year 62 - The Sorting Floor - 50 percent speed 9 at size 221.txt>)
+- Goal: a speed row for the table of 50 to 99 percent: **9.4 s** on
+  average where the main table's row takes 11.2 (commonnickname's 216
+  commands; it shows 9-12).
+- What is new: it gives up. Rounds that are lost do not count for the
+  time. Four workers sort the nine cubes, the way of the program that
+  stands under "Works in the game, set aside", and the fifth, who has
+  nothing to do, is the clock: it calculates five times, then it lifts a
+  cube and keeps it. A round that is not sorted by then is lost, and
+  only the quick ones count.
+- The runs vary. Over 3,000 rounds of the model (2026-12-27) it wins
+  58.2%, at a mean of 9.39 s; the row's program wins all 3,000, at 11.16
+  s. With the workers' turns shuffled it wins 355 of 500 and the row's
+  396 of 500.
+- The panel shows the mean of the won rounds among its 25: by the model
+  this program shows 9 s in five cases of six, else 8 or 10, and the
+  row's program 11 s in two cases of three, else 10 or 12. An attempt is
+  kept in 39 cases of a hundred, so a lost run or the message that it
+  failed too often says nothing against it.
+- On the game's own code, on three deals of the room, it completes after
+  522 and 522 ticks, the model's very ticks, and loses one as the model
+  does.
+- Result: _not yet tested in the game_.
+
+### [ ] Year 60 - Understaffed Sorting - 50 percent speed 43 at size 202
+
+- **Paste-ready program:** [SolutionsToTry/Year 60 - Understaffed Sorting - 50 percent speed 43 at size 202.txt](<SolutionsToTry/Year 60 - Understaffed Sorting - 50 percent speed 43 at size 202.txt>)
+- Goal: a speed row for the table of 50 to 99 percent: **43.7 s** on
+  average where the main table's row takes 46.8 (201 commands, kept by
+  the game on 2026-12-26).
+- What is new: it gives up. Rounds that are lost do not count for the
+  time. The program is the main row's, and when a worker comes to the
+  east end for the second time, which happens only in slow rounds, it
+  lifts a cube there and stops. Then the row can never be sorted, and
+  the round is lost.
+- The runs vary. Over 1,500 rounds of the model (2026-12-27) it wins
+  60.6%, at a mean of 43.69 s; the row's program wins 99.8%, at 46.80 s.
+  With the workers' turns shuffled it wins 188 of 300 and the row's all
+  300.
+- The panel shows the mean of the won rounds among its 25: by the model
+  this program shows mostly 41 to 45 s, and the row's program mostly 44
+  to 49 s. An attempt is kept in 46 cases of a hundred, so a lost run or
+  the message that it failed too often says nothing against it.
+- On the game's own code, on two deals of the room, it completes after
+  3,053 and 2,799 ticks, the model's very ticks.
+- Result: _not yet tested in the game_.
+
+### [ ] Year 38 - Seek and Destroy 3 - 50 percent speed 5 at size 106
+
+- **Paste-ready program:** [SolutionsToTry/Year 38 - Seek and Destroy 3 - 50 percent speed 5 at size 106.txt](<SolutionsToTry/Year 38 - Seek and Destroy 3 - 50 percent speed 5 at size 106.txt>)
+- Goal: a speed record for the table of 50 to 99 percent: **5.8 s** on
+  average where the row's 122 commands (abfipes12's and
+  commonnickname's) take 7.3 (the row shows 6-7).
+- What is new: less certainty. The row's program looks through most of
+  the 64 cubes, and in front of the shredder the workers compare once
+  more what they carry, 90 ticks that settle few rounds. Here nobody
+  compares at the shredder, and a worker that has seen a small number
+  walks no further north. The thresholds, 10, 20 and 31, come from a
+  search.
+- The runs vary. Over 4,000 rounds of the model (2026-12-27) it wins
+  59.6%, at a mean of 5.81 s; the row's program wins 66.5%, at 7.31 s.
+  With the workers' turns shuffled it wins 345 of 600 and the row's 378
+  of 600.
+- The panel shows the mean of the won rounds among its 25: by the model
+  this program shows 5 s in five cases of six, else 6, and the row's
+  program 7 s in five cases of six, else 6. An attempt is kept in 43
+  cases of a hundred, so a lost run or the message that it failed too
+  often says nothing against it.
+- On the game's own code, on three deals of the room, it completes after
+  438, 407 and 438 ticks, the model's very ticks.
+- Result: _not yet tested in the game_.
 
 ### [ ] Year 21 - Big Data - 50 percent speed 13 at size 157 📋
 

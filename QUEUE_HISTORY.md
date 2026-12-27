@@ -702,6 +702,30 @@ for the author in the game and win 42 of 1,000 in the model, at about
   2026-08-17 had written over the version their programs were copied
   from. They show the version of their source again, 2235 in most.
 
+**A hunt with what the game had confirmed (2026-12-27):** on the evening
+before, nine programs of the queue had been played, and all nine did in
+the game what the model had said. So its times can be trusted, and that
+opened three fields that had hardly been searched.
+
+The first are size rows that keep their number of commands and get
+faster. Labels, `endif`, further terms of a condition and further
+directions of a list cost nothing in the size, so a blind search moves
+just these and lets the model time every program. It found the new forms
+of Years 12, 14, 16 and 63; the ones for Years 24, 33, 50, 52, 53, 55
+and 65 came from a closer look at what each command does.
+
+The second is the table of 50 to 99 percent. Lost rounds do not count
+for the time there, so a program may bet on the usual case or give up as
+soon as a round gets slow. The third are speed rows by a new plan: Year
+52 in pairs, Year 22 with an end.
+
+Every new entry was run on the game's own code, and the model counts the
+same ticks on all of them. The one exception is Year 33: outside the
+game its room stops at a `pickup` of the record's own program, so
+nothing can be said there. A program for Year 58 in one second was
+looked for and ruled out: no set of twenty cubes can be carried far
+enough apart in 124 ticks.
+
 **New records that the game has kept:** programs of the queue that the
 maintainer has played since 2026-12-26, with the seconds the panel
 showed and why they are faster or shorter.

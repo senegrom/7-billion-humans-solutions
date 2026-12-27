@@ -1,0 +1,42 @@
+-- 7 Billion Humans (2235) --
+-- 22: Number Royale --
+-- Size 26 Speed 5s --
+
+pickup s
+if myitem < 64:
+jump a
+endif
+if myitem < nw or myitem < w or myitem < sw or myitem < n or myitem < s or myitem < ne or myitem < e or myitem < se:
+jump b
+endif
+step w
+step w
+step w
+step w
+step w
+step w
+step w
+if myitem < nw or myitem < w or myitem < sw or myitem < n or myitem < s or myitem < ne or myitem < e or myitem < se:
+jump c
+endif
+step w
+step se
+if myitem < nw or myitem < w or myitem < sw or myitem < n or myitem < s or myitem < ne or myitem < e or myitem < se:
+jump d
+endif
+if myitem < nw or myitem < w or myitem < sw or myitem < n or myitem < s or myitem < ne or myitem < e or myitem < se:
+jump e
+endif
+if myitem < nw or myitem < w or myitem < sw or myitem < n or myitem < s or myitem < ne or myitem < e or myitem < se:
+jump f
+endif
+end
+a:
+b:
+c:
+d:
+e:
+f:
+step s
+step s
+step s

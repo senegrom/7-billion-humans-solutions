@@ -1,0 +1,8 @@
+-- 7 Billion Humans (2235) --
+-- 14: Intro to Shredding --
+-- Size 4 Speed 3s --
+
+step s
+step s
+pickup sw,n,c,s
+giveto s
