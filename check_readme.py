@@ -194,6 +194,23 @@ def cell_value(cell: str) -> Optional[int]:
     return int(match.group(1)) if match else None
 
 
+def cell_middle(cell: str) -> Optional[float]:
+    """
+    Reads the number out of a Size or Speed table cell for a comparison of two rows.
+
+    Args:
+        cell: The cell's text, as for `cell_value`.
+
+    Returns:
+        The number, taking the middle of a range, or None if the cell holds no plain number.
+    """
+    low = cell_value(cell)
+    if low is None:
+        return None
+    high = re.search(r"\d-(\d+)", cell)
+    return (low + int(high.group(1))) / 2 if high else float(low)
+
+
 def is_bold(cell: str) -> bool:
     """
     Reports whether a table cell is bold, which marks the value a solution is optimised for.
@@ -518,7 +535,7 @@ def check_paste_markers(rows: List[Row]) -> List[str]:
 
 def check_lower_percent_rows_are_better(rows: List[Row]) -> List[str]:
     """
-    Checks that a less reliable solution is only listed if it beats the more reliable one.
+    Checks that a less reliable solution is only listed if it beats the more reliable one; ranges count by their middle.
 
     Args:
         rows: The rows read from the README.
@@ -527,10 +544,10 @@ def check_lower_percent_rows_are_better(rows: List[Row]) -> List[str]:
         A list of problem descriptions, empty if every row earns its place.
     """
     problems: List[str] = []
-    best: Dict[str, Dict[str, int]] = {}
+    best: Dict[str, Dict[str, float]] = {}
     for row in rows:
         columns = {
-            column: cell_value(cell)
+            column: cell_middle(cell)
             for column, cell in (("Size", row.size), ("Speed", row.speed))
             if is_bold(cell)
         }
@@ -546,7 +563,7 @@ def check_lower_percent_rows_are_better(rows: List[Row]) -> List[str]:
             and not any(value < previous for value, previous in comparable.values())
         ):
             beaten = ", ".join(
-                f"{column} {value} against {previous}"
+                f"{column} {value:g} against {previous:g}"
                 for column, (value, previous) in sorted(comparable.items())
             )
             problems.append(
