@@ -17,10 +17,10 @@ are for the table of programs that win 50 to 99 percent of their rounds.
 | 5 | Year 52 - The Mode Code | [23 s](<SolutionsToTry/Year 52 - The Mode Code - speed 23 at size 207.txt>) | **23 s**, 207 commands | 29 s, 222 commands | it wins every round; a long paste, 238 of 255 lines |
 | 6 | Year 36 - Seek and Destroy 2 | [41 s](<SolutionsToTry/Year 36 - Seek and Destroy 2 - speed 41 at size 195.txt>) | **41 s**, 195 commands | 46-47 s, 214 commands | the panel shows 41 s, now and then 40 or 42, the record 46 or 47; a long paste, 254 of 255 lines |
 | 7 | Year 42 - Important Email Organization | [68 s](<SolutionsToTry/Year 42 - Important Email Organization - speed 68 at size 211.txt>) | **68 s**, 211 commands | 72-74 s, 145 commands | the panel shows 67, 68 or 69 s, never as much as the record; a long paste, 254 of 255 lines |
-| 8 | Year 67 - Decimal Doubler | [36 s](<SolutionsToTry/Year 67 - Decimal Doubler - speed 36 at size 224.txt>) | **36 s**, 224 commands | 40 s, 221 commands | a long paste, 251 of 255 lines; leans on exact timing, as the record does |
-| 9 | Year 61 - Lazy Pathways | [14 s](<SolutionsToTry/Year 61 - Lazy Pathways - speed 14 at size 228.txt>) | **14 s**, 228 commands | 15 s, 231 commands | a long paste, 254 of 255 lines |
+| 8 | Year 67 - Decimal Doubler | [36 s](<SolutionsToTry/Year 67 - Decimal Doubler - speed 36 at size 222.txt>) | **36 s**, 222 commands | 40 s, 221 commands | a long paste, 249 of 255 lines; leans on exact timing, as the record does; 📋 can only be pasted in |
+| 9 | Year 61 - Lazy Pathways | [14 s](<SolutionsToTry/Year 61 - Lazy Pathways - speed 14 at size 222.txt>) | **14 s**, 222 commands | 15 s, 231 commands | a long paste, 251 of 255 lines |
 | 10 | Year 53 - 100 Cubes on the Floor | [23 s](<SolutionsToTry/Year 53 - 100 Cubes on the Floor - speed 23 at size 167.txt>) | **23 s**, 167 commands | 24 s, 241 commands | 74 commands fewer as well; 📋 can only be pasted in |
-| 11 | Year 66 - Decimal Counter | [23 s](<SolutionsToTry/Year 66 - Decimal Counter - speed 23 at size 238.txt>) | **23 s**, 238 commands | 24 s, 232 commands | a long paste, 248 of 255 lines; leans on exact timing; 📋 can only be pasted in |
+| 11 | Year 66 - Decimal Counter | [23 s](<SolutionsToTry/Year 66 - Decimal Counter - speed 23 at size 230.txt>) | **23 s**, 230 commands | 24 s, 232 commands | a long paste, 242 of 255 lines; leans on exact timing; 📋 can only be pasted in |
 | 12 | Year 30 - Fill the Floor | [62 s](<SolutionsToTry/Year 30 - Fill the Floor - speed 62 at size 126.txt>) | **62 s**, 126 commands | 63 s, 193 commands | 126 commands in place of 193 as well; leans on exact timing, as the row does |
 | 13 | Year 25 - My First Shredding Memory | [128 s](<SolutionsToTry/Year 25 - My First Shredding Memory - speed 128 at size 241.txt>) | **128 s**, 241 commands | 129 s, 32 commands | a long paste, 252 of 255 lines; it wins every normal run, but only 95 of 100 with the workers' turns shuffled, where the record wins all |
 | 14 | Year 29 - Biometric Access | [51 s](<SolutionsToTry/Year 29 - Biometric Access - speed 51 at size 240.txt>) | **51 s**, 240 commands | 52 s, 200 commands | a long paste too, 251 lines |
@@ -43,7 +43,7 @@ Year 37 needs three kept runs but no control: it should show 9 s each
 time.
 
 Checked on the very files linked here, Year 21 on 2026-12-23, Years 25,
-36, 37, 38, 42, 53 and 61 on 2026-12-24, Years 22, 30, 52, 54, 63, 66
+36, 37, 38, 42 and 53 on 2026-12-24, Years 22, 30, 52, 54, 61, 63, 66
 and 67 on 2026-12-27 and the others on 2026-12-22: the game's own paste
 check takes each one in its level. None uses a command that its level
 lacks, and none is over the 255 lines a paste may hold. Each wins every
@@ -501,9 +501,9 @@ programs are pasted, not typed: they jump a good deal.
   4,372 ticks.
 - Result: _not yet tested in the game_.
 
-### [ ] Year 67 - Decimal Doubler - speed 36 at size 224
+### [ ] Year 67 - Decimal Doubler - speed 36 at size 222 📋
 
-- **Paste-ready program:** [SolutionsToTry/Year 67 - Decimal Doubler - speed 36 at size 224.txt](<SolutionsToTry/Year 67 - Decimal Doubler - speed 36 at size 224.txt>)
+- **Paste-ready program:** [SolutionsToTry/Year 67 - Decimal Doubler - speed 36 at size 222.txt](<SolutionsToTry/Year 67 - Decimal Doubler - speed 36 at size 222.txt>)
 - Goal: a speed record, **36 s** where the row stands at 40 (motlin's
   and commonnickname's program of 221 commands).
 - What is new: three workers take turns at the last digit. One comes to
@@ -533,6 +533,8 @@ programs are pasted, not typed: they jump a good deal.
   shuffled runs.
 - On the game's own code it completes after 2,299 ticks, the model's
   very tick.
+- It can only be pasted in, because `pickup n,c` names several
+  directions, which the editor only allows on step and foreachdir.
 - Result: _not yet tested in the game_.
 
 ### [ ] Year 67 - Decimal Doubler - speed 38 at size 221
@@ -580,29 +582,31 @@ programs are pasted, not typed: they jump a good deal.
 - On the game's own code it completes after 2,541 ticks.
 - Result: _not yet tested in the game_.
 
-### [ ] Year 61 - Lazy Pathways - speed 14 at size 228
+### [ ] Year 61 - Lazy Pathways - speed 14 at size 222
 
-- **Paste-ready program:** [SolutionsToTry/Year 61 - Lazy Pathways - speed 14 at size 228.txt](<SolutionsToTry/Year 61 - Lazy Pathways - speed 14 at size 228.txt>)
+- **Paste-ready program:** [SolutionsToTry/Year 61 - Lazy Pathways - speed 14 at size 222.txt](<SolutionsToTry/Year 61 - Lazy Pathways - speed 14 at size 222.txt>)
 - Goal: a speed record, **14 s** where the row stands at 15
-  (commonnickname's program, shortened to 231 commands by motlin).
+  (commonnickname's program, shortened to 231 commands by motlin). It
+  replaces the 228 commands that stood here before.
 - What is new: who corrects which square. Sixteen workers have 81
   numbers to correct, and each number costs 123 ticks plus the way to
   it, so everything hangs on the one who is ready last. A search over
   the ways of all sixteen, which also reckons how they get past each
-  other, found a plan in which nobody needs more than 934 ticks; in the
+  other, found a plan in which nobody needs more than 936 ticks; in the
   record the last one needs 994.
 - Six of them go west along a row each, three go north side by side at
   the western edge, and the others take a column or what is left near
   their way. Those who do the same moves share the same lines, or the
   plan would never fit into 255.
-- The run: 934 ticks, 14.94 s; up to 937 show 14. The record takes 994,
-  15.90 s. The level always starts the same, so every run takes the same
-  time.
-- In the model (2026-12-24) it wins every plain run and 200 of 200
-  shuffled ones; the record does too.
-- On the game's own code it completes after 934 ticks.
-- Its fallback, the next entry, keeps the record's 15 s with 225
-  commands.
+- Up to 937 ticks show 14 s, so one tick is left. The fallback, the next
+  entry, keeps the record's 15 s with 225 commands.
+- The run: 936 ticks, 14.98 s; the row's program takes 994, 15.90 s.
+  Every round takes the same time.
+- In the model (2026-12-27) it wins every plain run and all 200 shuffled
+  ones; the row's program wins every plain run and all 200 shuffled
+  ones.
+- On the game's own code it completes after 936 ticks, the model's very
+  tick.
 - Result: _not yet tested in the game_.
 
 ### [ ] Year 61 - Lazy Pathways - speed tie-break at size 225
@@ -660,11 +664,12 @@ programs are pasted, not typed: they jump a good deal.
   1,557 ticks.
 - Result: _not yet tested in the game_.
 
-### [ ] Year 66 - Decimal Counter - speed 23 at size 238 📋
+### [ ] Year 66 - Decimal Counter - speed 23 at size 230 📋
 
-- **Paste-ready program:** [SolutionsToTry/Year 66 - Decimal Counter - speed 23 at size 238.txt](<SolutionsToTry/Year 66 - Decimal Counter - speed 23 at size 238.txt>)
+- **Paste-ready program:** [SolutionsToTry/Year 66 - Decimal Counter - speed 23 at size 230.txt](<SolutionsToTry/Year 66 - Decimal Counter - speed 23 at size 230.txt>)
 - Goal: a speed record, **23 s** where the row stands at 24
-  (commonnickname's and motlin's program of 232 commands).
+  (commonnickname's and motlin's program of 232 commands), and with two
+  commands fewer.
 - What is new: the opening. Everybody steps down and takes the cube to
   its west in one go. So the one spare cube is at the last digit from
   the start, and 999,989 is shown 33 ticks earlier than in the record.
@@ -678,16 +683,16 @@ programs are pasted, not typed: they jump a good deal.
 - At the end a second worker makes the last two presses: the one that
   has just lifted the 9 of the hundreds. So 1,000,001 and 1,000,002
   follow after 22 and 42 ticks.
-- Seven ticks are left before the panel would show 24 s. At four presses
-  the cube is set down or lifted on the very tick that still counts. The
+- Six ticks are left before the panel would show 24 s. At a few presses
+  a cube is set down or lifted on the very tick that still counts. The
   next entry has a tick to spare at each of the first 21 presses and is
   its second choice.
-- The run: 1,492 ticks, 23.87 s; the row's program takes 1,544, 24.70 s.
+- The run: 1,493 ticks, 23.89 s; the row's program takes 1,544, 24.70 s.
   Every round takes the same time.
 - In the model (2026-12-27) it wins every plain run and 1 of 200
   shuffled runs; the row's program wins every plain run and 38 of 200
   shuffled runs.
-- On the game's own code it completes after 1,492 ticks, the model's
+- On the game's own code it completes after 1,493 ticks, the model's
   very tick.
 - It can only be pasted in, because `pickup nw,w` names several
   directions, which the editor only allows on step and foreachdir.
@@ -696,7 +701,7 @@ programs are pasted, not typed: they jump a good deal.
 ### [ ] Year 66 - Decimal Counter - speed 23 at size 243 📋
 
 - **Paste-ready program:** [SolutionsToTry/Year 66 - Decimal Counter - speed 23 at size 243.txt](<SolutionsToTry/Year 66 - Decimal Counter - speed 23 at size 243.txt>)
-- Goal: the second choice to the 238 commands above, with the same **23
+- Goal: the second choice to the 230 commands above, with the same **23
   s**.
 - What is different: a few waits more, so that at each of the first 21
   presses the cubes lie at least one tick before and one tick after. If
