@@ -1,13 +1,13 @@
 -- 7 Billion Humans (2235) --
 -- 22: Number Royale --
--- Size 26 Speed 5s --
+-- Size 25 Speed 5s --
 
 pickup s
 if myitem < 64:
-jump a
+	jump a
 endif
 if myitem < nw or myitem < w or myitem < sw or myitem < n or myitem < s or myitem < ne or myitem < e or myitem < se:
-jump b
+	jump b
 endif
 step w
 step w
@@ -17,26 +17,26 @@ step w
 step w
 step w
 if myitem < nw or myitem < w or myitem < sw or myitem < n or myitem < s or myitem < ne or myitem < e or myitem < se:
-jump c
+	jump c
 endif
 step w
 step se
 if myitem < nw or myitem < w or myitem < sw or myitem < n or myitem < s or myitem < ne or myitem < e or myitem < se:
-jump d
+	jump d
 endif
 if myitem < nw or myitem < w or myitem < sw or myitem < n or myitem < s or myitem < ne or myitem < e or myitem < se:
-jump e
+	jump e
 endif
 if myitem < nw or myitem < w or myitem < sw or myitem < n or myitem < s or myitem < ne or myitem < e or myitem < se:
-jump f
+	jump f
 endif
 end
 a:
 b:
 c:
 d:
-e:
 f:
+e:
+g:
 step s
-step s
-step s
+jump g

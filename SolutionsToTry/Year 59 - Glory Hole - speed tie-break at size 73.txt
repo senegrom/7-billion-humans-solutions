@@ -1,6 +1,6 @@
 -- 7 Billion Humans (2235) --
 -- 59: Glory Hole --
--- Size 77 Speed 6s --
+-- Size 73 Speed 6s --
 
 mem1 = nearest datacube
 if mem1 != 2:
@@ -19,36 +19,35 @@ if mem1 != 2:
 						step sw
 						jump b
 					endif
-					jump d
+					jump c
 				endif
 				mem1 = nearest datacube
 				if mem1 != 10:
-					k:
+					j:
 					step se
 					step se
 					b:
 					step sw
-					jump f
+					jump d
 				endif
 			endif
 			step sw
-			d:
+			c:
 			step sw
 			step w
 			step nw
 			step nw
 			step nw
 			step n
-			f:
-			r:
+			d:
+			n:
 			step w
 			step w
 			step w
-			g:
+			e:
 			step w
 			step nw
 		endif
-		i:
 		step nw
 		step nw
 		step w
@@ -56,60 +55,56 @@ if mem1 != 2:
 		step nw
 		step nw
 	endif
-	q:
+	m:
 	step n
 	step n
-	mem1 = foreachdir n:
-		if mem1 != 1 and mem1 != 2:
-			jump g
+	mem1 = foreachdir e:
+		if mem1 != 2:
+			jump e
+			k:
 		endif
-		l:
 		step ne
 		step n
-		jump h
+		jump f
 	endfor
-	jump i
 endif
-h:
-o:
+f:
+i:
 step e
-jump j
-mem1 = foreachdir ne:
-	m:
-	if mem1 != 1:
-		jump k
-	endif
-	jump l
-endfor
+jump g
 mem1 = foreachdir e:
-	j:
-	if mem1 != 1:
-		jump m
+	g:
+	if mem1 == datacube and mem1 != 1:
+		jump h
 	endif
-	step e
-	jump o
+	jump i
 endfor
-mem1 = foreachdir s:
+mem1 = foreachdir ne:
+	h:
+	if mem1 != 1:
+		jump j
+	endif
+	jump k
+endfor
+mem1 = foreachdir sw:
 	a:
 	if mem1 == datacube:
 		step s
-		jump p
+		jump l
 	endif
-	step ne
-	step ne
-	jump q
+	jump m
 	mem1 = foreachdir s:
-		p:
+		l:
 		if mem1 == 2:
 			step s
-			t:
+			o:
 			step s
-			step s
-			jump r
+			step se
+			jump n
 		endif
-		step nw
+		step n
 	endfor
+	step sw
 endfor
 step sw
-step sw
-jump t
+jump o
