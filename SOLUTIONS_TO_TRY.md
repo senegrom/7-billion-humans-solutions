@@ -17,7 +17,7 @@ are for the table of programs that win 50 to 99 percent of their rounds.
 | 5 | Year 52 - The Mode Code | [23 s](<SolutionsToTry/Year 52 - The Mode Code - speed 23 at size 207.txt>) | **23 s**, 207 commands | 29 s, 222 commands | it wins every round; a long paste, 238 of 255 lines |
 | 6 | Year 36 - Seek and Destroy 2 | [41 s](<SolutionsToTry/Year 36 - Seek and Destroy 2 - speed 41 at size 195.txt>) | **41 s**, 195 commands | 46-47 s, 214 commands | the panel shows 41 s, now and then 40 or 42, the record 46 or 47; a long paste, 254 of 255 lines |
 | 7 | Year 42 - Important Email Organization | [68 s](<SolutionsToTry/Year 42 - Important Email Organization - speed 68 at size 211.txt>) | **68 s**, 211 commands | 72-74 s, 145 commands | the panel shows 67, 68 or 69 s, never as much as the record; a long paste, 254 of 255 lines |
-| 8 | Year 67 - Decimal Doubler | [38 s](<SolutionsToTry/Year 67 - Decimal Doubler - speed 38 at size 221.txt>) | **38 s**, 221 commands | 40 s, 221 commands | a long paste, 253 of 255 lines |
+| 8 | Year 67 - Decimal Doubler | [36 s](<SolutionsToTry/Year 67 - Decimal Doubler - speed 36 at size 224.txt>) | **36 s**, 224 commands | 40 s, 221 commands | a long paste, 251 of 255 lines; leans on exact timing, as the record does |
 | 9 | Year 61 - Lazy Pathways | [14 s](<SolutionsToTry/Year 61 - Lazy Pathways - speed 14 at size 228.txt>) | **14 s**, 228 commands | 15 s, 231 commands | a long paste, 254 of 255 lines |
 | 10 | Year 53 - 100 Cubes on the Floor | [23 s](<SolutionsToTry/Year 53 - 100 Cubes on the Floor - speed 23 at size 167.txt>) | **23 s**, 167 commands | 24 s, 241 commands | 74 commands fewer as well; 📋 can only be pasted in |
 | 11 | Year 30 - Fill the Floor | [62 s](<SolutionsToTry/Year 30 - Fill the Floor - speed 62 at size 126.txt>) | **62 s**, 126 commands | 63 s, 193 commands | 126 commands in place of 193 as well; leans on exact timing, as the row does |
@@ -42,7 +42,7 @@ Year 37 needs three kept runs but no control: it should show 9 s each
 time.
 
 Checked on the very files linked here, Year 21 on 2026-12-23, Years 25,
-36, 37, 38, 42, 53, 61 and 67 on 2026-12-24, Years 22, 30, 52, 54 and 63
+36, 37, 38, 42, 53 and 61 on 2026-12-24, Years 22, 30, 52, 54, 63 and 67
 on 2026-12-27 and the others on 2026-12-22: the game's own paste check
 takes each one in its level. None uses a command that its level lacks,
 and none is over the 255 lines a paste may hold. Each wins every plain
@@ -58,6 +58,7 @@ choice. It shows the present record's seconds with fewer commands.
 - Year 39, 35 s: [102 commands](<SolutionsToTry/Year 39 - Printing Etiquette 1 - speed tie-break at size 102.txt>)
 - Year 40, 36 s: [76 commands](<SolutionsToTry/Year 40 - Printing Etiquette 2 - yifeixuer speed at size 76.txt>)
 - Year 42, 72-74 s: [103 commands](<SolutionsToTry/Year 42 - Important Email Organization - speed tie-break at size 103.txt>)
+- Year 67, 38 s: [221 commands](<SolutionsToTry/Year 67 - Decimal Doubler - speed 38 at size 221.txt>), two seconds less than the row as well
 - Year 67, 40 s: [208 commands](<SolutionsToTry/Year 67 - Decimal Doubler - speed tie-break at size 208.txt>)
 - Year 61, 15 s: [225 commands](<SolutionsToTry/Year 61 - Lazy Pathways - speed tie-break at size 225.txt>)
 - Year 53, 24 s: [240 commands](<SolutionsToTry/Year 53 - 100 Cubes on the Floor - speed tie-break at size 240.txt>)
@@ -496,11 +497,45 @@ programs are pasted, not typed: they jump a good deal.
   4,372 ticks.
 - Result: _not yet tested in the game_.
 
+### [ ] Year 67 - Decimal Doubler - speed 36 at size 224
+
+- **Paste-ready program:** [SolutionsToTry/Year 67 - Decimal Doubler - speed 36 at size 224.txt](<SolutionsToTry/Year 67 - Decimal Doubler - speed 36 at size 224.txt>)
+- Goal: a speed record, **36 s** where the row stands at 40 (motlin's
+  and commonnickname's program of 221 commands).
+- What is new: three workers take turns at the last digit. One comes to
+  its sensor from the north and leaves it to the north-east, the next
+  comes from the north-east and leaves to the north. So every new number
+  is a swap of two neighbours, and the third worker writes its next
+  number meanwhile. From 4 to 512 a number comes every 63 ticks, in the
+  record more and more slowly.
+- The other four pass the tens, hundreds, thousands and ten-thousands on
+  in a chain that hardly ever waits: a step to a square where somebody
+  stands waits by itself until that square is free. Two of them do the
+  same work, one digit apart and one beat after each other, and share
+  their commands.
+- So 16,384 is shown after 1,164 ticks, in the record after 1,430. From
+  there on every digit is changed in place, as in the record, and one
+  tree of questions serves all the digits: it knows for every number,
+  with and without a carry, what comes next.
+- 13 ticks are left before the panel would show 37 s. Two waits are
+  lifts with full hands, which cost 95 ticks and do nothing else. A few
+  cubes change hands with one or two ticks to spare; the record has such
+  places too.
+- The next entry, 38 s, is its second choice.
+- The run: 2,299 ticks, 36.78 s; the row's program takes 2,538, 40.61 s.
+  Every round takes the same time.
+- In the model (2026-12-27) it wins every plain run and none of 200
+  shuffled runs; the row's program wins every plain run and none of 200
+  shuffled runs.
+- On the game's own code it completes after 2,299 ticks, the model's
+  very tick.
+- Result: _not yet tested in the game_.
+
 ### [ ] Year 67 - Decimal Doubler - speed 38 at size 221
 
 - **Paste-ready program:** [SolutionsToTry/Year 67 - Decimal Doubler - speed 38 at size 221.txt](<SolutionsToTry/Year 67 - Decimal Doubler - speed 38 at size 221.txt>)
-- Goal: a speed record, **38 s** where the row stands at 40 (motlin and
-  commonnickname's program of 221 commands).
+- Goal: the second choice to the 36 s above, **38 s** where the row
+  stands at 40 (motlin and commonnickname's program of 221 commands).
 - What is new: the first ten numbers come in an even beat, one every 64
   ticks. In the record they come more and more slowly, because one
   worker after the other settles on a digit and changes it in place: set
