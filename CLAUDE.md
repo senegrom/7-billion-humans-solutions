@@ -114,6 +114,17 @@ steeply.
   completes on the game's own code may be queued although it does worse
   shuffled than its incumbent.  Its entry must give both shuffled win
   rates (Year 40 at 29 s is the first: 73 of 200 against 200).
+- **Second exception to the jitter rule (2026-12-27):** where the runs
+  vary, such a candidate may be queued as well if it wins at least five
+  deals on the game's own code, each at exactly the tick the model
+  predicts, and 99% of its plain runs in the model.  Three conditions:
+  its row and its entry mark it clearly as dependent on the exact
+  timing, with both shuffled win rates, so that a failure can be
+  understood; the table keeps its present row until the game has kept
+  the candidate live; and if it fails live even once at a tick the model
+  did not predict, it leaves the queue, and what the model lacks is
+  written down.  (Year 54 at 30 s is the first: 3 of 200 against 200,
+  and six of six deals at the model's tick.)
 
 ## Machine and list rules (learned live, 2026-08-17 to 2026-09-06)
 
