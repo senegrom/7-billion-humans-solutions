@@ -1622,6 +1622,101 @@ commit 3d0eb3c.
   three steps that only place a worker before it takes a sheet or sets
   one down. They show its 36 s, but so does the new row with 93.
 
+## What the hunt of 2026-12-27 ruled out
+
+Speed rows for which one displayed second less is out of reach. A tick
+is 16 ms; "needed" is the longest run that still shows a second less,
+"at least" what the workers must spend by the count of their steps,
+lifts, looks and waits. The counts were made by hand, Year 58's by a
+full search. In Years 30, 39, 53 and 66 the queue's program already
+shows a lower second than the row; there the next one after that is
+meant.
+
+| Year | Row | Needed | At least | Why |
+|-----:|----:|-------:|---------:|:----|
+| 3 | 130 | 124 | 129 | three rows down, a lift and a full drop |
+| 5 | 175 | 124 | 141 | one worker has six squares to its hole, and the fall takes 15 |
+| 14 | 177 | 124 | 144 | two steps, a lift and a give |
+| 18 | 437 | 374 | | the top cube leaves 17 ticks to spare, no time for a look, and without one all ten walk alike |
+| 28 | 3,214 | 3,187 | 3,205 | only the way of the first carrier counts, and the best one saves 9 |
+| 30 | 3,963 | 3,874 | 3,896 | the second sheet at 164, then 57 more at 65 each (the queue's program shows 62 s) |
+| 32 | 1,934 | 1,874 | 1,876 | one of the four workers has 13 cubes and must go down four rows |
+| 33 | 180 | 124 | 146 | a look, a walk with a lift, and a write |
+| 39 | 2,220 | 1,687 | 1,712 | 25 sheets at 65 each (the queue's program shows 27 s) |
+| 48 | 294 | 249 | 250 | the first cube is shredded at 166 at the earliest, and the student who has to wait until then needs 98 more |
+| 49 | 863 | 812 | 854 | eight cubes at a beat of 100, the first after three steps |
+| 50 | 1,669 | 1,624 | 1,647 | twenty cubes at a beat of 81 |
+| 53 | 1,557 | 1,437 | 1,451 | ten cubes for a worker who has to walk three steps first (the queue's program shows 23 s) |
+| 58 | 186 | 124 | | at least twenty cubes must go, one for each worker, and no set of twenty or twenty-one can be carried apart in time |
+| 66 | 1,544 | 1,437 | 1,459 | the room has seven cubes, so the last digit has two, and a cube needs about 144 ticks from one use to the next (the queue's program shows 23 s) |
+
+Size rows:
+
+- Years 2, 3, 4: every command is needed, and the time is the least that
+  they allow.
+- Year 6 at 7 commands: every way of joining three or four steps by
+  tests and jumps was tried; none wins surely.
+- Years 9 and 11 at 5 commands and Year 14 at 4: the shown times are the
+  least there are.
+- Year 10 at 5 commands: no other pair of step lists works than `w` and
+  `n,s`, so only the condition could be better; at 4 commands it is
+  impossible.
+- Year 24 at 4 commands: the first worker must never give and the last
+  never take, and with one test a give or a take always follows
+  unguarded.
+- Year 26 at 5 commands: the two workers at the ends both need a give of
+  their own.
+- Years 25, 28 and 29 with a command fewer: without walking, both slots
+  and both errands are needed.
+- Year 31 at 5 commands with every second worker standing at the
+  printer: too slow for the clock.
+- Year 33 at 6 commands, or in a straight line of 7: no order settles
+  all four cases.
+- Year 41 at 6 commands: one condition of eight terms cannot tell the
+  target squares from the others.
+- Year 42 at 8 commands with one block for the lift, the give and the
+  calculation: the give right after the lift hands the cube to whoever
+  stands south.
+- Year 62 from the row's 12 commands down to 11: none of 24,000 programs
+  wins. The best eleven come from the ten commands of the lower table
+  and win 98 rounds of 100.
+- Year 63 at 8 commands: 4.1 million programs with loops of the same
+  kinds, none wins.
+- Years 64 at 7, 65 at 13, 66 at 10 and 67 at 12 commands: a blind
+  search over 100,000 to 190,000 programs each, and none came near.
+
+Plans that were built, or reckoned through, and lost to the present
+programs:
+
+- Year 60, every cube moved only twice: first straight to the columns of
+  its number, then into the row in order, from both ends at once. The
+  program fits into 252 lines, but takes 3,632 ticks on average where
+  the row takes 2,927, and wins 32 rounds of 100. The first part needs
+  2,045 ticks, not the 850 of the plan, because the workers walk 12
+  squares a cube and not 7.
+- Year 60, changes to the row's own program: a dozen were measured, from
+  an earlier turn to a second exchange between the halves, and none is
+  faster. Its time hangs on one small cube far in the east, which comes
+  west at about 250 ticks a square.
+- Year 42, lifting a cube from the square below it: that spares 33 ticks
+  of walking a cube, but the look that tells whether a cube is there
+  costs 33.
+- Year 61 in 8 commands with a memory for one tick in place of a
+  calculation after every step: 47,099 ticks, the row takes 38,491. On
+  every step away from the door it writes a number again that was right.
+- Year 57 in 8 commands and Year 61 in 7: all lists of directions for
+  the step were tried, and the present ones are the best.
+- Year 52 at 22 s: 38 ticks are missing. A quicker way to add the two
+  parts would bring them, but it needs about 55 lines, and 15 are free.
+- Year 55 at 4 s: the adding of eight numbers would have to take 52
+  ticks, and the row needs about 100. Letting time do it, as in Year 54,
+  needs a sixth worker with nothing else to do.
+
+In the table of 50 to 99 percent, luck cannot replace a look in Years 3,
+4, 5, 6, 7, 9, 14, 16, 18, 20, 32, 41, 48, 51, 57, 59, 63 and 68: either
+the way alone takes too long, or every worker would have to draw right
+at once.
+
 ## Overtaken by records that the game has kept (since 2026-12-26)
 
 Rows and queued programs that lost their aim when the game kept a new

@@ -729,9 +729,27 @@ nothing can be said there. A program for Year 58 in one second was
 looked for and ruled out: no set of twenty cubes can be carried far
 enough apart in 124 ticks.
 
-Two programs left the queue again on the same day, overtaken by better
-ones, and nobody had tried them in the game: Year 58 at 77 commands, now
-26, and Year 52 at 220 commands for the 23 s, now 207.
+In the evening the model moved into the search program itself. Before,
+the two had talked to each other line by line, and nearly all the time
+went into waiting. Now a search tries ten times as many programs, and
+that paid most where a program is long and its time is fixed: Year 32
+keeps its 30 s with 33 commands, where the row has 128 and the queue had
+66, and Years 12, 43, 57, 59 and 65 got shorter too. A find must win
+every one of twelve deals, and then 200, because a program with a random
+step can win one deal by luck and look like a record.
+
+New plans brought the seconds. In the two rooms with a decimal counter
+the last digit changes at every press. In Year 67 three workers now take
+turns at it, so the numbers up to 512 come in an even beat, and the
+row's 40 s become 36. In Year 66 the record's workers take turns
+already, and a better opening saves the second: 23 s instead of 24.
+
+Programs that left the queue again within the day, overtaken by better
+ones before anybody had tried them in the game: Year 58 at 77 commands,
+now 26; Year 52 at 220 for the 23 s, now 207; Year 22 at 26, now 25;
+Year 32 at 66, now 33; Year 43 at 223, now 209; Year 57 at 210, now 195;
+Year 59 at 77, now 73; Year 61 at 228 for the 14 s, now 222; Year 65 at
+114, now 113. Year 67's 38 s and Year 66's 24 s are second choices now.
 
 **New records that the game has kept:** programs of the queue that the
 maintainer has played since 2026-12-26, with the seconds the panel
