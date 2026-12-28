@@ -1628,14 +1628,15 @@ Speed rows for which one displayed second less is out of reach. A tick
 is 16 ms; "needed" is the longest run that still shows a second less,
 "at least" what the workers must spend by the count of their steps,
 lifts, looks and waits. The counts were made by hand, Year 58's by a
-full search; nineteen of them were added on 2026-12-28. In Years 30, 39,
-40, 53, 61 and 66 the queue's program already shows a lower second than
-the row; there the next one after that is meant.
+full search; twenty-four of them were added on 2026-12-28. In Years 30,
+39, 40, 53, 61 and 66 the queue's program already shows a lower second
+than the row; there the next one after that is meant.
 
 | Year | Row | Needed | At least | Why |
 |-----:|----:|-------:|---------:|:----|
 | 3 | 130 | 124 | 129 | three rows down, a lift and a full drop |
 | 5 | 175 | 124 | 141 | one worker has six squares to its hole, and the fall takes 15 |
+| 7 | 232 | 187 | 199 | six steps, a lift and a drop are too long even without a look |
 | 9 | 230 | 187 | 193 | the worker with the longest way needs 160 without a look, and nobody can tell him from the others without one |
 | 10 | 810 | 749 | 777 | twelve workers go one behind the other through one square, 30 ticks apart, and the first of them needs a look to know that it is the first |
 | 11 | 361 | 312 | 327 | the longest way, ten squares down, takes 294 with the lift and the drop, and one look has to tell the six workers apart |
@@ -1654,16 +1655,20 @@ the row; there the next one after that is meant.
 | 34 | 550 | 499 | 530 | up to one square below the top cube, a look at that one, and down again with the smallest |
 | 39 | 2,220 | 1,687 | 1,712 | 25 sheets at 65 each (the queue's program shows 27 s) |
 | 40 | 2,311 | 1,749 | 1,782 | 25 sheets at 65 each, then a number and a drop (the queue's program shows 28 s) |
+| 41 | 435 | 374 | 423 | the cube that goes twelve squares: a lift, twelve steps, a drop, and then 105 ticks until its worker is gone |
 | 43 | 1,302 | 1,249 | 1,264 | 81 cubes, nine for each worker, each with a lift, a number, a drop and a step; the last drop counts from its first tick |
+| 44 | 116 | 62 | 67 | a look and a lift |
 | 47 | 437 | 374 | 436 | a word to the neighbour takes 74 ticks, and nobody but the two at the ends can know his place before he hears one |
 | 48 | 294 | 249 | 250 | the first cube is shredded at 166 at the earliest, and the student who has to wait until then needs 98 more |
 | 49 | 863 | 812 | 854 | eight cubes at a beat of 100, the first after three steps |
 | 50 | 1,669 | 1,624 | 1,647 | twenty cubes at a beat of 81 |
 | 51 | 156 | 124 | 145 | a look at the neighbour, a lift, a write and one step |
 | 53 | 1,557 | 1,437 | 1,451 | ten cubes for a worker who has to walk three steps first (the queue's program shows 23 s) |
+| 55 | 360 | 312 | 331 | the way to the farthest flower takes 208; then come at least one look, a write and a drop |
 | 56 | 793 | 749 | 780 | seven cubes at a beat of 100, the first after a look round, a lift and three steps |
 | 57 | 803 | 749 | 757 | 49 cubes need a new number, so nine of the ten workers do five; by a full search over all ways to share them out |
 | 58 | 186 | 124 | | at least twenty cubes must go, one for each worker, and no set of twenty or twenty-one can be carried apart in time |
+| 59 | 429 | 374 | 403 | five workers have to pass one square, 27 ticks apart at best, and the way behind it takes 258 |
 | 61 | 994 | 874 | | the best sharing of the 81 cubes that a long search finds, with nobody in anybody's way, takes 916 (the queue's program shows 14 s) |
 | 65 | 748 | 687 | 694 | by a proof over all plans, cubes put down on the way and cubes taken into a hole included |
 | 66 | 1,544 | 1,437 | 1,459 | the room has seven cubes, so the last digit has two, and a cube needs about 144 ticks from one use to the next (the queue's program shows 23 s) |
@@ -1764,15 +1769,14 @@ programs:
   longest, and every worker stands idle for about 230 ticks at the end.
   But whichever columns keep their lowest cube until then, the round
   gets 38 to 110 ticks longer.
-- Year 36 at 38 s, for now: four workers with shorter columns fetch the
-  uppermost two cubes of both long columns at the start, and all eight
-  are done at nearly the same time. In the model it wins every round, at
-  38.7 s on average with 203 commands. But an owner who needs a cube
-  that is still on its way tries again and again to lift it, and on the
-  game's own code it hangs for good when such a lift comes up in the
-  very tick in which the carrier begins to put that cube down. The model
-  does not know that yet; it counts the coincidence in one round of ten.
-  The queued program for 41 s never meets it in 150 rounds.
+- Year 36 at 38 s, first version: an owner who needs a cube that is
+  still on its way tried again and again to lift it. In the model it won
+  every round, but on the game's own code it hung for good in one round
+  of five: when such a lift comes up in the very tick in which the
+  carrier begins to put the cube down, the lift is taken up, ends
+  without the cube, and nobody can lift that cube any more. The model
+  does not know that yet. The queued program takes a step at the cube
+  first, and that step waits until the carrier has left the square.
 
 In the table of 50 to 99 percent, luck cannot replace a look in Years 3,
 4, 5, 6, 7, 9, 14, 16, 18, 20, 32, 41, 48, 51, 57, 59, 63 and 68: either
