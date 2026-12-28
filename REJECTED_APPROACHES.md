@@ -1628,7 +1628,7 @@ Speed rows for which one displayed second less is out of reach. A tick
 is 16 ms; "needed" is the longest run that still shows a second less,
 "at least" what the workers must spend by the count of their steps,
 lifts, looks and waits. The counts were made by hand, Year 58's by a
-full search; eleven of them were added on 2026-12-28. In Years 30, 39,
+full search; thirteen of them were added on 2026-12-28. In Years 30, 39,
 40, 53, 61 and 66 the queue's program already shows a lower second than
 the row; there the next one after that is meant.
 
@@ -1636,9 +1636,11 @@ the row; there the next one after that is meant.
 |-----:|----:|-------:|---------:|:----|
 | 3 | 130 | 124 | 129 | three rows down, a lift and a full drop |
 | 5 | 175 | 124 | 141 | one worker has six squares to its hole, and the fall takes 15 |
+| 10 | 810 | 749 | 777 | twelve workers go one behind the other through one square, 30 ticks apart, and the first of them needs a look to know that it is the first |
 | 14 | 177 | 124 | 144 | two steps, a lift and a give |
 | 15 | 747 | 687 | 699 | 15 cubes on five workers: nine squares deep in all for each at best, three lifts, three gives, and one look to tell who is who |
 | 18 | 437 | 374 | | the top cube leaves 17 ticks to spare, no time for a look, and without one all ten walk alike |
+| 19 | 1,641 | 1,624 | 1,637 | 37 sheets by five workers: two of them must go round eight times, at 207 ticks a round |
 | 24 | 2,599 | 2,562 | 2,591 | a chain gives a cube every 163 ticks, 73 until the first worker has it and 90 for the next one's take, and a cube needs 66 from hand to hand |
 | 28 | 3,214 | 3,187 | 3,205 | only the way of the first carrier counts, and the best one saves 9 |
 | 30 | 3,963 | 3,874 | 3,896 | the second sheet at 164, then 57 more at 65 each (the queue's program shows 62 s) |
@@ -1752,6 +1754,19 @@ programs:
   workers go for the same cube; and a worker cannot look up later what
   its shredder ate last, for a remembered cube loses its number when it
   is shredded.
+- Year 42 with some near cubes left for the end: the last ways are the
+  longest, and every worker stands idle for about 230 ticks at the end.
+  But whichever columns keep their lowest cube until then, the round
+  gets 38 to 110 ticks longer.
+- Year 36 at 38 s, for now: four workers with shorter columns fetch the
+  uppermost two cubes of both long columns at the start, and all eight
+  are done at nearly the same time. In the model it wins every round, at
+  38.7 s on average with 203 commands. But an owner who needs a cube
+  that is still on its way tries again and again to lift it, and on the
+  game's own code it hangs for good when such a lift comes up in the
+  very tick in which the carrier begins to put that cube down. The model
+  does not know that yet; it counts the coincidence in one round of ten.
+  The queued program for 41 s never meets it in 150 rounds.
 
 In the table of 50 to 99 percent, luck cannot replace a look in Years 3,
 4, 5, 6, 7, 9, 14, 16, 18, 20, 32, 41, 48, 51, 57, 59, 63 and 68: either
