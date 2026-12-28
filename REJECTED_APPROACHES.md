@@ -1628,7 +1628,7 @@ Speed rows for which one displayed second less is out of reach. A tick
 is 16 ms; "needed" is the longest run that still shows a second less,
 "at least" what the workers must spend by the count of their steps,
 lifts, looks and waits. The counts were made by hand, Year 58's by a
-full search; thirteen of them were added on 2026-12-28. In Years 30, 39,
+full search; nineteen of them were added on 2026-12-28. In Years 30, 39,
 40, 53, 61 and 66 the queue's program already shows a lower second than
 the row; there the next one after that is meant.
 
@@ -1636,9 +1636,13 @@ the row; there the next one after that is meant.
 |-----:|----:|-------:|---------:|:----|
 | 3 | 130 | 124 | 129 | three rows down, a lift and a full drop |
 | 5 | 175 | 124 | 141 | one worker has six squares to its hole, and the fall takes 15 |
+| 9 | 230 | 187 | 193 | the worker with the longest way needs 160 without a look, and nobody can tell him from the others without one |
 | 10 | 810 | 749 | 777 | twelve workers go one behind the other through one square, 30 ticks apart, and the first of them needs a look to know that it is the first |
+| 11 | 361 | 312 | 327 | the longest way, ten squares down, takes 294 with the lift and the drop, and one look has to tell the six workers apart |
+| 13 | 370 | 312 | 327 | three of the six ways are too long for two looks, and one look cannot tell their workers apart as well as the others |
 | 14 | 177 | 124 | 144 | two steps, a lift and a give |
 | 15 | 747 | 687 | 699 | 15 cubes on five workers: nine squares deep in all for each at best, three lifts, three gives, and one look to tell who is who |
+| 16 | 459 | 437 | | the one shredder takes a cube every 100 ticks, so the first cube must be at its front after 181; only one way is that short, and on it the other two workers get no cube in time |
 | 18 | 437 | 374 | | the top cube leaves 17 ticks to spare, no time for a look, and without one all ten walk alike |
 | 19 | 1,641 | 1,624 | 1,637 | 37 sheets by five workers: two of them must go round eight times, at 207 ticks a round |
 | 24 | 2,599 | 2,562 | 2,591 | a chain gives a cube every 163 ticks, 73 until the first worker has it and 90 for the next one's take, and a cube needs 66 from hand to hand |
@@ -1651,9 +1655,11 @@ the row; there the next one after that is meant.
 | 39 | 2,220 | 1,687 | 1,712 | 25 sheets at 65 each (the queue's program shows 27 s) |
 | 40 | 2,311 | 1,749 | 1,782 | 25 sheets at 65 each, then a number and a drop (the queue's program shows 28 s) |
 | 43 | 1,302 | 1,249 | 1,264 | 81 cubes, nine for each worker, each with a lift, a number, a drop and a step; the last drop counts from its first tick |
+| 47 | 437 | 374 | 436 | a word to the neighbour takes 74 ticks, and nobody but the two at the ends can know his place before he hears one |
 | 48 | 294 | 249 | 250 | the first cube is shredded at 166 at the earliest, and the student who has to wait until then needs 98 more |
 | 49 | 863 | 812 | 854 | eight cubes at a beat of 100, the first after three steps |
 | 50 | 1,669 | 1,624 | 1,647 | twenty cubes at a beat of 81 |
+| 51 | 156 | 124 | 145 | a look at the neighbour, a lift, a write and one step |
 | 53 | 1,557 | 1,437 | 1,451 | ten cubes for a worker who has to walk three steps first (the queue's program shows 23 s) |
 | 56 | 793 | 749 | 780 | seven cubes at a beat of 100, the first after a look round, a lift and three steps |
 | 57 | 803 | 749 | 757 | 49 cubes need a new number, so nine of the ten workers do five; by a full search over all ways to share them out |
