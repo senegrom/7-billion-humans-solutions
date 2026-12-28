@@ -1,6 +1,6 @@
 -- 7 Billion Humans (2235) --
 -- 36: Seek and Destroy 2 --
--- Size 191 Speed 41s --
+-- Size 178 Speed 41s --
 
 mem1 = nearest wall
 step n
@@ -13,15 +13,12 @@ if mem1 == mem2:
 	endif
 	step n
 	mem1 = nearest wall
-	if mem3 == mem1:
-		jump b
-	endif
 	mem2 = nearest datacube
 	step n
 	mem3 = nearest wall
 	if mem3 == mem1:
 		step n
-		jump c
+		jump b
 	endif
 	mem4 = nearest datacube
 	if mem4 == mem2:
@@ -38,43 +35,35 @@ if mem1 == mem2:
 			step e
 			step se
 			pickup c
-			if myitem == datacube:
-				mem2 = nearest shredder
-				step mem2
-				drop
-			endif
-			if mem1 == datacube:
-				pickup mem1
-				mem2 = nearest shredder
-				step mem2
-				drop
-			endif
+			pickup mem1
+			mem2 = nearest shredder
+			step mem2
+			drop
 			step mem3
 			mem1 = nearest wall
-			mem2 = nearest wall
 			mem3 = nearest wall
-			jump d
+			jump c
 		endif
 	endif
 	mem1 = set mem2
 	mem2 = set mem3
-	jump e
+	jump d
 endif
 if mem2 == mem3:
 	mem4 = set 1
-	jump f
+	jump e
 endif
 step n
 if c == datacube:
 	mem4 = set 3
 else:
 	step n
+	b:
+	e:
 endif
-c:
-f:
 mem1 = nearest datacube
+f:
 g:
-h:
 step n
 mem2 = nearest datacube
 if mem2 < mem1:
@@ -87,11 +76,11 @@ if mem2 < mem1:
 endif
 if mem3 != mem4:
 	mem3 = set mem4
-	jump g
+	jump f
 endif
 if mem4 == 1:
 	mem4 = set 2
-	jump h
+	jump g
 endif
 mem3 = set mem1
 mem1 = nearest datacube
@@ -105,23 +94,20 @@ if mem4 == 3:
 	step e
 	step e
 endif
-pickup c
-if myitem == datacube:
-	mem2 = nearest shredder
-	step mem2
-	if mem4 > 1:
-		step n
-	endif
-	drop
+pickup c,s
+mem2 = nearest shredder
+step mem2
+if mem4 > 1:
+	step n
 endif
+drop
 pickup mem3
 mem2 = nearest shredder
 giveto mem2
-jump i
+jump h
 a:
-b:
-e:
-j:
+d:
+i:
 mem4 = nearest datacube
 if mem4 < mem3 or mem3 != datacube:
 	mem4 = set mem3
@@ -137,11 +123,11 @@ if mem4 < mem3 or mem3 != datacube:
 endif
 if mem4 != datacube:
 	step n
-	jump j
+	jump i
 endif
 step n
 mem4 = nearest datacube
-if mem4 < mem3:
+if mem4 <= mem3:
 	mem3 = set mem4
 	if mem3 < mem2:
 		mem3 = set mem2
@@ -165,8 +151,6 @@ if n != datacube:
 		endif
 	endif
 	mem3 = nearest shredder
-	drop
-	jump k
 endif
 step n
 mem4 = nearest datacube
@@ -193,10 +177,9 @@ if mem4 < mem3:
 			mem1 = set mem4
 		endif
 	endif
+	j:
 endif
 k:
-l:
-m:
 pickup mem1
 if myitem == nothing:
 	if s == shredder:
@@ -204,27 +187,25 @@ if myitem == nothing:
 	else:
 		step s
 	endif
-	jump l
+	jump j
 endif
 mem1 = set mem2
 mem2 = set mem3
 mem3 = nearest shredder
 giveto mem3
 if mem1 == datacube:
-	jump m
+	jump k
 endif
 mem1 = set mem4
-i:
-n:
-o:
+h:
+l:
+m:
 step n
-if mem4 != wall:
-	if c != datacube and n != datacube:
-		step n
-		jump n
-	endif
+if c != datacube and n != datacube:
+	step n
+	jump l
 endif
-d:
+c:
 mem4 = nearest datacube
 if mem3 != datacube:
 	step mem4
@@ -242,15 +223,13 @@ if mem4 < mem3 or mem3 != datacube:
 	endif
 endif
 if mem4 != datacube:
-	jump o
+	jump m
 endif
-p:
+n:
 pickup mem1
 mem1 = set mem2
 mem2 = set mem3
 mem3 = set mem4
 mem4 = nearest shredder
 giveto mem4
-if mem1 == datacube:
-	jump p
-endif
+jump n

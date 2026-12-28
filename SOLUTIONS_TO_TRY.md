@@ -15,8 +15,8 @@ are for the table of programs that win 50 to 99 percent of their rounds.
 | 3 | Year 39 - Printing Etiquette 1 | [27 s](<SolutionsToTry/Year 39 - Printing Etiquette 1 - speed 27 at size 143.txt>) | **27 s**, 143 commands | 35 s, 115 commands | leans on exact timing, as the record does |
 | 4 | Year 40 - Printing Etiquette 2 | [28 s](<SolutionsToTry/Year 40 - Printing Etiquette 2 - speed 28 at size 174.txt>) | **28 s**, 174 commands | 36 s, 93 commands | leans on exact timing, less than the record does |
 | 5 | Year 52 - The Mode Code | [23 s](<SolutionsToTry/Year 52 - The Mode Code - speed 23 at size 207.txt>) | **23 s**, 207 commands | 29 s, 222 commands | it wins every round; a long paste, 238 of 255 lines |
-| 6 | Year 36 - Seek and Destroy 2 | [41 s](<SolutionsToTry/Year 36 - Seek and Destroy 2 - speed 41 at size 191.txt>) | **41 s**, 191 commands | 46-47 s, 214 commands | the panel shows 41 s, now and then 40 or 42, the record 46 or 47; a long paste, 250 of 255 lines |
-| 7 | Year 42 - Important Email Organization | [68 s](<SolutionsToTry/Year 42 - Important Email Organization - speed 68 at size 211.txt>) | **68 s**, 211 commands | 72-74 s, 145 commands | the panel shows 67, 68 or 69 s, never as much as the record; a long paste, 254 of 255 lines |
+| 6 | Year 36 - Seek and Destroy 2 | [41 s](<SolutionsToTry/Year 36 - Seek and Destroy 2 - speed 41 at size 178.txt>) | **41 s**, 178 commands | 46-47 s, 214 commands | the panel shows 41 s, now and then 40 or 42, the record 46 or 47; a long paste, 229 of 255 lines; 📋 can only be pasted in |
+| 7 | Year 42 - Important Email Organization | [68 s](<SolutionsToTry/Year 42 - Important Email Organization - speed 68 at size 202.txt>) | **68 s**, 202 commands | 72-74 s, 145 commands | the panel shows 67, 68 or 69 s, never as much as the record; a long paste, 243 of 255 lines |
 | 8 | Year 67 - Decimal Doubler | [36 s](<SolutionsToTry/Year 67 - Decimal Doubler - speed 36 at size 222.txt>) | **36 s**, 222 commands | 40 s, 221 commands | a long paste, 249 of 255 lines; leans on exact timing, as the record does; 📋 can only be pasted in |
 | 9 | Year 61 - Lazy Pathways | [14 s](<SolutionsToTry/Year 61 - Lazy Pathways - speed 14 at size 222.txt>) | **14 s**, 222 commands | 15 s, 231 commands | a long paste, 251 of 255 lines |
 | 10 | Year 53 - 100 Cubes on the Floor | [23 s](<SolutionsToTry/Year 53 - 100 Cubes on the Floor - speed 23 at size 167.txt>) | **23 s**, 167 commands | 24 s, 241 commands | 74 commands fewer as well; 📋 can only be pasted in |
@@ -42,15 +42,15 @@ and note every speed the panel shows. The lower average takes the row.
 Year 37 needs three kept runs but no control: it should show 9 s each
 time.
 
-Checked on the very files linked here, Years 37, 38, 42 and 53 on
+Checked on the very files linked here, Years 37, 38 and 53 on
 2026-12-24, Years 22, 52, 54, 61, 63, 66 and 67 on 2026-12-27, Years 21,
-25, 29, 30, 36, 39 and 40 on 2026-12-28 and the others on 2026-12-22:
-the game's own paste check takes each one in its level. None uses a
-command that its level lacks, and none is over the 255 lines a paste may
-hold. Each wins every plain run in the model, Year 38 all but one in
-100, Year 54 all but one in 1,500 and its second choice all but one in
-200, Year 22 all but one in 140, and on the game's own code it completes
-on the model's tick.
+25, 29, 30, 36, 39, 40 and 42 on 2026-12-28 and the others on
+2026-12-22: the game's own paste check takes each one in its level. None
+uses a command that its level lacks, and none is over the 255 lines a
+paste may hold. Each wins every plain run in the model, Year 38 all but
+one in 100, Year 54 all but one in 1,500 and its second choice all but
+one in 200, Year 42 all but one in 3,000, Year 22 all but one in 140,
+and on the game's own code it completes on the model's tick.
 
 Only if one of the speed records falls short, try the level's second
 choice. It shows the present record's seconds with fewer commands.
@@ -460,12 +460,12 @@ programs are pasted, not typed: they jump a good deal.
   1,469, 1,466 and 1,478 ticks, the model's very ticks.
 - Result: _not yet tested in the game_.
 
-### [ ] Year 36 - Seek and Destroy 2 - speed 41 at size 191
+### [ ] Year 36 - Seek and Destroy 2 - speed 41 at size 178 📋
 
-- **Paste-ready program:** [SolutionsToTry/Year 36 - Seek and Destroy 2 - speed 41 at size 191.txt](<SolutionsToTry/Year 36 - Seek and Destroy 2 - speed 41 at size 191.txt>)
+- **Paste-ready program:** [SolutionsToTry/Year 36 - Seek and Destroy 2 - speed 41 at size 178.txt](<SolutionsToTry/Year 36 - Seek and Destroy 2 - speed 41 at size 178.txt>)
 - Goal: a speed record, **41 s** where the row shows 46-47
   (commonnickname's program, shortened to 214 commands by motlin). It
-  replaces the 195 commands that stood here before.
+  replaces the 191 commands that stood here before.
 - What is new: the workers help each other. Every shredder must get the
   smallest cube of its own column first and after that never a smaller
   one than before, so each worker brings the cubes of its column down in
@@ -480,21 +480,24 @@ programs are pasted, not typed: they jump a good deal.
   serves for two, and what it leaves open the nearest cube tells for
   nothing.
 - The runs vary. Over 3,000 rounds of the model (2026-12-28) it wins all
-  3,000, at a mean of 41.54 s; the row's program wins all 3,000, at
+  3,000, at a mean of 41.32 s; the row's program wins all 3,000, at
   46.85 s. With the workers' turns shuffled it wins all 300 and the
   row's all 300.
 - The panel shows the mean of the won rounds among its 25: by the model
-  this program shows 41 s in nine cases of ten, else 40 or 42, and the
-  row's program 46 s in three cases of four, else 47.
+  this program shows 41 s in five cases of six, else 40, and the row's
+  program 46 s in three cases of four, else 47.
 - On the game's own code, on two deals of the room, it completes after
-  2,538 and 2,865 ticks, the model's very ticks.
+  2,458 and 2,477 ticks, the model's very ticks.
+- It can only be pasted in, because `pickup c,s` names several
+  directions, which the editor only allows on step and foreachdir.
 - Result: _not yet tested in the game_.
 
-### [ ] Year 42 - Important Email Organization - speed 68 at size 211
+### [ ] Year 42 - Important Email Organization - speed 68 at size 202
 
-- **Paste-ready program:** [SolutionsToTry/Year 42 - Important Email Organization - speed 68 at size 211.txt](<SolutionsToTry/Year 42 - Important Email Organization - speed 68 at size 211.txt>)
+- **Paste-ready program:** [SolutionsToTry/Year 42 - Important Email Organization - speed 68 at size 202.txt](<SolutionsToTry/Year 42 - Important Email Organization - speed 68 at size 202.txt>)
 - Goal: a speed record, **68 s** where the row shows 72-74 (abfipes12's
-  program of 145 commands).
+  program of 145 commands). It replaces the 211 commands that stood here
+  before.
 - What is new: the way down. Five workers carry sixty cubes to ten
   shredders, one for each tens digit. In the record a worker walks down
   to one of two shredders it remembers, or straight down, and then
@@ -512,16 +515,17 @@ programs are pasted, not typed: they jump a good deal.
   shredder the same. Then it gives at once, without a look at the label.
   Only after a lift in another column does it still read the label below
   and correct its way.
-- The runs vary with the numbers on the cubes: over 3,000 worlds of the
-  model (2026-12-24) it wins all 3,000 plain and all 3,000 shuffled
-  ones, at a mean of 68.52 s both times; the record takes 73.10 s. The
-  panel shows the mean of 25 rounds: by the model 67, 68 or 69 s here
-  and 72 to 74 s for the record. So one kept completion decides, and no
-  control run is needed.
-- On the game's own code, on two deals of the room, it completes after
-  4,220 and 4,222 ticks, the model's very ticks on the same deals.
 - Its fallback, the next entry, keeps the record's 72-74 s with 103
   commands.
+- The runs vary. Over 3,000 rounds of the model (2026-12-28) it wins
+  2,999 of 3,000 = 99.97%, at a mean of 68.61 s; the row's program wins
+  all 3,000, at 73.09 s. With the workers' turns shuffled it wins all
+  300 and the row's all 300.
+- The panel shows the mean of the won rounds among its 25: by the model
+  this program shows 68 s in three cases of four, else 67 or 69, and the
+  row's program 73 s in every second case, else 72.
+- On the game's own code, on two deals of the room, it completes after
+  4,252 and 4,306 ticks, the model's very ticks.
 - Result: _not yet tested in the game_.
 
 ### [ ] Year 42 - Important Email Organization - speed tie-break at size 103

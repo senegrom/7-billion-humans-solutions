@@ -1628,9 +1628,9 @@ Speed rows for which one displayed second less is out of reach. A tick
 is 16 ms; "needed" is the longest run that still shows a second less,
 "at least" what the workers must spend by the count of their steps,
 lifts, looks and waits. The counts were made by hand, Year 58's by a
-full search; ten of them were added on 2026-12-28. In Years 30, 39, 40,
-53 and 66 the queue's program already shows a lower second than the row;
-there the next one after that is meant.
+full search; eleven of them were added on 2026-12-28. In Years 30, 39,
+40, 53, 61 and 66 the queue's program already shows a lower second than
+the row; there the next one after that is meant.
 
 | Year | Row | Needed | At least | Why |
 |-----:|----:|-------:|---------:|:----|
@@ -1656,6 +1656,7 @@ there the next one after that is meant.
 | 56 | 793 | 749 | 780 | seven cubes at a beat of 100, the first after a look round, a lift and three steps |
 | 57 | 803 | 749 | 757 | 49 cubes need a new number, so nine of the ten workers do five; by a full search over all ways to share them out |
 | 58 | 186 | 124 | | at least twenty cubes must go, one for each worker, and no set of twenty or twenty-one can be carried apart in time |
+| 61 | 994 | 874 | | the best sharing of the 81 cubes that a long search finds, with nobody in anybody's way, takes 916 (the queue's program shows 14 s) |
 | 65 | 748 | 687 | 694 | by a proof over all plans, cubes put down on the way and cubes taken into a hole included |
 | 66 | 1,544 | 1,437 | 1,459 | the room has seven cubes, so the last digit has two, and a cube needs about 144 ticks from one use to the next (the queue's program shows 23 s) |
 | 68 | 1,058 | 999 | 1,008 | 47 workers through a neck one square wide, 21 ticks each |
@@ -1735,6 +1736,22 @@ programs:
 - Year 55 at 4 s: the adding of eight numbers would have to take 52
   ticks, and the row needs about 100. Letting time do it, as in Year 54,
   needs a sixth worker with nothing else to do.
+- Year 23 in one-way lanes: the small numbers walk west in one row, the
+  great ones east in another, and both file into the row between, which
+  the wall and the boss's desk bound to exactly twenty squares. The
+  lanes jam: whoever looks or waits holds up everybody behind, and a
+  worker who waits for a square does not see the next one who passes.
+  The best forms took 1,220 to 1,370 ticks on average and won at most
+  one round in twelve within 48 s; the row takes 1,065 ticks and wins
+  them all. Without lanes, each half sorting itself by changing places,
+  one half alone needs about 1,000.
+- Year 36 with cubes shared freely: a shredder asks only for the
+  smallest cube of its own column first and for no smaller one after
+  that, so whoever is done early could fetch from other columns. It
+  saves 26 ticks of 2,585 and loses 6 to 12 rounds of 100, because two
+  workers go for the same cube; and a worker cannot look up later what
+  its shredder ate last, for a remembered cube loses its number when it
+  is shredded.
 
 In the table of 50 to 99 percent, luck cannot replace a look in Years 3,
 4, 5, 6, 7, 9, 14, 16, 18, 20, 32, 41, 48, 51, 57, 59, 63 and 68: either
