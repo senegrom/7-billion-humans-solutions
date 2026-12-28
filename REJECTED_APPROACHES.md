@@ -1628,27 +1628,37 @@ Speed rows for which one displayed second less is out of reach. A tick
 is 16 ms; "needed" is the longest run that still shows a second less,
 "at least" what the workers must spend by the count of their steps,
 lifts, looks and waits. The counts were made by hand, Year 58's by a
-full search. In Years 30, 39, 53 and 66 the queue's program already
-shows a lower second than the row; there the next one after that is
-meant.
+full search; ten of them were added on 2026-12-28. In Years 30, 39, 40,
+53 and 66 the queue's program already shows a lower second than the row;
+there the next one after that is meant.
 
 | Year | Row | Needed | At least | Why |
 |-----:|----:|-------:|---------:|:----|
 | 3 | 130 | 124 | 129 | three rows down, a lift and a full drop |
 | 5 | 175 | 124 | 141 | one worker has six squares to its hole, and the fall takes 15 |
 | 14 | 177 | 124 | 144 | two steps, a lift and a give |
+| 15 | 747 | 687 | 699 | 15 cubes on five workers: nine squares deep in all for each at best, three lifts, three gives, and one look to tell who is who |
 | 18 | 437 | 374 | | the top cube leaves 17 ticks to spare, no time for a look, and without one all ten walk alike |
+| 24 | 2,599 | 2,562 | 2,591 | a chain gives a cube every 163 ticks, 73 until the first worker has it and 90 for the next one's take, and a cube needs 66 from hand to hand |
 | 28 | 3,214 | 3,187 | 3,205 | only the way of the first carrier counts, and the best one saves 9 |
 | 30 | 3,963 | 3,874 | 3,896 | the second sheet at 164, then 57 more at 65 each (the queue's program shows 62 s) |
+| 31 | 1,982 | 1,937 | 1,961 | 29 sheets at 65 each, the first in hand after 70 |
 | 32 | 1,934 | 1,874 | 1,876 | one of the four workers has 13 cubes and must go down four rows |
 | 33 | 180 | 124 | 146 | a look, a walk with a lift, and a write |
+| 34 | 550 | 499 | 530 | up to one square below the top cube, a look at that one, and down again with the smallest |
 | 39 | 2,220 | 1,687 | 1,712 | 25 sheets at 65 each (the queue's program shows 27 s) |
+| 40 | 2,311 | 1,749 | 1,782 | 25 sheets at 65 each, then a number and a drop (the queue's program shows 28 s) |
+| 43 | 1,302 | 1,249 | 1,264 | 81 cubes, nine for each worker, each with a lift, a number, a drop and a step; the last drop counts from its first tick |
 | 48 | 294 | 249 | 250 | the first cube is shredded at 166 at the earliest, and the student who has to wait until then needs 98 more |
 | 49 | 863 | 812 | 854 | eight cubes at a beat of 100, the first after three steps |
 | 50 | 1,669 | 1,624 | 1,647 | twenty cubes at a beat of 81 |
 | 53 | 1,557 | 1,437 | 1,451 | ten cubes for a worker who has to walk three steps first (the queue's program shows 23 s) |
+| 56 | 793 | 749 | 780 | seven cubes at a beat of 100, the first after a look round, a lift and three steps |
+| 57 | 803 | 749 | 757 | 49 cubes need a new number, so nine of the ten workers do five; by a full search over all ways to share them out |
 | 58 | 186 | 124 | | at least twenty cubes must go, one for each worker, and no set of twenty or twenty-one can be carried apart in time |
+| 65 | 748 | 687 | 694 | by a proof over all plans, cubes put down on the way and cubes taken into a hole included |
 | 66 | 1,544 | 1,437 | 1,459 | the room has seven cubes, so the last digit has two, and a cube needs about 144 ticks from one use to the next (the queue's program shows 23 s) |
+| 68 | 1,058 | 999 | 1,008 | 47 workers through a neck one square wide, 21 ticks each |
 
 Size rows:
 
@@ -1688,6 +1698,20 @@ Size rows:
 Plans that were built, or reckoned through, and lost to the present
 programs:
 
+- Year 21 with the quick change of workers at the printer that Years 39
+  and 40 live on: a worker who takes by direction is pushed across the
+  square in front and out on the other side, and is not served. It works
+  only for a take by memory, and this level has none.
+- Year 25 under 128 s: handing a cube to a colleague in place of
+  queueing, or keeping the near cubes for the end, came to 8,149 ticks
+  at best, the queue's program takes 8,056. Whoever looks for the
+  nearest cube on the right side of the room finds one there, so the
+  near cubes always go first.
+- Year 52, adding the partner's part by counting two counters on in
+  step: about 21 ticks for each unit, but the part is read from the cube
+  in the partner's hands and changes as soon as the partner writes its
+  own sum, so both have to count equally long, and nothing is gained
+  over the calculation.
 - Year 60, every cube moved only twice: first straight to the columns of
   its number, then into the row in order, from both ends at once. The
   program fits into 252 lines, but takes 3,632 ticks on average where

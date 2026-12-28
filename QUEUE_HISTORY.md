@@ -744,12 +744,28 @@ turns at it, so the numbers up to 512 come in an even beat, and the
 row's 40 s become 36. In Year 66 the record's workers take turns
 already, and a better opening saves the second: 23 s instead of 24.
 
+In the night to 2026-12-28 the quick change of workers at the printer,
+by which Years 39 and 40 had come down before, reached the very first
+change in Year 40: two workers push a third across the square in front
+while the first sheet is still being printed, and the 29 s become 28,
+the least that printer allows. A second kind of search helped there. It
+may pass through programs that fail, at a price, and it took the plan
+from 541 lines to 184 in eight minutes. Year 21 got a program half as
+long for the same average, and Year 25 one with 180 commands in place of
+241, because forty of them had never been run. For ten more levels it
+was shown that the next second is out of reach; the list stands in
+REJECTED_APPROACHES.md.
+
 Programs that left the queue again within the day, overtaken by better
 ones before anybody had tried them in the game: Year 58 at 77 commands,
 now 26; Year 52 at 220 for the 23 s, now 207; Year 22 at 26, now 25;
 Year 32 at 66, now 33; Year 43 at 223, now 209; Year 57 at 210, now 195;
 Year 59 at 77, now 73; Year 61 at 228 for the 14 s, now 222; Year 65 at
-114, now 113. Year 67's 38 s and Year 66's 24 s are second choices now.
+114, now 113. In the night after it: Year 21 at 160, now 84; Year 25 at
+241, now 180; Year 29 at 240, now 237; Year 30 at 126, now 118; Year 36
+at 195, now 191; Year 39 at 203, now 143; Year 40 at 158 and 154 for the
+29 s, now 153. Year 67's 38 s and Year 66's 24 s and Year 40's 29 s are
+second choices now.
 
 **New records that the game has kept:** programs of the queue that the
 maintainer has played since 2026-12-26, with the seconds the panel
