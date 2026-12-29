@@ -1775,8 +1775,9 @@ programs:
   of five: when such a lift comes up in the very tick in which the
   carrier begins to put the cube down, the lift is taken up, ends
   without the cube, and nobody can lift that cube any more. The model
-  does not know that yet. The queued program takes a step at the cube
-  first, and that step waits until the carrier has left the square.
+  does not know that yet. A step at the cube before the lift cures it,
+  since that step waits until the carrier has left the square. In the
+  queued program nobody waits for a carried cube any more.
 
 In the table of 50 to 99 percent, luck cannot replace a look in Years 3,
 4, 5, 6, 7, 9, 14, 16, 18, 20, 32, 41, 48, 51, 57, 59, 63 and 68: either

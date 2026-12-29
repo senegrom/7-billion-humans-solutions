@@ -14,7 +14,7 @@ are for the table of programs that win 50 to 99 percent of their rounds.
 | 2 | Year 63 - Defrag Disordered | [9 commands](<SolutionsToTry/Year 63 - Defrag Disordered - size 9.txt>) | **9 commands** | 10 commands, 110 s | takes 149 s, longer than the row, but with a command less; 📋 can only be pasted in |
 | 3 | Year 39 - Printing Etiquette 1 | [27 s](<SolutionsToTry/Year 39 - Printing Etiquette 1 - speed 27 at size 143.txt>) | **27 s**, 143 commands | 35 s, 115 commands | leans on exact timing, as the record does |
 | 4 | Year 40 - Printing Etiquette 2 | [28 s](<SolutionsToTry/Year 40 - Printing Etiquette 2 - speed 28 at size 174.txt>) | **28 s**, 174 commands | 36 s, 93 commands | leans on exact timing, less than the record does |
-| 5 | Year 36 - Seek and Destroy 2 | [38 s](<SolutionsToTry/Year 36 - Seek and Destroy 2 - speed 38 at size 204.txt>) | **38 s**, 204 commands | 46-47 s, 214 commands | the panel shows 38 s, now and then 39, the record 46 or 47; a long paste, 255 of 255 lines; 📋 can only be pasted in |
+| 5 | Year 36 - Seek and Destroy 2 | [36 s](<SolutionsToTry/Year 36 - Seek and Destroy 2 - speed 36 at size 197.txt>) | **36 s**, 197 commands | 46-47 s, 214 commands | the panel shows 36 s, now and then 37, the record 46 or 47; a long paste, 253 of 255 lines |
 | 6 | Year 52 - The Mode Code | [23 s](<SolutionsToTry/Year 52 - The Mode Code - speed 23 at size 207.txt>) | **23 s**, 207 commands | 29 s, 222 commands | it wins every round; a long paste, 238 of 255 lines |
 | 7 | Year 42 - Important Email Organization | [68 s](<SolutionsToTry/Year 42 - Important Email Organization - speed 68 at size 202.txt>) | **68 s**, 202 commands | 72-74 s, 145 commands | the panel shows 67, 68 or 69 s, never as much as the record; a long paste, 243 of 255 lines |
 | 8 | Year 67 - Decimal Doubler | [36 s](<SolutionsToTry/Year 67 - Decimal Doubler - speed 36 at size 222.txt>) | **36 s**, 222 commands | 40 s, 221 commands | a long paste, 249 of 255 lines; leans on exact timing, as the record does; 📋 can only be pasted in |
@@ -431,44 +431,44 @@ programs are pasted, not typed: they jump a good deal.
 - On the game's own code it completes after 2,308 ticks.
 - Result: _not yet tested in the game_.
 
-### [ ] Year 36 - Seek and Destroy 2 - speed 38 at size 204 📋
+### [ ] Year 36 - Seek and Destroy 2 - speed 36 at size 197
 
-- **Paste-ready program:** [SolutionsToTry/Year 36 - Seek and Destroy 2 - speed 38 at size 204.txt](<SolutionsToTry/Year 36 - Seek and Destroy 2 - speed 38 at size 204.txt>)
-- Goal: a speed record, **38 s** where the row shows 46-47
+- **Paste-ready program:** [SolutionsToTry/Year 36 - Seek and Destroy 2 - speed 36 at size 197.txt](<SolutionsToTry/Year 36 - Seek and Destroy 2 - speed 36 at size 197.txt>)
+- Goal: a speed record, **36 s** where the row shows 46-47
   (commonnickname's program, shortened to 214 commands by motlin). It
-  replaces the 178 commands for 41 s that stood here before.
-- What is new: the work is shared out evenly. Every shredder must get
-  the smallest cube of its own column first and after that never a
-  smaller one than before, so each worker brings the cubes of its column
-  down in order. Two columns hold seven cubes, the others four to six,
-  and the last worker decides how long a round takes. Here four workers
-  with shorter columns each fetch one of the uppermost cubes of the long
-  columns right at the start, two for each, and put it down close to the
-  shredder, where the owner later only has to lift it. Now all eight are
-  done within about 250 ticks of each other on average.
-- One of the four takes the larger of two cubes, so it never carries off
-  the one that the owner needs first. Two of them put their cube down on
-  the way, two squares above the shredder's front, and nobody has to
-  wait for the front to be free.
-- An owner whose cube is still on its way first takes a step at it. That
-  step waits by itself until the carrier has left the square. Without it
-  the lift can come up in the very tick in which the cube is being put
-  down, and then the worker hangs for good.
-- On the second walk up the record looks at every square. Here one look
-  serves for two. In the columns where only the smallest cube is
-  missing, nobody looks any more once the first cube is found: the
-  nearest cube is always the next one of its own.
+  replaces the 204 commands for 38 s that stood here before.
+- What is new: most workers go up their column only once. Every shredder
+  must get the smallest cube of its own column first and after that
+  never a smaller one than before, so a worker has to know its cubes
+  before it brings the first. So far everybody went up a second time to
+  look for the rest. Now a worker walks up without looking, lifts the
+  uppermost cube from the square below it and reads the others on the
+  way down with that cube in its hands, sorting up to four of them in
+  its memory. Next to the shredder it feeds the cube if it is the
+  smallest of all, else it puts it down there for later.
+- The two longest columns hold seven cubes. Four workers with shorter
+  columns each take one of their uppermost cubes right at the start,
+  reaching over from the neighbouring column, and put it down close to
+  the shredder. All four cubes lie there before the owner comes down, so
+  the owner reads them like the others, and nobody ever waits for a cube
+  that is still being carried.
+- The workers with the longer columns decide next to the shredder
+  whether the cube from the top is among the first they need. If it is,
+  the square is free later on, and they bring the uppermost cube of
+  their second walk down to it, which spares a long way at the end.
+- Walls, a shredder, a colleague and small numbers in the memory serve
+  as marks: they tell a worker how much of its column is still to be
+  read, and they fall out of the memory as the cubes come in. So all
+  eight workers run the same loop.
 - The runs vary. Over 3,000 rounds of the model (2026-12-28) it wins all
-  3,000, at a mean of 38.80 s; the row's program wins all 3,000, at
+  3,000, at a mean of 36.87 s; the row's program wins all 3,000, at
   46.85 s. With the workers' turns shuffled it wins all 300 and the
   row's all 300.
 - The panel shows the mean of the won rounds among its 25: by the model
-  this program shows 38 s in three cases of four, else 39, and the row's
+  this program shows 36 s in three cases of four, else 37, and the row's
   program 46 s in three cases of four, else 47.
 - On the game's own code, on five deals of the room, it completes after
-  2,321, 2,518, 2,470, 2,326 and 2,556 ticks, the model's very ticks.
-- It can only be pasted in, because `pickup c,s` names several
-  directions, which the editor only allows on step and foreachdir.
+  2,254, 2,245, 2,293, 2,256 and 2,411 ticks, the model's very ticks.
 - Result: _not yet tested in the game_.
 
 ### [ ] Year 52 - The Mode Code - speed 23 at size 207

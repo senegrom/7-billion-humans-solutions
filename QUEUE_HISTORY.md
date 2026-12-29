@@ -766,7 +766,8 @@ Year 59 at 77, now 73; Year 61 at 228 for the 14 s, now 222; Year 65 at
 at 195, now 191; Year 39 at 203, now 143; Year 40 at 158 and 154 for the
 29 s, now 153. Year 67's 38 s and Year 66's 24 s and Year 40's 29 s are
 second choices now. On 2026-12-28: Year 36 at 191 and at 178 for the 41
-s, now 204 for the 38 s; Year 42 at 211, now 202.
+s and at 204 for the 38 s, now 197 for the 36 s; Year 42 at 211, now
+202.
 
 **New records that the game has kept:** programs of the queue that the
 maintainer has played since 2026-12-26, with the seconds the panel
