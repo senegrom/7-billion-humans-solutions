@@ -11,7 +11,7 @@ are for the table of programs that win 50 to 99 percent of their rounds.
 |  # | Level | Paste this | The game should show | The record now | Note |
 |---:|:------|:-----------|:---------------------|:---------------|:-----|
 | 1 | Year 63 - Defrag Disordered | [9 commands](<SolutionsToTry/Year 63 - Defrag Disordered - size 9.txt>) | **9 commands** | 10 commands, 110 s | takes 149 s, longer than the row, but with a command less; 📋 can only be pasted in |
-| 2 | Year 36 - Seek and Destroy 2 | [34 s](<SolutionsToTry/Year 36 - Seek and Destroy 2 - speed 34 at size 194.txt>) | **34 s**, 194 commands | 46-47 s, 214 commands | the panel shows 34 s, now and then 35, the record 46 or 47; a long paste, 242 of 255 lines; 📋 can only be pasted in |
+| 2 | Year 36 - Seek and Destroy 2 | [33 s](<SolutionsToTry/Year 36 - Seek and Destroy 2 - speed 33 at size 209.txt>) | **33 s**, 209 commands | 46-47 s, 214 commands | the panel shows 33 s, now and then 34, the record 46 or 47; a long paste, 248 of 255 lines; 📋 can only be pasted in |
 | 3 | Year 54 - Terrain Leveler | [30 s](<SolutionsToTry/Year 54 - Terrain Leveler - speed 30 at size 195.txt>) | **30 s**, 195 commands | 39 s, 232 commands | **depends on the exact timing** and may fail for that reason alone, see its entry; the panel shows 30 s in two cases of three, else 31; 📋 can only be pasted in |
 | 4 | Year 40 - Printing Etiquette 2 | [28 s](<SolutionsToTry/Year 40 - Printing Etiquette 2 - speed 28 at size 174.txt>) | **28 s**, 174 commands | 36 s, 93 commands | leans on exact timing, less than the record does |
 | 5 | Year 39 - Printing Etiquette 1 | [27 s](<SolutionsToTry/Year 39 - Printing Etiquette 1 - speed 27 at size 143.txt>) | **27 s**, 143 commands | 35 s, 115 commands | leans on exact timing, as the record does |
@@ -260,21 +260,21 @@ programs are pasted, not typed: they jump a good deal.
   directions, which the editor only allows on step and foreachdir.
 - Result: _not yet tested in the game_.
 
-### [ ] Year 36 - Seek and Destroy 2 - speed 34 at size 194 📋
+### [ ] Year 36 - Seek and Destroy 2 - speed 33 at size 209 📋
 
-- **Paste-ready program:** [SolutionsToTry/Year 36 - Seek and Destroy 2 - speed 34 at size 194.txt](<SolutionsToTry/Year 36 - Seek and Destroy 2 - speed 34 at size 194.txt>)
-- Goal: a speed record, **34 s** where the row shows 46-47
+- **Paste-ready program:** [SolutionsToTry/Year 36 - Seek and Destroy 2 - speed 33 at size 209.txt](<SolutionsToTry/Year 36 - Seek and Destroy 2 - speed 33 at size 209.txt>)
+- Goal: a speed record, **33 s** where the row shows 46-47
   (commonnickname's program, shortened to 214 commands by motlin). It
-  replaces the 197 commands for 36 s that stood here before.
+  replaces the 194 commands for 34 s that stood here before.
 - What is new: everybody goes up its column only once, in the longest
   columns too. Every shredder must get the smallest cube of its own
   column first and after that never a smaller one than before, so a
   worker has to know its cubes before it brings the first. Here a worker
-  walks up without looking, lifts the uppermost cube from the square
-  below it and reads the others on the way down with that cube in its
-  hands, sorting up to four of them in its memory. Next to the shredder
-  it feeds the cube if it is the smallest of all, else it puts it down
-  there for later.
+  reads them on its way up: `nearest` names the cube it is standing on,
+  and that costs no time. It keeps up to four of them sorted in its
+  memory, lifts the uppermost cube from the square below it and walks
+  back down with it in one go. Next to the shredder it feeds that cube
+  if it is the smallest of all, else it puts it down there for later.
 - The two longest columns hold seven cubes, three more than fit into the
   memory. Four workers with shorter columns each take one of their
   uppermost cubes right at the start, reaching over from the
@@ -286,19 +286,21 @@ programs are pasted, not typed: they jump a good deal.
   the first one, and a cube that has been shredded falls out of it, so
   the slot works like a queue. The second helper lays its cube down on
   the side that brings the pair into the right order, and then one look
-  is enough for both.
+  is enough for both. When the owner comes down with the cube from the
+  top, it settles at once where that one belongs among them, so no later
+  trip has to look again.
 - Nobody asks any more in which column it stands: the cubes on the first
   three squares tell it for nothing.
 - The runs vary. Over 3,000 rounds of the model (2026-12-29) it wins all
-  3,000, at a mean of 34.71 s; the row's program wins all 3,000, at
+  3,000, at a mean of 33.73 s; the row's program wins all 3,000, at
   46.85 s. With the workers' turns shuffled it wins all 300 and the
   row's all 300.
 - The panel shows the mean of the won rounds among its 25: by the model
-  this program shows 34 s in 19 cases of 20, else 35, and the row's
+  this program shows 33 s in 19 cases of 20, else 34, and the row's
   program 46 s in three cases of four, else 47.
 - On the game's own code, on five deals of the room, it completes after
-  2,258, 2,141, 2,140, 2,147 and 2,140 ticks, the model's very ticks.
-- It can only be pasted in, because `pickup n,c,e` names several
+  2,182, 2,088, 2,086, 2,101 and 2,090 ticks, the model's very ticks.
+- It can only be pasted in, because `pickup n,c,ne` names several
   directions, which the editor only allows on step and foreachdir.
 - Result: _not yet tested in the game_.
 
