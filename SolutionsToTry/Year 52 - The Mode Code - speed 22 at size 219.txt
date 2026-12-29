@@ -308,7 +308,7 @@ if mem4 == worker:
 mem4 = nearest datacube
 else:
 if mem4 == datacube:
-mem4 = nearest shredder
+mem4 = set mem4
 else:
 mem4 = nearest worker
 endif

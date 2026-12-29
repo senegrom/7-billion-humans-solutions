@@ -2,9 +2,6 @@
 -- 30: Fill the Floor --
 -- Size 134 Speed 62s --
 
--- 7 Billion Humans (2235) --
--- 30: Fill the Floor --
--- Size 134 Speed 62s --
 mem1 = nearest printer
 mem2 = nearest wall
 step s
@@ -59,7 +56,7 @@ if mem4 == nothing:
 jump c
 endif
 if mem4 == printer:
-mem4 = nearest hole
+mem4 = nearest shredder
 step nw
 step ne
 jump d
