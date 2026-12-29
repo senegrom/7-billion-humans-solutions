@@ -768,9 +768,11 @@ at 195, now 191; Year 39 at 203, now 143; Year 40 at 158 and 154 for the
 second choices now. On 2026-12-28: Year 36 at 191 and at 178 for the 41
 s and at 204 for the 38 s, then 197 for the 36 s; Year 42 at 211, now
 202. On 2026-12-29: Year 52 at 207 for the 23 s, now 219 for the 22 s;
-Year 42 at 202 for the 68 s, then another 202 for the 67 s, now 207 for
-the 66 s; Year 29 at 237 for the 51 s, then 247 for the 50 s, now 248
-for the 49 s; Year 36 at 197 for the 36 s, now 194 for the 34 s.
+Year 42 at 202 for the 68 s, then another 202 for the 67 s, then 207 for
+the 66 s, now 212 for the 65 s; Year 29 at 237 for the 51 s, then 247
+for the 50 s, now 248 for the 49 s; Year 36 at 197 for the 36 s, now 194
+for the 34 s; Year 37 at 246 for the 9 s, now 242 for the 8 s. Year 22's
+25 commands are a second choice now.
 
 **New records that the game has kept:** programs of the queue that the
 maintainer has played since 2026-12-26, with the seconds the panel
