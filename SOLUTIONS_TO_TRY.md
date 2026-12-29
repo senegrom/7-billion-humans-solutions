@@ -19,7 +19,7 @@ are for the table of programs that win 50 to 99 percent of their rounds.
 | 7 | Year 52 - The Mode Code | [22 s](<SolutionsToTry/Year 52 - The Mode Code - speed 22 at size 219.txt>) | **22 s**, 219 commands | 29 s, 222 commands | it loses about one round in 200, the record one in 330; a long paste, 254 of 255 lines |
 | 8 | Year 67 - Decimal Doubler | [36 s](<SolutionsToTry/Year 67 - Decimal Doubler - speed 36 at size 222.txt>) | **36 s**, 222 commands | 40 s, 221 commands | a long paste, 249 of 255 lines; leans on exact timing, as the record does; 📋 can only be pasted in |
 | 9 | Year 29 - Biometric Access | [49 s](<SolutionsToTry/Year 29 - Biometric Access - speed 49 at size 248.txt>) | **49 s**, 248 commands | 52 s, 200 commands | a paste of 255 lines, the most the game takes; 📋 can only be pasted in |
-| 10 | Year 22 - Number Royale | [4 s](<SolutionsToTry/Year 22 - Number Royale - speed 4.4 at size 130.txt>) | **4 s**, 130 commands | 5-6 s, 20 commands | **depends on the exact timing** and may fail for that reason alone, see its entry; on average 4.4 s against the record's 5.9 s; 📋 can only be pasted in |
+| 10 | Year 22 - Number Royale | [4 s](<SolutionsToTry/Year 22 - Number Royale - speed 4.3 at size 138.txt>) | **4 s**, 138 commands | 5-6 s, 20 commands | **depends on the exact timing** and may fail for that reason alone, see its entry; on average 4.3 s against the record's 5.9 s |
 | 11 | Year 37 - Dangerous Spreadsheeting | [8 s](<SolutionsToTry/Year 37 - Dangerous Spreadsheeting - speed 8 at size 242.txt>) | **8 s**, 242 commands | 9-10 s, 243 commands | the panel shows 8 s, the record 10 in most cases, else 9; a long paste, 253 of 255 lines; 📋 can only be pasted in |
 | 12 | Year 53 - 100 Cubes on the Floor | [23 s](<SolutionsToTry/Year 53 - 100 Cubes on the Floor - speed 23 at size 167.txt>) | **23 s**, 167 commands | 24 s, 241 commands | 74 commands fewer as well; 📋 can only be pasted in |
 | 13 | Year 61 - Lazy Pathways | [14 s](<SolutionsToTry/Year 61 - Lazy Pathways - speed 14 at size 222.txt>) | **14 s**, 222 commands | 15 s, 231 commands | a long paste, 251 of 255 lines |
@@ -700,43 +700,44 @@ programs are pasted, not typed: they jump a good deal.
 - On the game's own code it completes after 3,278 ticks.
 - Result: _not yet tested in the game_.
 
-### [ ] Year 22 - Number Royale - speed 4.4 at size 130 📋
+### [ ] Year 22 - Number Royale - speed 4.3 at size 138
 
-- **Paste-ready program:** [SolutionsToTry/Year 22 - Number Royale - speed 4.4 at size 130.txt](<SolutionsToTry/Year 22 - Number Royale - speed 4.4 at size 130.txt>)
-- Goal: a speed record on the average, **4.4 s** against 5.9 s for
-  abfipes12's and martinez8859's 20 commands (the row shows 5-6).
+- **Paste-ready program:** [SolutionsToTry/Year 22 - Number Royale - speed 4.3 at size 138.txt](<SolutionsToTry/Year 22 - Number Royale - speed 4.3 at size 138.txt>)
+- Goal: a speed record on the average, **4.3 s** against 5.9 s for
+  abfipes12's and martinez8859's 20 commands (the row shows 5-6). It
+  replaces the 130 commands for 4.4 s that stood here before.
 - **This program depends on the exact timing.** It reads from the tick
   in which a colleague moves whether a greater number stands behind him,
   and that only works in the order in which the game gives the workers
-  their turns. With the turns shuffled it wins only 1,076 rounds of
+  their turns. With the turns shuffled it wins only 1,007 rounds of
   2,000, the row's program 1,984. The game never shuffles them, and on
   the game's own code it wins all six deals tried, each at exactly the
   tick the model predicts. If it fails in the game even once at a tick
   that the model did not predict, it leaves this queue; the row stays as
   it is until the game has kept it.
 - What is new: the numbers become waiting times. All ten stand side by
-  side. Whoever has less than 55 or a greater neighbour is out and only
-  pushes to the west. The others wait one tick longer for every step of
-  their number and then push to the west as well. In a full row nobody
-  can move as long as somebody further west still stands and waits,
-  however far away he is. So a worker who sees his neighbour move in the
-  very same tick as himself knows that somebody with a greater number
-  stood in the way: he goes into the hole.
+  side. Whoever has less than 55 or a greater neighbour to the east is
+  out and only pushes to the west. The others wait one tick longer for
+  every step of their number and then push to the west as well. In a
+  full row nobody can move as long as somebody further west still stands
+  and waits, however far away he is. So a worker who sees his neighbour
+  move in the very same tick as himself knows that somebody with a
+  greater number stood in the way: he goes into the hole.
 - The same question to the other side, asked a row further down, settles
-  the rest. In the record everybody walks to the wall, and only then do
-  they compare.
+  the rest. Those who are out make room for it early: each sees from the
+  colleague to the east whether that one is beaten too, and leaves for
+  the hole alone instead of waiting to be let through. In the record
+  everybody walks to the wall, and only then do they compare.
 - Its second choice, the next entry, does not lean on exact timing.
 - The runs vary. Over 40,000 rounds of the model (2026-12-29) it wins
-  39,639 of 40,000 = 99.1%, at a mean of 4.36 s; the row's program wins
-  99.4%, at 5.88 s. With the workers' turns shuffled it wins 1,076 of
+  39,620 of 40,000 = 99.0%, at a mean of 4.26 s; the row's program wins
+  99.4%, at 5.88 s. With the workers' turns shuffled it wins 1,007 of
   2,000 and the row's 1,984 of 2,000.
 - The panel shows the mean of the won rounds among its 25: by the model
   this program shows 4 s nearly every time, and the row's program 5 s in
   two cases of three, else 6.
 - On the game's own code, on six deals of the room, it completes after
-  255, 289, 273, 263, 296 and 271 ticks, the model's very ticks.
-- It can only be pasted in, because `step s,sw` names several
-  directions, which the editor only allows on step from Year 30.
+  256, 287, 251, 256, 266 and 257 ticks, the model's very ticks.
 - Result: _not yet tested in the game_.
 
 ### [ ] Year 22 - Number Royale - speed 5.3 at size 25
