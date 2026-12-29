@@ -1,6 +1,6 @@
 -- 7 Billion Humans (2235) --
 -- 42: Important Email Organization --
--- Size 202 Speed 67s --
+-- Size 207 Speed 66s --
 
 mem4 = nearest worker
 mem2 = nearest datacube
@@ -18,9 +18,7 @@ else:
 mem1 = set 5
 endif
 endif
-d:
-e:
-k:
+j:
 if myitem < 50:
 if mem1 < 5:
 if mem1 < 4 and myitem > 39 or mem1 < 3 and myitem > 29 or mem1 < 2 and myitem > 19 or mem1 < 1 and myitem > 9:
@@ -163,51 +161,57 @@ endif
 mem1 = nearest shredder
 if mem1 == mem3 or mem2 != datacube:
 step mem1
+if myitem < 50:
+a:
+b:
 c:
 mem1 = nearest datacube
-if myitem < 50:
 if mem1 >= 1 and myitem < 10 or mem1 >= 2 and myitem < 20 or mem1 >= 3 and myitem < 30 or mem1 >= 4 and myitem < 40:
 step w
+jump a
 else:
 if mem1 > 4:
 step w
+jump b
 else:
 if mem1 < 4 and myitem >= 40 or mem1 < 3 and myitem >= 30 or mem1 < 2 and myitem >= 20 or mem1 < 1 and myitem >= 10:
 step e
+jump c
 else:
-jump a
 endif
 endif
 endif
 else:
+d:
+e:
+f:
+mem1 = nearest datacube
 if mem1 < 9 and myitem >= 90 or mem1 < 8 and myitem >= 80 or mem1 < 7 and myitem >= 70 or mem1 < 6 and myitem >= 60:
 step e
+jump d
 else:
 if mem1 < 5:
 step e
+jump e
 else:
 if mem1 >= 6 and myitem < 60 or mem1 >= 7 and myitem < 70 or mem1 >= 8 and myitem < 80 or mem1 >= 9 and myitem < 90:
 step w
+jump f
 else:
-jump b
 endif
 endif
 endif
 endif
-jump c
 endif
-a:
-b:
 mem1 = nearest shredder
 giveto mem1
-j:
+h:
 mem1 = nearest datacube
 step n
 mem2 = nearest datacube
 if mem2 != mem1:
 pickup n
-jump d
-endif
+else:
 step n
 mem2 = nearest datacube
 if mem2 != mem1:
@@ -215,55 +219,56 @@ step n
 mem3 = nearest datacube
 if mem3 == mem2:
 pickup n,c,e,se
-if myitem == datacube:
-jump e
 endif
-endif
-mem2 = nearest datacube
-jump f
-endif
+else:
 step n
+mem3 = nearest datacube
 step n
 step n
 mem2 = nearest datacube
+if mem2 != mem3 and mem3 != mem1:
+pickup nw,n,c,ne,e
+endif
+endif
+mem2 = nearest datacube
+if myitem == nothing:
+mem3 = nearest shredder
 if mem2 == mem1:
 if mem1 < 5:
 step ne
 step ne
+mem1 = set 4
 else:
 step nw
 step nw
+mem1 = set 5
 endif
+i:
 mem2 = nearest datacube
+mem3 = nearest wall
+if mem2 < 10:
+step mem2
+if s != shredder:
 jump g
 endif
-mem3 = set mem2
-mem2 = nearest shredder
-h:
-i:
-pickup mem3
-mem3 = nearest shredder
-if mem3 != mem2 or myitem == nothing:
-if myitem == nothing:
-mem2 = nearest datacube
-f:
-g:
-mem3 = set mem2
-mem2 = nearest wall
-if mem3 > 9:
 jump h
 endif
-step mem3
-if s != shredder:
+endif
+g:
+mem4 = set mem2
+pickup mem4
+if myitem == nothing:
 jump i
 endif
-jump j
-endif
+mem2 = nearest shredder
+if mem2 == mem3:
+mem2 = nearest datacube
+else:
 mem3 = nearest datacube
 if mem3 < 10:
 mem1 = set mem3
 endif
-else:
-mem2 = nearest datacube
 endif
-jump k
+endif
+endif
+jump j
