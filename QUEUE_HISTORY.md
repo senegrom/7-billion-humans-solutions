@@ -774,12 +774,13 @@ for the 51 s, then 247 for the 50 s, now 248 for the 49 s; Year 36 at
 197 for the 36 s, then 194 for the 34 s, now 209 for the 33 s; Year 37
 at 246 for the 9 s, now 242 for the 8 s. Year 22 at 130 for 4.4 s on
 average, now 138 for 4.3 s; the 25 commands are a second choice now.
-Also on 2026-12-29 one word was changed in the 118 and the 134 commands
-of Year 30 and in the 219 of Year 52. They emptied a memory slot by
-asking for the nearest of a thing that the room does not have. But a
-level's `nearest` knows only the things of its own room, and a paste
-that names another gets one from that list in its place. So the texts
-that stood here before would not have won in the game, or only in 67 s.
+Year 62 at 213 for 9.9 s on average, now 214 for 9.6 s. Also on
+2026-12-29 one word was changed in the 118 and the 134 commands of Year
+30 and in the 219 of Year 52. They emptied a memory slot by asking for
+the nearest of a thing that the room does not have. But a level's
+`nearest` knows only the things of its own room, and a paste that names
+another gets one from that list in its place. So the texts that stood
+here before would not have won in the game, or only in 67 s.
 
 **New records that the game has kept:** programs of the queue that the
 maintainer has played since 2026-12-26, with the seconds the panel

@@ -1,0 +1,231 @@
+-- 7 Billion Humans (2235) --
+-- 26: Budget Brigade 2 --
+-- Size 127 Speed 58s --
+
+if s == printer:
+takefrom s
+a:
+if myitem == nothing:
+takefrom s
+endif
+jump a
+endif
+if n == worker:
+if nw == worker:
+giveto n
+if myitem == myitem:
+endif
+d:
+e:
+takefrom s
+if myitem > 49:
+b:
+giveto ne
+takefrom s
+if myitem > 49:
+jump b
+endif
+c:
+if myitem == something:
+jump c
+endif
+if myitem == myitem:
+endif
+if myitem == myitem:
+endif
+jump d
+endif
+giveto nw
+jump e
+endif
+jump f
+g:
+if myitem == nothing:
+takefrom s
+if myitem == something:
+if myitem == myitem:
+endif
+if myitem == myitem:
+endif
+if myitem == myitem:
+endif
+if myitem == myitem:
+endif
+if myitem == myitem:
+endif
+if myitem == myitem:
+endif
+if myitem == myitem:
+endif
+endif
+if myitem == myitem:
+endif
+if myitem == myitem:
+endif
+if myitem == myitem:
+endif
+if myitem == myitem:
+endif
+if myitem == myitem:
+endif
+if myitem == myitem:
+endif
+if myitem == myitem:
+endif
+if myitem == myitem:
+endif
+if myitem == myitem:
+endif
+if myitem == myitem:
+endif
+if myitem == myitem:
+endif
+if myitem == myitem:
+endif
+if myitem == myitem:
+endif
+if myitem == myitem:
+endif
+if myitem == myitem:
+endif
+f:
+if myitem == myitem:
+endif
+if myitem == myitem:
+endif
+if myitem == myitem:
+endif
+if myitem == myitem:
+endif
+if myitem == myitem:
+endif
+if myitem == myitem:
+endif
+if myitem == myitem:
+endif
+endif
+jump g
+endif
+if se == worker:
+h:
+if myitem == nothing:
+takefrom se
+if myitem == nothing:
+takefrom n
+takefrom n
+endif
+endif
+jump h
+endif
+if s != worker and
+sw != worker:
+if s == shredder:
+giveto n
+giveto n
+i:
+takefrom w,e
+if myitem == nothing:
+if myitem == myitem:
+endif
+k:
+if myitem == myitem:
+endif
+if myitem == myitem:
+endif
+if myitem == myitem:
+endif
+if myitem == myitem:
+endif
+jump i
+endif
+j:
+giveto s
+takefrom w,e
+if myitem == something:
+jump j
+endif
+takefrom n
+jump k
+endif
+if sw == shredder:
+takefrom n
+takefrom n
+jump l
+endif
+if se == shredder:
+takefrom n
+jump m
+endif
+giveto n
+jump n
+o:
+takefrom e
+if myitem == nothing:
+takefrom w
+if myitem == nothing:
+if myitem == myitem:
+endif
+l:
+if myitem == myitem:
+endif
+if myitem == myitem:
+endif
+if myitem == myitem:
+endif
+if myitem == myitem:
+endif
+if myitem == myitem:
+endif
+n:
+v:
+if myitem == myitem:
+endif
+if myitem == myitem:
+endif
+if myitem == myitem:
+endif
+if myitem == myitem:
+endif
+jump o
+endif
+p:
+if myitem == nothing:
+takefrom w
+if myitem == myitem:
+endif
+if myitem == myitem:
+endif
+m:
+s:
+if myitem == myitem:
+endif
+if myitem == myitem:
+endif
+if myitem == myitem:
+endif
+jump p
+endif
+q:
+r:
+if myitem == something:
+jump q
+endif
+takefrom w
+if myitem == something:
+jump r
+endif
+takefrom n
+jump s
+endif
+t:
+u:
+if myitem == something:
+jump t
+endif
+takefrom e
+if myitem == something:
+jump u
+endif
+takefrom n
+jump v
+endif
