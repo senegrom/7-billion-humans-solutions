@@ -23,7 +23,7 @@ are for the table of programs that win 50 to 99 percent of their rounds.
 | 11 | Year 66 - Decimal Counter | [23 s](<SolutionsToTry/Year 66 - Decimal Counter - speed 23 at size 230.txt>) | **23 s**, 230 commands | 24 s, 232 commands | a long paste, 242 of 255 lines; leans on exact timing; 📋 can only be pasted in |
 | 12 | Year 30 - Fill the Floor | [62 s](<SolutionsToTry/Year 30 - Fill the Floor - speed 62 at size 118.txt>) | **62 s**, 118 commands | 63 s, 193 commands | 118 commands in place of 193 as well; leans on exact timing, as the row does |
 | 13 | Year 25 - My First Shredding Memory | [128 s](<SolutionsToTry/Year 25 - My First Shredding Memory - speed 128 at size 180.txt>) | **128 s**, 180 commands | 129 s, 32 commands | a long paste, 184 of 255 lines |
-| 14 | Year 29 - Biometric Access | [51 s](<SolutionsToTry/Year 29 - Biometric Access - speed 51 at size 237.txt>) | **51 s**, 237 commands | 52 s, 200 commands | a long paste, 248 of 255 lines |
+| 14 | Year 29 - Biometric Access | [50 s](<SolutionsToTry/Year 29 - Biometric Access - speed 50 at size 247.txt>) | **50 s**, 247 commands | 52 s, 200 commands | a paste of 255 lines, the most the game takes; 📋 can only be pasted in |
 | 15 | Year 37 - Dangerous Spreadsheeting | [9 s](<SolutionsToTry/Year 37 - Dangerous Spreadsheeting - speed 9 at size 246.txt>) | **9 s**, 246 commands | 9-10 s, 243 commands | the panel shows 9 s here every time, the record 10 in five cases of six, else 9: let the game keep it three times; a paste of 255 lines, the most the game takes; 📋 can only be pasted in |
 | 16 | Year 22 - Number Royale | [5 s](<SolutionsToTry/Year 22 - Number Royale - speed 5.3 at size 25.txt>) | **5 s**, 25 commands | 5-6 s, 20 commands | **the runs vary:** on average 5.3 s against the record's 5.9 s |
 | 17 | Year 21 - Big Data | [16-20 s](<SolutionsToTry/Year 21 - Big Data - speed 18 at size 84.txt>) | **16-20 s**, 84 commands | 16-22 s, 41 commands | **the runs vary:** on average 18.6 s against the record's 19.8 s |
@@ -44,7 +44,7 @@ time.
 
 Checked on the very files linked here, Years 37, 38 and 53 on
 2026-12-24, Years 22, 54, 61, 63, 66 and 67 on 2026-12-27, Years 21, 25,
-29, 30, 36, 39 and 40 on 2026-12-28, Years 42 and 52 on 2026-12-29 and
+30, 36, 39 and 40 on 2026-12-28, Years 29, 42 and 52 on 2026-12-29 and
 the others on 2026-12-22: the game's own paste check takes each one in
 its level. None uses a command that its level lacks, and none is over
 the 255 lines a paste may hold. Each wins every plain run in the model,
@@ -868,27 +868,37 @@ programs are pasted, not typed: they jump a good deal.
   after 8,111, the model's very ticks.
 - Result: _not yet tested in the game_.
 
-### [ ] Year 29 - Biometric Access - speed 51 at size 237
+### [ ] Year 29 - Biometric Access - speed 50 at size 247 📋
 
-- **Paste-ready program:** [SolutionsToTry/Year 29 - Biometric Access - speed 51 at size 237.txt](<SolutionsToTry/Year 29 - Biometric Access - speed 51 at size 237.txt>)
-- Goal: a speed record, **51 s** where the row stands at 52 (motlin's
-  program of 200 commands). It replaces the 240 commands that stood here
-  before.
-- What is new: in the record five workers make their last delivery
-  within 17 ticks of each other, while the rest stand idle for 47 to 398
-  ticks. Here about ten of the 69 cubes are fetched by another worker
-  than there, several workers take theirs in another order, and the last
-  delivery comes 34 ticks sooner. The opening, by which the workers tell
-  themselves apart, and most trips are the record's.
-- Up to 3,249 ticks show 51 s. Its fallback, the next entry, keeps the
+- **Paste-ready program:** [SolutionsToTry/Year 29 - Biometric Access - speed 50 at size 247.txt](<SolutionsToTry/Year 29 - Biometric Access - speed 50 at size 247.txt>)
+- Goal: a speed record, **50 s** where the row stands at 52 (motlin's
+  program of 200 commands). It replaces the 237 commands for 51 s that
+  stood here before.
+- What is new: who fetches what, and in which order. Eleven workers feed
+  eleven shredders, each one only its own, and the round ends with the
+  last of the 69 cubes. All of them have to pass a neck two squares wide
+  on every trip. In the record some are done long before the others. A
+  search that played the whole room through for every idea has shared
+  the cubes out anew, so that all are done at nearly the same time and
+  stand less in each other's way at the neck.
+- Landmarks save the detours. In the record a worker finds its way back
+  into the hall by the one cube it saw at the start. Here a worker who
+  walks past a cube remembers it, which costs no time, and later walks
+  straight back to where that cube lay.
+- Two workers often run the same lines and still lift different cubes: a
+  `pickup` with two directions takes for each of them the one that is
+  there. That makes room for the new plan.
+- Up to 3,187 ticks show 50 s. Its fallback, the next entry, keeps the
   record's 52 s with fewer commands.
-- The run: 3,243 ticks, 51.89 s; the row's program takes 3,277, 52.43 s.
+- The run: 3,159 ticks, 50.54 s; the row's program takes 3,277, 52.43 s.
   Every round takes the same time.
-- In the model (2026-12-28) it wins every plain run and all 200 shuffled
-  ones; the row's program wins every plain run and all 200 shuffled
-  ones.
-- On the game's own code it completes after 3,243 ticks, the model's
+- In the model (2026-12-29) it wins every plain run and 176 of 200
+  shuffled runs; the row's program wins every plain run and all 200
+  shuffled ones.
+- On the game's own code it completes after 3,159 ticks, the model's
   very tick.
+- It can only be pasted in, because `pickup n,ne` names several
+  directions, which the editor only allows on step and foreachdir.
 - Result: _not yet tested in the game_.
 
 ### [ ] Year 29 - Biometric Access - speed tie-break at size 153
