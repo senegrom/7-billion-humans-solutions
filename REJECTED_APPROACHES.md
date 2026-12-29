@@ -1720,7 +1720,11 @@ programs:
   queueing, or keeping the near cubes for the end, came to 8,149 ticks
   at best, the queue's program takes 8,056. Whoever looks for the
   nearest cube on the right side of the room finds one there, so the
-  near cubes always go first.
+  near cubes always go first. Of the 76 cubes 22 lie so far away that
+  six workers cannot bring one every 100 ticks, and they come last
+  whatever is done. A small model of the room tried millions of orders
+  of near and far trips and always ended at the same best time, with the
+  shredder standing idle for more than 300 ticks near the end.
 - Year 52, adding the partner's part by counting two counters on in
   step: about 21 ticks for each unit, but the part is read from the cube
   in the partner's hands and changes as soon as the partner writes its
@@ -1736,9 +1740,6 @@ programs:
   an earlier turn to a second exchange between the halves, and none is
   faster. Its time hangs on one small cube far in the east, which comes
   west at about 250 ticks a square.
-- Year 42, lifting a cube from the square below it: that spares 33 ticks
-  of walking a cube, but the look that tells whether a cube is there
-  costs 33.
 - Year 61 in 8 commands with a memory for one tick in place of a
   calculation after every step: 47,099 ticks, the row takes 38,491. On
   every step away from the door it writes a number again that was right.
