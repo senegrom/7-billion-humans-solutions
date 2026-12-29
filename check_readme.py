@@ -47,6 +47,10 @@ STEP_DIRECTION_LIST_PATTERN = re.compile(r"^step\s+\w+(,\w+)+$")
 MYITEM_PATTERN = re.compile(r"\bmyitem\b")
 ASSIGNMENT_PATTERN = re.compile(r"^mem\d\s*=\s*(\w+)")
 PALETTE_ROW_PATTERN = re.compile(r"^\|\s*\d+\s*\|\s*(\d+)\s*\|[^|]*\|([^|]*)\|")
+NEAREST_ROW_PATTERN = re.compile(
+    r"^\|\s*([a-z]+(?:, [a-z]+)*)\s*\|\s*(\d+(?:, \d+)*)\s*\|$"
+)
+NEAREST_PATTERN = re.compile(r"^mem\d\s*=\s*nearest\s+(\w+)$")
 FIRST_YEAR_WITH_STEP_DIRECTION_LISTS = 30
 FIRST_YEAR_WITH_MYITEM = 21
 
@@ -124,8 +128,8 @@ def solution_size(path: Path) -> int:
     """
     Counts the commands in a solution, the way the game's size counter does.
 
-    Labels, block ends (`endif`, `endfor`) and `comment` commands are free; everything else, including
-    `else` and `end`, costs one command.
+    Labels, block ends (`endif`, `endfor`), `comment` commands and an `else` with nothing behind it are free;
+    everything else, including any other `else` and `end`, costs one command.
 
     Args:
         path: The solution file to measure.
@@ -133,7 +137,13 @@ def solution_size(path: Path) -> int:
     Returns:
         The number of commands in the solution.
     """
-    return sum(1 for statement in read_statements(path) if not is_free(statement))
+    statements = read_statements(path)
+    return sum(
+        1
+        for statement, following in zip(statements, statements[1:] + [""])
+        if not is_free(statement)
+        and not (ELSE_PATTERN.match(statement) and following == "endif")
+    )
 
 
 def label_problems(statements: List[str]) -> List[str]:
@@ -427,6 +437,23 @@ def palettes() -> Dict[int, Set[str]]:
     return found
 
 
+@functools.lru_cache(maxsize=None)
+def things_for_nearest() -> Dict[int, Set[str]]:
+    """
+    Reads the things that each level's `nearest` offers from the table in COMMANDS.md.
+
+    Returns:
+        The names of the things, keyed by Year number.
+    """
+    found: Dict[int, Set[str]] = {}
+    for line in COMMANDS.read_text(encoding="utf-8-sig").splitlines():
+        match = NEAREST_ROW_PATTERN.match(line)
+        if match:
+            for year in match.group(2).split(", "):
+                found[int(year)] = set(match.group(1).split(", "))
+    return found
+
+
 def statement_command(statement: str) -> Optional[str]:
     """
     Names the palette command a statement needs.
@@ -451,7 +478,10 @@ def refused_reason(
     year: int, statements: List[str], palette: Optional[Set[str]]
 ) -> Optional[str]:
     """
-    Finds the first statement of a solution whose command the solution's level lacks: the game refuses such a paste.
+    Finds the first statement of a solution that its level cannot take.
+
+    The game refuses a paste with a command that the level lacks.  It takes one whose `nearest` names a thing that is
+    not in the level's room, but puts another thing in its place.
 
     Args:
         year: The level's Year number.
@@ -459,12 +489,16 @@ def refused_reason(
         palette: The commands the level's editor offers, if known.
 
     Returns:
-        Why the game refuses the solution, or None if the level offers every command it uses.
+        What the game does with the solution instead of running it as it stands, or None if the level can take it.
     """
     for statement in statements:
         command = statement_command(statement)
         if palette is not None and command is not None and command not in palette:
             return f"`{statement}` uses {command}, which Year {year} does not offer: the game refuses to paste it"
+        nearest = NEAREST_PATTERN.match(statement)
+        things = things_for_nearest().get(year)
+        if nearest and things is not None and nearest.group(1) not in things:
+            return f"`{statement}`: the room of Year {year} has no {nearest.group(1)}, so the game names another thing"
     return None
 
 

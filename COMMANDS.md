@@ -91,6 +91,28 @@ fixed rules:
 Practical rule for queue entries: use `myitem` only from Year 21
 onward.
 
+## What `nearest` offers
+
+A level's `nearest` offers only the things of its own room:
+
+| Things | Years |
+|:-------|:------|
+| datacube, wall, worker | 32, 43, 58, 61 |
+| hole, wall, worker | 68 |
+| datacube, hole, wall, worker | 33, 41, 44, 52, 59, 62, 63, 65 |
+| datacube, printer, wall, worker | 39, 40 |
+| datacube, shredder, wall, worker | 25, 34, 36, 42, 49, 56 |
+| datacube, hole, shredder, wall, worker | 28, 29, 38 |
+| datacube, printer, shredder, wall, worker | 30, 50 |
+| datacube, hole, printer, shredder, wall, worker | 31, 48 |
+
+A paste that names another thing is not refused.  The game puts another
+thing of that list in its place and says nothing: in Year 30, a room
+without a hole, `nearest hole` becomes `nearest wall`.  So the program
+that runs is not the one that was written, and `check_readme.py` fails a
+row or a queued program that does it.  To empty a memory slot that holds
+a thing, copy the slot onto itself (`mem1 = set mem1`).
+
 ## Several directions on one command
 
 The editor's direction picker takes one direction, except:
@@ -116,6 +138,9 @@ and `check_readme.py` fails a row or a queued program that does.
 A condition with several terms (the button on the right of an `if`,
 which joins them with `and`/`or`) is offered wherever `if` is;
 Injection Sites 1 (Year 11) only points the button out.
+
+An `else` with nothing behind it disappears when a program is pasted in,
+and the size counter does not count it.
 
 These limits follow the level being edited, not how far a profile
 has got: finishing the game does not lift them on earlier levels.
