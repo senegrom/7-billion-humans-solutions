@@ -758,7 +758,7 @@ REJECTED_APPROACHES.md.
 
 Programs that left the queue again within the day, overtaken by better
 ones before anybody had tried them in the game: Year 58 at 77 commands,
-now 26; Year 52 at 220 for the 23 s, now 207; Year 22 at 26, now 25;
+now 26; Year 52 at 220 for the 23 s, then 207; Year 22 at 26, now 25;
 Year 32 at 66, now 33; Year 43 at 223, now 209; Year 57 at 210, now 195;
 Year 59 at 77, now 73; Year 61 at 228 for the 14 s, now 222; Year 65 at
 114, now 113. In the night after it: Year 21 at 160, now 84; Year 25 at
@@ -767,7 +767,7 @@ at 195, now 191; Year 39 at 203, now 143; Year 40 at 158 and 154 for the
 29 s, now 153. Year 67's 38 s and Year 66's 24 s and Year 40's 29 s are
 second choices now. On 2026-12-28: Year 36 at 191 and at 178 for the 41
 s and at 204 for the 38 s, now 197 for the 36 s; Year 42 at 211, now
-202.
+202. On 2026-12-29: Year 52 at 207 for the 23 s, now 219 for the 22 s.
 
 **New records that the game has kept:** programs of the queue that the
 maintainer has played since 2026-12-26, with the seconds the panel

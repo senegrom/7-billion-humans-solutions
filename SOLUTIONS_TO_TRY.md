@@ -15,7 +15,7 @@ are for the table of programs that win 50 to 99 percent of their rounds.
 | 3 | Year 39 - Printing Etiquette 1 | [27 s](<SolutionsToTry/Year 39 - Printing Etiquette 1 - speed 27 at size 143.txt>) | **27 s**, 143 commands | 35 s, 115 commands | leans on exact timing, as the record does |
 | 4 | Year 40 - Printing Etiquette 2 | [28 s](<SolutionsToTry/Year 40 - Printing Etiquette 2 - speed 28 at size 174.txt>) | **28 s**, 174 commands | 36 s, 93 commands | leans on exact timing, less than the record does |
 | 5 | Year 36 - Seek and Destroy 2 | [36 s](<SolutionsToTry/Year 36 - Seek and Destroy 2 - speed 36 at size 197.txt>) | **36 s**, 197 commands | 46-47 s, 214 commands | the panel shows 36 s, now and then 37, the record 46 or 47; a long paste, 253 of 255 lines |
-| 6 | Year 52 - The Mode Code | [23 s](<SolutionsToTry/Year 52 - The Mode Code - speed 23 at size 207.txt>) | **23 s**, 207 commands | 29 s, 222 commands | it wins every round; a long paste, 238 of 255 lines |
+| 6 | Year 52 - The Mode Code | [22 s](<SolutionsToTry/Year 52 - The Mode Code - speed 22 at size 219.txt>) | **22 s**, 219 commands | 29 s, 222 commands | it loses about one round in 200, the record one in 330; a long paste, 254 of 255 lines |
 | 7 | Year 42 - Important Email Organization | [68 s](<SolutionsToTry/Year 42 - Important Email Organization - speed 68 at size 202.txt>) | **68 s**, 202 commands | 72-74 s, 145 commands | the panel shows 67, 68 or 69 s, never as much as the record; a long paste, 243 of 255 lines |
 | 8 | Year 67 - Decimal Doubler | [36 s](<SolutionsToTry/Year 67 - Decimal Doubler - speed 36 at size 222.txt>) | **36 s**, 222 commands | 40 s, 221 commands | a long paste, 249 of 255 lines; leans on exact timing, as the record does; 📋 can only be pasted in |
 | 9 | Year 61 - Lazy Pathways | [14 s](<SolutionsToTry/Year 61 - Lazy Pathways - speed 14 at size 222.txt>) | **14 s**, 222 commands | 15 s, 231 commands | a long paste, 251 of 255 lines |
@@ -43,14 +43,15 @@ Year 37 needs three kept runs but no control: it should show 9 s each
 time.
 
 Checked on the very files linked here, Years 37, 38 and 53 on
-2026-12-24, Years 22, 52, 54, 61, 63, 66 and 67 on 2026-12-27, Years 21,
-25, 29, 30, 36, 39, 40 and 42 on 2026-12-28 and the others on
-2026-12-22: the game's own paste check takes each one in its level. None
-uses a command that its level lacks, and none is over the 255 lines a
-paste may hold. Each wins every plain run in the model, Year 38 all but
-one in 100, Year 54 all but one in 1,500 and its second choice all but
-one in 200, Year 42 all but one in 3,000, Year 22 all but one in 140,
-and on the game's own code it completes on the model's tick.
+2026-12-24, Years 22, 54, 61, 63, 66 and 67 on 2026-12-27, Years 21, 25,
+29, 30, 36, 39, 40 and 42 on 2026-12-28, Year 52 on 2026-12-29 and the
+others on 2026-12-22: the game's own paste check takes each one in its
+level. None uses a command that its level lacks, and none is over the
+255 lines a paste may hold. Each wins every plain run in the model, Year
+38 all but one in 100, Year 54 all but one in 1,500 and its second
+choice all but one in 200, Year 52 all but one in 200, Year 42 all but
+one in 3,000, Year 22 all but one in 140, and on the game's own code it
+completes on the model's tick.
 
 Only if one of the speed records falls short, try the level's second
 choice. It shows the present record's seconds with fewer commands.
@@ -471,33 +472,40 @@ programs are pasted, not typed: they jump a good deal.
   2,254, 2,245, 2,293, 2,256 and 2,411 ticks, the model's very ticks.
 - Result: _not yet tested in the game_.
 
-### [ ] Year 52 - The Mode Code - speed 23 at size 207
+### [ ] Year 52 - The Mode Code - speed 22 at size 219
 
-- **Paste-ready program:** [SolutionsToTry/Year 52 - The Mode Code - speed 23 at size 207.txt](<SolutionsToTry/Year 52 - The Mode Code - speed 23 at size 207.txt>)
-- Goal: a speed record, **23 s** where the row stands at 29 (222
-  commands, kept by the game on 2026-12-26).
+- **Paste-ready program:** [SolutionsToTry/Year 52 - The Mode Code - speed 22 at size 219.txt](<SolutionsToTry/Year 52 - The Mode Code - speed 22 at size 219.txt>)
+- Goal: a speed record, **22 s** where the row stands at 29 (222
+  commands, kept by the game on 2026-12-26). It replaces the 207
+  commands for 23 s that stood here before.
 - What is new: pairs. In the row each of the six workers counts one
   number and steps on every one of the 64 cubes. Here two workers share
   two numbers, and each walks a closed round over its half of the field,
   32 cubes, and counts both numbers at once. The number in its hands
   tells a worker which pair it belongs to, so one condition decides at
   every cube whether it counts.
-- At the end the partners exchange what they know: each writes its part
-  of the other's number on the cube in its hands and steps beside the
-  partner, reads the number there, adds it to its own part and writes
-  the sum.
-- The counting goes by a tree of questions, a tick each. It knows the
-  numbers up to 11; beyond that it calculates, so no round is lost,
-  where the row loses about one in 170.
-- The runs vary. Over 3,000 rounds of the model (2026-12-27) it wins all
-  3,000, at a mean of 23.68 s; the row's program wins 99.7%, at 29.83 s.
-  With the workers' turns shuffled it wins all 500 and the row's 499 of
-  500.
+- The start is quicker than in the former entry. One of the three pairs
+  keeps the cube as it is, so its two workers need not write and go
+  first. They enter the round one square later than the others and count
+  the square they left out at the very end.
+- At the end the partners exchange what they know, and nobody looks for
+  the other any more. A worker waits beside its place until the nearest
+  colleague shows the number of its own pair. It remembers that
+  colleague, writes its part of the other's number on its own cube, and
+  as soon as the partner's number changes it knows the part it was
+  waiting for, from afar and for nothing.
+- Now and then a round is lost, because a neighbour from another pair
+  shows the same number at the wrong moment and is taken for the
+  partner, or because a number occurs more than 13 times.
+- The runs vary. Over 3,000 rounds of the model (2026-12-29) it wins
+  2,985 of 3,000 = 99.5%, at a mean of 22.87 s; the row's program wins
+  99.7%, at 29.83 s. With the workers' turns shuffled it wins 495 of 500
+  and the row's 499 of 500.
 - The panel shows the mean of the won rounds among its 25: by the model
-  this program shows 23 s in 19 cases of 20, else 24, and the row's
-  program 29 s nearly every time.
-- On the game's own code, on three deals of the room, it completes after
-  1,469, 1,466 and 1,478 ticks, the model's very ticks.
+  this program shows 22 s nearly every time, and the row's program 29 s
+  nearly every time.
+- On the game's own code, on five deals of the room, it completes after
+  1,421, 1,442, 1,420, 1,426 and 1,424 ticks, the model's very ticks.
 - Result: _not yet tested in the game_.
 
 ### [ ] Year 42 - Important Email Organization - speed 68 at size 202

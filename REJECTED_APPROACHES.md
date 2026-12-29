@@ -1744,8 +1744,6 @@ programs:
   every step away from the door it writes a number again that was right.
 - Year 57 in 8 commands and Year 61 in 7: all lists of directions for
   the step were tried, and the present ones are the best.
-- Year 52 at 22 s: 38 ticks are missing. A quicker way to add the two
-  parts would bring them, but it needs about 55 lines, and 15 are free.
 - Year 55 at 4 s: the adding of eight numbers would have to take 52
   ticks, and the row needs about 100. Letting time do it, as in Year 54,
   needs a sixth worker with nothing else to do.
