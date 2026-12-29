@@ -1,48 +1,11 @@
 -- 7 Billion Humans (2235) --
 -- 60: Understaffed Sorting --
--- Size 205 Speed 43s --
+-- Size 206 Speed 42s --
 
 jump a
-mem4 = foreachdir w:
-a:
-if mem4 == worker:
-step e
-step e
-mem3 = foreachdir nw,n,ne,e:
-if mem4 >= 0:
-mem4 = set 2
-step w
-step w
-jump b
-endif
-if mem3 == worker:
-mem4 = set 3
-step w
-endif
-endfor
-jump c
-endif
-endfor
-step w
-step w
-jump d
-mem4 = foreachdir w:
-d:
-if mem4 != wall:
-mem4 = foreachdir s,sw,w:
-if mem4 == worker:
-mem4 = set 1
-step e
-jump e
-endif
-endfor
-step e
-endif
-jump f
-endfor
-mem3 = foreachdir nw,n,s:
-if mem3 == nothing:
-if mem4 != nothing:
+mem1 = foreachdir nw,n,sw:
+if mem1 == nothing:
+if mem4 != 105 and mem4 != 102:
 step e
 endif
 step e
@@ -51,11 +14,11 @@ if mem4 == worker:
 mem4 = set 203
 else:
 step w
-if mem4 == 1:
+if mem4 == 101:
 step w
 mem4 = set 201
 else:
-if mem4 == nothing or mem4 == 3:
+if mem4 == 105 or mem4 == 103:
 step w
 mem4 = set 202
 else:
@@ -64,13 +27,52 @@ endif
 endif
 endif
 endif
-if mem4 != worker and mem4 != 3 and mem4 != 1 and mem4 != 200 and mem4 != 201:
+jump b
+mem4 = foreachdir w:
+mem3 = foreachdir e:
+a:
+if mem4 == worker:
+step e
+step e
+jump c
+mem3 = foreachdir e:
 c:
-e:
+if mem3 == worker:
+step w
+if mem4 >= 0:
+mem4 = set 102
+step w
+jump d
+endif
+mem4 = set 103
+endif
+endfor
+jump e
+endif
+step w
+step w
+jump f
+endfor
+endfor
+mem4 = foreachdir w:
+f:
+if mem4 != wall:
+step e
+if mem3 >= 0:
+mem4 = set 101
+step e
 jump g
+endif
+mem4 = set 105
+endif
+jump h
+endfor
 mem1 = foreachdir sw:
 mem2 = foreachdir s:
 mem3 = foreachdir se:
+b:
+if mem4 != worker and mem4 != 103 and mem4 != 101 and mem4 != 200 and mem4 != 201:
+e:
 g:
 if mem1 < mem2 and mem1 <= mem3:
 pickup sw
@@ -81,16 +83,16 @@ else:
 pickup s
 endif
 endif
-endfor
-endfor
-endfor
+if mem4 == 101:
+step w
+endif
 if mem4 != 202 and mem4 != 203:
 step w
 step w
 step w
 step w
 endif
-if mem4 != 203 and mem4 != nothing:
+if mem4 != 203 and mem4 != 105:
 step w
 endif
 step w
@@ -98,15 +100,9 @@ step w
 step w
 step w
 step w
-jump h
-endif
-b:
-f:
-jump i
-mem1 = foreachdir sw:
-mem2 = foreachdir s:
-mem3 = foreachdir se:
-i:
+else:
+d:
+h:
 if mem1 > mem2 and mem1 >= mem3:
 pickup sw
 else:
@@ -116,9 +112,9 @@ else:
 pickup s
 endif
 endif
-endfor
-endfor
-endfor
+if mem4 == 102:
+step e
+endif
 if mem4 != 200 and mem4 != 201:
 step e
 step e
@@ -133,11 +129,14 @@ step e
 step e
 step e
 step e
-h:
-jump j
+endif
+endfor
+endfor
+endfor
+jump i
 mem1 = foreachdir sw:
 mem2 = foreachdir s:
-j:
+i:
 if mem2 == nothing:
 step s
 drop
@@ -156,16 +155,16 @@ endif
 endfor
 endfor
 endfor
-m:
-s:
-u:
 l:
-jump k
+r:
+t:
+k:
+jump j
 mem1 = foreachdir sw:
 mem2 = foreachdir s:
 mem3 = foreachdir se:
 mem4 = foreachdir e:
-k:
+j:
 if mem3 == wall:
 step nw
 if mem2 != nothing:
@@ -180,12 +179,12 @@ mem1 = foreachdir nw,w,sw,n,s,ne,e:
 step w
 endfor
 step sw
-jump l
+jump k
 endif
 if mem1 == datacube and mem2 != nothing and mem2 != worker and mem3 >= 0 and mem4 != worker:
 if mem1 <= mem2 and mem2 <= mem3:
 step e
-jump m
+jump l
 endif
 if mem1 < mem2 and mem1 <= mem3 and mem3 < mem2:
 pickup s
@@ -194,14 +193,14 @@ if myitem == datacube:
 drop
 endif
 step s
-n:
+m:
 pickup e
 if myitem == nothing:
-jump n
+jump m
 endif
-p:
+o:
 drop
-jump o
+jump n
 endif
 if mem2 >= mem1 or mem2 >= mem3 or mem1 > mem3:
 if mem3 >= mem1 or mem3 > mem2 or mem2 > mem1:
@@ -216,7 +215,7 @@ pickup e
 if myitem == nothing:
 pickup e
 endif
-jump p
+jump o
 endif
 pickup s
 drop
@@ -227,31 +226,31 @@ pickup sw
 if myitem != nothing:
 step s
 drop
-q:
+p:
 pickup e
 if myitem == nothing:
-jump q
+jump p
 endif
 step w
-t:
+s:
 drop
 step e
-o:
+n:
 step e
-jump r
+jump q
 endif
 pickup c
 step s
-x:
+w:
 drop
 step ne
-jump s
+jump r
 endif
 pickup sw
 drop
 pickup se
 step sw
-jump t
+jump s
 endif
 pickup sw
 drop
@@ -264,19 +263,19 @@ drop
 step ne
 step e
 endif
+jump t
+endfor
+endfor
+endfor
+endfor
+q:
+v:
 jump u
-endfor
-endfor
-endfor
-endfor
-r:
-w:
-jump v
 mem1 = foreachdir nw:
 mem2 = foreachdir e:
-v:
+u:
 if mem2 == nothing or mem2 == worker:
-jump w
+jump v
 endif
 if mem2 < mem1 and mem2 == datacube:
 pickup e
@@ -286,6 +285,6 @@ step e
 else:
 pickup nw
 endif
-jump x
 endfor
 endfor
+jump w

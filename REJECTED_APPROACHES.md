@@ -1628,9 +1628,10 @@ Speed rows for which one displayed second less is out of reach. A tick
 is 16 ms; "needed" is the longest run that still shows a second less,
 "at least" what the workers must spend by the count of their steps,
 lifts, looks and waits. The counts were made by hand, Year 58's by a
-full search; twenty-four of them were added on 2026-12-28. In Years 30,
-39, 40, 53, 61 and 66 the queue's program already shows a lower second
-than the row; there the next one after that is meant.
+full search; twenty-four of them were added on 2026-12-28, Year 63's on
+2026-12-29. In Years 30, 39, 40, 53, 61 and 66 the queue's program
+already shows a lower second than the row; there the next one after that
+is meant.
 
 | Year | Row | Needed | At least | Why |
 |-----:|----:|-------:|---------:|:----|
@@ -1670,6 +1671,7 @@ than the row; there the next one after that is meant.
 | 58 | 186 | 124 | | at least twenty cubes must go, one for each worker, and no set of twenty or twenty-one can be carried apart in time |
 | 59 | 429 | 374 | 403 | five workers have to pass one square, 27 ticks apart at best, and the way behind it takes 258 |
 | 61 | 994 | 874 | | the best sharing of the 81 cubes that a long search finds, with nobody in anybody's way, takes 916 (the queue's program shows 14 s) |
+| 63 | 373 | 312 | 313 | nine gaps for four workers: one of them lifts three cubes, sets three down and walks at least seven squares |
 | 65 | 748 | 687 | 694 | by a proof over all plans, cubes put down on the way and cubes taken into a hole included |
 | 66 | 1,544 | 1,437 | 1,459 | the room has seven cubes, so the last digit has two, and a cube needs about 144 ticks from one use to the next (the queue's program shows 23 s) |
 | 68 | 1,058 | 999 | 1,008 | 47 workers through a neck one square wide, 21 ticks each |

@@ -17,8 +17,8 @@ are for the table of programs that win 50 to 99 percent of their rounds.
 | 5 | Year 42 - Important Email Organization | [65 s](<SolutionsToTry/Year 42 - Important Email Organization - speed 65 at size 170.txt>) | **65 s**, 170 commands | 72-74 s, 145 commands | it loses about one round in 140; the panel shows 65 or 66 s, never as much as the record; a long paste, 221 of 255 lines; 📋 can only be pasted in |
 | 6 | Year 39 - Printing Etiquette 1 | [27 s](<SolutionsToTry/Year 39 - Printing Etiquette 1 - speed 27 at size 143.txt>) | **27 s**, 143 commands | 35 s, 115 commands | leans on exact timing, as the record does |
 | 7 | Year 52 - The Mode Code | [22 s](<SolutionsToTry/Year 52 - The Mode Code - speed 22 at size 219.txt>) | **22 s**, 219 commands | 29 s, 222 commands | it loses about one round in 200, the record one in 330; a long paste, 254 of 255 lines |
-| 8 | Year 67 - Decimal Doubler | [36 s](<SolutionsToTry/Year 67 - Decimal Doubler - speed 36 at size 222.txt>) | **36 s**, 222 commands | 40 s, 221 commands | a long paste, 249 of 255 lines; leans on exact timing, as the record does; 📋 can only be pasted in |
-| 9 | Year 60 - Understaffed Sorting | [43 s](<SolutionsToTry/Year 60 - Understaffed Sorting - speed 43 at size 205.txt>) | **43 s**, 205 commands | 46 s, 201 commands | on average 43.2 s against the record's 46.9 s; the panel shows mostly 42 to 44 s, the record 45 to 48; it loses about one round in 330; a long paste, 254 of 255 lines |
+| 8 | Year 60 - Understaffed Sorting | [42 s](<SolutionsToTry/Year 60 - Understaffed Sorting - speed 42 at size 206.txt>) | **42 s**, 206 commands | 46 s, 201 commands | on average 42.4 s against the record's 46.9 s; the panel shows mostly 41 to 44 s, the record 45 to 48; it loses about one round in 170; a long paste, 255 of 255 lines |
+| 9 | Year 67 - Decimal Doubler | [36 s](<SolutionsToTry/Year 67 - Decimal Doubler - speed 36 at size 222.txt>) | **36 s**, 222 commands | 40 s, 221 commands | a long paste, 249 of 255 lines; leans on exact timing, as the record does; 📋 can only be pasted in |
 | 10 | Year 29 - Biometric Access | [49 s](<SolutionsToTry/Year 29 - Biometric Access - speed 49 at size 248.txt>) | **49 s**, 248 commands | 52 s, 200 commands | a paste of 255 lines, the most the game takes; 📋 can only be pasted in |
 | 11 | Year 22 - Number Royale | [4 s](<SolutionsToTry/Year 22 - Number Royale - speed 4.3 at size 138.txt>) | **4 s**, 138 commands | 5-6 s, 20 commands | **depends on the exact timing** and may fail for that reason alone, see its entry; on average 4.3 s against the record's 5.9 s |
 | 12 | Year 62 - The Sorting Floor | [9-10 s](<SolutionsToTry/Year 62 - The Sorting Floor - speed 9 at size 214.txt>) | **9-10 s**, 214 commands | 9-12 s, 216 commands | on average 9.6 s against the record's 11.2 s; the panel shows 9 or 10 s, the record 10 to 12; a long paste, 254 of 255 lines |
@@ -43,7 +43,7 @@ and 38: their runs vary so much that the two programs overlap. They
 stand last. Play each of the two and its record three times and note
 every speed the panel shows. The lower average takes the row. Years 37
 and 60 need three kept runs but no control: Year 37 should show 8 s each
-time, Year 60 mostly 42 to 44 s.
+time, Year 60 mostly 41 to 44 s.
 
 Checked on the very files linked here, Years 38 and 53 on 2026-12-24,
 Years 54, 61, 63, 66 and 67 on 2026-12-27, Years 21, 25, 39 and 40 on
@@ -579,6 +579,43 @@ programs are pasted, not typed: they jump a good deal.
   1,422, 1,443, 1,421, 1,427 and 1,425 ticks, the model's very ticks.
 - Result: _not yet tested in the game_.
 
+### [ ] Year 60 - Understaffed Sorting - speed 42 at size 206
+
+- **Paste-ready program:** [SolutionsToTry/Year 60 - Understaffed Sorting - speed 42 at size 206.txt](<SolutionsToTry/Year 60 - Understaffed Sorting - speed 42 at size 206.txt>)
+- Goal: a speed record, **42 s** where the row stands at 46 (our own 201
+  commands, kept by the game on 2026-12-26). It replaces the 205
+  commands for 43 s that stood here before.
+- What is new: a third round of long carries before the sorting begins.
+  Six workers put twenty cubes in order. They walk along the row and set
+  every three neighbours right, and that is slow for a small cube that
+  lies far in the east: it comes only two squares west whenever a worker
+  passes it. So the program first lets the workers trade in pairs. The
+  western one of a pair carries the greatest of its three cubes east,
+  the eastern one the smallest of its three west, and each sets its cube
+  down in the hole that the other has left. The record does this twice,
+  over eleven squares and then over three to six. Here it happens three
+  times, twice over some ten squares and once over six.
+- The third round takes about four seconds and saves nearly seven in the
+  sorting. It also leaves the workers evenly spread along the row, and
+  that is where the sorting begins best.
+- The lines for it come from a loop: all three rounds are one piece of
+  program inside a `foreachdir` with three directions. The loop counts
+  the rounds by itself, and the square it shows tells a worker which
+  round has begun.
+- Against the 43 s of before every worker finds out half a second
+  earlier which place is his, and one pair of the first round trades
+  over eleven squares instead of ten.
+- The runs vary. Over 3,000 rounds of the model (2026-12-29) it wins
+  2,982 of 3,000 = 99.4%, at a mean of 42.37 s; the row's program wins
+  99.7%, at 46.86 s. With the workers' turns shuffled it wins 297 of 300
+  and the row's all 300.
+- The panel shows the mean of the won rounds among its 25: by the model
+  this program shows mostly 40 to 44 s, and the row's program mostly 44
+  to 49 s.
+- On the game's own code, on five deals of the room, it completes after
+  2,328, 3,106, 3,367, 2,602 and 2,956 ticks, the model's very ticks.
+- Result: _not yet tested in the game_.
+
 ### [ ] Year 67 - Decimal Doubler - speed 36 at size 222 📋
 
 - **Paste-ready program:** [SolutionsToTry/Year 67 - Decimal Doubler - speed 36 at size 222.txt](<SolutionsToTry/Year 67 - Decimal Doubler - speed 36 at size 222.txt>)
@@ -658,39 +695,6 @@ programs are pasted, not typed: they jump a good deal.
 - In the model (2026-12-22) it wins every plain run and 0 of 200
   shuffled ones; the record also every plain run, and 0 of 200.
 - On the game's own code it completes after 2,541 ticks.
-- Result: _not yet tested in the game_.
-
-### [ ] Year 60 - Understaffed Sorting - speed 43 at size 205
-
-- **Paste-ready program:** [SolutionsToTry/Year 60 - Understaffed Sorting - speed 43 at size 205.txt](<SolutionsToTry/Year 60 - Understaffed Sorting - speed 43 at size 205.txt>)
-- Goal: a speed record, **43 s** where the row stands at 46 (our own 201
-  commands, kept by the game on 2026-12-26).
-- What is new: a third round of long carries before the sorting begins.
-  Six workers put twenty cubes in order. They walk along the row and set
-  every three neighbours right, and that is slow for a small cube that
-  lies far in the east: it comes only two squares west whenever a worker
-  passes it. So the program first lets the workers trade in pairs. The
-  western one of a pair carries the greatest of its three cubes east,
-  the eastern one the smallest of its three west, and each sets its cube
-  down in the hole that the other has left. The record does this twice,
-  over eleven squares and then over three to six. Here it happens three
-  times, twice over ten squares and once over six.
-- The third round takes about four seconds and saves nearly seven in the
-  sorting. It also leaves the workers evenly spread along the row, and
-  that is where the sorting begins best.
-- The lines for it come from a loop: all three rounds are one piece of
-  program inside a `foreachdir` with three directions. The loop counts
-  the rounds by itself, and the square it shows tells a worker which
-  round has begun.
-- The runs vary. Over 3,000 rounds of the model (2026-12-29) it wins
-  2,991 of 3,000 = 99.7%, at a mean of 43.22 s; the row's program wins
-  99.7%, at 46.86 s. With the workers' turns shuffled it wins 298 of 300
-  and the row's all 300.
-- The panel shows the mean of the won rounds among its 25: by the model
-  this program shows mostly 41 to 45 s, and the row's program mostly 44
-  to 49 s.
-- On the game's own code, on five deals of the room, it completes after
-  2,334, 3,135, 2,822, 2,634 and 3,319 ticks, the model's very ticks.
 - Result: _not yet tested in the game_.
 
 ### [ ] Year 29 - Biometric Access - speed 49 at size 248 📋
