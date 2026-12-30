@@ -1,10 +1,6 @@
 -- 7 Billion Humans (2235) --
 -- 38: Seek and Destroy 3 --
--- Size 135 Speed 9-10s --
--- author: abfipes
--- author: commonnickname
--- contributor: motlin
--- times: 10.458 10.416 10.248 10.253 10.029 10.346 10.291 10.246 10.083 10.265 10.250 10.439 10.355 10.624 10.237 10.061 10.317 10.318 10.235 10.582 10.286 10.324 10.383 10.564 10.038 10.177 9.992 10.204 10.336 10.404
+-- Size 180 Speed 9-10s --
 
 mem1 = nearest datacube
 mem2 = nearest worker
@@ -15,46 +11,71 @@ step n
 if mem3 != mem4:
 	mem3 = nearest wall
 	if mem3 != mem4:
-		step w
-		step n
-		step n
-		step n
-		step n
-		step n
+		step se
 		step e
-		step w
-		pickup c
-		pickup c
-		pickup n
-		step s
-		step s
-		step s
-		step s
-		step mem1
+		step e
+		mem4 = nearest datacube
+		if mem4 < mem1:
+			mem1 = nearest datacube
+		endif
+		step e
+		mem4 = nearest datacube
+		if mem4 < mem1:
+			mem1 = nearest datacube
+		endif
+		step e
+		mem4 = nearest datacube
+		if mem4 < mem1:
+			mem1 = nearest datacube
+		endif
+		step e
+		mem4 = nearest datacube
+		if mem4 < mem1:
+			mem1 = nearest datacube
+		endif
+		step e
+		mem4 = nearest datacube
+		if mem4 < mem1:
+			mem1 = nearest datacube
+		endif
+		step e
+		mem4 = nearest datacube
+		if mem4 < mem1:
+			mem1 = nearest datacube
+		endif
+		step e
+		mem4 = nearest datacube
+		if mem4 < mem1:
+			mem1 = nearest datacube
+		endif
+		step n
+		mem4 = nearest datacube
+		if mem4 < mem1:
+			mem1 = nearest datacube
+		endif
+		jump a
 	endif
-endif
-step n
-mem4 = nearest datacube
-if mem4 <= mem1:
-	if mem4 == 0:
-		jump b
-	endif
+	step n
+	step n
 	mem1 = nearest datacube
+	step n
+	jump b
 endif
+step n
+mem1 = nearest datacube
 step n
 mem4 = nearest datacube
 if mem4 <= mem1:
 	if mem4 == 0:
-		b:
 		jump c
 	endif
 	mem1 = nearest datacube
 endif
 step n
+b:
 mem4 = nearest datacube
 if mem4 <= mem1:
 	if mem4 == 0:
-		c:
 		jump d
 	endif
 	mem1 = nearest datacube
@@ -63,7 +84,6 @@ step n
 mem4 = nearest datacube
 if mem4 <= mem1:
 	if mem4 == 0:
-		d:
 		jump e
 	endif
 	mem1 = nearest datacube
@@ -72,7 +92,6 @@ step n
 mem4 = nearest datacube
 if mem4 <= mem1:
 	if mem4 == 0:
-		e:
 		jump f
 	endif
 	mem1 = nearest datacube
@@ -81,8 +100,6 @@ step n
 mem4 = nearest datacube
 if mem4 <= mem1:
 	if mem4 == 0:
-		f:
-		pickup c
 		jump g
 	endif
 	mem1 = nearest datacube
@@ -90,11 +107,14 @@ endif
 if n <= mem1:
 	pickup n
 	if myitem == 0:
-		g:
 		jump h
 	endif
-	step s
+	if myitem > 32:
+		jump i
+	endif
+	mem3 = nearest worker
 else:
+	a:
 	if mem1 > 32:
 		jump j
 	endif
@@ -103,48 +123,142 @@ else:
 	if mem1 >= mem2 or
 	 mem1 >= mem3:
 		pickup c
-		j:
 		jump k
-	else:
-		pickup c
 	endif
+	pickup c
 endif
 mem4 = nearest worker
 if mem2 < myitem or
  mem3 < myitem or
  mem4 < myitem:
-	k:
 	jump l
-endif
-step w
-mem1 = nearest worker
-if mem2 < myitem or
- mem4 < myitem or
- mem3 < myitem or
- mem1 < myitem:
-	l:
-	jump m
 endif
 step sw
 mem1 = nearest worker
-if mem2 < myitem or
- mem4 < myitem or
- mem1 < myitem or
- mem3 < myitem:
-	m:
+if mem1 < myitem or
+ mem2 < myitem or
+ mem3 < myitem or
+ mem4 < myitem:
+	jump m
+endif
+step sw
+mem3 = nearest worker
+if mem1 < myitem or
+ mem2 < myitem or
+ mem3 < myitem or
+ mem4 < myitem:
 	jump n
 endif
 step w
-mem3 = nearest worker
-if mem2 < myitem or
- mem4 < myitem or
+mem4 = nearest worker
+if mem1 < myitem or
+ mem2 < myitem or
  mem3 < myitem or
- mem1 < myitem:
-	n:
-	o:
-	step ne
-	p:
+ mem4 < myitem:
 	jump o
+endif
+mem1 = nearest wall
+step w
+step sw
+mem3 = nearest wall
+if mem1 == mem3:
+	if myitem > 2:
+		step n
+		mem1 = nearest worker
+		if mem1 < myitem or
+		 mem2 < myitem or
+		 mem4 < myitem:
+			jump p
+		endif
+		if n < myitem or
+		 ne < myitem or
+		 e < myitem or
+		 se < myitem or
+		 s < myitem:
+			jump q
+		endif
+		mem1 = nearest worker
+		if mem1 < myitem or
+		 mem2 < myitem or
+		 mem4 < myitem:
+			jump r
+		endif
+		step s
+		mem1 = nearest worker
+		if mem1 < myitem or
+		 mem2 < myitem or
+		 mem4 < myitem:
+			jump s
+		endif
+	endif
+	jump t
+endif
+mem1 = nearest worker
+mem3 = nearest worker
+if mem1 < myitem or
+ mem2 < myitem or
+ mem4 < myitem:
+	jump u
+endif
+mem1 = nearest wall
+step w
+step sw
+mem3 = nearest wall
+if mem1 == mem3 and
+ myitem > 2:
+	step n
+	mem1 = nearest worker
+	if mem1 < myitem or
+	 mem2 < myitem or
+	 mem4 < myitem:
+		jump v
+	endif
+	if n < myitem or
+	 ne < myitem or
+	 e < myitem or
+	 se < myitem or
+	 s < myitem:
+		jump w
+	endif
+	mem1 = nearest worker
+	if mem1 < myitem or
+	 mem2 < myitem or
+	 mem4 < myitem:
+		jump x
+	endif
+	step s
+	mem1 = nearest worker
+	if mem1 < myitem or
+	 mem2 < myitem or
+	 mem4 < myitem:
+		jump y
+	endif
+endif
+mem1 = nearest worker
+mem3 = nearest worker
+if mem1 < myitem or
+ mem2 < myitem or
+ mem4 < myitem:
+	jump z
+endif
+t:
+mem1 = nearest worker
+mem3 = nearest worker
+step w
+mem1 = nearest worker
+if mem1 < myitem or
+ mem2 < myitem or
+ mem3 < myitem or
+ mem4 < myitem:
+	jump aa
+endif
+step sw
+mem3 = nearest worker
+if mem1 < myitem or
+ mem2 < myitem or
+ mem3 < myitem or
+ mem4 < myitem:
+	jump ab
 endif
 mem1 = nearest shredder
 step mem1
@@ -152,63 +266,40 @@ mem3 = nearest worker
 if mem3 < myitem or
  mem2 < myitem or
  mem4 < myitem:
-	q:
-	jump p
+	jump ac
 endif
-if mem3 >= 0:
-else:
-	h:
-	jump r
-endif
-step e
-mem3 = nearest worker
-if mem3 < myitem:
-	s:
-	jump q
-endif
-if mem3 >= 0:
-else:
-	r:
-	jump t
-endif
-step s
-mem3 = nearest worker
-if mem3 < myitem:
-	u:
-	jump s
-endif
-if mem3 >= 0:
-else:
-	t:
-	jump v
-endif
-step ne
-mem3 = nearest worker
-if mem3 < myitem:
-	w:
-	jump u
-endif
-if mem3 >= 0:
-else:
-	v:
-	jump x
-endif
-step w
-mem3 = nearest worker
-if mem3 < myitem:
-	y:
-	jump w
-endif
-if mem3 >= 0:
-else:
-	x:
-	jump z
-endif
-step w
-mem3 = nearest worker
-if mem3 < myitem:
-	jump y
-endif
-z:
+h:
+ad:
 mem2 = nearest shredder
 giveto mem2
+end
+c:
+d:
+e:
+f:
+g:
+pickup mem4
+jump ad
+i:
+j:
+k:
+l:
+m:
+n:
+o:
+p:
+q:
+r:
+s:
+u:
+v:
+w:
+x:
+y:
+z:
+aa:
+ab:
+ac:
+ae:
+step ne
+jump ae

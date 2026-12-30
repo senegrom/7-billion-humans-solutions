@@ -1236,6 +1236,21 @@ showed and why they are faster or shorter.
   sheet at the printer as well means that the group is complete. Then
   the last one takes the stored sheet from under the other's feet. Its
   fallback, the next entry, keeps the record's time with 32 commands.
+- **Year 38 - Seek and Destroy 3, speed** (2026-12-30): 180 commands,
+  9-10 s, where the row stood at 135 commands and 9-10 s (abfipes12,
+  commonnickname, motlin). Nobody asks around at the shredder any more.
+  Only the first cube shredded counts, and it must be the smallest of
+  all 64. In the 142 commands that held the row until 2026-12-26 each
+  worker finds the smallest of its column and compares it on the way
+  with the colleagues it remembers; in front of the shredder five short
+  steps with further questions follow, which cost about 90 ticks and
+  settle only one round in sixteen. Here the workers of the nearest
+  columns, who come too early, notice it by a step that the wall
+  refuses. They wait right there, look around and compare; one with a 0,
+  1 or 2 does not wait. The others walk straight on and give. And the
+  ninth worker, who only steps aside in the record, looks after the row
+  nearest to the start. So nobody else has to come back that far, and
+  all lift sooner.
 
 ## Entries with their readings through every model update
 
