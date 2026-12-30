@@ -1261,6 +1261,14 @@ showed and why they are faster or shorter.
   has seen, and that takes one tick. The count lives on the cube in its
   hand: at the first neighbour the hand is still empty and counts as 0,
   so nothing has to be set to 0 first.
+- **Year 50 - Cubical Communication, size** (2026-12-30): 5 commands, 70
+  s, where the row stood at 5 commands and 174 s (abfipes12). Only the
+  numbers. No two shredders may run at the same time. Each of the four
+  workers adds the number on its label, 1 to 4, to a count whenever it
+  has reached for a sheet, and feeds its shredder when the count is one
+  of those in the condition. So the condition is a timetable for all
+  four. A search over such timetables found one with far less waiting
+  between two shredders.
 
 ## Entries with their readings through every model update
 
