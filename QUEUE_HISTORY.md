@@ -1019,6 +1019,26 @@ showed and why they are faster or shorter.
   stands; that had cost most of the lost rounds. The newest gain comes
   from the way of the traders: who carries his cube west walks in the
   row above and meets nobody.
+- **Year 67 - Decimal Doubler, speed** (2026-12-30): 222 commands, 36 s,
+  where the row stood at 221 commands and 40 s (motlin, commonnickname).
+  Three workers take turns at the last digit. One comes to its sensor
+  from the north and leaves it to the north-east, the next comes from
+  the north-east and leaves to the north. So every new number is a swap
+  of two neighbours, and the third worker writes its next number
+  meanwhile. From 4 to 512 a number comes every 63 ticks, in the record
+  more and more slowly. The other four pass the tens, hundreds,
+  thousands and ten-thousands on in a chain that hardly ever waits: a
+  step to a square where somebody stands waits by itself until that
+  square is free. Two of them do the same work, one digit apart and one
+  beat after each other, and share their commands. So 16,384 is shown
+  after 1,164 ticks, in the record after 1,430. From there on every
+  digit is changed in place, as in the record, and one tree of questions
+  serves all the digits: it knows for every number, with and without a
+  carry, what comes next. 13 ticks are left before the panel would show
+  37 s. Two waits are lifts with full hands, which cost 95 ticks and do
+  nothing else. A few cubes change hands with one or two ticks to spare;
+  the record has such places too. The next entry, 38 s, is its second
+  choice.
 
 ## Entries with their readings through every model update
 
