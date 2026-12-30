@@ -1315,6 +1315,12 @@ showed and why they are faster or shorter.
   every worker makes hundreds of them. By itself that change loses,
   because an old sum can then meet the new count at 10. So the condition
   asks `mem1 > 10` where it asked `nw != 0`.
+- **Year 55 - Data Flowers, size** (2026-12-30): 7 commands, 144 s,
+  where the row stood at 7 commands and 159 s (n05ucc4u). The lift comes
+  before the step. In the row a worker leaves its own blank cube behind
+  and climbs with empty hands, and every `write` on its way fails, which
+  costs 95 ticks. Here it takes the blank cube along, and the writes
+  work and cost 57.
 
 ## Entries with their readings through every model update
 
