@@ -1345,6 +1345,13 @@ showed and why they are faster or shorter.
   directions, and ends itself with a division by zero, as in the row,
   because the level only asks that no living worker holds a cube at the
   end.
+- **Year 12 - Unzip, speed** (2026-12-30): 37 commands, 2 s, where the
+  row stood at 43 commands and 2 s (senegrom). The ends of the two ways
+  are shared. In the row each way has its own `drop`, and the ways that
+  need a pause have a chain of empty questions of their own, a tick
+  each. Here one `drop` serves two of the three places, and one side
+  step serves both kinds of worker that need it. A blind search over
+  small changes found it.
 
 ## Entries with their readings through every model update
 
