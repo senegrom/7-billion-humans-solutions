@@ -1372,6 +1372,10 @@ showed and why they are faster or shorter.
   where the row stood at 98 commands and 8 s (commonnickname, motlin).
   It is the same program, laid out anew and shortened by 6 commands; the
   run stays within the same second.
+- **Year 65 - Defrag Ordered, speed** (2026-12-30): 113 commands, 11 s,
+  where the row stood at 119 commands and 11 s (motlin, commonnickname).
+  A blind search over small changes found it, from the program that
+  stood here before.
 
 ## Entries with their readings through every model update
 
