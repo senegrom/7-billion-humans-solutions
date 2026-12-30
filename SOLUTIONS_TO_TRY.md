@@ -1,33 +1,12 @@
 # Solutions to Try in the Real Game
 
 Programs that should take a row of the record tables and only need the
-game to confirm it. Zero new records stand first, in the order to try
-them. Zero more have as many commands as the row but are faster, and
-zero show a record's seconds with fewer commands. The last eight are for
-the table of programs that win 50 to 99 percent of their rounds.
-
-## First: the zero new records
-
-|  # | Level | Paste this | The game should show | The record now | Note |
-|---:|:------|:-----------|:---------------------|:---------------|:-----|
-
-The speed records stand in the order of their gain, the largest first.
-The zero runs together take under zero minutes, the game's 25 random
-rounds aside. What the panel shows decides, without a control run, but
-for Year 38: their runs vary so much that the two programs overlap. They
-stand last. Play each of the two and its record three times and note
-every speed the panel shows. The lower average takes the row.
-
-Checked on the very files linked here, Year 23 on 2026-12-30 and the
-others on 2026-12-22: the game's own paste check takes each one in its
-level. None uses a command that its level lacks, and none is over the
-255 lines a paste may hold. Each wins every plain run in the model,500
-and its second choice all but one in 200 and its second choice all but
-one in 140, and on the game's own code it completes on the model's tick.
-
-Only if one of the speed records falls short, try the level's second
-choice. It shows the present record's seconds with fewer commands.
-
+game to confirm it. On 2026-12-30 the game kept all 49 programs of the
+first three lists: 22 new records, 11 programs with as many commands as
+their row but faster, and 16 that show a record's seconds with fewer
+commands. Their rows are in the [README](README.md) now. What is left
+are eight programs for the table of programs that win 50 to 99 percent
+of their rounds.
 
 ## How to test one
 
@@ -43,43 +22,13 @@ choice. It shows the present record's seconds with fewer commands.
 5. Note the size, the speed, completion or failure and the number of the
    attempt, best with a screenshot of the panel.
 
-In most rows of the second list every run takes the same time: the
-candidate takes the row if the panel shows the record's seconds. Only
-the rows marked ± need a control, because their runs vary: before step 2
-run the record (the README's row) once and note the speed it shows. The
-candidate takes the row if it shows no more than that. If a candidate
-shows more, try the next one in the line.
-
 The game stops a run after 1,400 seconds, so a run still going then has
 failed. A win here is evidence, not proof: a candidate leaves this file
 when the game keeps a completion, or when it fails live.
 
-## Then: as many commands, but faster
-
-Zero size rows whose number of commands stays as it is: the program is
-another one, or the same with a word or two changed, and takes less
-time. The largest gain stands first. One kept completion decides,
-because no run of these programs comes near the time of its row. The
-runs add up to one minutes; the long ones can wait for an evening.
-
-|  # | Level | Paste this | The game should show | The row now | Note |
-|---:|:------|:-----------|:---------------------|:------------|:-----|
-
-## Then: the same seconds with fewer commands
-
-From the shortest run to the longest. Every candidate was run beside its
-record in the model, plain and with the workers' turns shuffled, over
-5,000 worlds where the runs vary; the entry says what it did on the
-game's own code. The runs add up to about four minutes, and the control
-of the one row marked ± to half a minute more. The cuts of one or two
-commands (Years 41 and 43) can wait.
-
-|  # | Level | The record | Try | If it shows more | Mark |
-|---:|:------|:-----------|:----|:-----------------|:-----|
-
 ## For the table of 50 to 99 percent
 
-Eight new programs beat a row of the second record table, the one for
+Eight programs beat a row of the second record table, the one for
 programs that do not always win, or give it a first row for their level.
 They lose a good part of their rounds, and the game keeps a completion
 only if at least 14 of its 25 random rounds are won. The last column
