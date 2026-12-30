@@ -1039,6 +1039,27 @@ showed and why they are faster or shorter.
   nothing else. A few cubes change hands with one or two ticks to spare;
   the record has such places too. The next entry, 38 s, is its second
   choice.
+- **Year 29 - Biometric Access, speed** (2026-12-30): 251 commands, 48
+  s, where the row stood at 200 commands and 52 s (motlin). Who fetches
+  what, and in which order. Eleven workers feed eleven shredders, each
+  one only its own, and the round ends with the last of the 69 cubes.
+  All of them have to pass a neck two squares wide on every trip. In the
+  record some are done long before the others. A search that played the
+  whole room through for every idea has shared the cubes out anew, so
+  that all are done at nearly the same time and stand less in each
+  other's way at the neck. Landmarks save the detours. In the record a
+  worker finds its way back into the hall by the one cube it saw at the
+  start. Here a worker who walks past a cube remembers it, which costs
+  no time, and later walks straight back to where that cube lay. Two
+  workers often run the same lines and still lift different cubes: a
+  `pickup` with two directions takes for each of them the one that is
+  there. That makes room for the new plan. Three workers are done early.
+  Each of them reaches for a cube once more, finds none, gives with
+  empty hands and so falls into its own shredder, in the last second or
+  so before the round is won. Nobody's work is missing then: the model
+  counts these losses in and wins every run, and so does the game's own
+  code. Up to 3,062 ticks show 48 s. Its fallback, the next entry, keeps
+  the record's 52 s with fewer commands.
 
 ## Entries with their readings through every model update
 
