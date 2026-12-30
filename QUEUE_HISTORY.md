@@ -1251,6 +1251,16 @@ showed and why they are faster or shorter.
   ninth worker, who only steps aside in the record, looks after the row
   nearest to the start. So nobody else has to come back that far, and
   all lift sooner.
+- **Year 57 - Neighborly Sweeper, size** (2026-12-30): 9 commands, 194
+  s, where the row stood at 9 commands and 514-663 s (danrudmin, dmr,
+  abfipes12). One question outside the loop. In the row a worker looks
+  at its own square again before each of the eight neighbours, to see
+  whether the cube there still needs its number, and every look takes 33
+  ticks. Here it asks that once, when it comes to a square, and walks on
+  if the cube is done. Inside the loop it only asks what the loop itself
+  has seen, and that takes one tick. The count lives on the cube in its
+  hand: at the first neighbour the hand is still empty and counts as 0,
+  so nothing has to be set to 0 first.
 
 ## Entries with their readings through every model update
 
