@@ -1277,6 +1277,16 @@ showed and why they are faster or shorter.
   for a cube to the north or the south. Five find theirs behind them.
   The one that has none finds the shredder before it and is drawn in,
   which takes 150. The level does not ask that all survive.
+- **Year 65 - Defrag Ordered, size** (2026-12-30): 14 commands, 281 s,
+  where the row stood at 14 commands and 365 s (yifeixuer, dmr). Where
+  the `drop` stands. In the row a worker tries to set something down on
+  every square it crosses, and with empty hands that costs 95 ticks each
+  time. Here the drop stands inside the block that lifts, and the block
+  serves twice: with empty hands at the next cube, where it lifts and
+  walks to the cube it set down last, and with a full hand on a bare
+  square, where the lift fails and the cube goes down. One condition
+  covers both cases, because `c != myitem` holds when exactly one of the
+  two, the square or the hand, has a number.
 
 ## Entries with their readings through every model update
 
