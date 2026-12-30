@@ -1376,6 +1376,13 @@ showed and why they are faster or shorter.
   where the row stood at 119 commands and 11 s (motlin, commonnickname).
   A blind search over small changes found it, from the program that
   stood here before.
+- **Year 57 - Neighborly Sweeper, speed** (2026-12-30): 195 commands, 12
+  s, where the row stood at 223 commands and 12 s (commonnickname,
+  motlin). The ten workers share more of their ways. Each number is
+  known beforehand, so the program is a list of `pickup`, `write`,
+  `drop` and steps for every worker. Where two of these lists go on
+  alike, the second now jumps into the first. A blind search over small
+  changes found the places.
 
 ## Entries with their readings through every model update
 
