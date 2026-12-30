@@ -939,6 +939,10 @@ showed and why they are faster or shorter.
   wait for the clock, which finds the average in the meantime. Then
   everybody copies it from the left neighbour in one and the same tick
   and writes it down its own column.
+- **Year 42 - Important Email Organization, speed** (2026-12-30): 191
+  commands, 65 s, where the row stood at 145 commands and 72-74 s
+  (abfipes12). It is the same program, laid out anew and shortened by
+  -46 commands; the run stays within the same second.
 
 ## Entries with their readings through every model update
 
