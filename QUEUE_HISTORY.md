@@ -1328,6 +1328,13 @@ showed and why they are faster or shorter.
   nobody costs 127 ticks. Beside the hole the list meets the hole first,
   and the try is over after 33. The first worker arrives earlier, and
   the others follow it.
+- **Year 24 - Budget Brigade 1, size** (2026-12-30): 5 commands, 67 s,
+  where the row stood at 5 commands and 70 s (n05ucc4u). Who does the
+  work of handing on. In the row the workers take the cubes out of each
+  other's hands. Here only the second in the line takes, from the one at
+  the printer; all the others are given theirs. A full hand that tries
+  to take is a cheap way to wait for the right moment. A search over the
+  two conditions found the pair.
 
 ## Entries with their readings through every model update
 
