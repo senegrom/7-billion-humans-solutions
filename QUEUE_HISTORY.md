@@ -1201,6 +1201,26 @@ showed and why they are faster or shorter.
   step, which costs nothing. There is no further second in this room:
   the second sheet cannot be had before tick 164, and 57 more at 65
   ticks each end at 3,896 at best, where 61 s needs 3,874.
+- **Year 23 - Sorting Hall, speed** (2026-12-30): 110 commands, 15-16 s,
+  where the row stood at 9 commands and 15-17 s (eiTTio, abfipes12). One
+  blind step, and the order in which everybody looks about. Twenty
+  workers stand in a row, each with a cube, and two neighbours change
+  places when both step towards each other. So a change waits until both
+  have looked, and a look takes half a second. In the record a worker
+  looks to one side as long as that helps, then to the other, for ever.
+  Here everybody has a list. It begins with the side where the cube
+  belongs, west for the small half and east for the great one, looks
+  there twice and then by turns. After a step it goes on in the same
+  direction, with a glance back in between. The lists come from a search
+  over many thousand orders. Before the first look everybody takes one
+  step blindly, to the side of its cube: neighbours who want to pass
+  each other change places at once, and no look is spent on it. The
+  holes which that leaves at the ends of the row are closed by a rule of
+  their own: a small cube steps into every free square to its east, a
+  great one into every free square to its west. After eleven looks
+  without a step a worker's program ends. That helps the others: a
+  worker who has ended changes places with everybody who steps towards
+  him, at once and without a look of his own.
 
 ## Entries with their readings through every model update
 
