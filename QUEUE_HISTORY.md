@@ -1060,6 +1060,22 @@ showed and why they are faster or shorter.
   counts these losses in and wins every run, and so does the game's own
   code. Up to 3,062 ticks show 48 s. Its fallback, the next entry, keeps
   the record's 52 s with fewer commands.
+- **Year 62 - The Sorting Floor, speed** (2026-12-30): 214 commands, 9
+  s, where the row stood at 216 commands and 9-12 s (commonnickname).
+  The fifth worker has something to do. Four workers sort nine cubes. At
+  every stop they stand on four neighbouring squares and put these four
+  cubes in order at once. Two pairs of cubes lie across the end of a row
+  and so never belong to one stop, and the record makes a stop of its
+  own for them. Here the four ask, with a single condition, at the stop
+  next to such a pair whether it is the wrong way round. If so, they put
+  it right in the same stop: everybody takes one step between lifting
+  and setting down. That costs 30 ticks instead of nearly 100. After
+  such a stop the four stand on other squares than usual, and one of the
+  next places would stay empty. The fifth worker, who is idle in the
+  record, waits beside the field, sees by the cube that is missing under
+  his feet what has happened, and takes that place. In between he puts
+  the two cubes beside him in the right order while the four work in the
+  upper rows, so that one of their stops often has nothing left to do.
 
 ## Entries with their readings through every model update
 
