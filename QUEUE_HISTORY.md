@@ -1415,6 +1415,14 @@ showed and why they are faster or shorter.
   commands, 31 s, where the row stood at 183 commands and 31 s (motlin).
   It is the same program, laid out anew and shortened by 9 commands; the
   run stays within the same second.
+- **Year 24 - Budget Brigade 1, speed** (2026-12-30): 31 commands, 41 s,
+  where the row stood at 43 commands and 41 s (n05ucc4u). The first
+  worker of the line sets the beat, 163 ticks a cube; a worker in the
+  middle needs 156 and the last one 157. They need a pause of six or
+  seven ticks, which the row's program has in many places. Here each
+  kind of worker has one loop, and the middle ones enter it at the
+  pause. The first worker needs no pause of its own: it asks its hands
+  until they are full.
 
 ## Entries with their readings through every model update
 
