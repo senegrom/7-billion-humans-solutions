@@ -918,6 +918,27 @@ showed and why they are faster or shorter.
   at once where that one belongs among them, so no later trip has to
   look again. Nobody asks any more in which column it stands: the cubes
   on the first three squares tell it for nothing.
+- **Year 54 - Terrain Leveler, speed** (2026-12-30): 190 commands, 28 s,
+  where the row stood at 232 commands and 39 s (senegrom). Time does the
+  adding. In the row two numbers are added by a calculation, and that
+  takes 122 ticks. Here a worker waits one tick for every unit of the
+  numbers it has seen and then lifts a cube. The next one sees it at
+  once and goes on with its own numbers. So a chain through the workers
+  ends at a fixed tick plus the sum. The chain runs through six workers
+  twice, both times from right to left. In the program that stood here
+  before it turned round at the end of the line, and the one at the turn
+  held up all the others while he fetched his next numbers. Now the one
+  at the left end calls out when the first round is over. By then the
+  first worker has long had his next numbers ready and begins the second
+  round at once. The seventh worker is the clock. It asks every 49 ticks
+  whether the chain has come to its end, because 49 more in the sum of
+  the 49 cubes is one more in the average. For the last nine cubes,
+  which only the clock has seen, it waits the less the greater their
+  numbers are, so that they are in the count already when the chain
+  ends. The last one in the chain calls out to all at once and does not
+  wait for the clock, which finds the average in the meantime. Then
+  everybody copies it from the left neighbour in one and the same tick
+  and writes it down its own column.
 
 ## Entries with their readings through every model update
 

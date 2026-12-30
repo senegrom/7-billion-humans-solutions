@@ -1,255 +1,256 @@
 -- 7 Billion Humans (2235) --
 -- 54: Terrain Leveler --
--- Size 232 Speed 39s --
+-- Size 190 Speed 28s --
 
-step n
-mem4 = set ne
-if mem4 == nothing:
-pickup nw
-step ne
+mem4 = set ne,se
+if mem4 == wall:
 step n
 step n
 step n
-step n
-step nw
-mem1 = calc myitem + n
-mem1 = calc mem1 + c
-step w
-step w
-mem1 = calc mem1 + nw
-mem1 = calc mem1 + n
-mem1 = calc mem1 + ne
-mem1 = calc mem1 + w
-write mem1
-step s
-step s
-mem2 = set se
-step w
-step nw
-step sw
-step w
-step nw
+mem2 = set 2
+mem1 = set n
+b:
+if mem1 > 11:
+if mem2 > 6:
+if mem2 == 11:
+mem2 = set 12
+endif
+if mem2 == 10:
+mem2 = set 11
+endif
+if mem2 == 9:
+mem2 = set 10
+endif
+if mem2 == 8:
+mem2 = set 9
+endif
+if mem2 == 7:
+mem2 = set 8
+endif
+else:
+if mem2 == 6:
+mem2 = set 7
+endif
+if mem2 == 5:
+mem2 = set 6
+endif
+if mem2 == 4:
+mem2 = set 5
+endif
+if mem2 == 3:
+mem2 = set 4
+endif
+if mem2 == 2:
+mem2 = set 3
+endif
+endif
+tell w hi
+endif
+if mem1 < 6 or mem1 > 11 and mem1 < 15:
+tell mem3 hi
+tell mem3 hi
+tell mem3 hi
+tell mem3 hi
+tell mem3 hi
+tell mem3 hi
+endif
+if mem1 < 5 or mem1 > 5 and mem1 < 11 or mem1 > 11 and mem1 < 14 or mem1 > 14 and mem1 < 20:
+if mem1 < 4 or mem1 > 5 and mem1 < 10 or mem1 > 11 and mem1 < 13 or mem1 > 14 and mem1 < 19:
+if mem1 < 3 or mem1 > 5 and mem1 < 9 or mem1 > 14 and mem1 < 18:
+if mem1 < 2 or mem1 > 5 and mem1 < 8 or mem1 > 14 and mem1 < 17:
+if mem1 < 1 or mem1 > 5 and mem1 < 7 or mem1 > 14 and mem1 < 16:
+tell mem3 hi
+endif
+endif
+endif
+endif
+endif
+if mem3 < 5:
+if mem3 < 3:
+if mem3 == 0:
+mem1 = set ne
 mem3 = set 1
-mem3 = calc mem3 + 0
-mem3 = calc mem3 + 0
-tell everyone hi
+else:
+if mem3 == 1:
+step n
+mem1 = set n
+mem3 = set 2
+else:
+step n
+mem1 = set n
+mem3 = set 3
+endif
+endif
+else:
+if mem3 == 3:
+mem1 = set ne
+mem3 = set 4
+else:
+step n
+mem1 = set n
+mem3 = set 5
+endif
+endif
+else:
+if mem3 < 7:
+if mem3 == 5:
+step n
+mem1 = set n
+mem3 = set 6
+else:
+step n
+step n
+mem1 = set e
+mem3 = set 7
+endif
+else:
+if mem3 == 7:
+pickup c
+mem1 = set myitem
+mem3 = set 8
+else:
+if mem4 >= 0:
+listenfor hi
+write mem2
 jump a
 endif
-if mem4 == datacube:
-mem3 = set ne
-if mem3 == nothing:
-pickup n
-step n
-mem1 = calc myitem + nw
-step nw
-step n
-step nw
-step n
-step nw
-mem1 = calc mem1 + nw
-mem1 = calc mem1 + n
-mem1 = calc mem1 + ne
-mem1 = calc mem1 + w
-mem1 = calc mem1 + c
-write mem1
-step e
-step e
-step se
-step s
-mem2 = set se
-step ne
-step ne
-step ne
+mem1 = set 19
+endif
+endif
+endif
 jump b
 endif
 step n
-pickup c
-mem1 = calc myitem + n
-mem1 = calc mem1 + w
+step n
+mem1 = set n,sw
+if mem1 == worker:
+mem3 = set c
+else:
+step n
+mem3 = set n,sw
+endif
 step n
 step n
-step nw
-mem1 = calc mem1 + nw
-mem1 = calc mem1 + n
-mem1 = calc mem1 + w
-mem1 = calc mem1 + c
-write mem1
-step se
-step e
-step se
-mem2 = set ne
-step sw
-step sw
-step w
+mem2 = set n
+if mem3 == worker:
+mem1 = set mem3
+mem3 = set 95
+step n
+step n
+endif
+f:
+g:
+i:
+if mem4 >= 0 or mem4 == nothing:
+if mem4 > 6:
+tell mem2 hi
+tell mem2 hi
+tell mem2 hi
+tell mem2 hi
+tell mem2 hi
+tell mem2 hi
+if mem4 > 13:
+tell mem2 hi
+tell mem2 hi
+tell mem2 hi
+tell mem2 hi
+tell mem2 hi
+tell mem2 hi
+tell mem2 hi
+endif
+endif
+if mem4 > 0 and mem4 < 7 or mem4 > 7 and mem4 < 14 or mem4 > 14:
+if mem4 > 1 and mem4 < 7 or mem4 > 8 and mem4 < 14 or mem4 > 15:
+if mem4 > 2 and mem4 < 7 or mem4 > 9 and mem4 < 14 or mem4 > 16:
+if mem4 > 3 and mem4 < 7 or mem4 > 10 and mem4 < 14 or mem4 > 17:
+if mem4 > 4 and mem4 < 7 or mem4 > 11 and mem4 < 14 or mem4 > 18:
+if mem4 > 5 and mem4 < 7 or mem4 > 12 and mem4 < 14 or mem4 > 19:
+tell mem2 hi
+endif
+endif
+endif
+endif
+endif
+endif
+c:
+d:
+e:
+if mem1 > 0 and mem1 < 7 or mem1 > 7 and mem1 < 14 or mem1 > 14:
+if mem1 > 1 and mem1 < 7 or mem1 > 8 and mem1 < 14 or mem1 > 15:
+if mem1 > 2 and mem1 < 7 or mem1 > 9 and mem1 < 14 or mem1 > 16:
+if mem1 > 3 and mem1 < 7 or mem1 > 10 and mem1 < 14 or mem1 > 17:
+if mem1 > 4 and mem1 < 7 or mem1 > 11 and mem1 < 14 or mem1 > 18:
+if mem1 > 5 and mem1 < 7 or mem1 > 12 and mem1 < 14 or mem1 > 19:
+tell mem2 hi
+endif
+endif
+endif
+endif
+endif
+endif
+if mem1 > 6:
+if mem1 > 13:
+mem1 = set 10
+else:
+mem1 = set 3
+endif
 jump c
 endif
-if mem4 >= 0:
-step n
-step n
-step n
-step n
-step n
-step n
-mem3 = set n
-step s
-pickup s
-mem2 = set sw
-mem1 = calc myitem + n
-mem1 = calc mem1 + ne
-mem1 = calc mem1 + w
-mem1 = calc mem1 + c
-mem1 = calc mem1 + e
-mem1 = calc mem1 + se
-step s
-mem1 = calc mem1 + mem4
-mem1 = calc mem1 + mem3
-mem1 = calc mem1 + mem2
-mem2 = calc mem1 / 49
+if mem2 == datacube:
+mem1 = set mem2
+mem2 = set mem3
+mem3 = set 98
 jump d
 endif
+if mem2 > 94 and mem2 != 98:
+if mem2 == 95:
 step n
-step n
-if mem4 >= 0:
-step n
-mem3 = set s
-step ne
-pickup c
-mem1 = calc myitem + nw
-mem1 = calc mem1 + w
-mem1 = calc mem1 + se
-step se
-mem1 = calc mem1 + w
-mem1 = calc mem1 + e
-mem1 = calc mem1 + se
-mem2 = set n
-mem1 = calc mem1 + mem3
-mem1 = calc mem1 + mem4
-write mem1
-mem2 = set n
-step se
-step s
+mem1 = set n
+mem2 = set nw
+mem3 = set 99
 jump e
 endif
-step n
-if mem4 >= 0:
-step ne
-step ne
-step ne
-pickup ne
-step w
-mem1 = calc myitem + nw
-mem1 = calc mem1 + ne
-mem1 = calc mem1 + w
-mem1 = calc mem1 + c
-mem1 = calc mem1 + e
-mem1 = calc mem1 + sw
-mem3 = set 1
-mem3 = set 1
-mem3 = set 1
-mem1 = calc mem1 + mem4
-write mem1
-step s
-step e
-mem2 = set se
-step sw
-step sw
-step sw
-step w
-step w
+tell everyone hi
+mem1 = set s
+mem2 = set 90
+mem3 = set w
 jump f
 endif
-step e
-step ne
-pickup se
-step w
-mem1 = calc myitem + nw
-mem1 = calc mem1 + n
-mem1 = calc mem1 + ne
-mem1 = calc mem1 + w
-mem1 = calc mem1 + c
-mem1 = calc mem1 + sw
-write mem1
-step e
-step e
-step ne
-mem2 = set e
-step w
-step nw
-step nw
-step nw
-step nw
+pickup c
+if mem2 == 98:
+drop
+step n
+step n
+step n
+mem1 = set n
+mem2 = set s
+mem3 = set 91
+if mem4 == nothing:
 listenfor hi
-write mem2
+endif
+jump g
+endif
+if mem2 == 90:
+tell everyone hi
+else:
+mem3 = set w
+listenfor hi
+endif
+tell mem2 hi
+write mem3
+a:
+mem3 = set myitem
 drop
-pickup e
-write mem2
-step e
+pickup n
+write mem3
+step n
 drop
+step s
+h:
 pickup s
-write mem2
+write mem3
 step s
 drop
-jump g
-f:
-listenfor hi
-write mem2
-drop
-pickup e
-write mem2
-step e
-drop
-i:
-pickup n
-write mem2
-step n
-drop
-pickup n
-write mem2
-step n
-drop
-g:
-h:
-k:
-pickup e
-write mem2
-step e
-drop
 jump h
-c:
-listenfor hi
-write mem2
-drop
+endif
 jump i
-d:
-write mem2
-drop
-pickup n
-write mem2
-step n
-drop
-j:
-m:
-pickup w
-write mem2
-step w
-drop
-jump j
-a:
-write mem2
-drop
-jump k
-e:
-listenfor hi
-write mem2
-drop
-l:
-pickup n
-write mem2
-step n
-drop
-jump l
-b:
-listenfor hi
-write mem2
-drop
-jump m
