@@ -1364,6 +1364,10 @@ showed and why they are faster or shorter.
   where the row stood at 44 commands and 6 s (commonnickname, abfipes12,
   motlin). It is the same program, laid out anew and shortened by 2
   commands; the run stays within the same second.
+- **Year 59 - Glory Hole, speed** (2026-12-30): 73 commands, 6 s, where
+  the row stood at 134 commands and 6 s (commonnickname, motlin). A
+  blind search over small changes found it, from the program that stood
+  here before.
 
 ## Entries with their readings through every model update
 
