@@ -1301,6 +1301,13 @@ showed and why they are faster or shorter.
   its two cubes until it happens to hold the greater one and knows the
   lesser one's number. With one look at its own square and the one
   beside it, it knows that number a visit earlier.
+- **Year 52 - The Mode Code, size** (2026-12-30): 15 commands, 240 s,
+  where the row stood at 15 commands and 280-282 s (dmr). In the row
+  every worker asks three questions on every square, among them whether
+  it is time to go home and write. Here that question stands inside the
+  block for the end of a line, so it comes up only there, and two
+  questions a square are enough. The same block brings the workers into
+  the field at the start and adds one to the number they look for.
 
 ## Entries with their readings through every model update
 
