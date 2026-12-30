@@ -1155,6 +1155,21 @@ showed and why they are faster or shorter.
   or the plan would never fit into 255. Up to 937 ticks show 14 s, so
   one tick is left. The fallback, the next entry, keeps the record's 15
   s with 225 commands.
+- **Year 25 - My First Shredding Memory, speed** (2026-12-30): 180
+  commands, 128 s, where the row stood at 32 commands and 129 s
+  (n05ucc4u, commonnickname, abfipes12). A plan of its own for each of
+  the workers. The shredder takes one cube every 100 ticks, 76 cubes in
+  all, so the time lies in how seldom it has to wait. In the record
+  everybody always fetches the cube nearest to the shredder. The room
+  empties from right to left, and at the end the ways are long and the
+  shredder stands idle. Here some workers look, while they lift a cube,
+  for the one nearest to it, remember it and come back for that one on
+  the next trip. So far cubes go early, mixed with near ones. A search
+  over the order of the trips found the plan. Up to 8,062 ticks show 128
+  s. In one round of a hundred two workers happen to hold cubes with the
+  same number, a colleague is taken for another, and the round takes 131
+  s; it is won as well. Its fallback, the next entry, keeps the record's
+  129 s with 26 commands.
 
 ## Entries with their readings through every model update
 
