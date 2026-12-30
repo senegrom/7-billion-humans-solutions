@@ -1,18 +1,11 @@
 -- 7 Billion Humans (2235) --
 -- 12: Unzip --
--- Size 5 Speed 118-157s --
+-- Size 5 Speed 107s --
 
 a:
-step n,s
-if ne == datacube or
- se == datacube or
- e == wall and
- nw != datacube and
- sw != datacube and
- nw != wall and
- w != 0:
-	pickup n,s
+step nw,s,e
+if ne == datacube or se == datacube or e == wall and nw != datacube and sw != datacube and nw != wall and w != 0:
+	pickup n,s,e
 	drop
 endif
 jump a
-

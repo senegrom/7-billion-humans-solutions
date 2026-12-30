@@ -1287,6 +1287,14 @@ showed and why they are faster or shorter.
   square, where the lift fails and the cube goes down. One condition
   covers both cases, because `c != myitem` holds when exactly one of the
   two, the square or the hand, has a number.
+- **Year 12 - Unzip, size** (2026-12-30): 5 commands, 107 s, where the
+  row stood at 5 commands and 118-157 s (abfipes12). The walk. The
+  workers go about at random, and where the condition allows it they
+  lift the cube above or below them and set it down where they stand. In
+  the record they only step north and south, so each stays in its
+  column, and the last ones wait long for their neighbours. Here they
+  step north-west, south or east, so somebody comes by much sooner
+  wherever something is left to do.
 
 ## Entries with their readings through every model update
 
