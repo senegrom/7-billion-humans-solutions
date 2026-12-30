@@ -1127,6 +1127,21 @@ showed and why they are faster or shorter.
   Nobody knows at the start on which side of the room he stands. The
   workers of the row ask to both sides in turn until their first cube
   comes.
+- **Year 53 - 100 Cubes on the Floor, speed** (2026-12-30): 167
+  commands, 23 s, where the row stood at 241 commands and 24 s
+  (n05ucc4u). How the ten workers learn which ten numbers are theirs.
+  The lifting, writing, setting down and walking takes each of them the
+  same time, and nobody can shorten it. In the record they ask one
+  question after the other at 33 ticks each, those at the cubes five of
+  them. Here everybody looks at four squares at once, for the same 33
+  ticks, and then asks what it saw: a cube, a colleague, a wall,
+  nothing. Each of these questions takes one tick, and five of the ten
+  know their part. Two more tell themselves apart for nothing: does the
+  colleague I remember hold a cube by now? The last three look a second
+  time, and the one of them with the longest way has only nine numbers
+  to write, because one cube may stay 0. The numbers wait in memory four
+  at a time, and one short loop does the writing for all ten. The last
+  number written tells a worker which four come next.
 
 ## Entries with their readings through every model update
 
