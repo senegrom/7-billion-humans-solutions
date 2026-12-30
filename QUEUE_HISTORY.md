@@ -1321,6 +1321,13 @@ showed and why they are faster or shorter.
   and climbs with empty hands, and every `write` on its way fails, which
   costs 95 ticks. Here it takes the blank cube along, and the writes
   work and cost 57.
+- **Year 16 - Little Exterminator 2, size** (2026-12-30): 6 commands, 24
+  s, where the row stood at 6 commands and 26 s (AlexMBrennan, n05ucc4u,
+  abfipes12). `giveto n,se` in place of `giveto se`. On their way to the
+  shredder the workers try to give at every stop, and a try that finds
+  nobody costs 127 ticks. Beside the hole the list meets the hole first,
+  and the try is over after 33. The first worker arrives earlier, and
+  the others follow it.
 
 ## Entries with their readings through every model update
 

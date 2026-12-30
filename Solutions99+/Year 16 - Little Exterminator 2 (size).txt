@@ -1,14 +1,12 @@
--- 7 Billion Humans (2059) --
+-- 7 Billion Humans (2235) --
 -- 16: Little Exterminator 2 --
--- Size 6 Speed 26s --
+-- Size 6 Speed 24s --
 
 a:
 step s
-if w == worker or
- sw == wall or
- s == hole:
+if w == worker or sw == wall or s == hole:
 	step ne
-	giveto se
+	giveto n,se
 	pickup sw
 endif
 jump a
