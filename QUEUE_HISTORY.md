@@ -882,6 +882,16 @@ showed and why they are faster or shorter.
   average, so by the model the panel shows 59 s in seven cases of ten
   and else 60. A take with two directions is why it can only be pasted
   in.
+- **Year 63 - Defrag Disordered, size** (2026-12-30): 9 commands, 149 s,
+  where the row stood at 10 commands and 110 s (commonnickname, dmr). Up
+  once and down once. In the row a worker goes up its column to lift, up
+  again to set down, and then has a third loop that only brings it back.
+  Here it lifts on the way up, seven squares, and sets its cube down on
+  the way back, in the first gap from the top. So the loop for the way
+  back is gone. On the way up it reaches out twice on every square, to
+  the west and north and then to the east. The second `pickup` costs one
+  of the two commands that the lost loop saves. It costs time too,
+  because most of these reaches find nothing.
 
 ## Entries with their readings through every model update
 
