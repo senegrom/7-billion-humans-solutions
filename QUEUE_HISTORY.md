@@ -1308,6 +1308,13 @@ showed and why they are faster or shorter.
   block for the end of a line, so it comes up only there, and two
   questions a square are enough. The same block brings the workers into
   the field at the start and adds one to the number they look for.
+- **Year 53 - 100 Cubes on the Floor, size** (2026-12-30): 8 commands,
+  459 s, where the row stood at 8 commands and 509 s (Mrdoogey).
+  `calc 10 + nw` in place of `calc nw + 10`. The sum is the same, but
+  with the look on the right a calculation takes 32 ticks less, and
+  every worker makes hundreds of them. By itself that change loses,
+  because an old sum can then meet the new count at 10. So the condition
+  asks `mem1 > 10` where it asked `nw != 0`.
 
 ## Entries with their readings through every model update
 
