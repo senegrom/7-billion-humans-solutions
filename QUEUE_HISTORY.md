@@ -975,6 +975,25 @@ showed and why they are faster or shorter.
   out of the first version, mostly waits and pieces of the way that two
   workers can share. Its fallback, the next entry, keeps the record's 35
   s with 102 commands.
+- **Year 52 - The Mode Code, speed** (2026-12-30): 219 commands, 22 s,
+  where the row stood at 222 commands and 29 s (senegrom). Pairs. In the
+  row each of the six workers counts one number and steps on every one
+  of the 64 cubes. Here two workers share two numbers, and each walks a
+  closed round over its half of the field, 32 cubes, and counts both
+  numbers at once. The number in its hands tells a worker which pair it
+  belongs to, so one condition decides at every cube whether it counts.
+  The start is quicker than in the former entry. One of the three pairs
+  keeps the cube as it is, so its two workers need not write and go
+  first. They enter the round one square later than the others and count
+  the square they left out at the very end. At the end the partners
+  exchange what they know, and nobody looks for the other any more. A
+  worker waits beside its place until the nearest colleague shows the
+  number of its own pair. It remembers that colleague, writes its part
+  of the other's number on its own cube, and as soon as the partner's
+  number changes it knows the part it was waiting for, from afar and for
+  nothing. Now and then a round is lost, because a neighbour from
+  another pair shows the same number at the wrong moment and is taken
+  for the partner, or because a number occurs more than 13 times.
 
 ## Entries with their readings through every model update
 
