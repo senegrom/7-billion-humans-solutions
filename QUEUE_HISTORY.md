@@ -1389,6 +1389,10 @@ showed and why they are faster or shorter.
   once and not twice, because they ask what lies to the north-west of
   them and no longer what lies to the south. A blind search over small
   changes found it.
+- **Year 68 - Goodbye Humans, speed** (2026-12-30): 136 commands, 16 s,
+  where the row stood at 153 commands and 16 s (commonnickname, motlin).
+  It is the same program, laid out anew and shortened by 17 commands;
+  the run stays within the same second.
 
 ## Entries with their readings through every model update
 
