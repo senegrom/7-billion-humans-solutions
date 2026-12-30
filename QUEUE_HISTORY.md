@@ -1335,6 +1335,16 @@ showed and why they are faster or shorter.
   the printer; all the others are given theirs. A full hand that tries
   to take is a cheap way to wait for the right moment. A search over the
   two conditions found the pair.
+- **Year 58 - Good Neighbors, speed** (2026-12-30): 26 commands, 2 s,
+  where the row stood at 99 commands and 2 s (commonnickname, motlin).
+  All twenty workers go through the same few commands, and five long
+  conditions tell them apart. Looking around is free here: the program
+  jumps into three loops of one direction each, and their slots fill
+  without a tick. A condition of any length costs one tick. So each
+  worker walks a square or two, lifts one cube out of a list of
+  directions, and ends itself with a division by zero, as in the row,
+  because the level only asks that no living worker holds a cube at the
+  end.
 
 ## Entries with their readings through every model update
 
