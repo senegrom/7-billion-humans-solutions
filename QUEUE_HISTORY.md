@@ -1092,6 +1092,21 @@ showed and why they are faster or shorter.
   the hole alone instead of waiting to be let through. In the record
   everybody walks to the wall, and only then do they compare. Its second
   choice, the next entry, does not lean on exact timing.
+- **Year 37 - Dangerous Spreadsheeting, speed** (2026-12-30): 242
+  commands, 8 s, where the row stood at 243 commands and 9-10 s (motlin,
+  commonnickname). No look is wasted. Every worker does its own row
+  alone, from the first number to the answer cube. One look after two
+  steps tells it which kind of row it is in and shows it the row's first
+  number as well. After that it looks exactly once for every further
+  number, always from a square that lies on its way, and walks on as
+  soon as the number is added. The adding is done with questions, about
+  five ticks a number. A search has found a much shorter tree of
+  questions for it: one condition asks up to eight things at once and
+  still costs a single tick. The worker keeps the last digit of the sum
+  in one slot and the rest in another, so the first number needs no
+  adding at all. The room won that way went into the list of answers. A
+  sum up to 44 is written straight from the list; the slow way, a
+  calculation of 122 ticks, is hardly ever needed.
 
 ## Entries with their readings through every model update
 
