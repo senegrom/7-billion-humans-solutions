@@ -777,7 +777,9 @@ average, now 138 for 4.3 s; the 25 commands are a second choice now.
 Year 62 at 213 for 9.9 s on average, now 214 for 9.6 s. Year 60 at 205
 for 43 s and at 206 for 42 s, now 205 for 41 s. Year 26 at 127, now 143
 for 58 s practically always. Year 29 at 248 for 49 s, now 251 for 48 s.
-Year 42 at 170 for 65.4 s on average, now 191 for 65.0 s. Also on
+Year 42 at 170 for 65.4 s on average, now 191 for 65.0 s. Year 60 at 205
+for 41.7 s on average, now 206 for 41.5 s. Year 23 at 80 for 16.3 s, now
+110 for 16.1 s. Year 54 at 195 for 30 s, now 190 for 29 s. Also on
 2026-12-29 one word was changed in the 118 and the 134 commands of Year
 30 and in the 219 of Year 52. They emptied a memory slot by asking for
 the nearest of a thing that the room does not have. But a level's
