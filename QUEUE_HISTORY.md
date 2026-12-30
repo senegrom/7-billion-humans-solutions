@@ -1107,6 +1107,26 @@ showed and why they are faster or shorter.
   adding at all. The room won that way went into the list of answers. A
   sum up to 44 is written straight from the list; the slow way, a
   calculation of 122 ticks, is hardly ever needed.
+- **Year 26 - Budget Brigade 2, speed** (2026-12-30): 143 commands, 58
+  s, where the row stood at 139 commands and ~59 s (senegrom). In the
+  two rows the workers take instead of giving. Nobody may walk in this
+  room. Every cube goes from hand to hand, up a column and then left or
+  right along a row to its shredder. In the record everybody gives, and
+  every hop costs about 90 ticks. Here each worker of a row takes from
+  the neighbour nearer to the middle, and a take costs only 67 ticks if
+  it comes up while the neighbour is just catching his cube. An ask that
+  finds nothing costs 33, so they all ask again every 39 ticks, four
+  times to one beat of the printer, and stay in step with the cubes that
+  come. The one at the crossing gives away every great cube, and every
+  small one that follows another small one. Only the first small cube
+  after a great one is taken from him. That evens out his rounds, and
+  small delays in the rows no longer hold up the column. The two rows
+  keep a beat of their own: on the right the workers ask a tick or two
+  later than on the left. So both sides stay in step with the crossing
+  to the end, and hardly a round has a cube that waits for a whole turn.
+  Nobody knows at the start on which side of the room he stands. The
+  workers of the row ask to both sides in turn until their first cube
+  comes.
 
 ## Entries with their readings through every model update
 
