@@ -1170,6 +1170,23 @@ showed and why they are faster or shorter.
   same number, a colleague is taken for another, and the round takes 131
   s; it is won as well. Its fallback, the next entry, keeps the record's
   129 s with 26 commands.
+- **Year 66 - Decimal Counter, speed** (2026-12-30): 230 commands, 23 s,
+  where the row stood at 232 commands and 24 s (commonnickname, motlin).
+  The opening. Everybody steps down and takes the cube to its west in
+  one go. So the one spare cube is at the last digit from the start, and
+  999,989 is shown 33 ticks earlier than in the record. The room has
+  seven cubes, and up to 999,999 every number needs six of them on the
+  sensors, or five where it holds a 0. So the last digit has only two
+  cubes to change with, and three workers take turns with them: every
+  change is a swap, one worker steps off the sensor and the next steps
+  on with the new number. In the middle that gives a number every 72 or
+  73 ticks, as in the record, and no program with two cubes can be
+  faster there. At the end a second worker makes the last two presses:
+  the one that has just lifted the 9 of the hundreds. So 1,000,001 and
+  1,000,002 follow after 22 and 42 ticks. Six ticks are left before the
+  panel would show 24 s. At a few presses a cube is set down or lifted
+  on the very tick that still counts. The next entry has a tick to spare
+  at each of the first 21 presses and is its second choice.
 
 ## Entries with their readings through every model update
 
