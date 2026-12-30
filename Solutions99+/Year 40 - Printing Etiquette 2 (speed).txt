@@ -1,107 +1,182 @@
--- 7 Billion Humans (2145) --
+-- 7 Billion Humans (2235) --
 -- 40: Printing Etiquette 2 --
--- Size 93 Speed 36s --
+-- Size 174 Speed 28s --
 
-mem4 = nearest printer
-mem2 = nearest worker
-takefrom mem4
-step n
-if mem2 >= 0:
-	if ne == nothing or
-	 e == nothing:
+mem2 = nearest wall
+mem3 = nearest worker
+step s
+mem4 = nearest wall
+mem1 = nearest worker
+if mem2 == mem4:
+	step s
+	mem2 = nearest wall
+	if mem2 != mem4:
+		step se
+		step se
+		step ne
+		mem1 = set ne
+		mem3 = set 1
+		mem3 = set 1
+		mem3 = set 1
+		mem1 = nearest printer
+		step se
+		step ne
+		takefrom mem1
 		step e
-		if n == nothing:
-			step n
-			mem3 = set 1
-		endif
+		write 1
+		step nw
+		drop
+		takefrom mem1
+		step ne
+		write 2
+		step ne
+		drop
+		step s
+		takefrom mem1
+		mem3 = set 1
+		mem3 = set 1
+		mem3 = set 1
+		mem3 = set 1
+		mem3 = set 1
+		step e
+		step s
+		write 3
+		step s
+		drop
+		takefrom mem1
+		step ne
+		write 4
+		step se
+		step se
+		drop
+		takefrom mem1
 	else:
+		step nw
+		step nw
+		step se
+		mem1 = nearest printer
+		takefrom mem1
+		step e
 		step w
-		if s == nothing:
-			step s
-		endif
-		jump a
+		step sw
+		write 1
+		drop
+		takefrom mem1
+		step nw
+		write 2
+		drop
+		step e
+		step se
+		takefrom mem1
+		step e
+		step e
+		write 3
+		drop
+		takefrom mem1
+		step ne
+		write 4
+		drop
+		step e
+		takefrom mem1
+		step e
 	endif
-else:
-	step nw
-	if c == [blank]:
-	endif
-	if c == [blank]:
-	endif
-	write 1
-	mem2 = set myitem
-	drop
-	step s
-	step s
-	jump b
-endif
-mem2 = set myitem
-write 1
-drop
-takefrom mem4
-step mem2
-step e
-step e
-step e
-step e
-write 2
-drop
-takefrom mem4
-step mem2
-step e
-step e
-step e
-write 3
-drop
-takefrom mem4
-step mem2
-step e
-step e
-write 4
-drop
-if mem3 == 1:
-	step w
-	step sw
-	step w
-	takefrom mem4
 	write 5
-	drop
-	end
+	step s
+else:
+	if mem3 != mem1:
+		mem1 = nearest printer
+		takefrom mem1
+		step se
+		step ne
+		write 1
+		step ne
+		drop
+		takefrom mem1
+		step e
+		write 2
+		step ne
+		drop
+		takefrom mem1
+		step e
+		step se
+		write 3
+		step ne
+		drop
+		takefrom mem1
+		step e
+		step nw
+		write 4
+		step n
+		drop
+		takefrom mem1
+		step w
+		write 5
+	else:
+		mem1 = nearest printer
+		takefrom mem1
+		mem4 = nearest worker
+		if mem3 == mem4:
+			step e
+			step se
+			step se
+			write 1
+			drop
+			takefrom mem1
+			step e
+			step se
+			write 2
+			drop
+			takefrom mem1
+			step n
+			write 3
+			step n
+			step ne
+			drop
+			step s
+			step s
+			step s
+			takefrom mem1
+			step e
+			write 4
+			step s
+			step n
+			drop
+			takefrom mem1
+			mem1 = set mem2
+			step sw
+			write 5
+			step w
+		else:
+			step w
+			step ne
+			step nw
+			write 1
+			drop
+			takefrom mem1
+			step n
+			step ne
+			write 2
+			drop
+			step se
+			takefrom mem1
+			step e
+			step s
+			write 3
+			step se
+			drop
+			step se
+			takefrom mem1
+			step sw
+			write 4
+			step se
+			drop
+			step e
+			takefrom mem1
+			step e
+			step ne
+			write 5
+			step ne
+		endif
+	endif
 endif
-takefrom mem4
-step mem2
-step e
-write 5
-drop
-end
-a:
-mem2 = set myitem
-mem3 = set 5
-write 1
-drop
-b:
-takefrom mem4
-step mem2
-step w
-step w
-step w
-step w
-write 2
-drop
-takefrom mem4
-step mem2
-step w
-step w
-step w
-write 3
-drop
-takefrom mem4
-step mem2
-step w
-step w
-write 4
-drop
-takefrom mem4
-step mem2
-step w
-write 5
 drop

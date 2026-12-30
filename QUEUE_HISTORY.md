@@ -943,6 +943,20 @@ showed and why they are faster or shorter.
   commands, 65 s, where the row stood at 145 commands and 72-74 s
   (abfipes12). It is the same program, laid out anew and shortened by
   -46 commands; the run stays within the same second.
+- **Year 40 - Printing Etiquette 2, speed** (2026-12-30): 174 commands,
+  28 s, where the row stood at 93 commands and 36 s (yifeixuer). The
+  printer hardly ever waits. It needs 65 ticks for a sheet; in the
+  record the next worker steps onto the square in front only when the
+  one before has left it, which costs 21 more each time. Here a worker
+  who waits beside the printer is pushed across that square by a
+  colleague while another is still being served there, and it is served
+  as it passes. So the 25 sheets come 65 to 72 ticks apart. The Year 39
+  entry above and the 29-second program below work so too, but only from
+  the third sheet on. Here two workers go straight to the north and the
+  west of the square in front and push a third one across it while the
+  first sheet is still being printed. That saves the second for the 28.
+  Up to 1,812 ticks show 28 s. Its fallback, the next entry, shows 29 s
+  with 153 commands.
 
 ## Entries with their readings through every model update
 
