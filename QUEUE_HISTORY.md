@@ -1360,6 +1360,10 @@ showed and why they are faster or shorter.
   where the row stood at 56 commands and 5 s (n05ucc4u, commonnickname,
   motlin). A blind search over small changes found it, from the row's
   program.
+- **Year 41 - Image Decrypter, speed** (2026-12-30): 42 commands, 6 s,
+  where the row stood at 44 commands and 6 s (commonnickname, abfipes12,
+  motlin). It is the same program, laid out anew and shortened by 2
+  commands; the run stays within the same second.
 
 ## Entries with their readings through every model update
 

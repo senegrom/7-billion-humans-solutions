@@ -1841,3 +1841,5 @@ paste files are deleted and stand in this repository's history.
   for the row that is now held by 84 commands at 17-18 s.
 - Year 38, speed tie-break at size 125 (2026-12-30): the second choice
   for the row that is now held by 180 commands at 9-10 s.
+- Year 41, speed tie-break fallback at size 43 (2026-12-30): the second
+  choice for the row that is now held by 42 commands at 6 s.
