@@ -13,8 +13,8 @@ are for the table of programs that win 50 to 99 percent of their rounds.
 | 1 | Year 63 - Defrag Disordered | [9 commands](<SolutionsToTry/Year 63 - Defrag Disordered - size 9.txt>) | **9 commands** | 10 commands, 110 s | takes 149 s, longer than the row, but with a command less; 📋 can only be pasted in |
 | 2 | Year 36 - Seek and Destroy 2 | [33 s](<SolutionsToTry/Year 36 - Seek and Destroy 2 - speed 33 at size 209.txt>) | **33 s**, 209 commands | 46-47 s, 214 commands | the panel shows 33 s, now and then 34, the record 46 or 47; a long paste, 248 of 255 lines; 📋 can only be pasted in |
 | 3 | Year 54 - Terrain Leveler | [30 s](<SolutionsToTry/Year 54 - Terrain Leveler - speed 30 at size 195.txt>) | **30 s**, 195 commands | 39 s, 232 commands | **depends on the exact timing** and may fail for that reason alone, see its entry; the panel shows 30 s in two cases of three, else 31; 📋 can only be pasted in |
-| 4 | Year 40 - Printing Etiquette 2 | [28 s](<SolutionsToTry/Year 40 - Printing Etiquette 2 - speed 28 at size 174.txt>) | **28 s**, 174 commands | 36 s, 93 commands | leans on exact timing, less than the record does |
-| 5 | Year 42 - Important Email Organization | [65 s](<SolutionsToTry/Year 42 - Important Email Organization - speed 65 at size 170.txt>) | **65 s**, 170 commands | 72-74 s, 145 commands | it loses about one round in 140; the panel shows 65 or 66 s, never as much as the record; a long paste, 221 of 255 lines; 📋 can only be pasted in |
+| 4 | Year 42 - Important Email Organization | [64-65 s](<SolutionsToTry/Year 42 - Important Email Organization - speed 64 at size 191.txt>) | **64-65 s**, 191 commands | 72-74 s, 145 commands | on average 65.0 s against the record's 73.1 s; it loses about one round in 110; a paste of 255 lines, the most the game takes; 📋 can only be pasted in |
+| 5 | Year 40 - Printing Etiquette 2 | [28 s](<SolutionsToTry/Year 40 - Printing Etiquette 2 - speed 28 at size 174.txt>) | **28 s**, 174 commands | 36 s, 93 commands | leans on exact timing, less than the record does |
 | 6 | Year 39 - Printing Etiquette 1 | [27 s](<SolutionsToTry/Year 39 - Printing Etiquette 1 - speed 27 at size 143.txt>) | **27 s**, 143 commands | 35 s, 115 commands | leans on exact timing, as the record does |
 | 7 | Year 52 - The Mode Code | [22 s](<SolutionsToTry/Year 52 - The Mode Code - speed 22 at size 219.txt>) | **22 s**, 219 commands | 29 s, 222 commands | it loses about one round in 200, the record one in 330; a long paste, 254 of 255 lines |
 | 8 | Year 60 - Understaffed Sorting | [41 s](<SolutionsToTry/Year 60 - Understaffed Sorting - speed 41 at size 205.txt>) | **41 s**, 205 commands | 46 s, 201 commands | on average 41.7 s against the record's 46.9 s; the panel shows mostly 40 to 43 s, the record 45 to 48; it loses about one round in 430; a long paste, 252 of 255 lines |
@@ -48,13 +48,13 @@ time, Year 60 mostly 40 to 43 s.
 
 Checked on the very files linked here, Years 38 and 53 on 2026-12-24,
 Years 54, 61, 63, 66 and 67 on 2026-12-27, Years 21, 25, 39 and 40 on
-2026-12-28, Years 22, 30, 36, 37, 42, 52 and 62 on 2026-12-29, Years 23,
-26, 29 and 60 on 2026-12-30 and the others on 2026-12-22: the game's own
+2026-12-28, Years 22, 30, 36, 37, 52 and 62 on 2026-12-29, Years 23, 26,
+29, 42 and 60 on 2026-12-30 and the others on 2026-12-22: the game's own
 paste check takes each one in its level. None uses a command that its
 level lacks, and none is over the 255 lines a paste may hold. Each wins
 every plain run in the model, Year 38 all but one in 100, Year 54 all
 but one in 1,500 and its second choice all but one in 200, Year 52 all
-but one in 200, Year 42 all but one in 140, Year 23 all but one in
+but one in 200, Year 42 all but one in 110, Year 23 all but one in
 2,500, Year 62 all but one in 250, Year 60 all but one in 430, Year 22
 all but one in 110 and its second choice all but one in 140, and on the
 game's own code it completes on the model's tick.
@@ -372,6 +372,72 @@ programs are pasted, not typed: they jump a good deal.
   2,373, 2,373 and 2,370 ticks, the model's very ticks.
 - Result: _not yet tested in the game_.
 
+### [ ] Year 42 - Important Email Organization - speed 64 at size 191 📋
+
+- **Paste-ready program:** [SolutionsToTry/Year 42 - Important Email Organization - speed 64 at size 191.txt](<SolutionsToTry/Year 42 - Important Email Organization - speed 64 at size 191.txt>)
+- Goal: a speed record, **64 or 65 s** where the row shows 72-74
+  (abfipes12's program of 145 commands). It replaces the 170 commands
+  that stood here before: half a second quicker on average.
+- What is new against the record: the way down. Five workers carry sixty
+  cubes to ten shredders, one for each tens digit. In the record a
+  worker walks down to one of two shredders it remembers, or straight
+  down, and then sideways along the row of the shredders, often behind
+  colleagues who are just giving. Here a worker knows the column it is
+  in, because it went straight up from the shredder it fed last. So
+  right after the lift it knows how many columns away the cube's own
+  shredder is, takes that many slanted steps at once and goes straight
+  down the rest of the way.
+- It finds the number of slanted steps in about five ticks: one
+  condition can hold up to eight comparisons and still costs a single
+  tick. It has a set of such questions of its own for each kind of lift:
+  in the column it went up, right above the labels, off its way, and for
+  the very first cube. It also sees for nothing whether these steps were
+  made, because a step that is refused leaves the nearest shredder the
+  same. Only when one was refused does it read the label below and
+  correct its way.
+- The second new thing is the lift. A worker does not step under every
+  cube. When two things are equally far away, `nearest` names the one to
+  the north. So on the first square of its way up a worker sees for
+  nothing whether the lowest cube of its column is still there, and
+  lifts it from the square below. Further up it reaches with one
+  `pickup` for four or five squares around it, so that a cube of its own
+  column or a neighbour's comes along. Both spare it steps up and down
+  again. For the first such reach it stands a row lower still and asks
+  first whether the nearest colleague carries a cube, which costs a
+  single tick: one with empty hands might reach for the same cube.
+- Against the 170 commands of before the questions about the slanted
+  steps are finer. For each of them the best possible set of comparisons
+  has been worked out exactly, not by trial, and the lines were given to
+  the questions that save the most.
+- A round is lost when two neighbours reach for the same cube in the
+  very same tick: one of them then waits for good.
+- Its fallback, the next entry, keeps the record's 72-74 s with 103
+  commands.
+- The runs vary. Over 3,000 rounds of the model (2026-12-30) it wins
+  2,973 of 3,000 = 99.1%, at a mean of 64.97 s; the row's program wins
+  all 3,000, at 73.09 s. With the workers' turns shuffled it wins 296 of
+  300 and the row's all 300.
+- The panel shows the mean of the won rounds among its 25: by the model
+  this program shows mostly 64 to 65 s, and the row's program 73 s in
+  every second case, else 72.
+- On the game's own code, on five deals of the room, it completes after
+  4,041, 3,966, 4,054, 3,802 and 3,989 ticks, the model's very ticks.
+- It can only be pasted in, because `pickup nw,n,ne` names several
+  directions, which the editor only allows on step and foreachdir.
+- Result: _not yet tested in the game_.
+
+### [ ] Year 42 - Important Email Organization - speed tie-break at size 103
+
+- **Paste-ready program:** [SolutionsToTry/Year 42 - Important Email Organization - speed tie-break at size 103.txt](<SolutionsToTry/Year 42 - Important Email Organization - speed tie-break at size 103.txt>)
+- Goal: keep the shown 72-74 s and cut the size from 145 to **103**
+  (abfipes12's program, shortened).
+- The runs vary.  Over 5000 worlds of the model (2026-12-22) it wins
+  5,000 plain and 5,000 shuffled at a mean of 73.13 and 73.12 s; the
+  record 5,000 and 5,000 at 73.11 and 73.08 s.
+- On the game's own code, on one deal of the room, it completes after
+  4,372 ticks.
+- Result: _not yet tested in the game_.
+
 ### [ ] Year 40 - Printing Etiquette 2 - speed 28 at size 174
 
 - **Paste-ready program:** [SolutionsToTry/Year 40 - Printing Etiquette 2 - speed 28 at size 174.txt](<SolutionsToTry/Year 40 - Printing Etiquette 2 - speed 28 at size 174.txt>)
@@ -436,68 +502,6 @@ programs are pasted, not typed: they jump a good deal.
   shuffled ones, about as the record does (223 of 1,000). Both lean on
   exact timing, which the game's fixed order gives them.
 - On the game's own code it completes after 2,308 ticks.
-- Result: _not yet tested in the game_.
-
-### [ ] Year 42 - Important Email Organization - speed 65 at size 170 📋
-
-- **Paste-ready program:** [SolutionsToTry/Year 42 - Important Email Organization - speed 65 at size 170.txt](<SolutionsToTry/Year 42 - Important Email Organization - speed 65 at size 170.txt>)
-- Goal: a speed record, **65 s** where the row shows 72-74 (abfipes12's
-  program of 145 commands). It replaces the 212 commands for 65 s that
-  stood here before: a little quicker, and 42 commands shorter.
-- What is new against the record: the way down. Five workers carry sixty
-  cubes to ten shredders, one for each tens digit. In the record a
-  worker walks down to one of two shredders it remembers, or straight
-  down, and then sideways along the row of the shredders, often behind
-  colleagues who are just giving. Here a worker knows the column it is
-  in, because it went straight up from the shredder it fed last. So
-  right after the lift it knows how many columns away the cube's own
-  shredder is, takes that many slanted steps at once and goes straight
-  down the rest of the way.
-- It finds the number of slanted steps in about five ticks: one
-  condition can hold up to eight comparisons and still costs a single
-  tick. It has a set of such questions of its own for each kind of lift:
-  in the column it went up, right above the labels, off its way, and for
-  the very first cube. It also sees for nothing whether these steps were
-  made, because a step that is refused leaves the nearest shredder the
-  same. Only when one was refused does it read the label below and
-  correct its way.
-- The second new thing is the lift. A worker does not step under every
-  cube. When two things are equally far away, `nearest` names the one to
-  the north. So on the first square of its way up a worker sees for
-  nothing whether the lowest cube of its column is still there, and
-  lifts it from the square below. Further up it reaches with one
-  `pickup` for four or five squares around it, so that a cube of its own
-  column or a neighbour's comes along. Both spare it steps up and down
-  again. For the first such reach it stands a row lower still and asks
-  first whether the nearest colleague carries a cube, which costs a
-  single tick: one with empty hands might reach for the same cube.
-- A round is lost when two neighbours reach for the same cube in the
-  very same tick: one of them then waits for good.
-- Its fallback, the next entry, keeps the record's 72-74 s with 103
-  commands.
-- The runs vary. Over 3,000 rounds of the model (2026-12-29) it wins
-  2,977 of 3,000 = 99.2%, at a mean of 65.44 s; the row's program wins
-  all 3,000, at 73.09 s. With the workers' turns shuffled it wins 298 of
-  300 and the row's all 300.
-- The panel shows the mean of the won rounds among its 25: by the model
-  this program shows 65 s in two cases of three, else 64 or 66, and the
-  row's program 73 s in every second case, else 72.
-- On the game's own code, on five deals of the room, it completes after
-  3,962, 4,052, 3,923, 3,882 and 3,808 ticks, the model's very ticks.
-- It can only be pasted in, because `pickup nw,n,ne` names several
-  directions, which the editor only allows on step and foreachdir.
-- Result: _not yet tested in the game_.
-
-### [ ] Year 42 - Important Email Organization - speed tie-break at size 103
-
-- **Paste-ready program:** [SolutionsToTry/Year 42 - Important Email Organization - speed tie-break at size 103.txt](<SolutionsToTry/Year 42 - Important Email Organization - speed tie-break at size 103.txt>)
-- Goal: keep the shown 72-74 s and cut the size from 145 to **103**
-  (abfipes12's program, shortened).
-- The runs vary.  Over 5000 worlds of the model (2026-12-22) it wins
-  5,000 plain and 5,000 shuffled at a mean of 73.13 and 73.12 s; the
-  record 5,000 and 5,000 at 73.11 and 73.08 s.
-- On the game's own code, on one deal of the room, it completes after
-  4,372 ticks.
 - Result: _not yet tested in the game_.
 
 ### [ ] Year 39 - Printing Etiquette 1 - speed 27 at size 143
