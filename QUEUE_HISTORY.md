@@ -1411,6 +1411,10 @@ showed and why they are faster or shorter.
   goes on is asked only twice: at the start by a look to the south-west,
   and later by a lift to the south-east. If that lift finds nothing, the
   hands stay empty, and that is the answer.
+- **Year 31 - Checkerboard Organization, speed** (2026-12-30): 174
+  commands, 31 s, where the row stood at 183 commands and 31 s (motlin).
+  It is the same program, laid out anew and shortened by 9 commands; the
+  run stays within the same second.
 
 ## Entries with their readings through every model update
 
