@@ -1352,6 +1352,10 @@ showed and why they are faster or shorter.
   each. Here one `drop` serves two of the three places, and one side
   step serves both kinds of worker that need it. A blind search over
   small changes found it.
+- **Year 55 - Data Flowers, speed** (2026-12-30): 222 commands, 5 s,
+  where the row stood at 234 commands and 5 s (commonnickname). It is
+  the same program, laid out anew and shortened by 12 commands; the run
+  stays within the same second.
 
 ## Entries with their readings through every model update
 
