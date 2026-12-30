@@ -1837,3 +1837,5 @@ paste files are deleted and stand in this repository's history.
   row that is now held by 230 commands at 23 s.
 - Year 30, speed 62 at size 134 (2026-12-30): the second choice for the
   row that is now held by 118 commands at 62 s.
+- Year 21, speed tie-break at size 32 (2026-12-30): the second choice
+  for the row that is now held by 84 commands at 17-18 s.

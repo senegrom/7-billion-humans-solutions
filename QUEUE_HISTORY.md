@@ -1221,6 +1221,21 @@ showed and why they are faster or shorter.
   without a step a worker's program ends. That helps the others: a
   worker who has ended changes places with everybody who steps towards
   him, at once and without a look of his own.
+- **Year 21 - Big Data, speed** (2026-12-30): 84 commands, 17-18 s,
+  where the row stood at 41 commands and 16-22 s (commonnickname,
+  abfipes12). A worker with a good sheet does not always stop. Four
+  workers share a printer, and in the record the last of them without a
+  good sheet draws alone and needs more than 200 ticks for every new
+  one. Here the first good sheet of a group goes down on the square
+  north of the printer's front, and the one who found it goes on
+  drawing. So to the end two draw by turns, and a sheet comes every 122
+  ticks. Nobody counts, the floor does. Whoever finds a good sheet later
+  walks north across that square and ends a little further on, and a
+  worker whose program has ended is pushed on by the next one. So a
+  worker standing on the stored sheet means three good ones, and a good
+  sheet at the printer as well means that the group is complete. Then
+  the last one takes the stored sheet from under the other's feet. Its
+  fallback, the next entry, keeps the record's time with 32 commands.
 
 ## Entries with their readings through every model update
 
