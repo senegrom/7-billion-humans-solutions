@@ -1404,6 +1404,13 @@ showed and why they are faster or shorter.
   that finds no hands, with the next print and a step. So the next word
   it hears is the one of the worker before it, and nobody needs to know
   who speaks.
+- **Year 32 - Creative Writhing, speed** (2026-12-30): 33 commands, 30
+  s, where the row stood at 128 commands and 30 s (n05ucc4u). One line
+  of commands for all four workers. A blind search over small changes
+  found it, from the program that stood here before. Which way a worker
+  goes on is asked only twice: at the start by a look to the south-west,
+  and later by a lift to the south-east. If that lift finds nothing, the
+  hands stay empty, and that is the answer.
 
 ## Entries with their readings through every model update
 
