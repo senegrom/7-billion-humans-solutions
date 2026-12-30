@@ -1397,6 +1397,13 @@ showed and why they are faster or shorter.
   20 s, where the row stood at 225 commands and 20 s (motlin). Workers
   whose ways go on alike share the commands. A blind search over small
   changes found the places, and a few pauses that nobody needs.
+- **Year 50 - Cubical Communication, speed** (2026-12-30): 14 commands,
+  26 s, where the row stood at 31 commands and 26 s (n05ucc4u). One word
+  and one `listenfor` for all four workers. After its own cube each is
+  busy until the two next ones have spoken, with its word, with a give
+  that finds no hands, with the next print and a step. So the next word
+  it hears is the one of the worker before it, and nobody needs to know
+  who speaks.
 
 ## Entries with their readings through every model update
 
