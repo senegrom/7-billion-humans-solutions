@@ -1269,6 +1269,14 @@ showed and why they are faster or shorter.
   of those in the condition. So the condition is a timetable for all
   four. A search over such timetables found one with far less waiting
   between two shredders.
+- **Year 14 - Intro to Shredding, size** (2026-12-30): 4 commands, 3 s,
+  where the row stood at 4 commands and 4 s (hingston). Six workers
+  stand before five cubes, and the one without a cube used to hold up
+  the room: it reached into the empty, then tried to give nothing, 222
+  ticks in all. Here everybody first walks both steps and then reaches
+  for a cube to the north or the south. Five find theirs behind them.
+  The one that has none finds the shredder before it and is drawn in,
+  which takes 150. The level does not ask that all survive.
 
 ## Entries with their readings through every model update
 
