@@ -892,6 +892,32 @@ showed and why they are faster or shorter.
   the west and north and then to the east. The second `pickup` costs one
   of the two commands that the lost loop saves. It costs time too,
   because most of these reaches find nothing.
+- **Year 36 - Seek and Destroy 2, speed** (2026-12-30): 209 commands, 33
+  s, where the row stood at 214 commands and 46-47 s (commonnickname,
+  motlin). Everybody goes up its column only once, in the longest
+  columns too. Every shredder must get the smallest cube of its own
+  column first and after that never a smaller one than before, so a
+  worker has to know its cubes before it brings the first. Here a worker
+  reads them on its way up: `nearest` names the cube it is standing on,
+  and that costs no time. It keeps up to four of them sorted in its
+  memory, lifts the uppermost cube from the square below it and walks
+  back down with it in one go. Next to the shredder it feeds that cube
+  if it is the smallest of all, else it puts it down there for later.
+  The two longest columns hold seven cubes, three more than fit into the
+  memory. Four workers with shorter columns each take one of their
+  uppermost cubes right at the start, reaching over from the
+  neighbouring column, and put it down in the last squares before the
+  shredder. The owner passes these squares on every trip, so it reads
+  what lies there on the way and takes each cube when its turn has come.
+  Before, it went up a second time to look for the rest. One memory slot
+  can hold several cubes at once. It shows the number of the first one,
+  and a cube that has been shredded falls out of it, so the slot works
+  like a queue. The second helper lays its cube down on the side that
+  brings the pair into the right order, and then one look is enough for
+  both. When the owner comes down with the cube from the top, it settles
+  at once where that one belongs among them, so no later trip has to
+  look again. Nobody asks any more in which column it stands: the cubes
+  on the first three squares tell it for nothing.
 
 ## Entries with their readings through every model update
 
