@@ -994,6 +994,31 @@ showed and why they are faster or shorter.
   nothing. Now and then a round is lost, because a neighbour from
   another pair shows the same number at the wrong moment and is taken
   for the partner, or because a number occurs more than 13 times.
+- **Year 60 - Understaffed Sorting, speed** (2026-12-30): 206 commands,
+  41-42 s, where the row stood at 201 commands and ~46 s (senegrom). A
+  third round of long carries before the sorting begins. Six workers put
+  twenty cubes in order. They walk along the row and set every three
+  neighbours right, and that is slow for a small cube that lies far in
+  the east: it comes only two squares west whenever a worker passes it.
+  So the program first lets the workers trade in pairs. The western one
+  of a pair carries the greatest of its three cubes east, the eastern
+  one the smallest of its three west, and each sets its cube down in the
+  hole that the other has left. The record does this twice, over eleven
+  squares and then over three to six. Here it happens three times, twice
+  over some ten squares and once over six. The third round takes about
+  four seconds and saves nearly seven in the sorting. It also leaves the
+  workers evenly spread along the row, and that is where the sorting
+  begins best. The lines for it come from a loop: all three rounds are
+  one piece of program inside a `foreachdir` with three directions. The
+  loop counts the rounds by itself, and the square it shows tells a
+  worker which round has begun. Against the 42 s that stood here at
+  first the sorting is shorter: the five ways to set three cubes right
+  share more of their lines. The lines won go into the trades, where
+  three of the workers now choose their cube among four squares instead
+  of three. And nobody takes a cube any more on which a colleague still
+  stands; that had cost most of the lost rounds. The newest gain comes
+  from the way of the traders: who carries his cube west walks in the
+  row above and meets nobody.
 
 ## Entries with their readings through every model update
 
