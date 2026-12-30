@@ -1393,6 +1393,10 @@ showed and why they are faster or shorter.
   where the row stood at 153 commands and 16 s (commonnickname, motlin).
   It is the same program, laid out anew and shortened by 17 commands;
   the run stays within the same second.
+- **Year 43 - Multiplication Table, speed** (2026-12-30): 209 commands,
+  20 s, where the row stood at 225 commands and 20 s (motlin). Workers
+  whose ways go on alike share the commands. A blind search over small
+  changes found the places, and a few pauses that nobody needs.
 
 ## Entries with their readings through every model update
 
