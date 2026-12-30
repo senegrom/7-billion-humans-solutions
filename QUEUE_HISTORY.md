@@ -957,6 +957,24 @@ showed and why they are faster or shorter.
   first sheet is still being printed. That saves the second for the 28.
   Up to 1,812 ticks show 28 s. Its fallback, the next entry, shows 29 s
   with 153 commands.
+- **Year 39 - Printing Etiquette 1, speed** (2026-12-30): 143 commands,
+  27 s, where the row stood at 115 commands and 35 s (commonnickname,
+  motlin). The way the workers change at the printer. In the record a
+  sheet leaves it every 86 ticks, 65 for the printing and 21 for the
+  next worker's step onto the square in front. Here the next worker
+  already stands on that square while the one before is still being
+  served, so a sheet leaves every 65 or 66 ticks. How two workers share
+  that square: a worker with its sheet steps off the front onto the
+  square where another waits. The two trade places, and the newcomer,
+  whose place on the far side is already given away, slides across the
+  front and is served as it passes. From the third sheet on the workers
+  come in by turns from the east and from the north, and each leaves the
+  way it came. The published Year 31 speed record changes its workers so
+  too; the two Printing Etiquettes and Year 30 did not. Up to 1,749
+  ticks show 27 s. A blind search over small changes took sixty commands
+  out of the first version, mostly waits and pieces of the way that two
+  workers can share. Its fallback, the next entry, keeps the record's 35
+  s with 102 commands.
 
 ## Entries with their readings through every model update
 
