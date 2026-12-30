@@ -1187,6 +1187,20 @@ showed and why they are faster or shorter.
   panel would show 24 s. At a few presses a cube is set down or lifted
   on the very tick that still counts. The next entry has a tick to spare
   at each of the first 21 presses and is its second choice.
+- **Year 30 - Fill the Floor, speed** (2026-12-30): 118 commands, 62 s,
+  where the row stood at 193 commands and 63 s (senegrom). The double
+  entry at the printer begins one sheet earlier. In the row two workers
+  share the printer's front from the fourth sheet on, and the third
+  still takes 88 ticks. Here the crossing takes place while the second
+  sheet is being served, so every sheet from the third to the last comes
+  65 or 66 ticks after the one before. The last sheets are handed out
+  anew: the worker with the very last one sets it down right on the
+  front, the moment it has it. The three workers of the west share one
+  loop and the four of the east another. They tell their parts from what
+  they remember, the nearest wall or the nearest cube before and after a
+  step, which costs nothing. There is no further second in this room:
+  the second sheet cannot be had before tick 164, and 57 more at 65
+  ticks each end at 3,896 at best, where 61 s needs 3,874.
 
 ## Entries with their readings through every model update
 

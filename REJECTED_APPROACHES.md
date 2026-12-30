@@ -1835,3 +1835,5 @@ paste files are deleted and stand in this repository's history.
   for the row that is now held by 180 commands at 128 s.
 - Year 66, speed 23 at size 243 (2026-12-30): the second choice for the
   row that is now held by 230 commands at 23 s.
+- Year 30, speed 62 at size 134 (2026-12-30): the second choice for the
+  row that is now held by 118 commands at 62 s.
