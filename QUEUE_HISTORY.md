@@ -1383,6 +1383,12 @@ showed and why they are faster or shorter.
   `drop` and steps for every worker. Where two of these lists go on
   alike, the second now jumps into the first. A blind search over small
   changes found the places.
+- **Year 10 - Emergency Escapades, speed** (2026-12-30): 32 commands, 12
+  s, where the row stood at 33 commands and 12 s (martinez8859,
+  landfillbaby, abfipes12). The workers who have to go round step north
+  once and not twice, because they ask what lies to the north-west of
+  them and no longer what lies to the south. A blind search over small
+  changes found it.
 
 ## Entries with their readings through every model update
 
