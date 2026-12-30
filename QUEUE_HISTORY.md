@@ -1142,6 +1142,19 @@ showed and why they are faster or shorter.
   to write, because one cube may stay 0. The numbers wait in memory four
   at a time, and one short loop does the writing for all ten. The last
   number written tells a worker which four come next.
+- **Year 61 - Lazy Pathways, speed** (2026-12-30): 222 commands, 14 s,
+  where the row stood at 231 commands and 15 s (commonnickname, motlin).
+  Who corrects which square. Sixteen workers have 81 numbers to correct,
+  and each number costs 123 ticks plus the way to it, so everything
+  hangs on the one who is ready last. A search over the ways of all
+  sixteen, which also reckons how they get past each other, found a plan
+  in which nobody needs more than 936 ticks; in the record the last one
+  needs 994. Six of them go west along a row each, three go north side
+  by side at the western edge, and the others take a column or what is
+  left near their way. Those who do the same moves share the same lines,
+  or the plan would never fit into 255. Up to 937 ticks show 14 s, so
+  one tick is left. The fallback, the next entry, keeps the record's 15
+  s with 225 commands.
 
 ## Entries with their readings through every model update
 
