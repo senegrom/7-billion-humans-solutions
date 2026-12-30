@@ -1295,6 +1295,12 @@ showed and why they are faster or shorter.
   column, and the last ones wait long for their neighbours. Here they
   step north-west, south or east, so somebody comes by much sooner
   wherever something is left to do.
+- **Year 33 - Data Backup Day, size** (2026-12-30): 7 commands, 13 s,
+  where the row stood at 7 commands and 14-16 s ($uppenbaer, main-gi).
+  `set c,e` in place of `set c`. A worker goes back and forth between
+  its two cubes until it happens to hold the greater one and knows the
+  lesser one's number. With one look at its own square and the one
+  beside it, it knows that number a visit earlier.
 
 ## Entries with their readings through every model update
 

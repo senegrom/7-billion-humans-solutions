@@ -1,10 +1,11 @@
--- 7 Billion Humans (2145) --
+-- 7 Billion Humans (2235) --
 -- 33: Data Backup Day --
+-- Size 7 Speed 13s --
 
 a:
 mem2 = nearest datacube
 drop
-mem1 = set c
+mem1 = set c,e
 pickup mem2
 if myitem > mem1:
 	write mem1
