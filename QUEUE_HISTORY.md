@@ -1076,6 +1076,22 @@ showed and why they are faster or shorter.
   his feet what has happened, and takes that place. In between he puts
   the two cubes beside him in the right order while the four work in the
   upper rows, so that one of their stops often has nothing left to do.
+- **Year 22 - Number Royale, speed** (2026-12-30): 138 commands, 4 s,
+  where the row stood at 20 commands and 5-6 s (abfipes12,
+  martinez8859). The numbers become waiting times. All ten stand side by
+  side. Whoever has less than 55 or a greater neighbour to the east is
+  out and only pushes to the west. The others wait one tick longer for
+  every step of their number and then push to the west as well. In a
+  full row nobody can move as long as somebody further west still stands
+  and waits, however far away he is. So a worker who sees his neighbour
+  move in the very same tick as himself knows that somebody with a
+  greater number stood in the way: he goes into the hole. The same
+  question to the other side, asked a row further down, settles the
+  rest. Those who are out make room for it early: each sees from the
+  colleague to the east whether that one is beaten too, and leaves for
+  the hole alone instead of waiting to be let through. In the record
+  everybody walks to the wall, and only then do they compare. Its second
+  choice, the next entry, does not lean on exact timing.
 
 ## Entries with their readings through every model update
 
