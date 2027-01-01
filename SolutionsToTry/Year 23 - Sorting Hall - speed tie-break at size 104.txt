@@ -1,0 +1,227 @@
+-- 7 Billion Humans (2235) --
+-- 23: Sorting Hall --
+-- Size 104 Speed 15-16s --
+
+pickup s
+if myitem < 50:
+	step w
+	if myitem < w:
+		a:
+		d:
+		j:
+		k:
+		o:
+		r:
+		v:
+		x:
+		ba:
+		step w
+		i:
+		if myitem < w:
+			jump a
+		endif
+		if e == nothing or
+		 myitem > e:
+			b:
+			f:
+			g:
+			h:
+			l:
+			m:
+			p:
+			q:
+			t:
+			u:
+			y:
+			z:
+			step e
+			if e == nothing or
+			 myitem > e:
+				jump b
+			endif
+			if myitem < w:
+				jump d
+			endif
+			if e == nothing or
+			 myitem > e:
+				jump f
+			endif
+			if e == nothing or
+			 myitem > e:
+				jump g
+			endif
+			bb:
+			if e == nothing or
+			 myitem > e:
+				jump h
+			endif
+			jump i
+		endif
+		if myitem < w:
+			jump j
+		endif
+		if myitem < w:
+			jump k
+		endif
+		if e == nothing or
+		 myitem > e:
+			jump l
+		endif
+		if e == nothing or
+		 myitem > e:
+			jump m
+		endif
+		if myitem < w:
+			jump o
+		endif
+		if e == nothing or
+		 myitem > e:
+			jump p
+		endif
+		if e == nothing or
+		 myitem > e:
+			jump q
+		endif
+		if myitem < w:
+			step w
+			jump r
+		endif
+		if e == nothing or
+		 myitem > e:
+			jump t
+		endif
+		end
+	endif
+	if e == nothing or
+	 myitem > e:
+		jump u
+	endif
+	if myitem < w:
+		jump v
+	endif
+	if myitem < w:
+		jump x
+	endif
+	if e == nothing or
+	 myitem > e:
+		jump y
+	endif
+	if e == nothing or
+	 myitem > e:
+		jump z
+	endif
+	if myitem < w:
+		jump ba
+	endif
+	jump bb
+endif
+step e
+if myitem > e:
+	be:
+	bi:
+	bj:
+	bm:
+	bo:
+	bq:
+	br:
+	bu:
+	by:
+	step e
+	jump bc
+endif
+if w == nothing or
+ myitem < w:
+	bd:
+	bf:
+	bg:
+	bk:
+	bl:
+	bn:
+	bp:
+	bs:
+	bt:
+	bw:
+	bx:
+	bz:
+	step w
+	if w == nothing or
+	 myitem < w:
+		jump bd
+	endif
+	if myitem > e:
+		jump be
+	endif
+	if w == nothing or
+	 myitem < w:
+		jump bf
+	endif
+	if w == nothing or
+	 myitem < w:
+		jump bg
+	endif
+	jump bh
+endif
+if myitem > e:
+	jump bi
+endif
+if myitem > e:
+	jump bj
+endif
+if w == nothing or
+ myitem < w:
+	jump bk
+endif
+if w == nothing or
+ myitem < w:
+	jump bl
+endif
+if myitem > e:
+	jump bm
+endif
+bh:
+if w == nothing or
+ myitem < w:
+	jump bn
+endif
+bc:
+if myitem > e:
+	jump bo
+endif
+if w == nothing or
+ myitem < w:
+	jump bp
+endif
+if myitem > e:
+	jump bq
+endif
+if myitem > e:
+	jump br
+endif
+if w == nothing or
+ myitem < w:
+	jump bs
+endif
+if w == nothing or
+ myitem < w:
+	jump bt
+endif
+if myitem > e:
+	jump bu
+endif
+if w == nothing or
+ myitem < w:
+	jump bw
+endif
+if w == nothing or
+ myitem < w:
+	jump bx
+endif
+if myitem > e:
+	step e
+	jump by
+endif
+if w == nothing or
+ myitem < w:
+	jump bz
+endif
+end

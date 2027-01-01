@@ -1,0 +1,177 @@
+-- 7 Billion Humans (2235) --
+-- 21: Big Data --
+-- Size 143 Speed 13-14s --
+
+step s
+takefrom s
+if myitem == datacube:
+	step n
+	if myitem < 50:
+		step n
+		drop
+		step se
+		step s
+		takefrom sw
+		step se
+		if myitem < 50:
+			drop
+			step n
+			takefrom sw
+			if myitem < 50:
+				drop
+				takefrom s
+				step w
+				if myitem < 50:
+					drop
+					takefrom se
+					jump a
+				endif
+				step se
+				end
+			endif
+			jump b
+		endif
+		step n
+		step nw
+		step n
+		step n
+		jump d
+	endif
+	step w
+	step n
+	step n
+	step n
+	step n
+	takefrom n
+	step s
+	d:
+	step n
+	takefrom n
+	takefrom n
+	takefrom n
+	takefrom n
+	takefrom n
+	drop
+	end
+endif
+step sw
+takefrom s,se
+if myitem == datacube:
+	step w
+	if myitem < 50:
+		giveto s
+		takefrom se
+		step ne
+		if myitem < 50:
+			drop
+			step s
+			takefrom sw
+			if myitem < 50:
+				drop
+				takefrom s
+				step e
+				if myitem < 50:
+					g:
+					drop
+					takefrom sw
+					jump f
+				endif
+				b:
+				step ne
+				step n
+				step n
+				step n
+				step n
+				end
+			endif
+			i:
+			step n
+			step n
+			end
+		endif
+	endif
+	k:
+	step nw
+	step n
+	step n
+	step n
+	step n
+	end
+endif
+step s
+if se == printer:
+	takefrom se
+	step n
+	if myitem < 50:
+		drop
+		step sw
+		takefrom se
+		step w
+		if myitem < 50:
+			drop
+			takefrom se
+			if myitem < 50:
+				drop
+				takefrom s
+				step e
+				if myitem < 50:
+					jump g
+				endif
+				step n
+				step ne
+				step n
+				step n
+				step n
+				end
+			endif
+			jump h
+		endif
+		j:
+		l:
+		step n
+		step nw
+		step n
+		step n
+		step n
+		end
+	endif
+	h:
+	step e
+	step n
+	step n
+	step n
+	step n
+	end
+endif
+step e
+step se
+takefrom sw
+step nw
+if myitem < 50:
+	drop
+	step s
+	takefrom se
+	step e
+	if myitem < 50:
+		drop
+		takefrom sw
+		if myitem < 50:
+			drop
+			takefrom s
+			if myitem < 50:
+				giveto sw
+				step e
+				takefrom s
+				a:
+				f:
+				if myitem < 50:
+					end
+				endif
+			endif
+			jump i
+		endif
+		jump j
+	endif
+	jump k
+endif
+jump l

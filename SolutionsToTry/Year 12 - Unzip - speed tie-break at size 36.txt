@@ -1,0 +1,70 @@
+-- 7 Billion Humans (2235) --
+-- 12: Unzip --
+-- Size 36 Speed 2s --
+
+if w == wall or
+ e == wall:
+	step se
+	step e
+	if 0 == 0:
+	endif
+	if 0 == 0:
+	endif
+	if 0 == 0:
+	endif
+	if 0 == 0:
+		step w,nw
+		step w
+		step e
+	endif
+	pickup nw,se
+	jump a
+endif
+pickup c
+if s == worker or
+ sw == worker or
+ n == worker or
+ ne == worker:
+	step ne,sw
+	if s != worker and
+	 n != worker:
+		d:
+		step w,e
+	endif
+	jump b
+endif
+if 0 == 0:
+	if 0 == 0:
+	endif
+endif
+if 0 == 0:
+	if 0 == 0:
+	endif
+	if 0 == 0:
+	endif
+	if 0 == 0:
+	endif
+	if 0 == 0:
+	endif
+	if 0 == 0:
+	endif
+	if 0 == 0:
+		if 0 == 0:
+		endif
+	endif
+	if 0 == 0:
+	endif
+	if w == worker and
+	 e == worker:
+		if 0 == 0:
+		endif
+		if 0 == 0:
+		endif
+		step ne,sw
+		a:
+		b:
+		drop
+	endif
+endif
+step n,s
+jump d
