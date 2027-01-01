@@ -1,23 +1,14 @@
 # Solutions to Try in the Real Game
 
 Programs that should take a row of the record tables and only need the
-game to confirm it. The game has kept every program that stood here
-before, 49 of them on 2026-12-30 and 38 on 2027-01-01, and their rows
-are in the [README](README.md) now, but for two steps of Year 54 that
-came out level with it. One program for the table of 50 to 99 percent
-has been found since.
+game to confirm it. At present there is none. The game has kept every
+program that stood here, 49 of them on 2026-12-30 and 39 on 2027-01-01,
+and their rows are in the [README](README.md) now, but for two steps of
+Year 54 that came out level with it.
 
-## For the table of 50 to 99 percent
-
-Such programs lose a good part of their rounds, and the game keeps a
-completion only if at least 14 of its 25 random rounds are won. The last
-column says how many attempts in a hundred end with a kept completion,
-by the model; so a lost run or the message that it failed too often says
-nothing against a program. After every failed round go back to the
-elevator before the next try.
-
-|  # | Level | Paste this | The game should show | The row now | Kept |
-|---:|:------|:-----------|:---------------------|:------------|-----:|
+A new candidate gets a list and an entry here as soon as it is found.
+Until then this page only says how to test one and how to read an entry,
+and it keeps some programs that nobody needs to hurry to play.
 
 ## How to test one
 
@@ -68,6 +59,8 @@ the figures came about, one model update after another, are in
 [QUEUE_HISTORY.md](QUEUE_HISTORY.md).
 
 ## The entries, in the order of the lists
+
+None at present.
 
 ## Optional, after the lists
 
