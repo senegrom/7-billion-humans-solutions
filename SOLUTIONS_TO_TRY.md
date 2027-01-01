@@ -1,13 +1,22 @@
 # Solutions to Try in the Real Game
 
 Programs that should take a row of the record tables and only need the
-game to confirm it. At present there is none: the game has kept every
-program that stood here, 49 of them on 2026-12-30 and the last eight on
-2027-01-01. Their rows are in the [README](README.md) now.
+game to confirm it. The game has kept every program that stood here
+before, 49 of them on 2026-12-30 and eight on 2027-01-01, and their rows
+are in the [README](README.md) now. One new record has been found since.
 
-A new candidate gets a list and an entry here as soon as it is found.
-Until then this page only says how to test one and how to read an entry,
-and it keeps some programs that nobody needs to hurry to play.
+## First: one new record
+
+|  # | Level | Paste this | The game should show | The record now | Note |
+|---:|:------|:-----------|:---------------------|:---------------|:-----|
+| 1 | Year 54 - Terrain Leveler | [28 s](<SolutionsToTry/Year 54 - Terrain Leveler - speed 28 at size 207.txt>) | **28 s**, 207 commands | ~28 s, 190 commands | **depends on the exact timing** and may fail for that reason alone, see its entry; **the runs vary:** on average 28.5 s against the record's 29.3 s; 📋 can only be pasted in |
+
+The record shows ~28 s because the one run that the game has kept was a
+good one; mostly it shows 29. So this program needs a control: play it
+and the record three times each and note every speed the panel shows.
+The lower average takes the row. By the model that is the new one in 94
+cases of a hundred; in most of the others the two come out equal, and
+then a few more runs decide.
 
 ## How to test one
 
@@ -53,7 +62,43 @@ the figures came about, one model update after another, are in
 
 ## The entries, in the order of the lists
 
-None at present.
+### [ ] Year 54 - Terrain Leveler - speed 28 at size 207 📋
+
+- **Paste-ready program:** [SolutionsToTry/Year 54 - Terrain Leveler - speed 28 at size 207.txt](<SolutionsToTry/Year 54 - Terrain Leveler - speed 28 at size 207.txt>)
+- Goal: a speed record on the average, **28.5 s** against 29.3 s for the
+  row's 190 commands (our own, kept by the game on 2026-12-30).
+- **This program depends on the exact timing**, like the row's. One tick
+  more or less at a hand-over changes the sum by one, and the round is
+  lost. With the workers' turns shuffled it wins only 3 rounds of 300,
+  the row's program 2 of 300. The game never shuffles them, and on the
+  game's own code it wins all five deals tried, each at exactly the tick
+  the model predicts. If it fails in the game even once at a tick that
+  the model did not predict, it leaves this queue; the row stays as it
+  is until the game has kept it.
+- What is new: the plan is the row's. A worker waits one tick for every
+  unit of the numbers it has seen and then lifts a cube, and the next
+  one goes on with its own numbers. So a chain through six workers,
+  twice from right to left, ends at a fixed tick plus the sum.
+- Every hand-over is quicker. Waiting for a number means falling through
+  a row of questions, one tick each. In the row's program one such row
+  serves a worker's numbers one after the other, and each has to be
+  copied into place first. Here two of the numbers have a row of
+  questions each: a turn takes 15 ticks beside the numbers themselves
+  where it took 21, and 9 instead of 14 in the second round.
+- The seventh worker, the clock that finds the average, has eight cubes
+  left to count at the end and not nine: the first worker of the chain
+  takes the ninth. So the clock is ready earlier too.
+- The runs vary. Over 3,000 rounds of the model (2027-01-01) it wins
+  2,997 of 3,000 = 99.9%, at a mean of 28.50 s; the row's program wins
+  2,998, at 29.29 s.
+- The panel shows the mean of the won rounds among its 25: by the model
+  this program shows 28 s in three cases of four, else 27 or 29, and the
+  row's program 29 s in seven cases of ten, else mostly 28.
+- On the game's own code, on five deals of the room, it completes after
+  1,783, 1,672, 1,734, 1,670 and 1,742 ticks, the model's very ticks.
+- It can only be pasted in, because `mem4 = set ne,se` names several
+  directions, which the editor only allows on step and foreachdir.
+- Result: _not yet tested in the game_.
 
 ## Optional, after the lists
 
