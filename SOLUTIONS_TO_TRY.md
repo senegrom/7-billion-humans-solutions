@@ -3,20 +3,22 @@
 Programs that should take a row of the record tables and only need the
 game to confirm it. The game has kept every program that stood here
 before, 49 of them on 2026-12-30 and eight on 2027-01-01, and their rows
-are in the [README](README.md) now. One new record has been found since.
+are in the [README](README.md) now. Two new records have been found
+since.
 
-## First: one new record
+## First: two new records
 
 |  # | Level | Paste this | The game should show | The record now | Note |
 |---:|:------|:-----------|:---------------------|:---------------|:-----|
 | 1 | Year 54 - Terrain Leveler | [28 s](<SolutionsToTry/Year 54 - Terrain Leveler - speed 28 at size 207.txt>) | **28 s**, 207 commands | ~28 s, 190 commands | **depends on the exact timing** and may fail for that reason alone, see its entry; **the runs vary:** on average 28.5 s against the record's 29.3 s; 📋 can only be pasted in |
+| 2 | Year 62 - The Sorting Floor | [8-9 s](<SolutionsToTry/Year 62 - The Sorting Floor - speed 8-9 at size 182.txt>) | **8-9 s**, 182 commands | ~9 s, 214 commands | **the runs vary:** on average 9.03 s against the record's 9.63 s |
 
-The record shows ~28 s because the one run that the game has kept was a
-good one; mostly it shows 29. So this program needs a control: play it
-and the record three times each and note every speed the panel shows.
-The lower average takes the row. By the model that is the new one in 94
-cases of a hundred; in most of the others the two come out equal, and
-then a few more runs decide.
+Year 54's record shows ~28 s because the one run that the game has kept
+was a good one; mostly it shows 29. So both programs need a control:
+play each and its record three times and note every speed the panel
+shows. The lower average takes the row. By the model that is the new one
+in 94 cases of a hundred for Year 54 and in 87 for Year 62; in most of
+the others the two come out equal, and then a few more runs decide.
 
 ## How to test one
 
@@ -98,6 +100,34 @@ the figures came about, one model update after another, are in
   1,783, 1,672, 1,734, 1,670 and 1,742 ticks, the model's very ticks.
 - It can only be pasted in, because `mem4 = set ne,se` names several
   directions, which the editor only allows on step and foreachdir.
+- Result: _not yet tested in the game_.
+
+### [ ] Year 62 - The Sorting Floor - speed 8-9 at size 182
+
+- **Paste-ready program:** [SolutionsToTry/Year 62 - The Sorting Floor - speed 8-9 at size 182.txt](<SolutionsToTry/Year 62 - The Sorting Floor - speed 8-9 at size 182.txt>)
+- Goal: a speed record on the average, **9.03 s** against 9.63 s for the
+  row's 214 commands (our own, kept by the game on 2026-12-30), and with
+  32 commands fewer.
+- What is new: all five workers sort. In the record four of them put the
+  four cubes of a stop in order, and the fifth helps only now and then.
+  Here the five stand on four neighbouring squares and one beside them,
+  and they put five cubes in order at most stops. So all nine are in
+  order after fewer stops.
+- The five do not decide at the same moment. Each one looks at what the
+  one before has left and then takes its own cube. That costs a few
+  ticks for every link of the chain, but nobody has to work out what the
+  others will do, and one short rule per worker serves at every stop.
+  Two who then hold their cubes the wrong way round change places on the
+  way to the next stop.
+- The runs vary. Over 4,000 rounds of the model (2027-01-01) it wins
+  3,977 = 99.4%, at a mean of 9.03 s; the row's program wins 3,979, at
+  9.63 s. With the workers' turns shuffled it wins 376 of 400 and the
+  row's 379.
+- The panel shows the mean of the won rounds among its 25: by the model
+  this program shows 8 or 9 s, about as often, and the row's program 9 s
+  in five cases of six, else mostly 10.
+- On the game's own code, on five deals of the room, it completes after
+  528, 532, 537, 529 and 528 ticks, the model's very ticks.
 - Result: _not yet tested in the game_.
 
 ## Optional, after the lists

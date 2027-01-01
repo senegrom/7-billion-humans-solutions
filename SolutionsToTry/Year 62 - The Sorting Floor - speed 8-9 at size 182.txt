@@ -1,0 +1,317 @@
+-- 7 Billion Humans (2235) --
+-- 62: The Sorting Floor --
+-- Size 182 Speed 8-9s --
+
+step n
+step n
+jump a
+mem1 = foreachdir s:
+	mem4 = foreachdir e:
+		mem2 = foreachdir w:
+			a:
+			if mem1 == worker:
+				step ne
+				jump b
+			endif
+			step n
+			if mem2 == hole:
+				jump c
+			endif
+			jump d
+		endfor
+	endfor
+endfor
+b:
+f:
+j:
+l:
+jump e
+mem1 = foreachdir sw:
+	mem2 = foreachdir e:
+		mem3 = foreachdir s:
+			mem4 = foreachdir se:
+				e:
+				if mem2 == worker:
+					if mem3 != worker or
+					 mem4 != worker:
+						jump f
+					endif
+					if mem1 < mem2 and
+					 mem1 < mem4:
+						mem2 = nearest datacube
+						if mem1 < mem2 or
+						 mem1 < mem3:
+							pickup sw
+							jump g
+						endif
+					endif
+					mem2 = nearest datacube
+					if mem2 <= mem3 and
+					 mem2 <= mem4:
+						pickup c
+					else:
+						if mem3 <= mem4:
+							pickup s
+						else:
+							pickup se
+						endif
+					endif
+					g:
+					mem1 = nearest worker
+					if mem1 < myitem:
+						step e
+					endif
+					jump h
+				endif
+			endfor
+		endfor
+	endfor
+endfor
+mem1 = nearest worker
+if mem1 >= 0:
+	jump i
+endif
+jump j
+mem1 = foreachdir w:
+	mem3 = foreachdir sw:
+		mem4 = foreachdir s:
+			i:
+			mem2 = nearest datacube
+			if mem1 == datacube and
+			 mem1 < mem3 or
+			 mem4 < mem3 or
+			 mem2 < mem3 or
+			 mem3 != datacube:
+				if mem1 == datacube and
+				 mem1 < mem4 or
+				 mem2 < mem4 or
+				 mem4 != datacube:
+					if mem1 == datacube and
+					 mem1 < mem2:
+						pickup w
+					else:
+						pickup c
+					endif
+				else:
+					pickup s
+				endif
+			else:
+				pickup sw
+			endif
+		endfor
+	endfor
+endfor
+mem1 = nearest worker
+if mem1 > myitem:
+	step w
+endif
+h:
+drop
+jump k
+mem1 = foreachdir n:
+	mem2 = foreachdir e:
+		mem3 = foreachdir w:
+			k:
+			if mem1 == hole:
+				if mem3 == worker or
+				 mem3 == hole and
+				 mem2 != hole:
+					step e
+				else:
+					step s
+				endif
+			else:
+				step nw
+			endif
+			jump l
+		endfor
+	endfor
+endfor
+d:
+o:
+v:
+ab:
+jump m
+mem1 = foreachdir e:
+	m:
+	if mem1 == worker:
+		if mem4 >= 0:
+			jump n
+		endif
+		jump o
+		mem1 = foreachdir n:
+			mem2 = foreachdir ne:
+				mem3 = foreachdir e:
+					n:
+					if mem2 == datacube:
+						pickup ne
+					else:
+						if mem3 == datacube:
+							pickup e
+						else:
+							mem2 = nearest datacube
+							if mem1 == datacube and
+							 mem1 >= mem2:
+								pickup n
+							else:
+								pickup c
+							endif
+						endif
+					endif
+				endfor
+			endfor
+		endfor
+		jump p
+		mem1 = foreachdir w:
+			mem2 = foreachdir s:
+				p:
+				if mem1 > myitem:
+					step w
+					jump q
+				endif
+				if mem1 == hole and
+				 mem2 < myitem:
+					step s
+					jump r
+				endif
+			endfor
+		endfor
+		y:
+		ae:
+		ai:
+		jump s
+		mem4 = foreachdir e:
+			s:
+			if mem4 < myitem:
+				step e
+			endif
+			jump t
+		endfor
+	endif
+endfor
+mem1 = nearest worker
+if mem1 >= 0:
+	jump u
+endif
+jump v
+mem1 = foreachdir nw:
+	mem2 = foreachdir n:
+		mem3 = foreachdir w:
+			u:
+			mem4 = nearest datacube
+			if mem1 > mem4 or
+			 mem3 >= mem4:
+				if mem2 != datacube or
+				 mem2 == mem4:
+					if mem3 > mem1:
+						pickup w
+					else:
+						pickup nw
+					endif
+					jump w
+				endif
+			endif
+			if mem2 == datacube and
+			 mem2 >= mem4:
+				pickup n
+			else:
+				pickup c
+			endif
+		endfor
+	endfor
+endfor
+w:
+z:
+jump x
+mem1 = foreachdir w:
+	x:
+	if mem1 != datacube:
+		if mem1 > myitem:
+			step w
+			jump y
+		endif
+		jump z
+	endif
+endfor
+t:
+drop
+jump aa
+mem1 = foreachdir s:
+	mem2 = foreachdir e:
+		mem3 = foreachdir w:
+			aa:
+			if mem1 == datacube:
+				if mem2 != worker and
+				 mem2 != hole or
+				 mem3 == hole:
+					step e
+				else:
+					step s
+				endif
+			else:
+				step nw
+			endif
+			jump ab
+		endfor
+	endfor
+endfor
+c:
+ad:
+ag:
+al:
+mem1 = nearest worker
+if mem1 >= 0:
+	jump ac
+endif
+jump ad
+mem2 = foreachdir ne:
+	mem3 = foreachdir e:
+		ac:
+		if mem2 == datacube:
+			pickup ne
+		else:
+			if mem3 == datacube:
+				pickup e
+			else:
+				pickup c
+			endif
+		endif
+	endfor
+endfor
+mem1 = nearest worker
+if mem1 < myitem:
+	step e
+	jump ae
+endif
+q:
+drop
+jump af
+mem1 = foreachdir s:
+	af:
+	if mem1 == datacube:
+		step s
+		jump ag
+	endif
+endfor
+ak:
+mem1 = nearest worker
+jump ah
+mem3 = foreachdir n:
+	ah:
+	if mem3 == worker and
+	 mem1 >= 0:
+		mem2 = nearest datacube
+		if mem1 > mem2:
+			pickup c
+			step n
+			jump ai
+		endif
+		jump aj
+	endif
+	jump ak
+endfor
+r:
+drop
+aj:
+step n
+jump al
