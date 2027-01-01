@@ -2,7 +2,7 @@
 -- 65: Defrag Ordered --
 -- Size 14 Speed ~281s --
 
-mem1 = foreachdir n,s,e,w,ne,nw,se:
+mem1 = foreachdir nw,w,n,s,ne,e,se:
 	step n
 endfor
 a:
@@ -18,7 +18,7 @@ endif
 if e != hole:
 	step e
 else:
-	mem1 = foreachdir n,s,e,w,ne,nw:
+	mem1 = foreachdir nw,w,n,s,ne,e:
 		step w
 	endfor
 	step sw

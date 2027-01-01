@@ -2,7 +2,7 @@
 -- 44: Unique Fashion Party --
 -- Size 11 Speed 1s --
 
-mem1 = set e,sw,se
+mem1 = set sw,e,se
 if mem1 != wall or mem1 != datacube or mem1 != worker:
 	mem2 = nearest worker
 	if mem1 != worker and mem1 == wall:

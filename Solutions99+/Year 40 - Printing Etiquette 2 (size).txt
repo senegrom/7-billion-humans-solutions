@@ -3,7 +3,7 @@
 -- Size 7 Speed 404-488s --
 
 a:
-step ne,se,s,sw,w
+step w,sw,s,ne,se
 drop
 if nw == printer or
  ne == printer or
@@ -11,7 +11,7 @@ if nw == printer or
  se == printer and
  mem1 < 5 and
  myitem != datacube:
-	takefrom nw,ne,sw,se
+	takefrom nw,sw,ne,se
 	mem1 = calc mem1 + 1
 	write mem1
 endif
