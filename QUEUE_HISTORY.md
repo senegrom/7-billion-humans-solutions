@@ -1601,6 +1601,17 @@ showed and why they are faster or shorter.
   the next cubes, and waits with the cube in its hand until he is done.
   And if somebody else has taken the cube it wanted, it puts its own
   back where it came from.
+- **Year 42 - Important Email Organization, speed** (2027-01-01): 194
+  commands, ~64 s, where the row stood at 185 commands and ~65 s
+  (senegrom). The start. Two of the five workers stand nearer to the
+  cubes and begin their first lift a few ticks before the others. So
+  everybody learns with a single question, whether the neighbour already
+  carries a cube, who it is and in which column it stands, and nobody
+  loses time over it. One of them goes straight for the top cube of a
+  column in the east, and the others lift what lies beside them with one
+  and the same command. The columns empty more evenly as well. In the
+  row the east side was always the last, and the ways there are the
+  longest.
 
 ## Entries with their readings through every model update
 

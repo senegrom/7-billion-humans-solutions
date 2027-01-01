@@ -11,7 +11,6 @@ programs for the table of 50 to 99 percent.
 
 |  # | Level | Paste this | The game should show | The record now | Note |
 |---:|:------|:-----------|:---------------------|:---------------|:-----|
-| 1 | Year 42 - Important Email Organization | [64 s](<SolutionsToTry/Year 42 - Important Email Organization - speed 64 at size 194.txt>) | **64 s**, 194 commands | ~65 s, 185 commands | **the runs vary:** on average 64.5 s against the record's 64.9 s; 📋 can only be pasted in |
 
 One kept run is enough to confirm each. Which of two programs is the
 faster one is decided by the average over many rounds of the model: see
@@ -28,8 +27,8 @@ elevator before the next try.
 
 |  # | Level | Paste this | The game should show | The row now | Kept |
 |---:|:------|:-----------|:---------------------|:------------|-----:|
-| 2 | Year 42 - Important Email Organization | [62-64 s](<SolutionsToTry/Year 42 - Important Email Organization - 50 percent speed 63 at size 198.txt>) | **62-64 s**, 198 commands | none; main table ~65 s, 185 commands | 30 of 100 |
-| 3 | Year 60 - Understaffed Sorting | [36-39 s](<SolutionsToTry/Year 60 - Understaffed Sorting - 50 percent speed 37 at size 200.txt>) | **36-39 s**, 200 commands | ~38 s, 201 commands | 35 of 100 |
+| 1 | Year 42 - Important Email Organization | [62-64 s](<SolutionsToTry/Year 42 - Important Email Organization - 50 percent speed 63 at size 198.txt>) | **62-64 s**, 198 commands | none; main table ~65 s, 185 commands | 30 of 100 |
+| 2 | Year 60 - Understaffed Sorting | [36-39 s](<SolutionsToTry/Year 60 - Understaffed Sorting - 50 percent speed 37 at size 200.txt>) | **36-39 s**, 200 commands | ~38 s, 201 commands | 35 of 100 |
 
 ## How to test one
 
@@ -80,30 +79,6 @@ the figures came about, one model update after another, are in
 [QUEUE_HISTORY.md](QUEUE_HISTORY.md).
 
 ## The entries, in the order of the lists
-
-### [ ] Year 42 - Important Email Organization - speed 64 at size 194 📋
-
-- **Paste-ready program:** [SolutionsToTry/Year 42 - Important Email Organization - speed 64 at size 194.txt](<SolutionsToTry/Year 42 - Important Email Organization - speed 64 at size 194.txt>)
-- Goal: a speed record, **64.5 s** on average against 64.9 s for the
-  row's 185 commands (our own, kept by the game this morning).
-- What is new: the start. Two of the five workers stand nearer to the
-  cubes and begin their first lift a few ticks before the others. So
-  everybody learns with a single question, whether the neighbour already
-  carries a cube, who it is and in which column it stands, and nobody
-  loses time over it. One of them goes straight for the top cube of a
-  column in the east, and the others lift what lies beside them with one
-  and the same command.
-- The columns empty more evenly as well. In the row the east side was
-  always the last, and the ways there are the longest.
-- The runs vary. Over 20,000 rounds of the model (2027-01-01) it wins
-  99.2%, at a mean of 64.5 s; the row's program wins 99.2% of 4,000, at
-  64.9 s. With the workers' turns shuffled it wins 295 of 300.
-- The panel shows the mean of the won rounds among its 25: by the model
-  this program shows 64 s in two cases of three, 63 in one of five, else
-  65, and the row's program 64 or 65, about as often.
-- It can only be pasted in, because `pickup nw,e` names several
-  directions, which the editor only allows on step and foreachdir.
-- Result: _not yet tested in the game_.
 
 ### [ ] Year 42 - Important Email Organization - 50 percent speed 63 at size 198 📋
 
