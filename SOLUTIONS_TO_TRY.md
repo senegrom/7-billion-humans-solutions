@@ -10,7 +10,6 @@ came out level with it. One new record has been found since.
 
 |  # | Level | Paste this | The game should show | The record now | Note |
 |---:|:------|:-----------|:---------------------|:---------------|:-----|
-| 1 | Year 60 - Understaffed Sorting | [40-41 s](<SolutionsToTry/Year 60 - Understaffed Sorting - speed 40 at size 203.txt>) | **40-41 s**, 203 commands | 41-42 s, 203 commands | **the runs vary:** on average 40.87 s against the record's 41.68 s |
 
 One kept run is enough to confirm each. Which of two programs is the
 faster one is decided by the average over many rounds of the model: see
@@ -65,30 +64,6 @@ the figures came about, one model update after another, are in
 [QUEUE_HISTORY.md](QUEUE_HISTORY.md).
 
 ## The entries, in the order of the lists
-
-### [ ] Year 60 - Understaffed Sorting - speed 40 at size 203
-
-- **Paste-ready program:** [SolutionsToTry/Year 60 - Understaffed Sorting - speed 40 at size 203.txt](<SolutionsToTry/Year 60 - Understaffed Sorting - speed 40 at size 203.txt>)
-- Goal: a speed record, **40.87 s** on average against 41.68 s for the
-  row (our own, kept by the game this morning), with as many commands:
-  203.
-- What is new: a worker walks along the row of cubes and puts three
-  neighbours in the right order wherever they are not. So far it set all
-  three down again. Now it looks at the next ones, and if they are out
-  of order too it keeps the greatest in its hand and goes straight on.
-  That saves a setting down and a lifting each time.
-- Two things keep it safe. Before a worker goes on like this it asks
-  whether a colleague is at work on the next cubes, and waits with the
-  cube in its hand until he is done. And if somebody else has taken the
-  cube it wanted, it puts its own back where it came from.
-- The runs vary. Over 3,000 rounds of the model (2027-01-01) it wins
-  2,995 = 99.8%, at a mean of 40.87 s; the row's program wins 2,991 =
-  99.7%, at 41.68 s. With the workers' turns shuffled it wins all 300
-  tried.
-- The panel shows the mean of the won rounds among its 25: by the model
-  this program shows 40 or 41 s in most cases, and the row's program 41
-  or 42.
-- Result: _not yet tested in the game_.
 
 ## Optional, after the lists
 

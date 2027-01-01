@@ -1590,6 +1590,17 @@ showed and why they are faster or shorter.
   counts, and after about 42 s it lifts a cube and keeps it, so that
   slow rounds are lost. Lost rounds do not count for the time that the
   panel shows.
+- **Year 60 - Understaffed Sorting, speed** (2027-01-01): 203 commands,
+  37-41 s, where the row stood at 203 commands and 41-42 s (senegrom). A
+  worker walks along the row of cubes and puts three neighbours in the
+  right order wherever they are not. So far it set all three down again.
+  Now it looks at the next ones, and if they are out of order too it
+  keeps the greatest in its hand and goes straight on. That saves a
+  setting down and a lifting each time. Two things keep it safe. Before
+  a worker goes on like this it asks whether a colleague is at work on
+  the next cubes, and waits with the cube in its hand until he is done.
+  And if somebody else has taken the cube it wanted, it puts its own
+  back where it came from.
 
 ## Entries with their readings through every model update
 
