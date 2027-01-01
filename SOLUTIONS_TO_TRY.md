@@ -28,7 +28,6 @@ elevator before the next try.
 
 |  # | Level | Paste this | The game should show | The row now | Kept |
 |---:|:------|:-----------|:---------------------|:------------|-----:|
-| 1 | Year 60 - Understaffed Sorting | [37-40 s](<SolutionsToTry/Year 60 - Understaffed Sorting - 50 percent speed 38 at size 204.txt>) | **37-40 s**, 204 commands | 39-40 s, 203 commands | 42 of 100 |
 
 ## How to test one
 
@@ -73,36 +72,6 @@ the figures came about, one model update after another, are in
 [QUEUE_HISTORY.md](QUEUE_HISTORY.md).
 
 ## The entries, in the order of the lists
-
-### [ ] Year 60 - Understaffed Sorting - 50 percent speed 38 at size 204 📋
-
-- **Paste-ready program:** [SolutionsToTry/Year 60 - Understaffed Sorting - 50 percent speed 38 at size 204.txt](<SolutionsToTry/Year 60 - Understaffed Sorting - 50 percent speed 38 at size 204.txt>)
-- Goal: the speed row of the table of 50 to 99 percent in **38.9 s** on
-  average, where the row's 203 commands (ours) take 40.8 and the main
-  table's 41.7.
-- What is new: a clock. Lost rounds do not count for the time that the
-  panel shows, so a program for this table may give up slow rounds on
-  purpose. The mean of the rounds that are left is the mean of the quick
-  ones.
-- The clock costs nobody anything. All six walk along the row of cubes
-  from west to east and put neighbours in the right order. The second
-  one to reach the end has nothing left to do there, and from then on it
-  is the clock. It has counted how often it had to put cubes right on
-  its way, and the fewer times it was, the longer it waits now. So it
-  strikes at nearly the same moment in every round, after about 42 s: it
-  lifts a cube and keeps it, and the round cannot be won any more.
-- Apart from that it is the main table's program, somewhat bolder in its
-  opening.
-- The runs vary. Over 4,000 rounds of the model (2027-01-01) it wins
-  58.9%, at a mean of 38.94 s; the row's program wins 71%, at 40.81 s.
-  With the workers' turns shuffled it wins 165 of 300 and the row's 206.
-- The panel shows the mean of the won rounds among its 25: by the model
-  this program shows 38 or 39 s in four cases of five, else 37 or 40. An
-  attempt is kept in 42 cases of a hundred, so a lost run or the message
-  that it failed too often says nothing against it.
-- It can only be pasted in, because `pickup n,c` names several
-  directions, which the editor only allows on step and foreachdir.
-- Result: _not yet tested in the game_.
 
 ## Optional, after the lists
 

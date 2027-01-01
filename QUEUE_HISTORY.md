@@ -1554,6 +1554,20 @@ showed and why they are faster or shorter.
   result; in the row the last one of the chain did it. The last one now
   lifts its cube before its last turn and not behind it, so the clock
   does not have to wait for it any more.
+- **Year 60 - Understaffed Sorting, speed, 50 to 99 percent**
+  (2027-01-01): 204 commands, 38-39 s, where the row stood at 203
+  commands and 39-40 s (senegrom). A clock. Lost rounds do not count for
+  the time that the panel shows, so a program for this table may give up
+  slow rounds on purpose. The mean of the rounds that are left is the
+  mean of the quick ones. The clock costs nobody anything. All six walk
+  along the row of cubes from west to east and put neighbours in the
+  right order. The second one to reach the end has nothing left to do
+  there, and from then on it is the clock. It has counted how often it
+  had to put cubes right on its way, and the fewer times it was, the
+  longer it waits now. So it strikes at nearly the same moment in every
+  round, after about 42 s: it lifts a cube and keeps it, and the round
+  cannot be won any more. Apart from that it is the main table's
+  program, somewhat bolder in its opening.
 
 ## Entries with their readings through every model update
 
