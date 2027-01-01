@@ -1,19 +1,14 @@
 # Solutions to Try in the Real Game
 
 Programs that should take a row of the record tables and only need the
-game to confirm it. The game has kept every program that stood here
-before, 49 of them on 2026-12-30 and 34 on 2027-01-01, and their rows
-are in the [README](README.md) now, but for two steps of Year 54 that
-came out level with it. One new record has been found since.
+game to confirm it. At present there is none. The game has kept every
+program that stood here, 49 of them on 2026-12-30 and 35 on 2027-01-01,
+and their rows are in the [README](README.md) now, but for two steps of
+Year 54 that came out level with it.
 
-## First: one new record
-
-|  # | Level | Paste this | The game should show | The record now | Note |
-|---:|:------|:-----------|:---------------------|:---------------|:-----|
-
-One kept run is enough to confirm each. Which of two programs is the
-faster one is decided by the average over many rounds of the model: see
-the end of the next section.
+A new candidate gets a list and an entry here as soon as it is found.
+Until then this page only says how to test one and how to read an entry,
+and it keeps some programs that nobody needs to hurry to play.
 
 ## How to test one
 
@@ -64,6 +59,8 @@ the figures came about, one model update after another, are in
 [QUEUE_HISTORY.md](QUEUE_HISTORY.md).
 
 ## The entries, in the order of the lists
+
+None at present.
 
 ## Optional, after the lists
 
