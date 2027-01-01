@@ -1,10 +1,13 @@
 # Solutions to Try in the Real Game
 
 Programs that should take a row of the record tables and only need the
-game to confirm it. The game has kept every program that stood here, 49
-of them on 2026-12-30 and the last eight on 2027-01-01, and the rows are
-in the [README](README.md) now, all but one: a program for the table of
-50 to 99 percent that still has to be compared with its row.
+game to confirm it. At present there is none: the game has kept every
+program that stood here, 49 of them on 2026-12-30 and the last eight on
+2027-01-01. Their rows are in the [README](README.md) now.
+
+A new candidate gets a list and an entry here as soon as it is found.
+Until then this page only says how to test one and how to read an entry,
+and it keeps some programs that nobody needs to hurry to play.
 
 ## How to test one
 
@@ -23,24 +26,6 @@ in the [README](README.md) now, all but one: a program for the table of
 The game stops a run after 1,400 seconds, so a run still going then has
 failed. A win here is evidence, not proof: a candidate leaves this file
 when the game keeps a completion, or when it fails live.
-
-## For the table of 50 to 99 percent
-
-One program is left for the second record table, the one for programs
-that do not always win. The game has kept it once, with 13 s, and its
-row shows 12-15 s. So only more runs of both can tell which is faster:
-its entry says how many.
-
-Such programs lose a good part of their rounds, and the game keeps a
-completion only if at least 14 of its 25 random rounds are won. The last
-column says how many attempts in a hundred end with a kept completion,
-by the model; so a lost run or the message that it failed too often says
-nothing against a program. After every failed round go back to the
-elevator before the next try.
-
-|  # | Level | Paste this | The game should show | The row now | Kept |
-|---:|:------|:-----------|:---------------------|:------------|-----:|
-| 1 | Year 21 - Big Data | [13 s](<SolutionsToTry/Year 21 - Big Data - 50 percent speed 13 at size 157.txt>) | **13 s**, 157 commands | 12-15 s, 91 commands | 34 of 100 |
 
 ## How to read the entries
 
@@ -68,44 +53,7 @@ the figures came about, one model update after another, are in
 
 ## The entries, in the order of the lists
 
-### [ ] Year 21 - Big Data - 50 percent speed 13 at size 157 📋
-
-- **Paste-ready program:** [SolutionsToTry/Year 21 - Big Data - 50 percent speed 13 at size 157.txt](<SolutionsToTry/Year 21 - Big Data - 50 percent speed 13 at size 157.txt>)
-- Goal: the speed row of the table of 50 to 99 percent. In the model it
-  takes **13.7 s** on average, the row's program of 91 commands by
-  abfipes12, commonnickname and yifeixuer 14.7 s (the row shows 12-15,
-  the two times its file notes).
-- What is new: it gives up. Every group of four workers needs four
-  sheets of 50 or more, and the slowest of the three groups decides how
-  long a round takes. Rounds that are lost do not count for the speed,
-  so this program is made for the better half of the deals. Each worker
-  draws five sheets at most, and a clock ends what takes too long.
-- The clock: the first worker of a group that has its good sheet steps
-  aside and tries to take another one, five or six times over. With full
-  hands that does nothing but pass the time, two seconds a try. After
-  about 17 seconds, or 20 if only its second sheet was good, it drops
-  the sheet, and the round cannot be won any more.
-- Where the bad sheets go is new as well. A worker takes its first one
-  out of the way or to the shredder while the others queue. The third
-  goes down right at the printer: by then the worker is mostly alone
-  there, and nothing is quicker.
-- Over 12,000 worlds of the model (2026-12-25) it wins 55.2%, at a mean
-  of 13.7 s; the row's program wins 50.7% of 30,000, at 14.7 s. With the
-  workers' turns shuffled it wins 55.9% and the row's 51.1% of 3,000.
-- The panel shows the mean of the winning rounds among its 25, so it
-  varies. By the model a kept completion shows 13 s here in nearly six
-  cases of ten, else mostly 14; the row's program shows 14 in half of
-  its kept ones, else mostly 15, and 13 in one of six. So the two
-  overlap: play each until the game has kept it three times and note
-  every speed. That takes about ten attempts here and sixteen for the
-  row's program. The lower average takes the row.
-- On the game's own code, on six deals of the room, it does what the
-  model does: five wins, after 739, 794, 880, 921 and 1,132 ticks, and
-  one loss.
-- A take with two directions is why it can only be pasted in.
-- Result: _kept once in the real game on 2027-01-01, on the second try:
-  13 s (13.24 on average), 14 of 25 rounds won. The comparison with the
-  row is still to be made._
+None at present.
 
 ## Optional, after the lists
 

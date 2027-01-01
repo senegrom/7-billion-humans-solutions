@@ -1493,6 +1493,24 @@ showed and why they are faster or shorter.
   bet, and else it is 3 and afterwards 2. And the last step, from 3 to
   2, is only taken if the last number seen was 4 or less, because rounds
   that are lost do not count for the time.
+- **Year 21 - Big Data, speed, 50 to 99 percent** (2027-01-01):
+  157 commands, 13-14 s, where the row stood at 91 commands and 12-15 s
+  (abfipes12, commonnickname, yifeixuer). Played side by side in the
+  real game it took 13.75 s on average (13, 14, 13 and 13 s), the row's
+  program 14.83 (14 and 15 s). It gives up. Every group of four workers
+  needs four sheets of 50 or more, and the slowest of the three groups
+  decides how long a round takes. Rounds that are lost do not count for
+  the speed, so this program is made for the better half of the deals.
+  Each worker draws five sheets at most, and a clock ends what takes too
+  long. The clock: the first worker of a group that has its good sheet
+  steps aside and tries to take another one, five or six times over.
+  With full hands that does nothing but pass the time, two seconds a
+  try. After about 17 seconds, or 20 if only its second sheet was good,
+  it drops the sheet, and the round cannot be won any more. Where the
+  bad sheets go is new as well. A worker takes its first one out of the
+  way or to the shredder while the others queue. The third goes down
+  right at the printer: by then the worker is mostly alone there, and
+  nothing is quicker.
 
 ## Entries with their readings through every model update
 
