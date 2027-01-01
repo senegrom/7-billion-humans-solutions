@@ -1623,6 +1623,10 @@ showed and why they are faster or shorter.
   mark. If it finds everything empty a second time, it lifts a label,
   which this level forbids, and the round is lost at once. Apart from
   that it is the new program of the main table, somewhat bolder.
+- **Year 60 - Understaffed Sorting, speed, 50 to 99 percent**
+  (2027-01-01): 200 commands, ~38 s, where the row stood at 201 commands
+  and ~38 s (senegrom). A few small steps. One choice of four squares in
+  the opening has gone, and the last waits are set anew.
 
 ## Entries with their readings through every model update
 

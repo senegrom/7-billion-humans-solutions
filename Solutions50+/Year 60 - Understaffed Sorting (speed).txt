@@ -1,6 +1,6 @@
 -- 7 Billion Humans (2235) --
 -- 60: Understaffed Sorting --
--- Size 201 Speed ~38s --
+-- Size 200 Speed ~38s --
 
 jump a
 mem1 = foreachdir nw,n,s,sw,w:
@@ -151,17 +151,16 @@ mem1 = foreachdir nw,n,s,sw,w:
 				endif
 				jump k
 				c:
-				if mem1 == nothing and
-				 mem2 < myitem and
-				 mem4 >= 200:
-					jump l
-				endif
 				if mem2 == nothing:
 					step s
 					drop
 					step n
 				else:
 					if mem1 == nothing:
+						if mem2 < myitem and
+						 mem4 >= 200:
+							jump l
+						endif
 						step sw
 						drop
 						step ne
@@ -194,18 +193,15 @@ mem1 = foreachdir ne,e,s,sw,w:
 		jump o
 		mem2 = foreachdir s:
 			o:
-			step nw
-			if mem2 != nothing:
-				step w
-			else:
-				step nw
+			if mem2 == nothing:
+				step n
 			endif
 		endfor
-		mem1 = foreachdir nw,w,sw,n,s,ne,e:
+		step nw
+		mem1 = foreachdir nw,w,sw,n,s,ne,e,se:
 			step w
 			step w
 		endfor
-		step w
 		step sw
 	endif
 	m:
@@ -236,7 +232,7 @@ mem1 = foreachdir ne,e,s,sw,w:
 						if mem3 == wall:
 							step s
 						endif
-						pickup e
+						drop
 						drop
 					else:
 						if mem1 < mem2:
@@ -326,4 +322,6 @@ mem1 = foreachdir ne,e,s,sw,w:
 	endfor
 	z:
 endfor
+pickup e
+mem2 = set e
 pickup n,c

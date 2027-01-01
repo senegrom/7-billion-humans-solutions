@@ -18,7 +18,6 @@ elevator before the next try.
 
 |  # | Level | Paste this | The game should show | The row now | Kept |
 |---:|:------|:-----------|:---------------------|:------------|-----:|
-| 1 | Year 60 - Understaffed Sorting | [36-39 s](<SolutionsToTry/Year 60 - Understaffed Sorting - 50 percent speed 37 at size 200.txt>) | **36-39 s**, 200 commands | ~38 s, 201 commands | 35 of 100 |
 
 ## How to test one
 
@@ -69,26 +68,6 @@ the figures came about, one model update after another, are in
 [QUEUE_HISTORY.md](QUEUE_HISTORY.md).
 
 ## The entries, in the order of the lists
-
-### [ ] Year 60 - Understaffed Sorting - 50 percent speed 37 at size 200 📋
-
-- **Paste-ready program:** [SolutionsToTry/Year 60 - Understaffed Sorting - 50 percent speed 37 at size 200.txt](<SolutionsToTry/Year 60 - Understaffed Sorting - 50 percent speed 37 at size 200.txt>)
-- Goal: the speed row of the table of 50 to 99 percent with one command
-  fewer, **200** instead of 201 (ours, kept by the game this morning),
-  at the same seconds.
-- What is new: a few small steps. One choice of four squares in the
-  opening has gone, and the last waits are set anew.
-- The runs vary. Over 3,000 rounds of the model (2027-01-01) it wins
-  57.0%, at a mean of 37.74 s; the row's program wins 56.4% of the same
-  rounds, at 37.75 s. With the workers' turns shuffled it wins 168 of
-  300.
-- The panel shows the mean of the won rounds among its 25: by the model
-  this program shows 37 or 38 s in four cases of five, else 36 or 39. An
-  attempt is kept in 35 cases of a hundred, so a lost run or the message
-  that it failed too often says nothing against it.
-- It can only be pasted in, because `pickup n,c` names several
-  directions, which the editor only allows on step and foreachdir.
-- Result: _not yet tested in the game_.
 
 ## Optional, after the lists
 
