@@ -11,8 +11,7 @@ table of 50 to 99 percent.
 
 |  # | Level | Paste this | The game should show | The record now | Note |
 |---:|:------|:-----------|:---------------------|:---------------|:-----|
-| 1 | Year 62 - The Sorting Floor | [8 s](<SolutionsToTry/Year 62 - The Sorting Floor - speed 8 at size 191.txt>) | **8 s**, 191 commands | ~8 s, 169 commands | **the runs vary:** on average 8.29 s against the record's 8.58 s |
-| 2 | Year 54 - Terrain Leveler | [27-28 s](<SolutionsToTry/Year 54 - Terrain Leveler - speed 27 at size 196.txt>) | **27-28 s**, 196 commands | ~27 s, 201 commands | **depends on the exact timing** and may fail for that reason alone, see its entry; **the runs vary:** on average 27.83 s against the record's 27.90 s; 📋 can only be pasted in |
+| 1 | Year 54 - Terrain Leveler | [27-28 s](<SolutionsToTry/Year 54 - Terrain Leveler - speed 27 at size 196.txt>) | **27-28 s**, 196 commands | ~27 s, 201 commands | **depends on the exact timing** and may fail for that reason alone, see its entry; **the runs vary:** on average 27.83 s against the record's 27.90 s; 📋 can only be pasted in |
 
 One kept run is enough to confirm each. Which of two programs is the
 faster one is decided by the average over many rounds of the model: see
@@ -29,7 +28,7 @@ elevator before the next try.
 
 |  # | Level | Paste this | The game should show | The row now | Kept |
 |---:|:------|:-----------|:---------------------|:------------|-----:|
-| 3 | Year 60 - Understaffed Sorting | [36-39 s](<SolutionsToTry/Year 60 - Understaffed Sorting - 50 percent speed 37 at size 201.txt>) | **36-39 s**, 201 commands | 38-39 s, 204 commands | 34 of 100 |
+| 2 | Year 60 - Understaffed Sorting | [36-39 s](<SolutionsToTry/Year 60 - Understaffed Sorting - 50 percent speed 37 at size 201.txt>) | **36-39 s**, 201 commands | 38-39 s, 204 commands | 34 of 100 |
 
 ## How to test one
 
@@ -80,31 +79,6 @@ the figures came about, one model update after another, are in
 [QUEUE_HISTORY.md](QUEUE_HISTORY.md).
 
 ## The entries, in the order of the lists
-
-### [ ] Year 62 - The Sorting Floor - speed 8 at size 191
-
-- **Paste-ready program:** [SolutionsToTry/Year 62 - The Sorting Floor - speed 8 at size 191.txt](<SolutionsToTry/Year 62 - The Sorting Floor - speed 8 at size 191.txt>)
-- Goal: a speed record on the average, **8.29 s** against 8.58 s for the
-  row's 169 commands (our own, kept by the game this morning). Both show
-  8 s nearly always, so the game tells them apart only over some ten
-  runs of each, by the few that show 7 or 9.
-- What is new: the plan is the row's. All five workers sort at every
-  stop, one after the other, each by what the ones before have left. Two
-  things are quicker. If the smallest cube begins two squares away from
-  its place, the first two cubes of all used to be the wrong way round
-  after the third stop, and that cost a whole stop more. Now the two
-  workers next to them put them right at once, while the others wait.
-- And the worker at the lower right leaves the second stop early. It can
-  see both of the cubes that decide whether its neighbours will still
-  change places, so it need not wait for them.
-- The runs vary. Over 6,000 rounds of the model (2027-01-01) it wins
-  5,973 = 99.6%, at a mean of 8.29 s; the row's program wins 5,971, at
-  8.58 s. With the workers' turns shuffled it wins 389 of 400 and the
-  row's 395.
-- The panel shows the mean of the won rounds among its 25: by the model
-  this program shows 8 s in 92 cases of a hundred, else 7, and the row's
-  program 8 in 95, else mostly 9.
-- Result: _not yet tested in the game_.
 
 ### [ ] Year 54 - Terrain Leveler - speed 27 at size 196 📋
 

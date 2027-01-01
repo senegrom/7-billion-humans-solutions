@@ -1568,6 +1568,17 @@ showed and why they are faster or shorter.
   round, after about 42 s: it lifts a cube and keeps it, and the round
   cannot be won any more. Apart from that it is the main table's
   program, somewhat bolder in its opening.
+- **Year 62 - The Sorting Floor, speed** (2027-01-01): 191 commands, 7-8
+  s, where the row stood at 169 commands and ~8 s (senegrom). The plan
+  is the row's. All five workers sort at every stop, one after the
+  other, each by what the ones before have left. Two things are quicker.
+  If the smallest cube begins two squares away from its place, the first
+  two cubes of all used to be the wrong way round after the third stop,
+  and that cost a whole stop more. Now the two workers next to them put
+  them right at once, while the others wait. And the worker at the lower
+  right leaves the second stop early. It can see both of the cubes that
+  decide whether its neighbours will still change places, so it need not
+  wait for them.
 
 ## Entries with their readings through every model update
 
