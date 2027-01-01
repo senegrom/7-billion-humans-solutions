@@ -1453,6 +1453,15 @@ showed and why they are faster or shorter.
   neighbours, and then five squares back at once. Most of the lost
   rounds are lost because two workers reach for the same cube: the one
   that comes too late waits for ever.
+- **Year 60 - Understaffed Sorting, speed, 50 to 99 percent**
+  (2027-01-01): 206 commands, ~40 s, a first row in the table of 50 to
+  99 percent; the main table's stands at 206 commands and 41-42 s
+  (senegrom). It is the main table's program with one question less
+  careful. When three neighbouring cubes would be in order but one of
+  them is still in the hands of a colleague below, the worker walks on
+  at once and does not wait until it lies there. Now and then the two
+  then wait for each other for good, and the round is lost. That happens
+  most often in long rounds, and lost rounds do not count for the time.
 
 ## Entries with their readings through every model update
 

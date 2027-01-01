@@ -1,6 +1,6 @@
 -- 7 Billion Humans (2235) --
 -- 60: Understaffed Sorting --
--- Size 206 Speed 40s --
+-- Size 206 Speed ~40s --
 
 jump a
 mem1 = foreachdir nw,n,sw:
