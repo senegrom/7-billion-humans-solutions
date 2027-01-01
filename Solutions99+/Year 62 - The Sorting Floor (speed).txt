@@ -2,8 +2,6 @@
 -- 62: The Sorting Floor --
 -- Size 214 Speed 9-10s --
 
--- 7 Billion Humans (2235) --
--- 62: The Sorting Floor --
 jump a
 mem3 = foreachdir e:
 	a:

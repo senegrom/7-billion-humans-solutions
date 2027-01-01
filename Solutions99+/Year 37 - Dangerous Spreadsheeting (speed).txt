@@ -2,7 +2,6 @@
 -- 37: Dangerous Spreadsheeting --
 -- Size 242 Speed 8s --
 
--- 7 Billion Humans (2235) --
 step e
 step e
 mem2 = set w,sw,c,e
