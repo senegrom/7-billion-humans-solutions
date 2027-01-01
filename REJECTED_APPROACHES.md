@@ -1866,3 +1866,9 @@ paste files are deleted and stand in this repository's history.
 - Year 54, speed 28 at size 200 (2027-01-01): kept three times by the
   game at 28.59, 28.76 and 29.06 s, no better there than its row (28.94,
   28.78 and 28.60 s); overtaken by 201 commands at 27.9 s on average.
+- Year 54, speed 27 at size 196 (2027-01-01): kept twice by the game,
+  but at 28 s (28.09 and 28.25), where the row's 201 commands showed 27
+  (27.59 and 27.60). Over 6,000 rounds of the model it takes 27.83 s on
+  average against 27.90: too little for the game to show, so the row
+  stays. A third version with 203 commands takes 27.74 s and wins 99.0
+  to 99.3% of its rounds.
