@@ -1,6 +1,6 @@
 -- 7 Billion Humans (2235) --
 -- 21: Big Data --
--- Size 170 Speed 16-18s --
+-- Size 136 Speed 16-18s --
 
 step s
 takefrom s
@@ -13,8 +13,56 @@ if myitem == datacube:
 		drop
 		step sw
 	endif
-	if ne == worker and ne == datacube:
-		jump a
+	if ne == worker and
+	 ne == datacube:
+		if e != worker and
+		 ne == worker and
+		 ne == datacube:
+			jump a
+		endif
+		takefrom s
+		step e
+		if myitem < 50:
+			step w
+			giveto s
+			step s
+			step s
+			step s
+			step s
+			step s
+			step s
+			step s
+			step s
+			step s
+			step s
+			step s
+			step s
+			if e != worker and
+			 ne == worker and
+			 ne == datacube:
+				a:
+				g:
+				j:
+				k:
+				pickup ne
+				if myitem == datacube:
+					end
+				endif
+				step s
+				jump b
+			endif
+			o:
+			takefrom se
+			jump d
+		endif
+		step n
+		step n
+		if s == datacube or
+		 s == worker:
+			end
+		endif
+		step s
+		jump f
 	endif
 	takefrom se
 	if myitem < 50:
@@ -24,24 +72,25 @@ if myitem == datacube:
 		if myitem < 50:
 			step w
 			giveto s
-			if e >= 50 and ne == worker and ne == datacube:
-				jump b
+			if e >= 50 and
+			 ne == worker and
+			 ne == datacube:
+				jump g
 			endif
-			step e
-			takefrom s
-			jump c
+			jump h
 		endif
-		jump d
 	endif
-	jump e
+	jump i
 endif
 step se
 takefrom sw
 if myitem == datacube:
 	if myitem < 50:
 		step nw
-		if e >= 50 and ne == worker and ne == datacube:
-			jump f
+		if e >= 50 and
+		 ne == worker and
+		 ne == datacube:
+			jump j
 		endif
 		drop
 		step s
@@ -49,16 +98,70 @@ if myitem == datacube:
 		if myitem < 50:
 			step ne
 			drop
-			if sw != worker or sw >= 50 and w == worker and w == datacube:
-				jump g
+			if sw != worker or
+			 sw >= 50 and
+			 w == worker and
+			 w == datacube:
+				pickup w
+				if myitem == datacube:
+					end
+				endif
 			endif
 			step s
+			m:
+			q:
+			r:
+			u:
 			takefrom sw
-			jump h
+			d:
+			l:
+			if myitem < 50:
+				step w
+				giveto s
+				if e != worker or
+				 e >= 50 and
+				 ne == worker and
+				 ne == datacube:
+					jump k
+				endif
+				h:
+				step e
+				b:
+				takefrom s
+				jump l
+			endif
 		endif
-		jump i
+		step n
+		step n
+		end
 	endif
-	jump j
+	i:
+	p:
+	t:
+	v:
+	step n
+	if c == datacube or
+	 n == worker:
+		step n
+		end
+	endif
+	f:
+	drop
+	step e
+	step s
+	if nw == worker and
+	 nw == datacube:
+		jump m
+	endif
+	takefrom sw
+	if myitem < 50:
+		step w
+		drop
+		step s
+		step s
+		jump o
+	endif
+	jump p
 endif
 step s
 if sw == printer:
@@ -69,8 +172,9 @@ if sw == printer:
 		drop
 		step n
 		step n
-		if nw == worker and nw == datacube:
-			jump k
+		if nw == worker and
+		 nw == datacube:
+			jump q
 		endif
 		takefrom sw
 		if myitem < 50:
@@ -79,12 +183,10 @@ if sw == printer:
 			if myitem < 50:
 			endif
 			drop
-			takefrom sw
-			jump l
+			jump r
 		endif
-		jump m
 	endif
-	jump n
+	jump t
 endif
 step s
 if myitem < 50:
@@ -104,139 +206,6 @@ if myitem < 50:
 	step se
 	drop
 	step n
-	takefrom sw
-	jump o
-endif
-jump p
-c:
-h:
-l:
-o:
-r:
-t:
-w:
-y:
-z:
-ab:
-ae:
-if myitem < 50:
-	step w
-	giveto s
-	if e != worker or e >= 50 and ne == worker and ne == datacube:
-		jump q
-	endif
-	step e
-	takefrom s
-	jump r
-endif
-jump s
-k:
-aa:
-ad:
-takefrom sw
-jump t
-a:
-if e != worker and ne == worker and ne == datacube:
 	jump u
 endif
-takefrom s
-step e
-if myitem < 50:
-	step w
-	giveto s
-	step s
-	step s
-	step s
-	step s
-	step s
-	step s
-	step s
-	step s
-	step s
-	step s
-	step s
-	step s
-	if e != worker and ne == worker and ne == datacube:
-		jump v
-	endif
-	takefrom se
-	jump w
-endif
-jump x
-b:
-f:
-q:
-u:
-v:
-pickup ne
-if myitem == datacube:
-	end
-endif
-step s
-takefrom s
-jump y
-g:
-pickup w
-if myitem == datacube:
-	end
-endif
-step s
-takefrom sw
-jump z
-i:
-s:
-step n
-step n
-end
-d:
-e:
-j:
-m:
-n:
-p:
-ac:
-af:
-step n
-if c == datacube or n == worker:
-	step n
-	end
-endif
-drop
-step e
-step s
-if nw == worker and nw == datacube:
-	jump aa
-endif
-takefrom sw
-if myitem < 50:
-	step w
-	drop
-	step s
-	step s
-	takefrom se
-	jump ab
-endif
-jump ac
-x:
-step n
-step n
-if s == datacube or s == worker:
-	end
-endif
-step s
-drop
-step e
-step s
-if nw == worker and nw == datacube:
-	jump ad
-endif
-takefrom sw
-if myitem < 50:
-	step w
-	drop
-	step s
-	step s
-	takefrom se
-	jump ae
-endif
-jump af
+jump v

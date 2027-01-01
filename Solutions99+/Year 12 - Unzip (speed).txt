@@ -1,6 +1,6 @@
 -- 7 Billion Humans (2235) --
 -- 12: Unzip --
--- Size 37 Speed 2s --
+-- Size 36 Speed 2s --
 
 if w == wall or
  e == wall:
@@ -18,54 +18,53 @@ if w == wall or
 		step e
 	endif
 	pickup nw,se
-	b:
 	jump a
-else:
-	pickup c
-	if s == worker or
-	 sw == worker or
-	 n == worker or
-	 ne == worker:
-		step ne,sw
-		if s != worker and
-		 n != worker:
-			c:
-			step w,e
-		endif
-		jump b
-	endif
-	if 0 == 0:
-		if 0 == 0:
-		endif
-	endif
-	if 0 == 0:
-		if 0 == 0:
-		endif
-		if 0 == 0:
-		endif
-		if 0 == 0:
-		endif
-		if 0 == 0:
-		endif
-		if 0 == 0:
-		endif
-		if 0 == 0:
-			if 0 == 0:
-			endif
-		endif
-		if 0 == 0:
-		endif
-		if w == worker and
-		 e == worker:
-			if 0 == 0:
-			endif
-			if 0 == 0:
-			endif
-			step ne,sw
-			a:
-			drop
-		endif
-	endif
-	step n,s
-	jump c
 endif
+pickup c
+if s == worker or
+ sw == worker or
+ n == worker or
+ ne == worker:
+	step ne,sw
+	if s != worker and
+	 n != worker:
+		d:
+		step w,e
+	endif
+	jump b
+endif
+if 0 == 0:
+	if 0 == 0:
+	endif
+endif
+if 0 == 0:
+	if 0 == 0:
+	endif
+	if 0 == 0:
+	endif
+	if 0 == 0:
+	endif
+	if 0 == 0:
+	endif
+	if 0 == 0:
+	endif
+	if 0 == 0:
+		if 0 == 0:
+		endif
+	endif
+	if 0 == 0:
+	endif
+	if w == worker and
+	 e == worker:
+		if 0 == 0:
+		endif
+		if 0 == 0:
+		endif
+		step ne,sw
+		a:
+		b:
+		drop
+	endif
+endif
+step n,s
+jump d

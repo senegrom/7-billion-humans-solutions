@@ -1,6 +1,6 @@
 -- 7 Billion Humans (2235) --
 -- 26: Budget Brigade 2 --
--- Size 143 Speed 58s --
+-- Size 140 Speed 58s --
 
 if s == printer:
 	takefrom s
@@ -13,8 +13,8 @@ endif
 if n == worker:
 	if nw == worker:
 		giveto n
-		d:
-		g:
+		f:
+		i:
 		takefrom s
 		if myitem > 49:
 			giveto ne
@@ -22,9 +22,9 @@ if n == worker:
 			if myitem > 49:
 				jump b
 			endif
-			c:
+			d:
 			if myitem == something:
-				jump c
+				jump d
 			endif
 			if myitem == myitem:
 			endif
@@ -34,30 +34,29 @@ if n == worker:
 			endif
 			if myitem == myitem:
 			endif
-			jump d
+			jump f
 		endif
+		j:
 		giveto nw
-		h:
 		takefrom s
 		if myitem > 49:
 			b:
-			e:
+			g:
 			giveto ne
 			takefrom s
 			if myitem > 49:
-				jump e
+				jump g
 			endif
-			f:
+			h:
 			if myitem == something:
-				jump f
+				jump h
 			endif
-			jump g
+			jump i
 		endif
-		giveto nw
-		jump h
+		jump j
 	endif
-	jump i
-	j:
+	jump k
+	l:
 	if myitem == nothing:
 		takefrom s
 		if myitem == something:
@@ -106,7 +105,7 @@ if n == worker:
 		endif
 		if myitem == myitem:
 		endif
-		i:
+		k:
 		if myitem == myitem:
 		endif
 		if myitem == myitem:
@@ -122,10 +121,10 @@ if n == worker:
 		if myitem == myitem:
 		endif
 	endif
-	jump j
+	jump l
 endif
 if se == worker:
-	k:
+	m:
 	if myitem == nothing:
 		takefrom se
 		if myitem == nothing:
@@ -133,7 +132,7 @@ if se == worker:
 			takefrom n
 		endif
 	endif
-	jump k
+	jump m
 endif
 if s != worker and
  sw != worker:
@@ -145,50 +144,46 @@ if s != worker and
 		endif
 		giveto n
 		giveto n
-		jump l
-		m:
+		jump o
+		r:
 		takefrom w,e
 		if myitem == nothing:
-			l:
-			if myitem == myitem:
-			endif
-			if myitem == myitem:
-			endif
-			o:
-			if myitem == myitem:
-			endif
-			if myitem == myitem:
-			endif
-			if myitem == myitem:
-			endif
-			jump m
+			jump p
 		endif
-		n:
+		q:
 		giveto s
 		takefrom w,e
 		if myitem == something:
-			jump n
+			jump q
 		endif
 		if w == worker:
+			o:
+			p:
 			if myitem == myitem:
 			endif
 			if myitem == myitem:
 			endif
 		endif
-		jump o
+		if myitem == myitem:
+		endif
+		if myitem == myitem:
+		endif
+		if myitem == myitem:
+		endif
+		jump r
 	endif
 	if sw == shredder:
 		takefrom n
 		takefrom n
-		jump p
+		jump t
 	endif
 	if se == shredder:
 		takefrom n
-		jump q
+		jump u
 	endif
 	giveto n
-	jump r
-	s:
+	jump v
+	x:
 	takefrom e
 	if myitem == nothing:
 		takefrom w
@@ -197,7 +192,7 @@ if s != worker and
 			endif
 			if myitem == myitem:
 			endif
-			p:
+			t:
 			if myitem == myitem:
 			endif
 			if myitem == myitem:
@@ -208,52 +203,52 @@ if s != worker and
 			endif
 			if myitem == myitem:
 			endif
-			r:
-			x:
+			v:
+			bc:
 			if myitem == myitem:
 			endif
 			if myitem == myitem:
 			endif
 			if myitem == myitem:
 			endif
-			jump s
+			jump x
 		endif
-		t:
+		y:
 		if myitem == nothing:
 			takefrom w
 			if myitem == myitem:
 			endif
-			w:
+			bb:
 			if myitem == myitem:
 			endif
 			if myitem == myitem:
 			endif
-			q:
+			u:
 			if myitem == myitem:
 			endif
 			if myitem == myitem:
 			endif
-			jump t
+			jump y
 		endif
-		u:
-		v:
+		z:
+		ba:
 		if myitem == something:
-			jump u
+			jump z
 		endif
 		takefrom w
 		if myitem == something:
-			jump v
+			jump ba
 		endif
 		takefrom n
-		jump w
+		jump bb
 	endif
-	y:
+	bd:
 	if myitem == nothing:
 		takefrom e
 		if myitem == nothing:
 			takefrom n
-			jump x
+			jump bc
 		endif
 	endif
-	jump y
+	jump bd
 endif

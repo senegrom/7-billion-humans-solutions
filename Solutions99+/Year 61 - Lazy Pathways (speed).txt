@@ -1,6 +1,6 @@
 -- 7 Billion Humans (2235) --
 -- 61: Lazy Pathways --
--- Size 222 Speed 14s --
+-- Size 220 Speed 14s --
 
 jump a
 mem4 = foreachdir w:
@@ -30,11 +30,11 @@ mem1 = foreachdir w:
 					if mem2 == wall:
 						step s
 						step sw
-						h:
+						j:
 						mem1 = set 2
-						f:
+						h:
 						pickup c
-						jump c
+						jump d
 					endif
 					step nw
 					step n
@@ -62,11 +62,11 @@ mem1 = foreachdir w:
 					step w
 					pickup c
 					write 6
-					o:
+					r:
 					drop
 					step w
 					pickup c
-					jump d
+					jump f
 				endif
 				if mem1 == 2:
 					step w
@@ -80,7 +80,7 @@ mem1 = foreachdir w:
 					drop
 					step se
 					mem1 = set 6
-					jump e
+					jump g
 				endif
 				if mem3 < 5:
 					mem1 = set 3
@@ -90,19 +90,19 @@ mem1 = foreachdir w:
 						write 2
 						drop
 						step se
-						jump f
+						jump h
 					endif
 				endif
 				if mem3 == wall:
 					mem1 = set 5
 				endif
-				e:
 				g:
-				k:
+				i:
+				m:
 				mem2 = nearest datacube
 				if mem2 != 99:
 					if mem3 != 5:
-						m:
+						p:
 						step w
 					else:
 						mem1 = set 5
@@ -114,7 +114,7 @@ mem1 = foreachdir w:
 					drop
 					step w
 				endif
-				jump g
+				jump i
 			endif
 			if mem1 == 99:
 				step w
@@ -128,7 +128,7 @@ mem1 = foreachdir w:
 					drop
 					step w
 					step w
-					jump h
+					jump j
 				endif
 				step w
 				if mem4 == 7:
@@ -158,35 +158,33 @@ mem1 = foreachdir w:
 				drop
 				pickup nw
 				step nw
-				jump i
+				jump k
 				mem2 = foreachdir e:
 					mem3 = foreachdir n:
-						c:
-						i:
-						l:
+						d:
+						k:
+						o:
 						write mem1
 						drop
 						if mem3 == 99 and
 						 mem2 != wall:
-							jump j
-						else:
-							if mem2 != wall:
-								step w
-								step w
-								step w
-								step nw
-								jump k
-							else:
-								mem1 = set 9
-								j:
-								n:
-							endif
-							pickup n
+							jump l
 						endif
+						if mem2 != wall:
+							step w
+							step w
+							step w
+							step nw
+							jump m
+						endif
+						mem1 = set 9
+						l:
+						q:
+						pickup n
 						step n
 					endfor
 				endfor
-				jump l
+				jump o
 			endif
 			if mem3 == datacube:
 				if mem1 == datacube:
@@ -227,7 +225,7 @@ mem1 = foreachdir w:
 				drop
 				step w
 				mem1 = set 8
-				jump m
+				jump p
 			endif
 			if mem2 != wall:
 				mem1 = set 8
@@ -248,7 +246,7 @@ mem1 = foreachdir w:
 				pickup c
 				write 9
 				drop
-				jump n
+				jump q
 			endif
 			step sw
 			pickup c
@@ -257,8 +255,8 @@ mem1 = foreachdir w:
 			step s
 			pickup c
 			write 7
-			jump o
-			d:
+			jump r
+			f:
 			write 7
 			drop
 			pickup n

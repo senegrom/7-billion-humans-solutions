@@ -1,6 +1,6 @@
 -- 7 Billion Humans (2235) --
 -- 21: Big Data --
--- Size 157 Speed 13-14s --
+-- Size 143 Speed 13-14s --
 
 step s
 takefrom s
@@ -26,13 +26,33 @@ if myitem == datacube:
 					takefrom se
 					jump a
 				endif
-				jump b
+				step se
+				end
 			endif
-			jump c
+			jump b
 		endif
+		step n
+		step nw
+		step n
+		step n
 		jump d
 	endif
-	jump e
+	step w
+	step n
+	step n
+	step n
+	step n
+	takefrom n
+	step s
+	d:
+	step n
+	takefrom n
+	takefrom n
+	takefrom n
+	takefrom n
+	takefrom n
+	drop
+	end
 endif
 step sw
 takefrom s,se
@@ -51,16 +71,32 @@ if myitem == datacube:
 				takefrom s
 				step e
 				if myitem < 50:
+					g:
 					drop
 					takefrom sw
 					jump f
 				endif
-				jump g
+				b:
+				step ne
+				step n
+				step n
+				step n
+				step n
+				end
 			endif
-			jump h
+			i:
+			step n
+			step n
+			end
 		endif
 	endif
-	jump i
+	k:
+	step nw
+	step n
+	step n
+	step n
+	step n
+	end
 endif
 step s
 if se == printer:
@@ -79,17 +115,33 @@ if se == printer:
 				takefrom s
 				step e
 				if myitem < 50:
-					drop
-					takefrom sw
-					jump j
+					jump g
 				endif
-				jump k
+				step n
+				step ne
+				step n
+				step n
+				step n
+				end
 			endif
-			jump l
+			jump h
 		endif
-		jump m
+		j:
+		l:
+		step n
+		step nw
+		step n
+		step n
+		step n
+		end
 	endif
-	jump n
+	h:
+	step e
+	step n
+	step n
+	step n
+	step n
+	end
 endif
 step e
 step se
@@ -110,93 +162,16 @@ if myitem < 50:
 				giveto sw
 				step e
 				takefrom s
-				jump o
+				a:
+				f:
+				if myitem < 50:
+					end
+				endif
 			endif
-			jump p
+			jump i
 		endif
-		jump q
+		jump j
 	endif
-	jump r
+	jump k
 endif
-jump s
-a:
-f:
-j:
-o:
-if myitem < 50:
-	end
-endif
-jump t
-d:
-step n
-step nw
-step n
-step n
-step n
-jump u
-e:
-step w
-step n
-step n
-step n
-step n
-takefrom n
-step s
-step n
-u:
-takefrom n
-takefrom n
-takefrom n
-takefrom n
-takefrom n
-drop
-end
-c:
-g:
-step ne
-step n
-step n
-step n
-step n
-end
-i:
-r:
-step nw
-step n
-step n
-step n
-step n
-end
-l:
-n:
-step e
-step n
-step n
-step n
-step n
-end
-b:
-step se
-end
-h:
-p:
-t:
-step n
-step n
-end
-k:
-step n
-step ne
-step n
-step n
-step n
-end
-m:
-q:
-s:
-step n
-step nw
-step n
-step n
-step n
-end
+jump l

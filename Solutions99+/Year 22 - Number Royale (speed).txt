@@ -1,6 +1,6 @@
 -- 7 Billion Humans (2235) --
 -- 22: Number Royale --
--- Size 138 Speed 4s --
+-- Size 135 Speed 4s --
 
 pickup s
 if myitem < 55:
@@ -12,7 +12,58 @@ if myitem < 55:
 endif
 if w == wall or
  myitem < e:
-	jump c
+	if myitem >= 71:
+		jump d
+	endif
+	b:
+	step w
+	step s
+	if 0 == 0:
+	endif
+	if 0 == 0:
+	endif
+	if 0 == 0:
+	endif
+	if 0 == 0:
+	endif
+	if 0 == 0:
+	endif
+	step s
+	if 0 == 0:
+	endif
+	if 0 == 0:
+	endif
+	if 0 == 0:
+	endif
+	if ne == worker or
+	 w == wall:
+		if 0 == 0:
+		endif
+		if 0 == 0:
+		endif
+		if 0 == 0:
+		endif
+		if 0 == 0:
+		endif
+		if 0 == 0:
+		endif
+		if myitem < 55:
+			if 0 == 0:
+			endif
+			if 0 == 0:
+			endif
+			if 0 == 0:
+			endif
+			if 0 == 0:
+			endif
+		endif
+		step sw
+		jump f
+	endif
+	o:
+	x:
+	step e
+	jump g
 endif
 if myitem >= 58:
 	if myitem >= 60:
@@ -23,48 +74,6 @@ if myitem >= 58:
 						if myitem >= 75:
 							if myitem >= 77:
 								if myitem >= 79:
-									jump d
-								endif
-							endif
-						endif
-					endif
-				endif
-			endif
-		endif
-	endif
-endif
-jump e
-d:
-if myitem >= 81:
-	if myitem >= 83:
-		if myitem >= 84:
-			if myitem >= 85:
-				if myitem >= 86:
-					if myitem >= 87:
-						if myitem >= 88:
-							if myitem >= 89:
-								if myitem >= 90:
-									jump f
-								endif
-							endif
-						endif
-					endif
-				endif
-			endif
-		endif
-	endif
-endif
-jump g
-f:
-if myitem >= 91:
-	if myitem >= 92:
-		if myitem >= 93:
-			if myitem >= 94:
-				if myitem >= 95:
-					if myitem >= 96:
-						if myitem >= 97:
-							if myitem >= 98:
-								if myitem >= 99:
 									jump h
 								endif
 							endif
@@ -77,11 +86,53 @@ if myitem >= 91:
 endif
 jump i
 h:
+if myitem >= 81:
+	if myitem >= 83:
+		if myitem >= 84:
+			if myitem >= 85:
+				if myitem >= 86:
+					if myitem >= 87:
+						if myitem >= 88:
+							if myitem >= 89:
+								if myitem >= 90:
+									jump j
+								endif
+							endif
+						endif
+					endif
+				endif
+			endif
+		endif
+	endif
+endif
+jump k
+j:
+if myitem >= 91:
+	if myitem >= 92:
+		if myitem >= 93:
+			if myitem >= 94:
+				if myitem >= 95:
+					if myitem >= 96:
+						if myitem >= 97:
+							if myitem >= 98:
+								if myitem >= 99:
+									jump l
+								endif
+							endif
+						endif
+					endif
+				endif
+			endif
+		endif
+	endif
+endif
+jump m
+l:
 if myitem >= 100:
 endif
-e:
-g:
 i:
+k:
+m:
 step w
 step s
 if w == worker and
@@ -90,8 +141,7 @@ if w == worker and
  myitem < sw or
  myitem < s:
 	step s
-	step e
-	jump j
+	jump o
 endif
 if myitem >= 86:
 	step s
@@ -126,70 +176,11 @@ if myitem < 86:
 	step s
 endif
 if e == worker:
-	jump k
+	jump p
 endif
 step n
 end
-c:
-if myitem >= 71:
-	jump l
-endif
-b:
-step w
-step s
-if 0 == 0:
-endif
-if 0 == 0:
-endif
-if 0 == 0:
-endif
-if 0 == 0:
-endif
-if 0 == 0:
-endif
-step s
-if 0 == 0:
-endif
-if 0 == 0:
-endif
-if 0 == 0:
-endif
-if ne == worker or
- w == wall:
-	if 0 == 0:
-	endif
-	if 0 == 0:
-	endif
-	if 0 == 0:
-	endif
-	if 0 == 0:
-	endif
-	if 0 == 0:
-	endif
-	if myitem < 55:
-		if 0 == 0:
-		endif
-		if 0 == 0:
-		endif
-		if 0 == 0:
-		endif
-		if 0 == 0:
-		endif
-	endif
-	step sw
-	jump m
-endif
-t:
-step e
-a:
-j:
-k:
-m:
-n:
-s:
-step s
-jump n
-l:
+d:
 if myitem >= 77:
 	if myitem >= 79:
 		if myitem >= 81:
@@ -199,27 +190,6 @@ if myitem >= 77:
 						if myitem >= 86:
 							if myitem >= 87:
 								if myitem >= 88:
-									jump o
-								endif
-							endif
-						endif
-					endif
-				endif
-			endif
-		endif
-	endif
-endif
-jump p
-o:
-if myitem >= 89:
-	if myitem >= 90:
-		if myitem >= 91:
-			if myitem >= 92:
-				if myitem >= 93:
-					if myitem >= 94:
-						if myitem >= 95:
-							if myitem >= 96:
-								if myitem >= 97:
 									jump q
 								endif
 							endif
@@ -232,14 +202,35 @@ if myitem >= 89:
 endif
 jump r
 q:
+if myitem >= 89:
+	if myitem >= 90:
+		if myitem >= 91:
+			if myitem >= 92:
+				if myitem >= 93:
+					if myitem >= 94:
+						if myitem >= 95:
+							if myitem >= 96:
+								if myitem >= 97:
+									jump t
+								endif
+							endif
+						endif
+					endif
+				endif
+			endif
+		endif
+	endif
+endif
+jump u
+t:
 if myitem >= 98:
 	if myitem >= 99:
 		if myitem >= 100:
 		endif
 	endif
 endif
-p:
 r:
+u:
 step w
 if 0 == 0:
 endif
@@ -261,9 +252,14 @@ if n == worker and
 	 myitem < sw or
 	 myitem < s or
 	 myitem < w:
+		a:
+		f:
+		g:
+		p:
+		v:
 		step s
-		jump s
+		jump v
 	endif
 	end
 endif
-jump t
+jump x

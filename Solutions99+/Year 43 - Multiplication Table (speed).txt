@@ -1,6 +1,6 @@
 -- 7 Billion Humans (2235) --
 -- 43: Multiplication Table --
--- Size 209 Speed 20s --
+-- Size 208 Speed 20s --
 
 mem1 = nearest wall
 mem2 = nearest worker
@@ -56,7 +56,7 @@ if mem2 != mem4:
 	mem3 = set 12
 	mem4 = set 10
 	b:
-	c:
+	d:
 	drop
 else:
 	mem3 = nearest wall
@@ -128,7 +128,7 @@ else:
 						mem3 = set 30
 						mem4 = set 25
 					endif
-					jump c
+					jump d
 				endif
 				pickup c
 				write 27
@@ -182,8 +182,8 @@ else:
 	endif
 	a:
 endif
+f:
 pickup n
-d:
 step n
 write mem1
 drop
@@ -224,5 +224,4 @@ else:
 		mem4 = set 8
 	endif
 endif
-pickup n
-jump d
+jump f

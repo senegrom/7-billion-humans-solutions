@@ -1511,6 +1511,19 @@ showed and why they are faster or shorter.
   way or to the shredder while the others queue. The third goes down
   right at the printer: by then the worker is mostly alone there, and
   nothing is quicker.
+- **Nineteen speed rows with fewer commands** (2027-01-01): Year 12 36
+  (from 37), Year 21 136 (from 170), Year 22 135 (from 138), Year 23 104
+  (from 110), Year 25 164 (from 180), Year 26 140 (from 143), Year 30
+  116 (from 118), Year 36 207 (from 209), Year 37 239 (from 242),
+  Year 38 174 (from 180), Year 42 185 (from 191), Year 43 208 (from
+  209), Year 52 218 (from 219), Year 57 192 (from 195), Year 60 203
+  (from 206), Year 61 220 (from 222), Year 21 under 99 percent 143 (from
+  157), Year 38 under 99 percent 83 (from 106), Year 60 under 99 percent
+  203 (from 206). The workers do the same at every tick as before, and
+  the game showed the same seconds. Labels, jumps and `else` take no
+  time in the game. So an `else` behind a jump can go, an ending that
+  stands in two places needs to stand only once, and a block that only
+  one jump leads to can stand where the jump stood.
 
 ## Entries with their readings through every model update
 

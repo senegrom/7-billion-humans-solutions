@@ -1,6 +1,6 @@
 -- 7 Billion Humans (2235) --
 -- 37: Dangerous Spreadsheeting --
--- Size 242 Speed 8s --
+-- Size 239 Speed 8s --
 
 step e
 step e
@@ -9,20 +9,21 @@ if mem2 == hole or
  mem2 == worker:
 	mem4 = set 13
 	if mem2 == hole:
-		c:
+		f:
 		step se
 		step ne
 		mem1 = set c,e
 	else:
 		step e
-		d:
+		g:
 		mem1 = set w,c,e
 	endif
 else:
+	b:
 	step e
 	mem1 = set c,ne,se
 endif
-e:
+h:
 if mem1 >= 6 or
  mem2 >= 6 and
  mem2 >= 4 and
@@ -106,135 +107,134 @@ if mem1 >= 6 or
 		endif
 	endif
 	jump a
-else:
-	if mem1 >= 4 or
-	 mem2 >= 4 and
-	 mem2 >= 2 or
-	 mem1 >= 6 and
-	 mem1 >= 2 or
-	 mem2 >= 6:
-		if mem2 == 1 or
-		 mem2 >= 3 and
-		 mem1 >= 3 or
-		 mem1 == 1 and
-		 mem2 != 6 and
-		 mem2 != 4 and
-		 mem1 != 6 and
-		 mem1 != 4:
-			if mem1 == mem2 or
-			 mem1 == 7 or
-			 mem2 >= 6 and
-			 mem2 >= 3 or
-			 mem1 >= 9 and
-			 mem1 != 1 or
-			 mem2 >= 9 and
-			 mem2 != 8:
-				mem2 = set 1
-				a:
-				if mem3 < 9:
-					mem3 = set 9
+endif
+if mem1 >= 4 or
+ mem2 >= 4 and
+ mem2 >= 2 or
+ mem1 >= 6 and
+ mem1 >= 2 or
+ mem2 >= 6:
+	if mem2 == 1 or
+	 mem2 >= 3 and
+	 mem1 >= 3 or
+	 mem1 == 1 and
+	 mem2 != 6 and
+	 mem2 != 4 and
+	 mem1 != 6 and
+	 mem1 != 4:
+		if mem1 == mem2 or
+		 mem1 == 7 or
+		 mem2 >= 6 and
+		 mem2 >= 3 or
+		 mem1 >= 9 and
+		 mem1 != 1 or
+		 mem2 >= 9 and
+		 mem2 != 8:
+			mem2 = set 1
+			a:
+			if mem3 < 9:
+				mem3 = set 9
+			else:
+				if mem3 == 9:
+					mem3 = set 18
 				else:
-					if mem3 == 9:
-						mem3 = set 18
+					if mem3 == 18:
+						mem3 = set 27
 					else:
-						if mem3 == 18:
-							mem3 = set 27
+						if mem3 == 27:
+							mem3 = set 36
 						else:
-							if mem3 == 27:
-								mem3 = set 36
-							else:
-								mem3 = set 45
-							endif
+							mem3 = set 45
 						endif
 					endif
 				endif
-			else:
-				if mem1 >= 8 or
-				 mem2 == 8 and
-				 mem1 != 5 and
-				 mem2 != 7:
-					mem2 = set 9
-				else:
-					mem2 = set 8
-				endif
 			endif
 		else:
-			if mem2 >= 8 or
-			 mem1 >= 2 and
-			 mem2 >= 6 or
-			 mem1 >= 4 and
-			 mem2 >= 4 or
-			 mem1 >= 6 and
-			 mem2 >= 2 or
-			 mem1 >= 8:
-				if mem1 != 8 and
-				 mem1 != 6 or
-				 mem2 >= 3 and
-				 mem1 >= 5 or
-				 mem2 >= 7 and
-				 mem2 != 8 or
-				 mem2 == 5 or
-				 mem1 == 3:
-					mem2 = set 9
-				else:
-					mem2 = set 8
-				endif
+			if mem1 >= 8 or
+			 mem2 == 8 and
+			 mem1 != 5 and
+			 mem2 != 7:
+				mem2 = set 9
 			else:
-				if mem2 >= 1 and
-				 mem1 >= 5 or
-				 mem1 == 7 or
-				 mem2 >= 3 and
-				 mem1 >= 3 or
-				 mem2 == 5 or
-				 mem2 >= 7 or
-				 mem1 == 1:
-					mem2 = set 7
-				else:
-					mem2 = set 6
-				endif
+				mem2 = set 8
 			endif
 		endif
 	else:
-		if mem1 == mem2 or
-		 mem1 == 5 and
-		 mem1 >= 3 or
-		 mem2 == 5 and
-		 mem2 != 2 and
-		 mem2 >= 1 or
-		 mem1 <= 0:
-			if mem1 >= 1:
-				mem2 = set 6
+		if mem2 >= 8 or
+		 mem1 >= 2 and
+		 mem2 >= 6 or
+		 mem1 >= 4 and
+		 mem2 >= 4 or
+		 mem1 >= 6 and
+		 mem2 >= 2 or
+		 mem1 >= 8:
+			if mem1 != 8 and
+			 mem1 != 6 or
+			 mem2 >= 3 and
+			 mem1 >= 5 or
+			 mem2 >= 7 and
+			 mem2 != 8 or
+			 mem2 == 5 or
+			 mem1 == 3:
+				mem2 = set 9
+			else:
+				mem2 = set 8
 			endif
 		else:
-			if mem2 >= 4 or
-			 mem1 >= 2 and
-			 mem2 >= 2 or
-			 mem1 == 4 and
-			 mem2 >= 1 or
-			 mem1 == 5 and
-			 mem1 != mem2:
-				mem2 = set 5
+			if mem2 >= 1 and
+			 mem1 >= 5 or
+			 mem1 == 7 or
+			 mem2 >= 3 and
+			 mem1 >= 3 or
+			 mem2 == 5 or
+			 mem2 >= 7 or
+			 mem1 == 1:
+				mem2 = set 7
+			else:
+				mem2 = set 6
+			endif
+		endif
+	endif
+else:
+	if mem1 == mem2 or
+	 mem1 == 5 and
+	 mem1 >= 3 or
+	 mem2 == 5 and
+	 mem2 != 2 and
+	 mem2 >= 1 or
+	 mem1 <= 0:
+		if mem1 >= 1:
+			mem2 = set 6
+		endif
+	else:
+		if mem2 >= 4 or
+		 mem1 >= 2 and
+		 mem2 >= 2 or
+		 mem1 == 4 and
+		 mem2 >= 1 or
+		 mem1 == 5 and
+		 mem1 != mem2:
+			mem2 = set 5
+		else:
+			if mem2 == 1 or
+			 mem1 != 3 and
+			 mem1 != 2 or
+			 mem1 == mem2 and
+			 mem1 >= 2 or
+			 mem2 == 3:
+				mem2 = set 4
 			else:
 				if mem2 == 1 or
-				 mem1 != 3 and
-				 mem1 != 2 or
-				 mem1 == mem2 and
+				 mem1 == 3 and
 				 mem1 >= 2 or
-				 mem2 == 3:
-					mem2 = set 4
+				 mem1 < mem2:
+					mem2 = set 3
 				else:
-					if mem2 == 1 or
-					 mem1 == 3 and
-					 mem1 >= 2 or
-					 mem1 < mem2:
-						mem2 = set 3
+					if mem1 != 1 or
+					 mem1 == mem2:
+						mem2 = set 2
 					else:
-						if mem1 != 1 or
-						 mem1 == mem2:
-							mem2 = set 2
-						else:
-							mem2 = set 1
-						endif
+						mem2 = set 1
 					endif
 				endif
 			endif
@@ -248,48 +248,46 @@ if mem1 != hole and
 	 mem1 != hole:
 		mem4 = set 11
 	endif
-	step e
-	mem1 = set c,ne,se
-else:
-	if mem4 <= 9:
-		mem4 = set 10
-		step e
-		step e
-		mem1 = set nw,w,sw
-	else:
-		if mem4 == 11 or
-		 mem4 == 18:
-			step e
-			step e
-			jump b
-		endif
-		if mem4 == 13:
-			mem4 = set 14
-			if mem1 == hole:
-				jump c
-			endif
-		else:
-			if mem4 == 15 or
-			 mem1 == hole:
-				if mem1 == hole:
-					step se
-					step e
-					step ne
-				else:
-					step e
-					step e
-				endif
-				mem4 = set 18
-				jump d
-			endif
-			mem4 = set 15
-		endif
-		step e
-		mem1 = set c,e
-	endif
+	jump b
 endif
-jump e
-b:
+if mem4 <= 9:
+	mem4 = set 10
+	step e
+	step e
+	mem1 = set nw,w,sw
+else:
+	if mem4 == 11 or
+	 mem4 == 18:
+		step e
+		step e
+		jump d
+	endif
+	if mem4 == 13:
+		mem4 = set 14
+		if mem1 == hole:
+			jump f
+		endif
+	else:
+		if mem4 == 15 or
+		 mem1 == hole:
+			if mem1 == hole:
+				step se
+				step e
+				step ne
+			else:
+				step e
+				step e
+			endif
+			mem4 = set 18
+			jump g
+		endif
+		mem4 = set 15
+	endif
+	step e
+	mem1 = set c,e
+endif
+jump h
+d:
 pickup c
 if mem2 >= 4 and
  mem3 >= 27 or

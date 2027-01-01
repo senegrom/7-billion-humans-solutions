@@ -1,6 +1,6 @@
 -- 7 Billion Humans (2235) --
 -- 30: Fill the Floor --
--- Size 118 Speed 62s --
+-- Size 116 Speed 62s --
 
 mem1 = nearest printer
 mem2 = nearest wall
@@ -33,14 +33,14 @@ if mem2 == mem4:
 			mem2 = nearest datacube
 			mem3 = nearest datacube
 			b:
-			n:
+			q:
 			step mem3
 			takefrom mem1
 			step mem2
 			step w
 			a:
-			d:
 			f:
+			h:
 			drop
 			mem2 = nearest datacube
 			if w == nothing:
@@ -48,14 +48,13 @@ if mem2 == mem4:
 			endif
 			takefrom mem1
 			if mem4 == nothing:
-				step ne
-				jump c
+				jump d
 			endif
 			if mem4 == printer:
 				mem4 = nearest shredder
 				step nw
 				step ne
-				jump d
+				jump f
 			endif
 			step sw
 			if mem4 == worker or
@@ -65,11 +64,7 @@ if mem2 == mem4:
 				if mem4 != mem3:
 					step ne
 				endif
-				k:
-				step e
-				l:
-				c:
-				jump e
+				jump g
 			endif
 			if mem4 == wall:
 				mem4 = nearest datacube
@@ -78,12 +73,13 @@ if mem2 == mem4:
 				mem4 = nearest worker
 			endif
 			step se
-			jump f
+			jump h
 		endif
+		d:
 		step ne
-		jump g
-		h:
+		jump i
 		j:
+		l:
 		takefrom mem1
 		step e
 		step s
@@ -91,17 +87,19 @@ if mem2 == mem4:
 		if mem4 == worker:
 			step w
 		else:
+			g:
+			m:
 			step e
 		endif
-		g:
 		i:
-		m:
-		o:
+		k:
+		p:
+		r:
 		drop
 		mem2 = nearest datacube
 		if e == nothing or
 		 c == wall:
-			jump h
+			jump j
 		endif
 		if mem4 == printer or
 		 mem4 == nothing or
@@ -113,24 +111,24 @@ if mem2 == mem4:
 			step s
 			step mem2
 			step n
-			jump i
+			jump k
 		endif
 		if nw != nothing and
 		 sw != nothing:
-			jump j
+			jump l
 		endif
 		if mem3 != wall:
 			takefrom mem1
-			jump k
+			jump m
 		endif
 		step s
 		takefrom mem1
-		jump l
+		jump o
 	endif
 	step ne
 	step n
 	mem3 = nearest wall
-	jump m
+	jump p
 endif
 step nw
 mem4 = nearest wall
@@ -148,7 +146,7 @@ if mem2 == mem4:
 	step se
 	mem3 = nearest datacube
 	mem4 = nearest printer
-	jump n
+	jump q
 endif
 takefrom mem1
 step e
@@ -156,6 +154,6 @@ step s
 step s
 if s == nothing:
 	step s
-	e:
+	o:
 endif
-jump o
+jump r

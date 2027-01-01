@@ -1,6 +1,6 @@
 -- 7 Billion Humans (2235) --
 -- 60: Understaffed Sorting --
--- Size 206 Speed 41-42s --
+-- Size 203 Speed 41-42s --
 
 jump a
 mem1 = foreachdir nw,n,sw:
@@ -33,49 +33,49 @@ mem1 = foreachdir nw,n,sw:
 			endif
 		endif
 	endif
-	j:
-	k:
-	jump b
 	l:
-	jump c
+	m:
+	jump b
+	o:
+	jump d
 	mem4 = foreachdir w:
 		mem3 = foreachdir e:
 			a:
 			if mem4 == worker:
 				step e
 				step e
-				jump d
+				jump f
 				mem3 = foreachdir e:
-					d:
+					f:
 					if mem3 == worker:
 						step w
 						if mem4 >= 0:
 							mem4 = set 102
 							step w
-							jump e
+							jump g
 						endif
 						mem4 = set 103
 					endif
 				endfor
-				jump f
+				jump h
 			endif
 			step w
 			step w
-			jump g
+			jump i
 		endfor
 	endfor
 	mem4 = foreachdir w:
-		g:
+		i:
 		if mem4 != wall:
 			step e
 			if mem3 >= 0:
 				mem4 = set 101
 				step e
-				jump h
+				jump j
 			endif
 			mem4 = set 105
 		endif
-		jump i
+		jump k
 	endfor
 	mem1 = foreachdir sw:
 		mem2 = foreachdir s:
@@ -88,14 +88,14 @@ mem1 = foreachdir nw,n,sw:
 				 mem4 != 201 and
 				 mem4 != 111 and
 				 mem4 != 113:
-					f:
 					h:
+					j:
 					if mem3 >= mem2 or
 					 mem3 >= mem1 and
 					 mem4 == 203:
 						mem4 = set 204
 						step w
-						jump j
+						jump l
 					endif
 					if mem1 < mem2 and
 					 mem1 <= mem3:
@@ -132,8 +132,8 @@ mem1 = foreachdir nw,n,sw:
 					endif
 					step sw
 				else:
-					e:
-					i:
+					g:
+					k:
 					if mem1 <= mem2 or
 					 mem1 < mem3 and
 					 mem4 != wall and
@@ -147,7 +147,7 @@ mem1 = foreachdir nw,n,sw:
 							mem4 = set 113
 						endif
 						step e
-						jump k
+						jump m
 					endif
 					if mem1 > mem2 and
 					 mem1 >= mem3:
@@ -183,8 +183,8 @@ mem1 = foreachdir nw,n,sw:
 						step e
 					endif
 				endif
-				jump l
-				c:
+				jump o
+				d:
 				if mem2 == nothing:
 					step s
 					drop
@@ -211,15 +211,14 @@ mem1 = foreachdir nw,n,sw:
 		endfor
 	endfor
 endfor
-u:
-n:
 q:
-jump m
+ba:
+jump p
 mem1 = foreachdir sw:
 	mem2 = foreachdir s:
 		mem3 = foreachdir se:
 			mem4 = foreachdir e:
-				m:
+				p:
 				if mem1 <= mem2 and
 				 mem2 <= mem3 or
 				 mem1 != datacube or
@@ -233,6 +232,7 @@ mem1 = foreachdir sw:
 					 mem2 != worker and
 					 mem3 == datacube and
 					 mem4 != worker:
+						v:
 						step e
 					else:
 						if mem3 == wall:
@@ -250,7 +250,7 @@ mem1 = foreachdir sw:
 							step sw
 						endif
 					endif
-					jump n
+					jump q
 				endif
 				if mem1 < mem2:
 					pickup s
@@ -261,33 +261,32 @@ mem1 = foreachdir sw:
 						if myitem == nothing:
 							pickup c
 							step s
-							jump o
+							jump r
 						endif
 						step s
 						drop
 					else:
 						step s
 					endif
-					p:
-					r:
+					t:
+					x:
 					pickup e
 					if myitem == nothing:
-						jump p
+						jump t
 					endif
 					if mem3 < mem1 and
 					 mem3 < mem2:
 						step w
-						drop
-						step e
-					else:
-						drop
+						jump u
 					endif
+					drop
 				else:
 					pickup sw
 					drop
 					if mem3 <= mem2:
 						pickup se
 						step sw
+						u:
 						drop
 						step e
 					else:
@@ -299,17 +298,16 @@ mem1 = foreachdir sw:
 							pickup n
 							drop
 							step ne
-							step e
-							jump q
+							jump v
 						endif
-						jump r
+						jump x
 					endif
 				endif
 				step e
-				t:
-				jump s
+				z:
+				jump y
 				mem4 = foreachdir e:
-					s:
+					y:
 					if mem4 < mem1 or
 					 mem4 < mem2 and
 					 mem4 == datacube:
@@ -320,15 +318,15 @@ mem1 = foreachdir sw:
 					else:
 						if mem4 == nothing or
 						 mem4 == worker:
-							jump t
+							jump z
 						endif
 						pickup nw
 					endif
 				endfor
-				o:
+				r:
 				drop
 				step ne
-				jump u
+				jump ba
 			endfor
 		endfor
 	endfor
