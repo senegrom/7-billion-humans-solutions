@@ -53,9 +53,8 @@ gets slow.
 
 |  # | Level | Paste this | The game should show | The row now | Kept |
 |---:|:------|:-----------|:---------------------|:------------|-----:|
-| 1 | Year 38 - Seek and Destroy 3 | [5 s](<SolutionsToTry/Year 38 - Seek and Destroy 3 - 50 percent speed 5 at size 106.txt>) | **5 s**, 106 commands | 6-7 s, 122 commands | 43 of 100 |
-| 2 | Year 54 - Terrain Leveler | [19-24 s](<SolutionsToTry/Year 54 - Terrain Leveler - 50 percent speed 22 at size 69.txt>) | **19-24 s**, 69 commands | 22-27 s, 37 commands | 33 of 100 |
-| 3 | Year 21 - Big Data | [13 s](<SolutionsToTry/Year 21 - Big Data - 50 percent speed 13 at size 157.txt>) | **13 s**, 157 commands | 12-15 s, 91 commands | 34 of 100 |
+| 1 | Year 54 - Terrain Leveler | [19-24 s](<SolutionsToTry/Year 54 - Terrain Leveler - 50 percent speed 22 at size 69.txt>) | **19-24 s**, 69 commands | 22-27 s, 37 commands | 33 of 100 |
+| 2 | Year 21 - Big Data | [13 s](<SolutionsToTry/Year 21 - Big Data - 50 percent speed 13 at size 157.txt>) | **13 s**, 157 commands | 12-15 s, 91 commands | 34 of 100 |
 
 ## How to read the entries
 
@@ -83,31 +82,6 @@ the figures came about, one model update after another, are in
 [QUEUE_HISTORY.md](QUEUE_HISTORY.md).
 
 ## The entries, in the order of the lists
-
-### [ ] Year 38 - Seek and Destroy 3 - 50 percent speed 5 at size 106
-
-- **Paste-ready program:** [SolutionsToTry/Year 38 - Seek and Destroy 3 - 50 percent speed 5 at size 106.txt](<SolutionsToTry/Year 38 - Seek and Destroy 3 - 50 percent speed 5 at size 106.txt>)
-- Goal: a speed record for the table of 50 to 99 percent: **5.8 s** on
-  average where the row's 122 commands (abfipes12's and
-  commonnickname's) take 7.3 (the row shows 6-7).
-- What is new: less certainty. The row's program looks through most of
-  the 64 cubes, and in front of the shredder the workers compare once
-  more what they carry, 90 ticks that settle few rounds. Here nobody
-  compares at the shredder, and a worker that has seen a small number
-  walks no further north. The thresholds, 10, 20 and 31, come from a
-  search.
-- The runs vary. Over 4,000 rounds of the model (2026-12-27) it wins
-  59.6%, at a mean of 5.81 s; the row's program wins 66.5%, at 7.31 s.
-  With the workers' turns shuffled it wins 345 of 600 and the row's 378
-  of 600.
-- The panel shows the mean of the won rounds among its 25: by the model
-  this program shows 5 s in five cases of six, else 6, and the row's
-  program 7 s in nine cases of ten, else 6. An attempt is kept in 43
-  cases of a hundred, so a lost run or the message that it failed too
-  often says nothing against it.
-- On the game's own code, on three deals of the room, it completes after
-  438, 407 and 438 ticks, the model's very ticks.
-- Result: _not yet tested in the game_.
 
 ### [ ] Year 54 - Terrain Leveler - 50 percent speed 22 at size 69
 

@@ -1474,6 +1474,14 @@ showed and why they are faster or shorter.
   well. The first cube in the shredder need not be the greatest of its
   group: the worker may write a colleague's greatest number on it, which
   it reads from afar in the colleague's hands.
+- **Year 38 - Seek and Destroy 3, speed, 50 to 99 percent**
+  (2027-01-01): 106 commands, ~5 s, where the row stood at 122 commands
+  and 6-7 s (abfipes12, commonnickname). Less certainty. The row's
+  program looks through most of the 64 cubes, and in front of the
+  shredder the workers compare once more what they carry, 90 ticks that
+  settle few rounds. Here nobody compares at the shredder, and a worker
+  that has seen a small number walks no further north. The thresholds,
+  10, 20 and 31, come from a search.
 
 ## Entries with their readings through every model update
 
