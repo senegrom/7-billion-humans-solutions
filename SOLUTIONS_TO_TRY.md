@@ -1,14 +1,35 @@
 # Solutions to Try in the Real Game
 
 Programs that should take a row of the record tables and only need the
-game to confirm it. At present there is none. The game has kept every
-program that stood here, 49 of them on 2026-12-30 and 31 on 2027-01-01,
-and their rows are in the [README](README.md) now, but for one that came
-out level with its row.
+game to confirm it. The game has kept every program that stood here
+before, 49 of them on 2026-12-30 and 31 on 2027-01-01, and their rows
+are in the [README](README.md) now, but for one that came out level with
+its row. Two new records have been found since, and one program for the
+table of 50 to 99 percent.
 
-A new candidate gets a list and an entry here as soon as it is found.
-Until then this page only says how to test one and how to read an entry,
-and it keeps some programs that nobody needs to hurry to play.
+## First: two new records
+
+|  # | Level | Paste this | The game should show | The record now | Note |
+|---:|:------|:-----------|:---------------------|:---------------|:-----|
+| 1 | Year 62 - The Sorting Floor | [8 s](<SolutionsToTry/Year 62 - The Sorting Floor - speed 8 at size 191.txt>) | **8 s**, 191 commands | ~8 s, 169 commands | **the runs vary:** on average 8.29 s against the record's 8.58 s |
+| 2 | Year 54 - Terrain Leveler | [27-28 s](<SolutionsToTry/Year 54 - Terrain Leveler - speed 27 at size 196.txt>) | **27-28 s**, 196 commands | ~27 s, 201 commands | **depends on the exact timing** and may fail for that reason alone, see its entry; **the runs vary:** on average 27.83 s against the record's 27.90 s; 📋 can only be pasted in |
+
+One kept run is enough to confirm each. Which of two programs is the
+faster one is decided by the average over many rounds of the model: see
+the end of the next section.
+
+## For the table of 50 to 99 percent
+
+Such programs lose a good part of their rounds, and the game keeps a
+completion only if at least 14 of its 25 random rounds are won. The last
+column says how many attempts in a hundred end with a kept completion,
+by the model; so a lost run or the message that it failed too often says
+nothing against a program. After every failed round go back to the
+elevator before the next try.
+
+|  # | Level | Paste this | The game should show | The row now | Kept |
+|---:|:------|:-----------|:---------------------|:------------|-----:|
+| 3 | Year 60 - Understaffed Sorting | [36-39 s](<SolutionsToTry/Year 60 - Understaffed Sorting - 50 percent speed 37 at size 201.txt>) | **36-39 s**, 201 commands | 38-39 s, 204 commands | 34 of 100 |
 
 ## How to test one
 
@@ -60,7 +81,80 @@ the figures came about, one model update after another, are in
 
 ## The entries, in the order of the lists
 
-None at present.
+### [ ] Year 62 - The Sorting Floor - speed 8 at size 191
+
+- **Paste-ready program:** [SolutionsToTry/Year 62 - The Sorting Floor - speed 8 at size 191.txt](<SolutionsToTry/Year 62 - The Sorting Floor - speed 8 at size 191.txt>)
+- Goal: a speed record on the average, **8.29 s** against 8.58 s for the
+  row's 169 commands (our own, kept by the game this morning). Both show
+  8 s nearly always, so the game tells them apart only over some ten
+  runs of each, by the few that show 7 or 9.
+- What is new: the plan is the row's. All five workers sort at every
+  stop, one after the other, each by what the ones before have left. Two
+  things are quicker. If the smallest cube begins two squares away from
+  its place, the first two cubes of all used to be the wrong way round
+  after the third stop, and that cost a whole stop more. Now the two
+  workers next to them put them right at once, while the others wait.
+- And the worker at the lower right leaves the second stop early. It can
+  see both of the cubes that decide whether its neighbours will still
+  change places, so it need not wait for them.
+- The runs vary. Over 6,000 rounds of the model (2027-01-01) it wins
+  5,973 = 99.6%, at a mean of 8.29 s; the row's program wins 5,971, at
+  8.58 s. With the workers' turns shuffled it wins 389 of 400 and the
+  row's 395.
+- The panel shows the mean of the won rounds among its 25: by the model
+  this program shows 8 s in 92 cases of a hundred, else 7, and the row's
+  program 8 in 95, else mostly 9.
+- Result: _not yet tested in the game_.
+
+### [ ] Year 54 - Terrain Leveler - speed 27 at size 196 📋
+
+- **Paste-ready program:** [SolutionsToTry/Year 54 - Terrain Leveler - speed 27 at size 196.txt](<SolutionsToTry/Year 54 - Terrain Leveler - speed 27 at size 196.txt>)
+- Goal: the speed row with five commands fewer, **27.83 s** on average
+  against 27.90 s for the row's 201 commands (our own, kept by the game
+  this morning), and with fewer lost rounds.
+- **This program depends on the exact timing**, like the row's. One tick
+  more or less at a hand-over changes the sum by one, and the round is
+  lost. With the workers' turns shuffled it loses nearly every round,
+  and so does the row's. The game never shuffles them.
+- What is new: the worker that finds the average. After its last cube it
+  counts on in a short loop of its own and asks every 4 to 14 ticks
+  whether the chain through the others has come to its end. In the row
+  it asks every 7 to 34 ticks. So it knows the result sooner and is late
+  less often.
+- The runs vary. Over 6,000 rounds of the model (2027-01-01) it wins
+  5,969 = 99.5%, at a mean of 27.83 s; the row's program wins 5,948 =
+  99.1%, at 27.90 s.
+- The panel shows the mean of the won rounds among its 25: by the model
+  this program shows 27 s in six cases of ten, else 28, much like the
+  row's.
+- It can only be pasted in, because `mem4 = set ne,se` names several
+  directions, which the editor only allows on step and foreachdir.
+- Result: _not yet tested in the game_.
+
+### [ ] Year 60 - Understaffed Sorting - 50 percent speed 37 at size 201 📋
+
+- **Paste-ready program:** [SolutionsToTry/Year 60 - Understaffed Sorting - 50 percent speed 37 at size 201.txt](<SolutionsToTry/Year 60 - Understaffed Sorting - 50 percent speed 37 at size 201.txt>)
+- Goal: the speed row of the table of 50 to 99 percent in **37.75 s** on
+  average, where the row's 204 commands (ours, kept by the game this
+  morning) take 38.94.
+- What is new: the sorting itself. A worker walks along the row of cubes
+  and puts three neighbours in the right order wherever they are not. So
+  far it set all three down again. Now it looks at the next ones, and if
+  they are out of order too it keeps the greatest in its hand and goes
+  straight on. That saves a setting down and a lifting each time.
+- The clock is the row's: a worker who has nothing left to do counts,
+  and after about 42 s it lifts a cube and keeps it, so that slow rounds
+  are lost. Lost rounds do not count for the time that the panel shows.
+- The runs vary. Over 3,000 rounds of the model (2027-01-01) it wins
+  56.4%, at a mean of 37.75 s; the row's program wins 58.9% of 4,000, at
+  38.94 s. With the workers' turns shuffled it wins 168 of 300.
+- The panel shows the mean of the won rounds among its 25: by the model
+  this program shows 37 or 38 s in four cases of five, else 36 or 39. An
+  attempt is kept in 34 cases of a hundred, so a lost run or the message
+  that it failed too often says nothing against it.
+- It can only be pasted in, because `pickup n,c` names several
+  directions, which the editor only allows on step and foreachdir.
+- Result: _not yet tested in the game_.
 
 ## Optional, after the lists
 
