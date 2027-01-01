@@ -64,6 +64,7 @@ forum post) in a pull request or on the Steam thread, and the credit will be upd
 
 Each row names whoever produced the current record; rows carried over from the original repository keep the names
 they were published with.  When an existing solution is improved (for example fewer commands at the same reported
-speed), the improver becomes the contributor in place of the earlier authors.
+speed), the improver's name joins those of the earlier authors.  A solution that goes a way of its own names its own
+author only.
 
 If you would rather be credited under a different name or link, say so in your pull request or on the Steam thread.
