@@ -1,14 +1,35 @@
 # Solutions to Try in the Real Game
 
 Programs that should take a row of the record tables and only need the
-game to confirm it. At present there is none. The game has kept every
-program that stood here, 49 of them on 2026-12-30 and 35 on 2027-01-01,
-and their rows are in the [README](README.md) now, but for two steps of
-Year 54 that came out level with it.
+game to confirm it. The game has kept every program that stood here
+before, 49 of them on 2026-12-30 and 35 on 2027-01-01, and their rows
+are in the [README](README.md) now, but for two steps of Year 54 that
+came out level with it. One new record has been found since, and two
+programs for the table of 50 to 99 percent.
 
-A new candidate gets a list and an entry here as soon as it is found.
-Until then this page only says how to test one and how to read an entry,
-and it keeps some programs that nobody needs to hurry to play.
+## First: one new record
+
+|  # | Level | Paste this | The game should show | The record now | Note |
+|---:|:------|:-----------|:---------------------|:---------------|:-----|
+| 1 | Year 42 - Important Email Organization | [64 s](<SolutionsToTry/Year 42 - Important Email Organization - speed 64 at size 194.txt>) | **64 s**, 194 commands | ~65 s, 185 commands | **the runs vary:** on average 64.5 s against the record's 64.9 s; 📋 can only be pasted in |
+
+One kept run is enough to confirm each. Which of two programs is the
+faster one is decided by the average over many rounds of the model: see
+the end of the next section.
+
+## For the table of 50 to 99 percent
+
+Such programs lose a good part of their rounds, and the game keeps a
+completion only if at least 14 of its 25 random rounds are won. The last
+column says how many attempts in a hundred end with a kept completion,
+by the model; so a lost run or the message that it failed too often says
+nothing against a program. After every failed round go back to the
+elevator before the next try.
+
+|  # | Level | Paste this | The game should show | The row now | Kept |
+|---:|:------|:-----------|:---------------------|:------------|-----:|
+| 2 | Year 42 - Important Email Organization | [62-64 s](<SolutionsToTry/Year 42 - Important Email Organization - 50 percent speed 63 at size 198.txt>) | **62-64 s**, 198 commands | none; main table ~65 s, 185 commands | 30 of 100 |
+| 3 | Year 60 - Understaffed Sorting | [36-39 s](<SolutionsToTry/Year 60 - Understaffed Sorting - 50 percent speed 37 at size 200.txt>) | **36-39 s**, 200 commands | ~38 s, 201 commands | 35 of 100 |
 
 ## How to test one
 
@@ -60,7 +81,74 @@ the figures came about, one model update after another, are in
 
 ## The entries, in the order of the lists
 
-None at present.
+### [ ] Year 42 - Important Email Organization - speed 64 at size 194 📋
+
+- **Paste-ready program:** [SolutionsToTry/Year 42 - Important Email Organization - speed 64 at size 194.txt](<SolutionsToTry/Year 42 - Important Email Organization - speed 64 at size 194.txt>)
+- Goal: a speed record, **64.5 s** on average against 64.9 s for the
+  row's 185 commands (our own, kept by the game this morning).
+- What is new: the start. Two of the five workers stand nearer to the
+  cubes and begin their first lift a few ticks before the others. So
+  everybody learns with a single question, whether the neighbour already
+  carries a cube, who it is and in which column it stands, and nobody
+  loses time over it. One of them goes straight for the top cube of a
+  column in the east, and the others lift what lies beside them with one
+  and the same command.
+- The columns empty more evenly as well. In the row the east side was
+  always the last, and the ways there are the longest.
+- The runs vary. Over 20,000 rounds of the model (2027-01-01) it wins
+  99.2%, at a mean of 64.5 s; the row's program wins 99.2% of 4,000, at
+  64.9 s. With the workers' turns shuffled it wins 295 of 300.
+- The panel shows the mean of the won rounds among its 25: by the model
+  this program shows 64 s in two cases of three, 63 in one of five, else
+  65, and the row's program 64 or 65, about as often.
+- It can only be pasted in, because `pickup nw,e` names several
+  directions, which the editor only allows on step and foreachdir.
+- Result: _not yet tested in the game_.
+
+### [ ] Year 42 - Important Email Organization - 50 percent speed 63 at size 198 📋
+
+- **Paste-ready program:** [SolutionsToTry/Year 42 - Important Email Organization - 50 percent speed 63 at size 198.txt](<SolutionsToTry/Year 42 - Important Email Organization - 50 percent speed 63 at size 198.txt>)
+- Goal: a first speed row for this level in the table of 50 to 99
+  percent: **63.4 s** on average, where the new program for the main
+  table (see above) takes 64.5.
+- What is new: it gives slow rounds up, because lost rounds do not count
+  for the time that the panel shows. Nobody can know early how long a
+  round will take, and nobody has time to count. But in a slow round
+  somebody walks in vain: it finds everything around it empty, or the
+  cube it was heading for has just been taken. Then it sets itself a
+  mark. If it finds everything empty a second time, it lifts a label,
+  which this level forbids, and the round is lost at once.
+- Apart from that it is the new program of the main table, somewhat
+  bolder.
+- The runs vary. Over 13,000 rounds of the model (2027-01-01) it wins
+  55.4%, at a mean of 63.4 s.
+- The panel shows the mean of the won rounds among its 25: by the model
+  this program shows 63 s in two cases of three, 62 in one of five, else
+  64. An attempt is kept in 30 cases of a hundred, so a lost run or the
+  message that it failed too often says nothing against it.
+- It can only be pasted in, because `pickup nw,e` names several
+  directions, which the editor only allows on step and foreachdir.
+- Result: _not yet tested in the game_.
+
+### [ ] Year 60 - Understaffed Sorting - 50 percent speed 37 at size 200 📋
+
+- **Paste-ready program:** [SolutionsToTry/Year 60 - Understaffed Sorting - 50 percent speed 37 at size 200.txt](<SolutionsToTry/Year 60 - Understaffed Sorting - 50 percent speed 37 at size 200.txt>)
+- Goal: the speed row of the table of 50 to 99 percent with one command
+  fewer, **200** instead of 201 (ours, kept by the game this morning),
+  at the same seconds.
+- What is new: a few small steps. One choice of four squares in the
+  opening has gone, and the last waits are set anew.
+- The runs vary. Over 3,000 rounds of the model (2027-01-01) it wins
+  57.0%, at a mean of 37.74 s; the row's program wins 56.4% of the same
+  rounds, at 37.75 s. With the workers' turns shuffled it wins 168 of
+  300.
+- The panel shows the mean of the won rounds among its 25: by the model
+  this program shows 37 or 38 s in four cases of five, else 36 or 39. An
+  attempt is kept in 35 cases of a hundred, so a lost run or the message
+  that it failed too often says nothing against it.
+- It can only be pasted in, because `pickup n,c` names several
+  directions, which the editor only allows on step and foreachdir.
+- Result: _not yet tested in the game_.
 
 ## Optional, after the lists
 
