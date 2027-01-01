@@ -28,7 +28,6 @@ elevator before the next try.
 
 |  # | Level | Paste this | The game should show | The row now | Kept |
 |---:|:------|:-----------|:---------------------|:------------|-----:|
-| 2 | Year 60 - Understaffed Sorting | [36-39 s](<SolutionsToTry/Year 60 - Understaffed Sorting - 50 percent speed 37 at size 201.txt>) | **36-39 s**, 201 commands | 38-39 s, 204 commands | 34 of 100 |
 
 ## How to test one
 
@@ -102,31 +101,6 @@ the figures came about, one model update after another, are in
   this program shows 27 s in six cases of ten, else 28, much like the
   row's.
 - It can only be pasted in, because `mem4 = set ne,se` names several
-  directions, which the editor only allows on step and foreachdir.
-- Result: _not yet tested in the game_.
-
-### [ ] Year 60 - Understaffed Sorting - 50 percent speed 37 at size 201 📋
-
-- **Paste-ready program:** [SolutionsToTry/Year 60 - Understaffed Sorting - 50 percent speed 37 at size 201.txt](<SolutionsToTry/Year 60 - Understaffed Sorting - 50 percent speed 37 at size 201.txt>)
-- Goal: the speed row of the table of 50 to 99 percent in **37.75 s** on
-  average, where the row's 204 commands (ours, kept by the game this
-  morning) take 38.94.
-- What is new: the sorting itself. A worker walks along the row of cubes
-  and puts three neighbours in the right order wherever they are not. So
-  far it set all three down again. Now it looks at the next ones, and if
-  they are out of order too it keeps the greatest in its hand and goes
-  straight on. That saves a setting down and a lifting each time.
-- The clock is the row's: a worker who has nothing left to do counts,
-  and after about 42 s it lifts a cube and keeps it, so that slow rounds
-  are lost. Lost rounds do not count for the time that the panel shows.
-- The runs vary. Over 3,000 rounds of the model (2027-01-01) it wins
-  56.4%, at a mean of 37.75 s; the row's program wins 58.9% of 4,000, at
-  38.94 s. With the workers' turns shuffled it wins 168 of 300.
-- The panel shows the mean of the won rounds among its 25: by the model
-  this program shows 37 or 38 s in four cases of five, else 36 or 39. An
-  attempt is kept in 34 cases of a hundred, so a lost run or the message
-  that it failed too often says nothing against it.
-- It can only be pasted in, because `pickup n,c` names several
   directions, which the editor only allows on step and foreachdir.
 - Result: _not yet tested in the game_.
 

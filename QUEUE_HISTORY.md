@@ -1579,6 +1579,17 @@ showed and why they are faster or shorter.
   right leaves the second stop early. It can see both of the cubes that
   decide whether its neighbours will still change places, so it need not
   wait for them.
+- **Year 60 - Understaffed Sorting, speed, 50 to 99 percent**
+  (2027-01-01): 201 commands, ~38 s, where the row stood at 204 commands
+  and 38-39 s (senegrom). The sorting itself. A worker walks along the
+  row of cubes and puts three neighbours in the right order wherever
+  they are not. So far it set all three down again. Now it looks at the
+  next ones, and if they are out of order too it keeps the greatest in
+  its hand and goes straight on. That saves a setting down and a lifting
+  each time. The clock is the row's: a worker who has nothing left to do
+  counts, and after about 42 s it lifts a cube and keeps it, so that
+  slow rounds are lost. Lost rounds do not count for the time that the
+  panel shows.
 
 ## Entries with their readings through every model update
 
