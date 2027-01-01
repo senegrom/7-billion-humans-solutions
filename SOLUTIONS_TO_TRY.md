@@ -53,8 +53,7 @@ gets slow.
 
 |  # | Level | Paste this | The game should show | The row now | Kept |
 |---:|:------|:-----------|:---------------------|:------------|-----:|
-| 1 | Year 54 - Terrain Leveler | [19-24 s](<SolutionsToTry/Year 54 - Terrain Leveler - 50 percent speed 22 at size 69.txt>) | **19-24 s**, 69 commands | 22-27 s, 37 commands | 33 of 100 |
-| 2 | Year 21 - Big Data | [13 s](<SolutionsToTry/Year 21 - Big Data - 50 percent speed 13 at size 157.txt>) | **13 s**, 157 commands | 12-15 s, 91 commands | 34 of 100 |
+| 1 | Year 21 - Big Data | [13 s](<SolutionsToTry/Year 21 - Big Data - 50 percent speed 13 at size 157.txt>) | **13 s**, 157 commands | 12-15 s, 91 commands | 34 of 100 |
 
 ## How to read the entries
 
@@ -82,34 +81,6 @@ the figures came about, one model update after another, are in
 [QUEUE_HISTORY.md](QUEUE_HISTORY.md).
 
 ## The entries, in the order of the lists
-
-### [ ] Year 54 - Terrain Leveler - 50 percent speed 22 at size 69
-
-- **Paste-ready program:** [SolutionsToTry/Year 54 - Terrain Leveler - 50 percent speed 22 at size 69.txt](<SolutionsToTry/Year 54 - Terrain Leveler - 50 percent speed 22 at size 69.txt>)
-- Goal: a speed record for the table of 50 to 99 percent: **22.1 s** on
-  average where the row's 37 commands (commonnickname's) take 24.1 (the
-  row shows 22-27).
-- What is new: it looks before it bets. The average is a whole number,
-  and it depends on how the room was dealt: in half of the rounds the
-  numbers run from 0 to 6 and the average is 2 or 3, in a third they run
-  to 20 and it is 8 to 11. The row writes 3 everywhere and then 2. Here
-  everybody looks at two to five cubes before it writes for the first
-  time: one number above 6 means that 10 is the better bet, and else it
-  is 3 and afterwards 2. And the last step, from 3 to 2, is only taken
-  if the last number seen was 4 or less, because rounds that are lost do
-  not count for the time.
-- The runs vary. Over 3,000 rounds of the model (2026-12-27) it wins
-  56.1%, at a mean of 22.05 s; the row's program wins 51.3%, at 24.14 s.
-  With the workers' turns shuffled it wins 290 of 500 and the row's 270
-  of 500.
-- The panel shows the mean of the won rounds among its 25: by the model
-  this program shows mostly 19 to 25 s, and the row's program mostly 21
-  to 27 s. An attempt is kept in 33 cases of a hundred, so a lost run or
-  the message that it failed too often says nothing against it.
-- On the game's own code, on three deals of the room, it completes after
-  1,991 and 1,058 ticks, the model's very ticks, and loses one as the
-  model does.
-- Result: _not yet tested in the game_.
 
 ### [ ] Year 21 - Big Data - 50 percent speed 13 at size 157 📋
 

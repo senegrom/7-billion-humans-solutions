@@ -1482,6 +1482,17 @@ showed and why they are faster or shorter.
   settle few rounds. Here nobody compares at the shredder, and a worker
   that has seen a small number walks no further north. The thresholds,
   10, 20 and 31, come from a search.
+- **Year 54 - Terrain Leveler, speed, 50 to 99 percent** (2027-01-01):
+  69 commands, ~21 s, where the row stood at 37 commands and 22-27 s
+  (commonnickname). It looks before it bets. The average is a whole
+  number, and it depends on how the room was dealt: in half of the
+  rounds the numbers run from 0 to 6 and the average is 2 or 3, in a
+  third they run to 20 and it is 8 to 11. The row writes 3 everywhere
+  and then 2. Here everybody looks at two to five cubes before it writes
+  for the first time: one number above 6 means that 10 is the better
+  bet, and else it is 3 and afterwards 2. And the last step, from 3 to
+  2, is only taken if the last number seen was 4 or less, because rounds
+  that are lost do not count for the time.
 
 ## Entries with their readings through every model update
 
