@@ -1,33 +1,14 @@
 # Solutions to Try in the Real Game
 
 Programs that should take a row of the record tables and only need the
-game to confirm it. The game has kept every program that stood here
-before, 49 of them on 2026-12-30 and 28 on 2027-01-01, and their rows
-are in the [README](README.md) now, but for one that came out level with
-its row. Two new records have been found since, and one program for the
-table of 50 to 99 percent.
+game to confirm it. At present there is none. The game has kept every
+program that stood here, 49 of them on 2026-12-30 and 31 on 2027-01-01,
+and their rows are in the [README](README.md) now, but for one that came
+out level with its row.
 
-## First: two new records
-
-|  # | Level | Paste this | The game should show | The record now | Note |
-|---:|:------|:-----------|:---------------------|:---------------|:-----|
-
-The average over many rounds of the model decides here, because three or
-four runs cannot: the game sets its dice to the same value whenever a
-level is entered, so all runs begin on the same short stretch of
-numbers. One kept run is enough to confirm a program.
-
-## For the table of 50 to 99 percent
-
-Such programs lose a good part of their rounds, and the game keeps a
-completion only if at least 14 of its 25 random rounds are won. The last
-column says how many attempts in a hundred end with a kept completion,
-by the model; so a lost run or the message that it failed too often says
-nothing against a program. After every failed round go back to the
-elevator before the next try.
-
-|  # | Level | Paste this | The game should show | The row now | Kept |
-|---:|:------|:-----------|:---------------------|:------------|-----:|
+A new candidate gets a list and an entry here as soon as it is found.
+Until then this page only says how to test one and how to read an entry,
+and it keeps some programs that nobody needs to hurry to play.
 
 ## How to test one
 
@@ -42,6 +23,12 @@ elevator before the next try.
    until you leave the level the game replays the room that failed.
 5. Note the size, the speed, completion or failure and the number of the
    attempt, best with a screenshot of the panel.
+
+On a level whose rounds vary, three or four runs cannot tell which of
+two programs is faster: the game's random numbers start at the same
+point whenever a level is entered, so runs begun right after that share
+most of them. There the average over many rounds of the model decides,
+and one kept run confirms the program.
 
 The game stops a run after 1,400 seconds, so a run still going then has
 failed. A win here is evidence, not proof: a candidate leaves this file
@@ -72,6 +59,8 @@ the figures came about, one model update after another, are in
 [QUEUE_HISTORY.md](QUEUE_HISTORY.md).
 
 ## The entries, in the order of the lists
+
+None at present.
 
 ## Optional, after the lists
 
