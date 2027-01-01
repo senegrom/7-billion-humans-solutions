@@ -1,6 +1,6 @@
 -- 7 Billion Humans (2235) --
 -- 65: Defrag Ordered --
--- Size 14 Speed 281-282s --
+-- Size 14 Speed ~281s --
 
 mem1 = foreachdir n,s,e,w,ne,nw,se:
 	step n

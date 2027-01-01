@@ -12,7 +12,7 @@ programs that win 50 to 99 percent of their rounds.
 
 |  # | Level | Paste this | The game should show | The record now | Note |
 |---:|:------|:-----------|:---------------------|:---------------|:-----|
-| 1 | Year 21 - Big Data | [16-19 s](<SolutionsToTry/Year 21 - Big Data - speed 17 at size 170.txt>) | **16-19 s**, 170 commands | 16-19 s, 84 commands | **the runs vary:** on average 17.8 s against the record's 18.4 s |
+| 1 | Year 21 - Big Data | [16-19 s](<SolutionsToTry/Year 21 - Big Data - speed 17 at size 170.txt>) | **16-19 s**, 170 commands | 17-18 s, 84 commands | **the runs vary:** on average 17.8 s against the record's 18.4 s |
 
 The two programs overlap, so this one needs a control: play it and the
 record three times each and note every speed the panel shows. The lower
@@ -54,9 +54,9 @@ gets slow.
 
 |  # | Level | Paste this | The game should show | The row now | Kept |
 |---:|:------|:-----------|:---------------------|:------------|-----:|
-| 1 | Year 57 - Neighborly Sweeper | [8 commands](<SolutionsToTry/Year 57 - Neighborly Sweeper - 50 percent size 8.txt>) | **8 commands** | 9 commands in the main table, 182-205 s | 98 of 100 |
+| 1 | Year 57 - Neighborly Sweeper | [8 commands](<SolutionsToTry/Year 57 - Neighborly Sweeper - 50 percent size 8.txt>) | **8 commands** | 9 commands in the main table, ~194 s | 98 of 100 |
 | 2 | Year 62 - The Sorting Floor | [660-740 s](<SolutionsToTry/Year 62 - The Sorting Floor - 50 percent size 10.txt>) | **660-740 s**, 10 commands | 10 commands, 751-806 s | 97 of 100 |
-| 3 | Year 60 - Understaffed Sorting | [38-42 s](<SolutionsToTry/Year 60 - Understaffed Sorting - 50 percent speed 40 at size 206.txt>) | **38-42 s**, 206 commands | 39-43 s in the main table, 206 commands | 97 of 100 |
+| 3 | Year 60 - Understaffed Sorting | [38-42 s](<SolutionsToTry/Year 60 - Understaffed Sorting - 50 percent speed 40 at size 206.txt>) | **38-42 s**, 206 commands | 41-42 s in the main table, 206 commands | 97 of 100 |
 | 4 | Year 56 - Local Maximums | [11 s](<SolutionsToTry/Year 56 - Local Maximums - 50 percent speed 11 at size 88.txt>) | **11 s**, 88 commands | 12 s in the main table, 61 commands | 59 of 100 |
 | 5 | Year 38 - Seek and Destroy 3 | [5 s](<SolutionsToTry/Year 38 - Seek and Destroy 3 - 50 percent speed 5 at size 106.txt>) | **5 s**, 106 commands | 6-7 s, 122 commands | 43 of 100 |
 | 6 | Year 54 - Terrain Leveler | [19-24 s](<SolutionsToTry/Year 54 - Terrain Leveler - 50 percent speed 22 at size 69.txt>) | **19-24 s**, 69 commands | 22-27 s, 37 commands | 33 of 100 |
@@ -119,7 +119,7 @@ the figures came about, one model update after another, are in
 - **Paste-ready program:** [SolutionsToTry/Year 57 - Neighborly Sweeper - 50 percent size 8.txt](<SolutionsToTry/Year 57 - Neighborly Sweeper - 50 percent size 8.txt>)
 - Goal: a first row for this level in the table of 50 to 99 percent, by
   size: **8** commands where the main table's row has 9 (danrudmin's,
-  dmr's and abfipes12's program, 182-205 s). It wins 98 rounds of 100,
+  dmr's and abfipes12's program, ~194 s). It wins 98 rounds of 100,
   just short of the 99 that the main table asks for.
 - What is new: the count lives on the cube in the hand. In the row a
   worker sets its count to 0 and then lifts, writes and sets down again

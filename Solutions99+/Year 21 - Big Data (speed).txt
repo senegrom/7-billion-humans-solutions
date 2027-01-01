@@ -1,6 +1,6 @@
 -- 7 Billion Humans (2235) --
 -- 21: Big Data --
--- Size 84 Speed 16-19s --
+-- Size 84 Speed 17-18s --
 
 step s
 takefrom s
