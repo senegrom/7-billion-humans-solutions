@@ -1,22 +1,10 @@
 # Solutions to Try in the Real Game
 
 Programs that should take a row of the record tables and only need the
-game to confirm it. On 2026-12-30 the game kept all 49 programs of the
-lists that stood here: 22 new records, 11 programs with as many commands
-as their row but faster, and 16 that show a record's seconds with fewer
-commands. Their rows are in the [README](README.md) now. What is left is
-one new record, found since, and seven programs for the table of
-programs that win 50 to 99 percent of their rounds.
-
-## First: one new record
-
-|  # | Level | Paste this | The game should show | The record now | Note |
-|---:|:------|:-----------|:---------------------|:---------------|:-----|
-
-The two programs overlap, so this one needs a control: play it and the
-record three times each and note every speed the panel shows. The lower
-average takes the row. By the model that is the new one in three cases
-of four; after six runs of each in five of six.
+game to confirm it. The game has kept every program that stood here, 49
+of them on 2026-12-30 and the last eight on 2027-01-01, and the rows are
+in the [README](README.md) now, all but one: a program for the table of
+50 to 99 percent that still has to be compared with its row.
 
 ## How to test one
 
@@ -38,18 +26,17 @@ when the game keeps a completion, or when it fails live.
 
 ## For the table of 50 to 99 percent
 
-Seven programs beat a row of the second record table, the one for
-programs that do not always win, or give it a first row for their level.
-They lose a good part of their rounds, and the game keeps a completion
-only if at least 14 of its 25 random rounds are won. The last column
-says how many attempts in a hundred end with a kept completion, by the
-model; so a lost run or the message that it failed too often says
+One program is left for the second record table, the one for programs
+that do not always win. The game has kept it once, with 13 s, and its
+row shows 12-15 s. So only more runs of both can tell which is faster:
+its entry says how many.
+
+Such programs lose a good part of their rounds, and the game keeps a
+completion only if at least 14 of its 25 random rounds are won. The last
+column says how many attempts in a hundred end with a kept completion,
+by the model; so a lost run or the message that it failed too often says
 nothing against a program. After every failed round go back to the
 elevator before the next try.
-
-Only won rounds count for the time that the panel shows. So a program
-for this table may bet on the usual case, or give up as soon as a round
-gets slow.
 
 |  # | Level | Paste this | The game should show | The row now | Kept |
 |---:|:------|:-----------|:---------------------|:------------|-----:|
@@ -63,8 +50,7 @@ gets slow.
 - *Plain* runs keep the workers' turns in the game's own order.  *Shuffled*
   runs redraw that order every frame: they show how much a program leans on
   exact timing, and a candidate must not do much worse there than its
-  record.  Year 25 has the exception, as its entry says.
-  Rates are measured at the game's 1,400 s limit.
+  record.  Rates are measured at the game's 1,400 s limit.
 - *On the game's own code* means that the level's room, with the numbers the
   game itself deals, was run on the code of the installed game.  The model
   counts the same ticks on nearly all of those runs; where it does not, the
@@ -117,14 +103,16 @@ the figures came about, one model update after another, are in
   model does: five wins, after 739, 794, 880, 921 and 1,132 ticks, and
   one loss.
 - A take with two directions is why it can only be pasted in.
-- Result: _not yet tested in the game_.
+- Result: _kept once in the real game on 2027-01-01, on the second try:
+  13 s (13.24 on average), 14 of 25 rounds won. The comparison with the
+  row is still to be made._
 
 ## Optional, after the lists
 
-- The Year 15 community six, the Year 38 community speed 6-7 and the Year
-  30 probabilistic four are published rows that stand on their authors' own
-  live runs; a completion here only confirms them.  Read the crash warning
-  of the Year 30 four first.
+- The Year 15 community six and the Year 30 probabilistic four are
+  published rows that stand on their authors' own live runs; a
+  completion here only confirms them. Read the crash warning of the Year
+  30 four first.
 - The Year 30 alternate five is an unpublished edit of the size-5 row whose
   only claim is a speed edge too small for the model to tell from noise.
 
@@ -151,25 +139,6 @@ the figures came about, one model update after another, are in
   machine rules found nothing.  abfipes12's own five, in the table under
   50 percent since 2026-12-26, wins only 42 of 1,000.
 - Result: _not tested locally; the row stands on public evidence_.
-
-### [ ] Year 38 - Seek and Destroy 3 - community speed 6-7 at size 122
-
-- **Paste-ready program:** [SolutionsToTry/Year 38 - Seek and Destroy 3 - community speed 6-7.txt](<SolutionsToTry/Year 38 - Seek and Destroy 3 - community speed 6-7.txt>)
-- Goal: locally confirm abfipes12 and commonnickname's public speed
-  program, imported to Solutions50+ below our 9-10 main speed row
-  (found in the 2026-08-17 source audit; it was never in our tables).
-- Public evidence: 67/125 real-game wins (53.6%) at displayed speed 6-7.
-- Local emulator: 670/1000 plain and shuffled (2026-11-09; 669/1000 on
-  2026-10-18, and again 2026-10-23, 2026-11-03 and 2026-11-06; 36/50
-  before), average 439 frames (437 on 2026-11-06, 438 on 2026-11-03,
-  within noise), a completion kept on about 61% of attempts (win/fail
-  evidence only; the model's speed is an estimate, and theirs is
-  live-measured).
-- Expected editor size: **122**; glitchless, so it should also be
-  typable/editable normally.
-- Suggested live test: repeated runs until a win; capture displayed speed
-  and editor size.
-- Result: _not yet tested locally in the game_.
 
 ### [ ] Year 30 - Fill the Floor - probabilistic size 4 📋
 
@@ -217,6 +186,7 @@ the figures came about, one model update after another, are in
 - Suggested live test: five alternating fresh runs of the incumbent and this
   candidate; compare medians and timeout count.
 - Result: _not yet tested in the game_.
+
 ## Parked long shots (kept less than once in 100 attempts)
 
 The game keeps a completion only when at least 14 of the 25 random

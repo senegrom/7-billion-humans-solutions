@@ -1860,3 +1860,6 @@ paste files are deleted and stand in this repository's history.
 - Year 60 in the table of 50 to 99 percent, speed 43 at size 202
   (2027-01-01): it gave up in slow rounds and took 43.7 s on average.
   The main table's new row takes 41.6.
+- Year 38, community speed 6-7 at size 122 (2027-01-01): it was to
+  confirm the row of the table of 50 to 99 percent that is now held by
+  106 commands at 5 s.
