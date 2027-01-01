@@ -1443,6 +1443,16 @@ showed and why they are faster or shorter.
   nothing has to be set first, and the cube stays in the hand until all
   eight sides are done. The lost rounds are slow ones: the game stops a
   run after 1,400 s.
+- **Year 62 - The Sorting Floor, size, 50 to 99 percent** (2027-01-01):
+  10 commands, ~680 s, where the row stood at 10 commands and 751-806 s
+  (dmr). Three terms of its two conditions. A worker that wants the cube
+  to its east now makes sure that nobody stands to the north-east, where
+  the row's program looks to the south-east. It takes an equal number
+  from the west too, and it no longer asks about its own hands. The way
+  of the workers is the same: up through the grid, comparing with the
+  neighbours, and then five squares back at once. Most of the lost
+  rounds are lost because two workers reach for the same cube: the one
+  that comes too late waits for ever.
 
 ## Entries with their readings through every model update
 

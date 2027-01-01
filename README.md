@@ -199,7 +199,7 @@ the [OCD+ challenge stat page](https://tomorrowcorporation.com/7billionhumansSta
 | Year 57 | [Neighborly Sweeper](https://github.com/senegrom/7-billion-humans-solutions/blob/master/Solutions50%2B/Year%2057%20-%20Neighborly%20Sweeper%20(size).txt)                            | [danrudmin](https://github.com/danrudmin), [dmr](https://steamcommunity.com/profiles/76561197960413748), [abfipes12](https://github.com/abfipes12), [senegrom](https://github.com/senegrom) | **8** ➕ | ~728      |
 | Year 60 | [Understaffed Sorting](https://github.com/senegrom/7-billion-humans-solutions/blob/master/Solutions50%2B/Year%2060%20-%20Understaffed%20Sorting%20(size).txt) | [OilyMac](https://steamcommunity.com/profiles/76561198053688347) | **8** ➕ | 1091-1203 |
 | Year 61 | [Lazy Pathways](https://github.com/senegrom/7-billion-humans-solutions/blob/master/Solutions50%2B/Year%2061%20-%20Lazy%20Pathways%20(size).txt)                                       | [dmr](https://steamcommunity.com/profiles/76561197960413748)                 | **7** ✔ | 926-967   |
-| Year 62 | [The Sorting Floor](https://github.com/senegrom/7-billion-humans-solutions/blob/master/Solutions50%2B/Year%2062%20-%20The%20Sorting%20Floor%20(size).txt)                             | [dmr](https://steamcommunity.com/profiles/76561197960413748)                 | **10** ➕ | 751-806   |
+| Year 62 | [The Sorting Floor](https://github.com/senegrom/7-billion-humans-solutions/blob/master/Solutions50%2B/Year%2062%20-%20The%20Sorting%20Floor%20(size).txt)                             | [dmr](https://steamcommunity.com/profiles/76561197960413748), [senegrom](https://github.com/senegrom) | **10** ➕ | ~680      |
 
 ###### <50% Solutions
 

@@ -53,12 +53,11 @@ gets slow.
 
 |  # | Level | Paste this | The game should show | The row now | Kept |
 |---:|:------|:-----------|:---------------------|:------------|-----:|
-| 1 | Year 62 - The Sorting Floor | [660-740 s](<SolutionsToTry/Year 62 - The Sorting Floor - 50 percent size 10.txt>) | **660-740 s**, 10 commands | 10 commands, 751-806 s | 97 of 100 |
-| 2 | Year 60 - Understaffed Sorting | [38-42 s](<SolutionsToTry/Year 60 - Understaffed Sorting - 50 percent speed 40 at size 206.txt>) | **38-42 s**, 206 commands | 41-42 s in the main table, 206 commands | 97 of 100 |
-| 3 | Year 56 - Local Maximums | [11 s](<SolutionsToTry/Year 56 - Local Maximums - 50 percent speed 11 at size 88.txt>) | **11 s**, 88 commands | 12 s in the main table, 61 commands | 59 of 100 |
-| 4 | Year 38 - Seek and Destroy 3 | [5 s](<SolutionsToTry/Year 38 - Seek and Destroy 3 - 50 percent speed 5 at size 106.txt>) | **5 s**, 106 commands | 6-7 s, 122 commands | 43 of 100 |
-| 5 | Year 54 - Terrain Leveler | [19-24 s](<SolutionsToTry/Year 54 - Terrain Leveler - 50 percent speed 22 at size 69.txt>) | **19-24 s**, 69 commands | 22-27 s, 37 commands | 33 of 100 |
-| 6 | Year 21 - Big Data | [13 s](<SolutionsToTry/Year 21 - Big Data - 50 percent speed 13 at size 157.txt>) | **13 s**, 157 commands | 12-15 s, 91 commands | 34 of 100 |
+| 1 | Year 60 - Understaffed Sorting | [38-42 s](<SolutionsToTry/Year 60 - Understaffed Sorting - 50 percent speed 40 at size 206.txt>) | **38-42 s**, 206 commands | 41-42 s in the main table, 206 commands | 97 of 100 |
+| 2 | Year 56 - Local Maximums | [11 s](<SolutionsToTry/Year 56 - Local Maximums - 50 percent speed 11 at size 88.txt>) | **11 s**, 88 commands | 12 s in the main table, 61 commands | 59 of 100 |
+| 3 | Year 38 - Seek and Destroy 3 | [5 s](<SolutionsToTry/Year 38 - Seek and Destroy 3 - 50 percent speed 5 at size 106.txt>) | **5 s**, 106 commands | 6-7 s, 122 commands | 43 of 100 |
+| 4 | Year 54 - Terrain Leveler | [19-24 s](<SolutionsToTry/Year 54 - Terrain Leveler - 50 percent speed 22 at size 69.txt>) | **19-24 s**, 69 commands | 22-27 s, 37 commands | 33 of 100 |
+| 5 | Year 21 - Big Data | [13 s](<SolutionsToTry/Year 21 - Big Data - 50 percent speed 13 at size 157.txt>) | **13 s**, 157 commands | 12-15 s, 91 commands | 34 of 100 |
 
 ## How to read the entries
 
@@ -86,31 +85,6 @@ the figures came about, one model update after another, are in
 [QUEUE_HISTORY.md](QUEUE_HISTORY.md).
 
 ## The entries, in the order of the lists
-
-### [ ] Year 62 - The Sorting Floor - 50 percent size 10
-
-- **Paste-ready program:** [SolutionsToTry/Year 62 - The Sorting Floor - 50 percent size 10.txt](<SolutionsToTry/Year 62 - The Sorting Floor - 50 percent size 10.txt>)
-- Goal: the row of 10 commands in the table of 50 to 99 percent in about
-  **700 s** instead of 795. It wins 97 rounds of 100, the row's program
-  92; for the main table (12 commands) it would have to win 99.
-- What is new: three terms of its two conditions. A worker that wants
-  the cube to its east now makes sure that nobody stands to the
-  north-east, where the row's program looks to the south-east. It takes
-  an equal number from the west too, and it no longer asks about its own
-  hands. The way of the workers is the same: up through the grid,
-  comparing with the neighbours, and then five squares back at once.
-- Most of the lost rounds are lost because two workers reach for the
-  same cube: the one that comes too late waits for ever.
-- The runs vary. Over 1,000 rounds of the model (2026-12-27) it wins
-  97.1%, at a mean of 699.67 s; the row's program wins 92.0%, at 795.12
-  s. With the workers' turns shuffled it wins 193 of 200 and the row's
-  187 of 200.
-- The panel shows the mean of the won rounds among its 25: by the model
-  this program shows mostly 630 to 769 s, and the row's program mostly
-  715 to 876 s. An attempt is kept in 97 cases of a hundred.
-- On the game's own code, on one deal of the room, it completes after
-  15,185 ticks, the model's very tick.
-- Result: _not yet tested in the game_.
 
 ### [ ] Year 60 - Understaffed Sorting - 50 percent speed 40 at size 206
 
