@@ -12,7 +12,6 @@ table of 50 to 99 percent.
 |  # | Level | Paste this | The game should show | The record now | Note |
 |---:|:------|:-----------|:---------------------|:---------------|:-----|
 | 1 | Year 54 - Terrain Leveler | [27-28 s](<SolutionsToTry/Year 54 - Terrain Leveler - speed 27 at size 201.txt>) | **27-28 s**, 201 commands | ~28 s, 190 commands | **depends on the exact timing** and may fail for that reason alone, see its entry; **the runs vary:** on average 27.9 s against the record's 29.3 s; 📋 can only be pasted in |
-| 2 | Year 62 - The Sorting Floor | [8 s](<SolutionsToTry/Year 62 - The Sorting Floor - speed 8 at size 169.txt>) | **8 s**, 169 commands | ~9 s, 214 commands | **the runs vary:** on average 8.56 s against the record's 9.63 s |
 
 The average over many rounds of the model decides here, because three or
 four runs cannot: the game sets its dice to the same value whenever a
@@ -30,7 +29,7 @@ elevator before the next try.
 
 |  # | Level | Paste this | The game should show | The row now | Kept |
 |---:|:------|:-----------|:---------------------|:------------|-----:|
-| 3 | Year 60 - Understaffed Sorting | [37-40 s](<SolutionsToTry/Year 60 - Understaffed Sorting - 50 percent speed 38 at size 204.txt>) | **37-40 s**, 204 commands | 39-40 s, 203 commands | 42 of 100 |
+| 2 | Year 60 - Understaffed Sorting | [37-40 s](<SolutionsToTry/Year 60 - Understaffed Sorting - 50 percent speed 38 at size 204.txt>) | **37-40 s**, 204 commands | 39-40 s, 203 commands | 42 of 100 |
 
 ## How to test one
 
@@ -120,38 +119,6 @@ the figures came about, one model update after another, are in
   1,755, 1,627, 1,692, 1,621 and 1,692 ticks, the model's very ticks.
 - It can only be pasted in, because `mem4 = set ne,se` names several
   directions, which the editor only allows on step and foreachdir.
-- Result: _not yet tested in the game_.
-
-### [ ] Year 62 - The Sorting Floor - speed 8 at size 169
-
-- **Paste-ready program:** [SolutionsToTry/Year 62 - The Sorting Floor - speed 8 at size 169.txt](<SolutionsToTry/Year 62 - The Sorting Floor - speed 8 at size 169.txt>)
-- Goal: a speed record, **8 s** where the row's 214 commands (our own,
-  kept by the game on 2026-12-30) show 9, and with 45 commands fewer.
-- What is new: all five workers sort. In the record four of them put the
-  four cubes of a stop in order, and the fifth helps only now and then.
-  Here the five stand on four neighbouring squares and one beside them,
-  and they put five cubes in order at most stops. So all nine are in
-  order after fewer stops.
-- The five do not decide at the same moment. One after the other lifts,
-  and each knows from a neighbour's hands when it is its turn. It looks
-  at what the ones before have left and takes its own cube. That costs a
-  few ticks for every link of the chain, but nobody has to work out what
-  the others will do, and one short rule per worker serves at every
-  stop. Then neighbours compare their hands, and two who hold their
-  cubes the wrong way round change places.
-- Five workers share two texts: one for the two in the upper row, one
-  for the three in the lower. Who is who each of them asks anew on every
-  arrival.
-- The runs vary. Over 6,000 rounds of the model (2027-01-01) it wins
-  5,967 = 99.5%, at a mean of 8.56 s; the row's program wins 99.5%, at
-  9.63 s. With the workers' turns shuffled it wins 394 of 400 and the
-  row's 379.
-- The panel shows the mean of the won rounds among its 25: by the model
-  this program shows 8 s in 96 cases of a hundred, and the row's program
-  9 s in 84, else mostly 10.
-- On the game's own code, on five deals of the room, it completes after
-  528, 529, 514, 534 and 515 ticks, the model's very ticks (with one
-  command more, which took no time).
 - Result: _not yet tested in the game_.
 
 ### [ ] Year 60 - Understaffed Sorting - 50 percent speed 38 at size 204 📋

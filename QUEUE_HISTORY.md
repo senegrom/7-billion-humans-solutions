@@ -1524,6 +1524,21 @@ showed and why they are faster or shorter.
   time in the game. So an `else` behind a jump can go, an ending that
   stands in two places needs to stand only once, and a block that only
   one jump leads to can stand where the jump stood.
+- **Year 62 - The Sorting Floor, speed** (2027-01-01): 169 commands, ~8
+  s, where the row stood at 214 commands and ~9 s (senegrom). All five
+  workers sort. In the record four of them put the four cubes of a stop
+  in order, and the fifth helps only now and then. Here the five stand
+  on four neighbouring squares and one beside them, and they put five
+  cubes in order at most stops. So all nine are in order after fewer
+  stops. The five do not decide at the same moment. One after the other
+  lifts, and each knows from a neighbour's hands when it is its turn. It
+  looks at what the ones before have left and takes its own cube. That
+  costs a few ticks for every link of the chain, but nobody has to work
+  out what the others will do, and one short rule per worker serves at
+  every stop. Then neighbours compare their hands, and two who hold
+  their cubes the wrong way round change places. Five workers share two
+  texts: one for the two in the upper row, one for the three in the
+  lower. Who is who each of them asks anew on every arrival.
 
 ## Entries with their readings through every model update
 
