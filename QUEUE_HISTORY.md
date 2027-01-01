@@ -1462,6 +1462,18 @@ showed and why they are faster or shorter.
   at once and does not wait until it lies there. Now and then the two
   then wait for each other for good, and the round is lost. That happens
   most often in long rounds, and lost rounds do not count for the time.
+- **Year 56 - Local Maximums, speed, 50 to 99 percent** (2027-01-01): 88
+  commands, ~11 s, a first row in the table of 50 to 99 percent; the
+  main table's stands at 61 commands and 12 s (commonnickname, motlin).
+  Bets. The greatest number of each of the seven groups must go into the
+  one shredder, and the whole round waits for the first cube there. One
+  worker sees three of its group's eight cubes from the start. If the
+  best of them is 74 or more, it runs with it at once and does not look
+  at the rest. If not, a second worker does the same with its own three
+  from 62 up, and else they go the sure way. The sure way is quicker as
+  well. The first cube in the shredder need not be the greatest of its
+  group: the worker may write a colleague's greatest number on it, which
+  it reads from afar in the colleague's hands.
 
 ## Entries with their readings through every model update
 

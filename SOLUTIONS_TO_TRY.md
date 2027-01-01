@@ -53,10 +53,9 @@ gets slow.
 
 |  # | Level | Paste this | The game should show | The row now | Kept |
 |---:|:------|:-----------|:---------------------|:------------|-----:|
-| 1 | Year 56 - Local Maximums | [11 s](<SolutionsToTry/Year 56 - Local Maximums - 50 percent speed 11 at size 88.txt>) | **11 s**, 88 commands | 12 s in the main table, 61 commands | 59 of 100 |
-| 2 | Year 38 - Seek and Destroy 3 | [5 s](<SolutionsToTry/Year 38 - Seek and Destroy 3 - 50 percent speed 5 at size 106.txt>) | **5 s**, 106 commands | 6-7 s, 122 commands | 43 of 100 |
-| 3 | Year 54 - Terrain Leveler | [19-24 s](<SolutionsToTry/Year 54 - Terrain Leveler - 50 percent speed 22 at size 69.txt>) | **19-24 s**, 69 commands | 22-27 s, 37 commands | 33 of 100 |
-| 4 | Year 21 - Big Data | [13 s](<SolutionsToTry/Year 21 - Big Data - 50 percent speed 13 at size 157.txt>) | **13 s**, 157 commands | 12-15 s, 91 commands | 34 of 100 |
+| 1 | Year 38 - Seek and Destroy 3 | [5 s](<SolutionsToTry/Year 38 - Seek and Destroy 3 - 50 percent speed 5 at size 106.txt>) | **5 s**, 106 commands | 6-7 s, 122 commands | 43 of 100 |
+| 2 | Year 54 - Terrain Leveler | [19-24 s](<SolutionsToTry/Year 54 - Terrain Leveler - 50 percent speed 22 at size 69.txt>) | **19-24 s**, 69 commands | 22-27 s, 37 commands | 33 of 100 |
+| 3 | Year 21 - Big Data | [13 s](<SolutionsToTry/Year 21 - Big Data - 50 percent speed 13 at size 157.txt>) | **13 s**, 157 commands | 12-15 s, 91 commands | 34 of 100 |
 
 ## How to read the entries
 
@@ -84,36 +83,6 @@ the figures came about, one model update after another, are in
 [QUEUE_HISTORY.md](QUEUE_HISTORY.md).
 
 ## The entries, in the order of the lists
-
-### [ ] Year 56 - Local Maximums - 50 percent speed 11 at size 88
-
-- **Paste-ready program:** [SolutionsToTry/Year 56 - Local Maximums - 50 percent speed 11 at size 88.txt](<SolutionsToTry/Year 56 - Local Maximums - 50 percent speed 11 at size 88.txt>)
-- Goal: a first row for this level in the table of 50 to 99 percent, by
-  speed: **11 s** where the main table's row shows 12 (commonnickname's
-  program, shortened to 61 commands by motlin).
-- What is new: bets. The greatest number of each of the seven groups
-  must go into the one shredder, and the whole round waits for the first
-  cube there. One worker sees three of its group's eight cubes from the
-  start. If the best of them is 74 or more, it runs with it at once and
-  does not look at the rest. If not, a second worker does the same with
-  its own three from 62 up, and else they go the sure way.
-- The sure way is quicker as well. The first cube in the shredder need
-  not be the greatest of its group: the worker may write a colleague's
-  greatest number on it, which it reads from afar in the colleague's
-  hands.
-- The runs vary. Over 3,000 rounds of the model (2026-12-27) it wins
-  65.7%, at a mean of 11.92 s; the row's program wins all 3,000, at
-  12.70 s. With the workers' turns shuffled it wins 340 of 500 and the
-  row's all 500.
-- The panel shows the mean of the won rounds among its 25: by the model
-  this program shows 11 s in five cases of six, else 12, and the row's
-  program 12 s nearly every time. An attempt is kept in 59 cases of a
-  hundred, so a lost run or the message that it failed too often says
-  nothing against it.
-- On the game's own code, on three deals of the room, it completes after
-  728 and 759 ticks, the model's very ticks, and loses one as the model
-  does.
-- Result: _not yet tested in the game_.
 
 ### [ ] Year 38 - Seek and Destroy 3 - 50 percent speed 5 at size 106
 
