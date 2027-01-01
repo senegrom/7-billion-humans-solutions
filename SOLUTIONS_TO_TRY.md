@@ -10,14 +10,14 @@ since, and nineteen records can do with fewer commands.
 
 |  # | Level | Paste this | The game should show | The record now | Note |
 |---:|:------|:-----------|:---------------------|:---------------|:-----|
-| 1 | Year 54 - Terrain Leveler | [28 s](<SolutionsToTry/Year 54 - Terrain Leveler - speed 28 at size 207.txt>) | **28 s**, 207 commands | ~28 s, 190 commands | **depends on the exact timing** and may fail for that reason alone, see its entry; **the runs vary:** on average 28.5 s against the record's 29.3 s; 📋 can only be pasted in |
+| 1 | Year 54 - Terrain Leveler | [27-28 s](<SolutionsToTry/Year 54 - Terrain Leveler - speed 28 at size 200.txt>) | **27-28 s**, 200 commands | ~28 s, 190 commands | **depends on the exact timing** and may fail for that reason alone, see its entry; **the runs vary:** on average 28.2 s against the record's 29.3 s; 📋 can only be pasted in |
 | 2 | Year 62 - The Sorting Floor | [8-9 s](<SolutionsToTry/Year 62 - The Sorting Floor - speed 8-9 at size 182.txt>) | **8-9 s**, 182 commands | ~9 s, 214 commands | **the runs vary:** on average 9.03 s against the record's 9.63 s |
 
 Year 54's record shows ~28 s because the one run that the game has kept
 was a good one; mostly it shows 29. So both programs need a control:
 play each and its record three times and note every speed the panel
 shows. The lower average takes the row. By the model that is the new one
-in 94 cases of a hundred for Year 54 and in 87 for Year 62; in most of
+in 99 cases of a hundred for Year 54 and in 87 for Year 62; in most of
 the others the two come out equal, and then a few more runs decide.
 
 ## Then: the same seconds with fewer commands
@@ -102,14 +102,14 @@ the figures came about, one model update after another, are in
 
 ## The entries, in the order of the lists
 
-### [ ] Year 54 - Terrain Leveler - speed 28 at size 207 📋
+### [ ] Year 54 - Terrain Leveler - speed 28 at size 200 📋
 
-- **Paste-ready program:** [SolutionsToTry/Year 54 - Terrain Leveler - speed 28 at size 207.txt](<SolutionsToTry/Year 54 - Terrain Leveler - speed 28 at size 207.txt>)
-- Goal: a speed record on the average, **28.5 s** against 29.3 s for the
+- **Paste-ready program:** [SolutionsToTry/Year 54 - Terrain Leveler - speed 28 at size 200.txt](<SolutionsToTry/Year 54 - Terrain Leveler - speed 28 at size 200.txt>)
+- Goal: a speed record on the average, **28.2 s** against 29.3 s for the
   row's 190 commands (our own, kept by the game on 2026-12-30).
 - **This program depends on the exact timing**, like the row's. One tick
   more or less at a hand-over changes the sum by one, and the round is
-  lost. With the workers' turns shuffled it wins only 3 rounds of 300,
+  lost. With the workers' turns shuffled it wins only 1 round of 300,
   the row's program 2 of 300. The game never shuffles them, and on the
   game's own code it wins all five deals tried, each at exactly the tick
   the model predicts. If it fails in the game even once at a tick that
@@ -120,22 +120,22 @@ the figures came about, one model update after another, are in
   one goes on with its own numbers. So a chain through six workers,
   twice from right to left, ends at a fixed tick plus the sum.
 - Every hand-over is quicker. Waiting for a number means falling through
-  a row of questions, one tick each. In the row's program one such row
-  serves a worker's numbers one after the other, and each has to be
-  copied into place first. Here two of the numbers have a row of
-  questions each: a turn takes 15 ticks beside the numbers themselves
-  where it took 21, and 9 instead of 14 in the second round.
-- The seventh worker, the clock that finds the average, has eight cubes
-  left to count at the end and not nine: the first worker of the chain
-  takes the ninth. So the clock is ready earlier too.
-- The runs vary. Over 3,000 rounds of the model (2027-01-01) it wins
-  2,997 of 3,000 = 99.9%, at a mean of 28.50 s; the row's program wins
-  2,998, at 29.29 s.
+  a row of questions, one tick each. Here two of a worker's numbers have
+  a row of questions each, and then a single question tells whether
+  anything is left to do. So a turn takes 12 ticks beside the numbers
+  themselves where it took 21, and 7 instead of 14 in the second round.
+- The seventh worker, the clock that finds the average, now gives the
+  word itself as soon as it knows the result; in the row the last one of
+  the chain did it. By then everybody stands a row nearer to the cubes
+  that are written last, so the writing takes about 20 ticks less.
+- The runs vary. Over 4,000 rounds of the model (2027-01-01) it wins
+  3,998 = 99.95%, at a mean of 28.21 s; the row's program wins as many,
+  at 29.31 s.
 - The panel shows the mean of the won rounds among its 25: by the model
-  this program shows 28 s in three cases of four, else 27 or 29, and the
+  this program shows 28 s in two cases of three, else mostly 27, and the
   row's program 29 s in seven cases of ten, else mostly 28.
 - On the game's own code, on five deals of the room, it completes after
-  1,783, 1,672, 1,734, 1,670 and 1,742 ticks, the model's very ticks.
+  1,776, 1,641, 1,706, 1,635 and 1,713 ticks, the model's very ticks.
 - It can only be pasted in, because `mem4 = set ne,se` names several
   directions, which the editor only allows on step and foreachdir.
 - Result: _not yet tested in the game_.
