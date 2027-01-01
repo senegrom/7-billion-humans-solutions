@@ -1863,3 +1863,6 @@ paste files are deleted and stand in this repository's history.
 - Year 38, community speed 6-7 at size 122 (2027-01-01): it was to
   confirm the row of the table of 50 to 99 percent that is now held by
   106 commands at 5 s.
+- Year 54, speed 28 at size 200 (2027-01-01): kept three times by the
+  game at 28.59, 28.76 and 29.06 s, no better there than its row (28.94,
+  28.78 and 28.60 s); overtaken by 201 commands at 27.9 s on average.

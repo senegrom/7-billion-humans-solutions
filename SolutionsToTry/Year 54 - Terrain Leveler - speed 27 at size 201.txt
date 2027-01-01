@@ -1,6 +1,6 @@
 -- 7 Billion Humans (2235) --
 -- 54: Terrain Leveler --
--- Size 200 Speed 28s --
+-- Size 201 Speed 27-28s --
 
 mem4 = set ne,se
 step n
@@ -9,7 +9,7 @@ if mem4 == wall:
 	step n
 	mem2 = set 2
 	mem1 = set n
-	c:
+	e:
 	if mem1 > 10:
 		if mem2 < 4:
 			tell mem2 hi
@@ -51,46 +51,45 @@ if mem4 == wall:
 			endif
 		endif
 		if mem4 >= 0:
-			mem1 = set 5
-			mem3 = set 4
-		else:
-			tell w hi
+			jump a
+		endif
+		tell w hi
+		if mem4 >= 0:
+			jump b
 		endif
 	endif
-	a:
+	c:
 	if mem1 < 5 or
 	 mem1 > 4 and
 	 mem1 < 10 or
 	 mem1 > 10 and
-	 mem1 < 15 or
-	 mem1 > 14 and
-	 mem1 < 20:
+	 mem1 < 14 or
+	 mem1 > 13 and
+	 mem1 < 19:
 		if mem1 < 4 or
 		 mem1 > 4 and
 		 mem1 < 9 or
 		 mem1 > 10 and
-		 mem1 < 14 or
-		 mem1 > 14 and
-		 mem1 < 19:
+		 mem1 < 13 or
+		 mem1 > 13 and
+		 mem1 < 18:
 			if mem1 < 3 or
 			 mem1 > 4 and
 			 mem1 < 8 or
 			 mem1 > 10 and
-			 mem1 < 13 or
-			 mem1 > 14 and
-			 mem1 < 18:
+			 mem1 < 12 or
+			 mem1 > 13 and
+			 mem1 < 17:
 				if mem1 < 2 or
 				 mem1 > 4 and
 				 mem1 < 7 or
-				 mem1 > 10 and
-				 mem1 < 12 or
-				 mem1 > 14 and
-				 mem1 < 17:
+				 mem1 > 13 and
+				 mem1 < 16:
 					if mem1 < 1 or
 					 mem1 > 4 and
 					 mem1 < 6 or
-					 mem1 > 14 and
-					 mem1 < 16:
+					 mem1 > 13 and
+					 mem1 < 15:
 						tell mem2 hi
 					endif
 				endif
@@ -99,9 +98,9 @@ if mem4 == wall:
 	endif
 	if mem1 < 5 or
 	 mem1 > 10 and
-	 mem1 < 15:
+	 mem1 < 14:
 		mem1 = set 8
-		jump a
+		jump c
 	endif
 	if mem3 == 1:
 		step n
@@ -116,34 +115,31 @@ if mem4 == wall:
 		else:
 			if mem3 == 2:
 				step n
-				pickup n
+				pickup n,c
 				step n
 				mem1 = set myitem
 				mem3 = set 3
 			else:
-				if mem3 == 3:
-					if mem4 >= 0:
-						mem1 = set 6
-						mem3 = set 4
-					else:
-						mem1 = set 19
-					endif
-				else:
+				if mem4 >= 0:
+					a:
+					b:
+					tell mem2 hi
 					tell everyone hi
 					write mem2
 					mem1 = set mem2
-					jump b
+					jump d
 				endif
+				mem1 = set 18
 			endif
 		endif
 	endif
-	jump c
+	jump e
 endif
 mem1 = set n,sw
 if mem1 == worker:
 	mem2 = set c
 	if mem4 == nothing:
-		mem4 = set 6
+		mem4 = set 4
 	endif
 else:
 	step n
@@ -161,7 +157,7 @@ if mem2 == worker:
 else:
 	mem3 = set w
 endif
-k:
+m:
 if mem4 >= 0:
 	if mem4 > 6:
 		tell mem2 hi
@@ -217,7 +213,7 @@ if mem4 >= 0:
 			endif
 		endif
 	endif
-	f:
+	h:
 	if mem2 > 0 and
 	 mem2 < 7 or
 	 mem2 > 7 and
@@ -255,8 +251,8 @@ if mem4 >= 0:
 			endif
 		endif
 	endif
-	d:
-	g:
+	f:
+	i:
 	if mem1 > 0 and
 	 mem1 < 7 or
 	 mem1 > 7 and
@@ -287,6 +283,7 @@ if mem4 >= 0:
 						 mem1 > 12 and
 						 mem1 < 14 or
 						 mem1 > 19:
+							g:
 							tell mem2 hi
 						endif
 					endif
@@ -294,8 +291,7 @@ if mem4 >= 0:
 			endif
 		endif
 	endif
-	e:
-	if mem2 != 0 or
+	if mem2 != 6 or
 	 mem2 == datacube and
 	 mem3 == worker or
 	 mem3 > 94 and
@@ -307,10 +303,11 @@ if mem4 >= 0:
 		 mem3 < 90:
 			mem1 = set mem3
 			mem3 = set 98
-			jump d
+			jump f
 		endif
-		if mem1 > 6 or
-		 mem2 > 6:
+		if mem2 > 6 and
+		 mem2 < 90 or
+		 mem1 > 6:
 			if mem1 > 6:
 				if mem1 > 13:
 					mem1 = set 8
@@ -324,65 +321,71 @@ if mem4 >= 0:
 					mem2 = set 1
 				endif
 			endif
-			tell mem2 hi
-			jump e
+			jump g
 		endif
 		if mem3 == 95:
 			mem1 = set s
 			mem2 = set c
 			mem3 = set 99
-			jump f
-		endif
-		if mem3 == 99:
-			mem1 = set 14
-			mem3 = set 97
-			jump g
-		endif
-		mem3 = set nw
-		tell everyone hi
-		mem1 = set n
-		mem2 = set 0
-		h:
-		if mem3 == nothing:
-			mem3 = set nw
 			jump h
 		endif
-	else:
-		pickup n
+		if mem3 == 99:
+			mem3 = set nw
+			mem1 = set 9
+			mem2 = set 99
+			jump i
+		endif
+		tell everyone hi
+		mem1 = set n
+		mem2 = set 6
+		j:
+		if mem3 == nothing:
+			mem3 = set nw
+			jump j
+		endif
 		step n
+	else:
+		pickup n,c
 		if mem3 == 98:
+			step n
 			drop
-			if mem4 != worker:
-				mem4 = set s
-			endif
-			step n
-			step n
-			mem1 = set s
-			mem2 = set c
 			if mem4 == worker:
+				step n
+				step n
 				mem3 = set nw
+				mem1 = set s
+				mem2 = set c
 			else:
+				mem4 = set s
 				mem3 = set 91
+				step n
+				step n
+				mem1 = set s
+				mem2 = set c
 				listenfor hi
 			endif
 		else:
-			i:
+			if mem2 != 6 or
+			 mem2 == datacube:
+				step n
+			endif
+			k:
 			if mem3 == 91 or
 			 mem3 == nothing:
 				mem3 = set w
-				jump i
+				jump k
 			endif
-			listenfor hi
 			mem1 = set myitem
+			listenfor hi
 			write mem3
-			b:
-			j:
+			d:
+			l:
 			drop
 			pickup s
 			write mem1
 			step s
-			jump j
+			jump l
 		endif
 	endif
 endif
-jump k
+jump m
