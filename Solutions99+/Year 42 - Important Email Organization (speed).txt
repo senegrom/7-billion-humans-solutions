@@ -1,6 +1,6 @@
 -- 7 Billion Humans (2235) --
 -- 42: Important Email Organization --
--- Size 191 Speed 65s --
+-- Size 191 Speed 64-65s --
 
 mem4 = nearest worker
 mem2 = nearest datacube

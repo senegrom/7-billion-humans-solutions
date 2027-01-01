@@ -1,6 +1,6 @@
 -- 7 Billion Humans (2235) --
 -- 54: Terrain Leveler --
--- Size 190 Speed 28s --
+-- Size 190 Speed 28-29s --
 
 mem4 = set ne,se
 if mem4 == wall:
