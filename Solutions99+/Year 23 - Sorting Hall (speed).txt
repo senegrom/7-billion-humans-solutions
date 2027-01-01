@@ -4,92 +4,105 @@
 
 pickup s
 if myitem < 50:
-step w
-if myitem < w:
-jump a
-endif
-if e == nothing or myitem > e:
-jump b
-endif
-if myitem < w:
-jump c
-endif
-if myitem < w:
-jump d
-endif
-if e == nothing or myitem > e:
-jump e
-endif
-if e == nothing or myitem > e:
-jump f
-endif
-if myitem < w:
-jump g
-endif
-jump h
+	step w
+	if myitem < w:
+		jump a
+	endif
+	if e == nothing or
+	 myitem > e:
+		jump b
+	endif
+	if myitem < w:
+		jump c
+	endif
+	if myitem < w:
+		jump d
+	endif
+	if e == nothing or
+	 myitem > e:
+		jump e
+	endif
+	if e == nothing or
+	 myitem > e:
+		jump f
+	endif
+	if myitem < w:
+		jump g
+	endif
+	jump h
 endif
 step e
 if myitem > e:
-jump i
+	jump i
 endif
-if w == nothing or myitem < w:
-jump j
-endif
-if myitem > e:
-jump k
+if w == nothing or
+ myitem < w:
+	jump j
 endif
 if myitem > e:
-jump l
-endif
-if w == nothing or myitem < w:
-jump m
-endif
-if w == nothing or myitem < w:
-jump n
+	jump k
 endif
 if myitem > e:
-jump o
+	jump l
+endif
+if w == nothing or
+ myitem < w:
+	jump m
+endif
+if w == nothing or
+ myitem < w:
+	jump n
+endif
+if myitem > e:
+	jump o
 endif
 ay:
-if w == nothing or myitem < w:
-jump p
+if w == nothing or
+ myitem < w:
+	jump p
 endif
 z:
 as:
 if myitem > e:
-jump q
+	jump q
 endif
-if w == nothing or myitem < w:
-jump r
-endif
-if myitem > e:
-jump s
+if w == nothing or
+ myitem < w:
+	jump r
 endif
 if myitem > e:
-jump t
-endif
-if w == nothing or myitem < w:
-jump u
-endif
-if w == nothing or myitem < w:
-jump v
+	jump s
 endif
 if myitem > e:
-jump w
+	jump t
 endif
-if w == nothing or myitem < w:
-jump x
+if w == nothing or
+ myitem < w:
+	jump u
 endif
-if w == nothing or myitem < w:
-jump y
+if w == nothing or
+ myitem < w:
+	jump v
 endif
 if myitem > e:
-step e
-step e
-jump z
+	jump w
 endif
-if w == nothing or myitem < w:
-jump aa
+if w == nothing or
+ myitem < w:
+	jump x
+endif
+if w == nothing or
+ myitem < w:
+	jump y
+endif
+if myitem > e:
+	step e
+	step e
+	jump z
+endif
+if w == nothing or
+ myitem < w:
+	jump aa
 endif
 end
 a:
@@ -105,39 +118,45 @@ step w
 ak:
 ar:
 if myitem < w:
-jump ab
+	jump ab
 endif
-if e == nothing or myitem > e:
-jump ac
-endif
-if myitem < w:
-jump ad
+if e == nothing or
+ myitem > e:
+	jump ac
 endif
 if myitem < w:
-jump ae
-endif
-if e == nothing or myitem > e:
-jump af
-endif
-if e == nothing or myitem > e:
-jump ag
+	jump ad
 endif
 if myitem < w:
-jump ah
+	jump ae
 endif
-if e == nothing or myitem > e:
-jump ai
+if e == nothing or
+ myitem > e:
+	jump af
 endif
-if e == nothing or myitem > e:
-jump aj
+if e == nothing or
+ myitem > e:
+	jump ag
 endif
 if myitem < w:
-step w
-step w
-jump ak
+	jump ah
 endif
-if e == nothing or myitem > e:
-jump al
+if e == nothing or
+ myitem > e:
+	jump ai
+endif
+if e == nothing or
+ myitem > e:
+	jump aj
+endif
+if myitem < w:
+	step w
+	step w
+	jump ak
+endif
+if e == nothing or
+ myitem > e:
+	jump al
 endif
 end
 b:
@@ -154,21 +173,25 @@ ao:
 ap:
 aq:
 step e
-if e == nothing or myitem > e:
-jump am
+if e == nothing or
+ myitem > e:
+	jump am
 endif
 if myitem < w:
-jump an
+	jump an
 endif
-if e == nothing or myitem > e:
-jump ao
+if e == nothing or
+ myitem > e:
+	jump ao
 endif
-if e == nothing or myitem > e:
-jump ap
+if e == nothing or
+ myitem > e:
+	jump ap
 endif
 h:
-if e == nothing or myitem > e:
-jump aq
+if e == nothing or
+ myitem > e:
+	jump aq
 endif
 jump ar
 i:
@@ -196,16 +219,19 @@ at:
 aw:
 ax:
 step w
-if w == nothing or myitem < w:
-jump at
+if w == nothing or
+ myitem < w:
+	jump at
 endif
 if myitem > e:
-jump au
+	jump au
 endif
-if w == nothing or myitem < w:
-jump aw
+if w == nothing or
+ myitem < w:
+	jump aw
 endif
-if w == nothing or myitem < w:
-jump ax
+if w == nothing or
+ myitem < w:
+	jump ax
 endif
 jump ay

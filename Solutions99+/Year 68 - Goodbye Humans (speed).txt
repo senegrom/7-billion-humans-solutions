@@ -4,7 +4,10 @@
 
 jump a
 p:
-if mem1 != nothing and mem2 != nothing and mem3 != nothing and mem4 != nothing:
+if mem1 != nothing and
+ mem2 != nothing and
+ mem3 != nothing and
+ mem4 != nothing:
 	mem1 = set sw
 	mem2 = set se
 	if ne == nothing:
@@ -12,7 +15,8 @@ if mem1 != nothing and mem2 != nothing and mem3 != nothing and mem4 != nothing:
 		step e
 		jump b
 	endif
-	if s != nothing or ne == wall:
+	if s != nothing or
+	 ne == wall:
 		jump d
 	endif
 	step s
@@ -115,9 +119,12 @@ else:
 		endfor
 	endfor
 	o:
-	if mem3 != nothing and mem1 != nothing:
+	if mem3 != nothing and
+	 mem1 != nothing:
 		mem4 = set sw
-		if mem1 == worker and mem2 == worker and mem3 == worker:
+		if mem1 == worker and
+		 mem2 == worker and
+		 mem3 == worker:
 			if mem4 == nothing:
 				jump q
 			endif
@@ -126,19 +133,28 @@ else:
 			mem1 = set myitem
 			jump r
 		endif
-		if mem1 != worker or mem2 != worker or mem3 != wall or mem4 != worker:
+		if mem1 != worker or
+		 mem2 != worker or
+		 mem3 != wall or
+		 mem4 != worker:
 			if w == nothing:
 				jump t
 			endif
 			if e != wall:
 				if mem3 != nothing:
-					if w != worker or sw != wall or s != worker:
+					if w != worker or
+					 sw != wall or
+					 s != worker:
 						tell everyone hi
 						tell everyone hi
-						if nw == hole or w == hole or sw == hole and n == worker:
+						if nw == hole or
+						 w == hole or
+						 sw == hole and
+						 n == worker:
 							step n
 						else:
-							if mem2 == wall and mem3 == wall:
+							if mem2 == wall and
+							 mem3 == wall:
 								step n
 							endif
 							if se == hole:

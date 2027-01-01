@@ -8,7 +8,8 @@ mem1 = foreachdir nw:
 	mem2 = foreachdir n:
 		mem3 = foreachdir w:
 			a:
-			if mem2 == nothing or mem3 != nothing:
+			if mem2 == nothing or
+			 mem3 != nothing:
 				if mem3 == hole:
 					pickup ne
 					step n

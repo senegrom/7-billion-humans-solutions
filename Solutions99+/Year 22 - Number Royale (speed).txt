@@ -4,74 +4,76 @@
 
 pickup s
 if myitem < 55:
-if w == wall or e == wall:
-jump a
+	if w == wall or
+	 e == wall:
+		jump a
+	endif
+	jump b
 endif
-jump b
-endif
-if w == wall or myitem < e:
-jump c
+if w == wall or
+ myitem < e:
+	jump c
 endif
 if myitem >= 58:
-if myitem >= 60:
-if myitem >= 63:
-if myitem >= 67:
-if myitem >= 70:
-if myitem >= 73:
-if myitem >= 75:
-if myitem >= 77:
-if myitem >= 79:
-jump d
-endif
-endif
-endif
-endif
-endif
-endif
-endif
-endif
+	if myitem >= 60:
+		if myitem >= 63:
+			if myitem >= 67:
+				if myitem >= 70:
+					if myitem >= 73:
+						if myitem >= 75:
+							if myitem >= 77:
+								if myitem >= 79:
+									jump d
+								endif
+							endif
+						endif
+					endif
+				endif
+			endif
+		endif
+	endif
 endif
 jump e
 d:
 if myitem >= 81:
-if myitem >= 83:
-if myitem >= 84:
-if myitem >= 85:
-if myitem >= 86:
-if myitem >= 87:
-if myitem >= 88:
-if myitem >= 89:
-if myitem >= 90:
-jump f
-endif
-endif
-endif
-endif
-endif
-endif
-endif
-endif
+	if myitem >= 83:
+		if myitem >= 84:
+			if myitem >= 85:
+				if myitem >= 86:
+					if myitem >= 87:
+						if myitem >= 88:
+							if myitem >= 89:
+								if myitem >= 90:
+									jump f
+								endif
+							endif
+						endif
+					endif
+				endif
+			endif
+		endif
+	endif
 endif
 jump g
 f:
 if myitem >= 91:
-if myitem >= 92:
-if myitem >= 93:
-if myitem >= 94:
-if myitem >= 95:
-if myitem >= 96:
-if myitem >= 97:
-if myitem >= 98:
-if myitem >= 99:
-jump h
-endif
-endif
-endif
-endif
-endif
-endif
-endif
-endif
+	if myitem >= 92:
+		if myitem >= 93:
+			if myitem >= 94:
+				if myitem >= 95:
+					if myitem >= 96:
+						if myitem >= 97:
+							if myitem >= 98:
+								if myitem >= 99:
+									jump h
+								endif
+							endif
+						endif
+					endif
+				endif
+			endif
+		endif
+	endif
 endif
 jump i
 h:
@@ -82,13 +84,17 @@ g:
 i:
 step w
 step s
-if w == worker and sw != worker or myitem < w or myitem < sw or myitem < s:
-step s
-step e
-jump j
+if w == worker and
+ sw != worker or
+ myitem < w or
+ myitem < sw or
+ myitem < s:
+	step s
+	step e
+	jump j
 endif
 if myitem >= 86:
-step s
+	step s
 endif
 if 0 == 0:
 endif
@@ -105,28 +111,28 @@ endif
 if 0 == 0:
 endif
 if myitem >= 99:
-if 0 == 0:
-endif
-if 0 == 0:
-endif
-if 0 == 0:
-endif
-if 0 == 0:
-endif
-step n
-end
+	if 0 == 0:
+	endif
+	if 0 == 0:
+	endif
+	if 0 == 0:
+	endif
+	if 0 == 0:
+	endif
+	step n
+	end
 endif
 if myitem < 86:
-step s
+	step s
 endif
 if e == worker:
-jump k
+	jump k
 endif
 step n
 end
 c:
 if myitem >= 71:
-jump l
+	jump l
 endif
 b:
 step w
@@ -148,29 +154,30 @@ if 0 == 0:
 endif
 if 0 == 0:
 endif
-if ne == worker or w == wall:
-if 0 == 0:
-endif
-if 0 == 0:
-endif
-if 0 == 0:
-endif
-if 0 == 0:
-endif
-if 0 == 0:
-endif
-if myitem < 55:
-if 0 == 0:
-endif
-if 0 == 0:
-endif
-if 0 == 0:
-endif
-if 0 == 0:
-endif
-endif
-step sw
-jump m
+if ne == worker or
+ w == wall:
+	if 0 == 0:
+	endif
+	if 0 == 0:
+	endif
+	if 0 == 0:
+	endif
+	if 0 == 0:
+	endif
+	if 0 == 0:
+	endif
+	if myitem < 55:
+		if 0 == 0:
+		endif
+		if 0 == 0:
+		endif
+		if 0 == 0:
+		endif
+		if 0 == 0:
+		endif
+	endif
+	step sw
+	jump m
 endif
 t:
 step e
@@ -184,52 +191,52 @@ step s
 jump n
 l:
 if myitem >= 77:
-if myitem >= 79:
-if myitem >= 81:
-if myitem >= 83:
-if myitem >= 84:
-if myitem >= 85:
-if myitem >= 86:
-if myitem >= 87:
-if myitem >= 88:
-jump o
-endif
-endif
-endif
-endif
-endif
-endif
-endif
-endif
+	if myitem >= 79:
+		if myitem >= 81:
+			if myitem >= 83:
+				if myitem >= 84:
+					if myitem >= 85:
+						if myitem >= 86:
+							if myitem >= 87:
+								if myitem >= 88:
+									jump o
+								endif
+							endif
+						endif
+					endif
+				endif
+			endif
+		endif
+	endif
 endif
 jump p
 o:
 if myitem >= 89:
-if myitem >= 90:
-if myitem >= 91:
-if myitem >= 92:
-if myitem >= 93:
-if myitem >= 94:
-if myitem >= 95:
-if myitem >= 96:
-if myitem >= 97:
-jump q
-endif
-endif
-endif
-endif
-endif
-endif
-endif
-endif
+	if myitem >= 90:
+		if myitem >= 91:
+			if myitem >= 92:
+				if myitem >= 93:
+					if myitem >= 94:
+						if myitem >= 95:
+							if myitem >= 96:
+								if myitem >= 97:
+									jump q
+								endif
+							endif
+						endif
+					endif
+				endif
+			endif
+		endif
+	endif
 endif
 jump r
 q:
 if myitem >= 98:
-if myitem >= 99:
-if myitem >= 100:
-endif
-endif
+	if myitem >= 99:
+		if myitem >= 100:
+		endif
+	endif
 endif
 p:
 r:
@@ -246,12 +253,17 @@ step s
 if 0 == 0:
 endif
 step s
-if n == worker and w == wall:
-step ne
-if s == worker and sw == worker or myitem < sw or myitem < s or myitem < w:
-step s
-jump s
-endif
-end
+if n == worker and
+ w == wall:
+	step ne
+	if s == worker and
+	 sw == worker or
+	 myitem < sw or
+	 myitem < s or
+	 myitem < w:
+		step s
+		jump s
+	endif
+	end
 endif
 jump t

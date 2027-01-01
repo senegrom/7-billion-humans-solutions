@@ -4,7 +4,8 @@
 
 mem1 = nearest datacube
 if mem1 != 2:
-	if mem1 == 3 or mem1 == 4:
+	if mem1 == 3 or
+	 mem1 == 4:
 		jump a
 	endif
 	if mem1 != 5:
@@ -74,7 +75,8 @@ step e
 jump g
 mem1 = foreachdir e:
 	g:
-	if mem1 == datacube and mem1 != 1:
+	if mem1 == datacube and
+	 mem1 != 1:
 		jump h
 	endif
 	jump i

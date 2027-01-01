@@ -34,7 +34,8 @@ if mem1 == worker:
 				mem3 = foreachdir s:
 					mem4 = foreachdir se:
 						e:
-						if mem1 < mem2 and mem1 < mem4:
+						if mem1 < mem2 and
+						 mem1 < mem4:
 							mem1 = set 1
 							pickup sw
 							step e
@@ -44,14 +45,19 @@ if mem1 == worker:
 							endfor
 						endif
 						mem1 = nearest datacube
-						if mem1 <= mem2 and mem2 <= mem3 and mem3 <= mem4:
+						if mem1 <= mem2 and
+						 mem2 <= mem3 and
+						 mem3 <= mem4:
 							jump g
 						endif
-						if mem1 <= mem2 and mem1 <= mem3 and mem1 <= mem4:
+						if mem1 <= mem2 and
+						 mem1 <= mem3 and
+						 mem1 <= mem4:
 							step mem1
 							pickup c
 						else:
-							if mem2 <= mem3 and mem2 <= mem4:
+							if mem2 <= mem3 and
+							 mem2 <= mem4:
 								pickup e
 							else:
 								if mem3 <= mem4:
@@ -72,9 +78,11 @@ if mem1 == worker:
 				mem4 = foreachdir e:
 					h:
 					mem3 = nearest datacube
-					if mem1 < mem2 and mem1 < mem4:
+					if mem1 < mem2 and
+					 mem1 < mem4:
 						mem1 = set 1
-						if mem2 <= mem4 and mem2 <= mem3:
+						if mem2 <= mem4 and
+						 mem2 <= mem3:
 							pickup ne
 						else:
 							if mem4 < mem3:
@@ -109,7 +117,8 @@ if mem1 == worker:
 						mem2 = foreachdir ne:
 							mem3 = foreachdir e:
 								l:
-								if mem1 <= mem3 and mem2 != worker:
+								if mem1 <= mem3 and
+								 mem2 != worker:
 									step n
 									tell everyone hi
 									mem1 = set n
@@ -139,29 +148,51 @@ if mem1 == worker:
 		endfor
 		mem1 = foreachdir n:
 			o:
-			if mem1 <= mem2 and mem2 <= mem3 and mem3 <= mem4:
+			if mem1 <= mem2 and
+			 mem2 <= mem3 and
+			 mem3 <= mem4:
 				jump p
 			endif
-			if mem1 > mem2 or mem2 > mem3 and mem2 <= mem4 or mem1 > mem4 or mem3 > mem4:
-				if mem2 <= mem4 and mem3 <= mem4 or mem1 <= mem2 and mem1 > mem4 or mem1 <= mem3:
-					if mem1 <= mem2 and mem2 > mem4 or mem3 <= mem4 and mem1 <= mem3:
-						if mem1 <= mem3 and mem2 <= mem4 or mem2 <= mem3 and mem1 <= mem2:
+			if mem1 > mem2 or
+			 mem2 > mem3 and
+			 mem2 <= mem4 or
+			 mem1 > mem4 or
+			 mem3 > mem4:
+				if mem2 <= mem4 and
+				 mem3 <= mem4 or
+				 mem1 <= mem2 and
+				 mem1 > mem4 or
+				 mem1 <= mem3:
+					if mem1 <= mem2 and
+					 mem2 > mem4 or
+					 mem3 <= mem4 and
+					 mem1 <= mem3:
+						if mem1 <= mem3 and
+						 mem2 <= mem4 or
+						 mem2 <= mem3 and
+						 mem1 <= mem2:
 							pickup ne
 						else:
 							pickup c
 						endif
 					else:
-						if mem1 <= mem2 or mem1 <= mem3 and mem1 > mem4:
+						if mem1 <= mem2 or
+						 mem1 <= mem3 and
+						 mem1 > mem4:
 							pickup n
 						else:
 							pickup e
 						endif
 					endif
 				else:
-					if mem1 > mem2 and mem1 > mem3 and mem1 <= mem4:
+					if mem1 > mem2 and
+					 mem1 > mem3 and
+					 mem1 <= mem4:
 						pickup n
 					else:
-						if mem1 > mem3 and mem2 <= mem3 and mem3 > mem4:
+						if mem1 > mem3 and
+						 mem2 <= mem3 and
+						 mem3 > mem4:
 							pickup c
 						else:
 							pickup ne
@@ -180,9 +211,13 @@ else:
 			mem4 = foreachdir s:
 				q:
 				mem1 = nearest datacube
-				if mem2 == datacube and mem2 < mem1 and mem2 < mem4:
-					if mem1 > mem3 or mem1 > mem4:
-						if mem1 > mem3 and mem1 > mem4:
+				if mem2 == datacube and
+				 mem2 < mem1 and
+				 mem2 < mem4:
+					if mem1 > mem3 or
+					 mem1 > mem4:
+						if mem1 > mem3 and
+						 mem1 > mem4:
 							if mem3 > mem4:
 								pickup sw
 							else:
@@ -207,30 +242,47 @@ else:
 		mem1 = foreachdir w:
 			s:
 			mem2 = nearest datacube
-			if mem1 <= mem2 and mem2 <= mem3 and mem3 <= mem4:
+			if mem1 <= mem2 and
+			 mem2 <= mem3 and
+			 mem3 <= mem4:
 				jump t
 			endif
-			if mem1 <= mem2 and mem1 > mem3 and mem1 <= mem4:
+			if mem1 <= mem2 and
+			 mem1 > mem3 and
+			 mem1 <= mem4:
 				step mem2
 				pickup w
 			else:
-				if mem1 <= mem2 and mem1 <= mem3 or mem3 <= mem4 and mem1 > mem4 or mem2 <= mem4:
-					if mem1 <= mem3 or mem3 > mem4 and mem1 > mem2 or mem2 > mem4:
-						if mem1 <= mem2 and mem1 <= mem3 or mem1 <= mem4:
+				if mem1 <= mem2 and
+				 mem1 <= mem3 or
+				 mem3 <= mem4 and
+				 mem1 > mem4 or
+				 mem2 <= mem4:
+					if mem1 <= mem3 or
+					 mem3 > mem4 and
+					 mem1 > mem2 or
+					 mem2 > mem4:
+						if mem1 <= mem2 and
+						 mem1 <= mem3 or
+						 mem1 <= mem4:
 							pickup w
 						else:
 							pickup s
 						endif
 					else:
-						if mem1 <= mem2 or mem2 <= mem3 and mem3 <= mem4:
+						if mem1 <= mem2 or
+						 mem2 <= mem3 and
+						 mem3 <= mem4:
 							pickup sw
 						else:
 							pickup c
 						endif
 					endif
 				else:
-					if mem1 <= mem2 or mem2 > mem3:
-						if mem1 <= mem3 and mem3 > mem4:
+					if mem1 <= mem2 or
+					 mem2 > mem3:
+						if mem1 <= mem3 and
+						 mem3 > mem4:
 							pickup s
 						else:
 							pickup sw
@@ -247,18 +299,24 @@ else:
 			mem2 = foreachdir n:
 				mem3 = foreachdir w:
 					u:
-					if mem4 != datacube or mem4 >= mem2:
+					if mem4 != datacube or
+					 mem4 >= mem2:
 						mem4 = nearest datacube
-						if mem1 <= mem2 and mem2 <= mem3 and mem3 <= mem4:
+						if mem1 <= mem2 and
+						 mem2 <= mem3 and
+						 mem3 <= mem4:
 							jump v
 						endif
 					endif
 					mem4 = nearest datacube
-					if mem1 <= mem4 and mem2 <= mem4 and mem3 <= mem4:
+					if mem1 <= mem4 and
+					 mem2 <= mem4 and
+					 mem3 <= mem4:
 						step mem4
 						pickup c
 					else:
-						if mem1 <= mem3 and mem2 <= mem3:
+						if mem1 <= mem3 and
+						 mem2 <= mem3:
 							mem1 = set 0
 							pickup w
 						else:
@@ -297,13 +355,18 @@ mem1 = foreachdir e:
 	mem2 = foreachdir sw:
 		mem4 = foreachdir w:
 			y:
-			if mem1 == worker and mem4 != hole or mem1 == hole:
+			if mem1 == worker and
+			 mem4 != hole or
+			 mem1 == hole:
 				jump z
 				mem1 = foreachdir n:
 					mem3 = foreachdir s:
 						mem2 = foreachdir ne:
 							z:
-							if mem1 == worker or mem2 == worker and mem3 == datacube or mem1 == hole:
+							if mem1 == worker or
+							 mem2 == worker and
+							 mem3 == datacube or
+							 mem1 == hole:
 								step sw
 							else:
 								step nw

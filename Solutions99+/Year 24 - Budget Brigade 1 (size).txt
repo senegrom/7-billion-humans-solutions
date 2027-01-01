@@ -3,10 +3,17 @@
 -- Size 5 Speed 67s --
 
 a:
-if s == printer or sw == printer and myitem == nothing or se == shredder and myitem == nothing or e >= 0:
+if s == printer or
+ sw == printer and
+ myitem == nothing or
+ se == shredder and
+ myitem == nothing or
+ e >= 0:
 	takefrom w,s
 endif
-if s != printer or w == worker and myitem == something:
+if s != printer or
+ w == worker and
+ myitem == something:
 	giveto s,e
 endif
 jump a

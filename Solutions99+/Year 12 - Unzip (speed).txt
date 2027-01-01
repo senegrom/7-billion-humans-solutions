@@ -2,7 +2,8 @@
 -- 12: Unzip --
 -- Size 37 Speed 2s --
 
-if w == wall or e == wall:
+if w == wall or
+ e == wall:
 	step se
 	step e
 	if 0 == 0:
@@ -21,9 +22,13 @@ if w == wall or e == wall:
 	jump a
 else:
 	pickup c
-	if s == worker or sw == worker or n == worker or ne == worker:
+	if s == worker or
+	 sw == worker or
+	 n == worker or
+	 ne == worker:
 		step ne,sw
-		if s != worker and n != worker:
+		if s != worker and
+		 n != worker:
 			c:
 			step w,e
 		endif
@@ -50,7 +55,8 @@ else:
 		endif
 		if 0 == 0:
 		endif
-		if w == worker and e == worker:
+		if w == worker and
+		 e == worker:
 			if 0 == 0:
 			endif
 			if 0 == 0:

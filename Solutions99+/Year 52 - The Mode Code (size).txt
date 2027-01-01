@@ -4,14 +4,17 @@
 
 mem1 = nearest datacube
 b:
-if c == nothing or s == wall:
+if c == nothing or
+ s == wall:
 	step n
 	a:
 	if e == datacube:
 		step e
 		jump a
 	endif
-	if w == worker and c == nothing or n == wall:
+	if w == worker and
+	 c == nothing or
+	 n == wall:
 		pickup mem1
 		write mem4
 		drop

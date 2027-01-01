@@ -20,7 +20,10 @@ if myitem == datacube:
 				step nw
 				step s
 				giveto s
-				if e == nothing or e >= 50 and ne == worker and ne == datacube:
+				if e == nothing or
+				 e >= 50 and
+				 ne == worker and
+				 ne == datacube:
 					jump a
 				endif
 				takefrom se
@@ -67,7 +70,10 @@ takefrom se
 if myitem < 50:
 	step w
 	giveto s
-	if e == nothing or e >= 50 and ne == worker and ne == datacube:
+	if e == nothing or
+	 e >= 50 and
+	 ne == worker and
+	 ne == datacube:
 		jump h
 	endif
 	step e
@@ -85,7 +91,10 @@ o:
 if myitem < 50:
 	step w
 	giveto s
-	if e == nothing or e >= 50 and ne == worker and ne == datacube:
+	if e == nothing or
+	 e >= 50 and
+	 ne == worker and
+	 ne == datacube:
 		jump k
 	endif
 	step e
@@ -97,8 +106,9 @@ e:
 g:
 j:
 step n
-if c == datacube or n == worker:
-n:
+if c == datacube or
+ n == worker:
+	n:
 	step n
 	end
 endif

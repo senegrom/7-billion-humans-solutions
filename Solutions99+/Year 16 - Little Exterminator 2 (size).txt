@@ -4,7 +4,9 @@
 
 a:
 step s
-if w == worker or sw == wall or s == hole:
+if w == worker or
+ sw == wall or
+ s == hole:
 	step ne
 	giveto n,se
 	pickup sw

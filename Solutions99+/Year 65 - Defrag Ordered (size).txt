@@ -6,7 +6,10 @@ mem1 = foreachdir n,s,e,w,ne,nw,se:
 	step n
 endfor
 a:
-if myitem == datacube or w != datacube and c != myitem or mem2 != datacube:
+if myitem == datacube or
+ w != datacube and
+ c != myitem or
+ mem2 != datacube:
 	pickup c
 	step mem2
 	mem2 = set myitem

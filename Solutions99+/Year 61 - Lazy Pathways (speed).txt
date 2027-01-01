@@ -25,7 +25,8 @@ mem1 = foreachdir w:
 		mem3 = foreachdir sw:
 			b:
 			if mem4 == worker:
-				if mem1 == 99 and mem3 == 99:
+				if mem1 == 99 and
+				 mem3 == 99:
 					if mem2 == wall:
 						step s
 						step sw
@@ -165,7 +166,8 @@ mem1 = foreachdir w:
 						l:
 						write mem1
 						drop
-						if mem3 == 99 and mem2 != wall:
+						if mem3 == 99 and
+						 mem2 != wall:
 							jump j
 						else:
 							if mem2 != wall:

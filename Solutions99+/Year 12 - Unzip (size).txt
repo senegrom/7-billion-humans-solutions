@@ -4,7 +4,13 @@
 
 a:
 step nw,s,e
-if ne == datacube or se == datacube or e == wall and nw != datacube and sw != datacube and nw != wall and w != 0:
+if ne == datacube or
+ se == datacube or
+ e == wall and
+ nw != datacube and
+ sw != datacube and
+ nw != wall and
+ w != 0:
 	pickup n,s,e
 	drop
 endif

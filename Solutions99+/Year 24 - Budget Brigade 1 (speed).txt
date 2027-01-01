@@ -3,40 +3,40 @@
 -- Size 31 Speed 41s --
 
 if w == hole:
-b:
-takefrom s
-a:
-if myitem == something:
-jump a
-endif
-jump b
+	b:
+	takefrom s
+	a:
+	if myitem == something:
+		jump a
+	endif
+	jump b
 endif
 if e == worker:
-e:
-if myitem == myitem:
-endif
-if myitem == myitem:
-endif
-if myitem == myitem:
-endif
-if myitem == myitem:
-endif
-if myitem == myitem:
-endif
-if myitem == myitem:
-endif
-if myitem == myitem:
-endif
-c:
-takefrom w
-if myitem == nothing:
-jump c
-endif
-d:
-if myitem == something:
-jump d
-endif
-jump e
+	e:
+	if myitem == myitem:
+	endif
+	if myitem == myitem:
+	endif
+	if myitem == myitem:
+	endif
+	if myitem == myitem:
+	endif
+	if myitem == myitem:
+	endif
+	if myitem == myitem:
+	endif
+	if myitem == myitem:
+	endif
+	c:
+	takefrom w
+	if myitem == nothing:
+		jump c
+	endif
+	d:
+	if myitem == something:
+		jump d
+	endif
+	jump e
 endif
 g:
 if myitem == myitem:
@@ -56,7 +56,7 @@ endif
 f:
 takefrom w
 if myitem == nothing:
-jump f
+	jump f
 endif
 giveto s
 jump g
