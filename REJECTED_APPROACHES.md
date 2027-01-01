@@ -1843,3 +1843,20 @@ paste files are deleted and stand in this repository's history.
   for the row that is now held by 180 commands at 9-10 s.
 - Year 41, speed tie-break fallback at size 43 (2026-12-30): the second
   choice for the row that is now held by 42 commands at 6 s.
+- Year 40, speed 29 at size 153 (2027-01-01): the second choice for the
+  row that is now held by 174 commands at 28 s.
+- Year 66, speed tie-break at size 222 (2027-01-01): it showed the 24 s
+  of the former row with fewer commands. The new row shows 23 s.
+- Year 62, speed 10 at size 219 (2027-01-01): the game had kept it on
+  2026-12-26, but its lead over the row was too small to show in a few
+  tries, so it stood aside. The new row takes 9.6 s on average, this one
+  10.4.
+- Year 62, speed tie-break at size 193 (2027-01-01): it kept the former
+  row's 9-12 s with fewer commands. The new row shows 9-10 s.
+- Year 62 in the table of 50 to 99 percent, speed 9 at size 221
+  (2027-01-01): it won 58 percent of its rounds at 9.4 s on average. The
+  main table's new row wins 99.6 percent at 9.6, and both show 9 s most
+  of the time.
+- Year 60 in the table of 50 to 99 percent, speed 43 at size 202
+  (2027-01-01): it gave up in slow rounds and took 43.7 s on average.
+  The main table's new row takes 41.6.

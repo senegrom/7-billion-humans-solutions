@@ -1756,3 +1756,17 @@ left the queue with their files.  None had been tried in the game.
 | Year 62 - The Sorting Floor at 212 | 193 |
 | Year 66 - Decimal Counter at 231 | 222 |
 | Year 68 - Goodbye Humans at 150, 151, 152 | 136 |
+
+## How the short programs were made
+
+Labels, jumps, `else` and `endif` take no time in the game, but a `jump`
+and an `else` count as commands.  So a program can be laid out again with
+fewer of them and still run tick for tick as before.  Beyond that, workers
+who do the same things in the same order can share the commands for them,
+two steps or a step and a pickup can become one command, and a command or
+a test that nobody needs can go, as long as the run stays inside the
+second the record shows.  The entries dated 2026-12-22 were made from the
+records' own programs in that way, by a search that tries one such change
+after another in the model and keeps those that still win in time.  The
+choreography is the record's, so its authors keep the credit for it.  The
+programs are pasted, not typed: they jump a good deal.
