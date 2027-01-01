@@ -1,129 +1,242 @@
 -- 7 Billion Humans (2235) --
 -- 21: Big Data --
--- Size 84 Speed 17-18s --
+-- Size 170 Speed 16-18s --
 
 step s
 takefrom s
 if myitem == datacube:
 	if myitem < 50:
-		step n
+		step w
+		giveto s
+	else:
 		step n
 		drop
 		step sw
-		step s
+	endif
+	if ne == worker and ne == datacube:
+		jump a
+	endif
+	takefrom se
+	if myitem < 50:
+		step w
+		giveto s
 		takefrom se
 		if myitem < 50:
 			step w
-			drop
-			takefrom se
-			if myitem < 50:
-				step nw
-				step s
-				giveto s
-				if e == nothing or
-				 e >= 50 and
-				 ne == worker and
-				 ne == datacube:
-					jump a
-				endif
-				takefrom se
+			giveto s
+			if e >= 50 and ne == worker and ne == datacube:
 				jump b
 			endif
+			step e
+			takefrom s
+			jump c
 		endif
-	endif
-	jump c
-endif
-step sw
-takefrom se
-if myitem == datacube:
-	if myitem < 50:
-		step ne
-		drop
-		step s
-		takefrom sw
-		if myitem < 50:
-			step se
-			drop
-			step n
-			takefrom sw
-			jump d
-		endif
+		jump d
 	endif
 	jump e
 endif
-step s
-if se == printer:
-	takefrom se
+step se
+takefrom sw
+if myitem == datacube:
 	if myitem < 50:
-		step ne
-		step n
+		step nw
+		if e >= 50 and ne == worker and ne == datacube:
+			jump f
+		endif
 		drop
 		step s
-		step s
-		takefrom sw
-		jump f
+		takefrom se
+		if myitem < 50:
+			step ne
+			drop
+			if sw != worker or sw >= 50 and w == worker and w == datacube:
+				jump g
+			endif
+			step s
+			takefrom sw
+			jump h
+		endif
+		jump i
 	endif
-	jump g
+	jump j
 endif
 step s
-takefrom se
-if myitem < 50:
-	step w
-	giveto s
-	if e == nothing or
-	 e >= 50 and
-	 ne == worker and
-	 ne == datacube:
-		jump h
+if sw == printer:
+	takefrom sw
+	if myitem < 50:
+		step se
+		step s
+		drop
+		step n
+		step n
+		if nw == worker and nw == datacube:
+			jump k
+		endif
+		takefrom sw
+		if myitem < 50:
+			step e
+			step sw
+			if myitem < 50:
+			endif
+			drop
+			takefrom sw
+			jump l
+		endif
+		jump m
 	endif
-	step e
-	takefrom s
-	jump i
+	jump n
 endif
-jump j
-b:
-d:
-f:
-i:
-l:
-m:
-o:
+step s
 if myitem < 50:
-	step w
-	giveto s
-	if e == nothing or
-	 e >= 50 and
-	 ne == worker and
-	 ne == datacube:
-		jump k
-	endif
-	step e
-	takefrom s
-	jump l
 endif
+if myitem < 50:
+endif
+if myitem < 50:
+endif
+if myitem < 50:
+endif
+if myitem < 50:
+endif
+if myitem < 50:
+endif
+takefrom sw
+if myitem < 50:
+	step se
+	drop
+	step n
+	takefrom sw
+	jump o
+endif
+jump p
 c:
-e:
+h:
+l:
+o:
+r:
+t:
+w:
+y:
+z:
+ab:
+ae:
+if myitem < 50:
+	step w
+	giveto s
+	if e != worker or e >= 50 and ne == worker and ne == datacube:
+		jump q
+	endif
+	step e
+	takefrom s
+	jump r
+endif
+jump s
+k:
+aa:
+ad:
+takefrom sw
+jump t
+a:
+if e != worker and ne == worker and ne == datacube:
+	jump u
+endif
+takefrom s
+step e
+if myitem < 50:
+	step w
+	giveto s
+	step s
+	step s
+	step s
+	step s
+	step s
+	step s
+	step s
+	step s
+	step s
+	step s
+	step s
+	step s
+	if e != worker and ne == worker and ne == datacube:
+		jump v
+	endif
+	takefrom se
+	jump w
+endif
+jump x
+b:
+f:
+q:
+u:
+v:
+pickup ne
+if myitem == datacube:
+	end
+endif
+step s
+takefrom s
+jump y
 g:
-j:
+pickup w
+if myitem == datacube:
+	end
+endif
+step s
+takefrom sw
+jump z
+i:
+s:
 step n
-if c == datacube or
- n == worker:
-	n:
+step n
+end
+d:
+e:
+j:
+m:
+n:
+p:
+ac:
+af:
+step n
+if c == datacube or n == worker:
 	step n
 	end
 endif
 drop
-step se
-takefrom sw
-jump m
-a:
-h:
-k:
-pickup ne
-if myitem == datacube:
-	step ne
-	jump n
-endif
 step e
-takefrom s
-jump o
+step s
+if nw == worker and nw == datacube:
+	jump aa
+endif
+takefrom sw
+if myitem < 50:
+	step w
+	drop
+	step s
+	step s
+	takefrom se
+	jump ab
+endif
+jump ac
+x:
+step n
+step n
+if s == datacube or s == worker:
+	end
+endif
+step s
+drop
+step e
+step s
+if nw == worker and nw == datacube:
+	jump ad
+endif
+takefrom sw
+if myitem < 50:
+	step w
+	drop
+	step s
+	step s
+	takefrom se
+	jump ae
+endif
+jump af

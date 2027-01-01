@@ -1423,6 +1423,16 @@ showed and why they are faster or shorter.
   kind of worker has one loop, and the middle ones enter it at the
   pause. The first worker needs no pause of its own: it asks its hands
   until they are full.
+- **Year 21 - Big Data, speed** (2027-01-01): 170 commands, 16-18 s,
+  where the row stood at 84 commands and 17-18 s (senegrom). The order
+  in which everybody goes about. As in the row, the first good sheet of
+  a group of four goes down on the square north of the printer, so that
+  two can go on drawing to the end, and the floor says how many good
+  ones there are. Here the three who draw at first no longer take the
+  same way: each of them has a round of its own past the printer, the
+  shredder and the squares beside it, with its own places for the bad
+  sheets, so that fewer of them wait for each other. A search tried many
+  thousand such orders in a model of one group and kept the best.
 
 ## Entries with their readings through every model update
 

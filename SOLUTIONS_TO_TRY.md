@@ -12,7 +12,6 @@ programs that win 50 to 99 percent of their rounds.
 
 |  # | Level | Paste this | The game should show | The record now | Note |
 |---:|:------|:-----------|:---------------------|:---------------|:-----|
-| 1 | Year 21 - Big Data | [16-19 s](<SolutionsToTry/Year 21 - Big Data - speed 17 at size 170.txt>) | **16-19 s**, 170 commands | 17-18 s, 84 commands | **the runs vary:** on average 17.8 s against the record's 18.4 s |
 
 The two programs overlap, so this one needs a control: play it and the
 record three times each and note every speed the panel shows. The lower
@@ -88,31 +87,6 @@ the figures came about, one model update after another, are in
 [QUEUE_HISTORY.md](QUEUE_HISTORY.md).
 
 ## The entries, in the order of the lists
-
-### [ ] Year 21 - Big Data - speed 17 at size 170
-
-- **Paste-ready program:** [SolutionsToTry/Year 21 - Big Data - speed 17 at size 170.txt](<SolutionsToTry/Year 21 - Big Data - speed 17 at size 170.txt>)
-- Goal: a speed record on the average, **17.8 s** against 18.4 s for the
-  row's 84 commands (our own, kept by the game on 2026-12-30).
-- What is new: the order in which everybody goes about. As in the row,
-  the first good sheet of a group of four goes down on the square north
-  of the printer, so that two can go on drawing to the end, and the
-  floor says how many good ones there are. Here the three who draw at
-  first no longer take the same way: each of them has a round of its own
-  past the printer, the shredder and the squares beside it, with its own
-  places for the bad sheets, so that fewer of them wait for each other.
-  A search tried many thousand such orders in a model of one group and
-  kept the best.
-- The runs vary. Over 6,000 rounds of the model (2027-01-01) it wins all
-  6,000, at a mean of 17.84 s; the row's program wins all 6,000, at
-  18.39 s. With the workers' turns shuffled it wins all 1,000 and the
-  row's all 1,000.
-- The panel shows the mean of the won rounds among its 25: by the model
-  this program shows 17 or 18 s in seven cases of ten, else mostly 16 or
-  19, and the row's program 17 to 19 s in most cases.
-- On the game's own code, on five deals of the room, it completes after
-  1,104, 1,250, 1,033, 1,300 and 1,183 ticks, the model's very ticks.
-- Result: _not yet tested in the game_.
 
 ### [ ] Year 57 - Neighborly Sweeper - 50 percent size 8
 
