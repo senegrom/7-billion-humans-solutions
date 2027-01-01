@@ -1,6 +1,6 @@
 -- 7 Billion Humans (2235) --
 -- 57: Neighborly Sweeper --
--- Size 8 Speed 8 commands --
+-- Size 8 Speed ~728s --
 
 a:
 step nw,sw,s,ne,e

@@ -53,13 +53,12 @@ gets slow.
 
 |  # | Level | Paste this | The game should show | The row now | Kept |
 |---:|:------|:-----------|:---------------------|:------------|-----:|
-| 1 | Year 57 - Neighborly Sweeper | [8 commands](<SolutionsToTry/Year 57 - Neighborly Sweeper - 50 percent size 8.txt>) | **8 commands** | 9 commands in the main table, ~194 s | 98 of 100 |
-| 2 | Year 62 - The Sorting Floor | [660-740 s](<SolutionsToTry/Year 62 - The Sorting Floor - 50 percent size 10.txt>) | **660-740 s**, 10 commands | 10 commands, 751-806 s | 97 of 100 |
-| 3 | Year 60 - Understaffed Sorting | [38-42 s](<SolutionsToTry/Year 60 - Understaffed Sorting - 50 percent speed 40 at size 206.txt>) | **38-42 s**, 206 commands | 41-42 s in the main table, 206 commands | 97 of 100 |
-| 4 | Year 56 - Local Maximums | [11 s](<SolutionsToTry/Year 56 - Local Maximums - 50 percent speed 11 at size 88.txt>) | **11 s**, 88 commands | 12 s in the main table, 61 commands | 59 of 100 |
-| 5 | Year 38 - Seek and Destroy 3 | [5 s](<SolutionsToTry/Year 38 - Seek and Destroy 3 - 50 percent speed 5 at size 106.txt>) | **5 s**, 106 commands | 6-7 s, 122 commands | 43 of 100 |
-| 6 | Year 54 - Terrain Leveler | [19-24 s](<SolutionsToTry/Year 54 - Terrain Leveler - 50 percent speed 22 at size 69.txt>) | **19-24 s**, 69 commands | 22-27 s, 37 commands | 33 of 100 |
-| 7 | Year 21 - Big Data | [13 s](<SolutionsToTry/Year 21 - Big Data - 50 percent speed 13 at size 157.txt>) | **13 s**, 157 commands | 12-15 s, 91 commands | 34 of 100 |
+| 1 | Year 62 - The Sorting Floor | [660-740 s](<SolutionsToTry/Year 62 - The Sorting Floor - 50 percent size 10.txt>) | **660-740 s**, 10 commands | 10 commands, 751-806 s | 97 of 100 |
+| 2 | Year 60 - Understaffed Sorting | [38-42 s](<SolutionsToTry/Year 60 - Understaffed Sorting - 50 percent speed 40 at size 206.txt>) | **38-42 s**, 206 commands | 41-42 s in the main table, 206 commands | 97 of 100 |
+| 3 | Year 56 - Local Maximums | [11 s](<SolutionsToTry/Year 56 - Local Maximums - 50 percent speed 11 at size 88.txt>) | **11 s**, 88 commands | 12 s in the main table, 61 commands | 59 of 100 |
+| 4 | Year 38 - Seek and Destroy 3 | [5 s](<SolutionsToTry/Year 38 - Seek and Destroy 3 - 50 percent speed 5 at size 106.txt>) | **5 s**, 106 commands | 6-7 s, 122 commands | 43 of 100 |
+| 5 | Year 54 - Terrain Leveler | [19-24 s](<SolutionsToTry/Year 54 - Terrain Leveler - 50 percent speed 22 at size 69.txt>) | **19-24 s**, 69 commands | 22-27 s, 37 commands | 33 of 100 |
+| 6 | Year 21 - Big Data | [13 s](<SolutionsToTry/Year 21 - Big Data - 50 percent speed 13 at size 157.txt>) | **13 s**, 157 commands | 12-15 s, 91 commands | 34 of 100 |
 
 ## How to read the entries
 
@@ -87,31 +86,6 @@ the figures came about, one model update after another, are in
 [QUEUE_HISTORY.md](QUEUE_HISTORY.md).
 
 ## The entries, in the order of the lists
-
-### [ ] Year 57 - Neighborly Sweeper - 50 percent size 8
-
-- **Paste-ready program:** [SolutionsToTry/Year 57 - Neighborly Sweeper - 50 percent size 8.txt](<SolutionsToTry/Year 57 - Neighborly Sweeper - 50 percent size 8.txt>)
-- Goal: a first row for this level in the table of 50 to 99 percent, by
-  size: **8** commands where the main table's row has 9 (danrudmin's,
-  dmr's and abfipes12's program, ~194 s). It wins 98 rounds of 100,
-  just short of the 99 that the main table asks for.
-- What is new: the count lives on the cube in the hand. In the row a
-  worker sets its count to 0 and then lifts, writes and sets down again
-  for every neighbour. Here it adds 1 to the number in its hand. At the
-  first neighbour the hand is still empty and counts as 0, so nothing
-  has to be set first, and the cube stays in the hand until all eight
-  sides are done.
-- The lost rounds are slow ones: the game stops a run after 1,400 s.
-- The runs vary. Over 300 rounds of the model (2026-12-27) it wins
-  98.0%, at a mean of 730.73 s; the row's program wins 99.3%, at 599.28
-  s. With the workers' turns shuffled it wins 59 of 60 and the row's all
-  60.
-- The panel shows the mean of the won rounds among its 25: by the model
-  this program shows mostly 663 to 799 s, and the row's program mostly
-  539 to 664 s. An attempt is kept in 98 cases of a hundred.
-- On the game's own code, on one deal of the room, it completes after
-  27,845 ticks, the model's very tick.
-- Result: _not yet tested in the game_.
 
 ### [ ] Year 62 - The Sorting Floor - 50 percent size 10
 

@@ -1433,6 +1433,16 @@ showed and why they are faster or shorter.
   shredder and the squares beside it, with its own places for the bad
   sheets, so that fewer of them wait for each other. A search tried many
   thousand such orders in a model of one group and kept the best.
+- **Year 57 - Neighborly Sweeper, size, 50 to 99 percent** (2027-01-01):
+  8 commands, ~728 s, a first row in the table of 50 to 99 percent; the
+  main table's stands at 9 commands and ~194 s (danrudmin, dmr,
+  abfipes12, senegrom). The count lives on the cube in the hand. In the
+  row a worker sets its count to 0 and then lifts, writes and sets down
+  again for every neighbour. Here it adds 1 to the number in its hand.
+  At the first neighbour the hand is still empty and counts as 0, so
+  nothing has to be set first, and the cube stays in the hand until all
+  eight sides are done. The lost rounds are slow ones: the game stops a
+  run after 1,400 s.
 
 ## Entries with their readings through every model update
 
