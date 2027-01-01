@@ -18,7 +18,6 @@ elevator before the next try.
 
 |  # | Level | Paste this | The game should show | The row now | Kept |
 |---:|:------|:-----------|:---------------------|:------------|-----:|
-| 1 | Year 62 - The Sorting Floor | [7-8 s](<SolutionsToTry/Year 62 - The Sorting Floor - 50 percent speed 7 at size 198.txt>) | **7-8 s**, 198 commands | none; main table 7-8 s, 191 commands | 62 of 100 |
 
 ## How to test one
 
@@ -69,30 +68,6 @@ the figures came about, one model update after another, are in
 [QUEUE_HISTORY.md](QUEUE_HISTORY.md).
 
 ## The entries, in the order of the lists
-
-### [ ] Year 62 - The Sorting Floor - 50 percent speed 7 at size 198
-
-- **Paste-ready program:** [SolutionsToTry/Year 62 - The Sorting Floor - 50 percent speed 7 at size 198.txt](<SolutionsToTry/Year 62 - The Sorting Floor - 50 percent speed 7 at size 198.txt>)
-- Goal: a first speed row for this level in the table of 50 to 99
-  percent: **7.8 s** on average, where the main table's 191 commands
-  (ours) take 8.3.
-- What is new: the order in which the five workers pick their cubes at
-  every stop. So far they went one after the other, five in a row. Now
-  two shorter rows run side by side. The worker on the right takes the
-  greatest cube at once, without waiting for anybody, and two more
-  follow from that end, while the other two begin at the small end.
-- It gives slow rounds up as well. Most rounds are sorted after four
-  stops. One that is not would need a fifth, so then a worker walks into
-  a hole. Lost rounds do not count for the time that the panel shows.
-- The runs vary. Over 20,000 rounds of the model (2027-01-01) it wins
-  67.2%, at a mean of 7.8 s; the main table's program wins 99.6% of
-  6,000, at 8.3 s. With the workers' turns shuffled it wins 190 of 300.
-- The panel shows the mean of the won rounds among its 25: by the model
-  this program shows 7 s in three cases of four, else 8; the main
-  table's program shows 8 s in nine cases of ten. An attempt is kept in
-  62 cases of a hundred, so a lost run or the message that it failed too
-  often says nothing against it.
-- Result: _not yet tested in the game_.
 
 ## Optional, after the lists
 

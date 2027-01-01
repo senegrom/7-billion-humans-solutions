@@ -1627,6 +1627,17 @@ showed and why they are faster or shorter.
   (2027-01-01): 200 commands, ~38 s, where the row stood at 201 commands
   and ~38 s (senegrom). A few small steps. One choice of four squares in
   the opening has gone, and the last waits are set anew.
+- **Year 62 - The Sorting Floor, speed, 50 to 99 percent** (2027-01-01):
+  198 commands, ~7 s, a first row in the table of 50 to 99 percent; the
+  main table's stands at 191 commands and 7-8 s (senegrom). The order in
+  which the five workers pick their cubes at every stop. So far they
+  went one after the other, five in a row. Now two shorter rows run side
+  by side. The worker on the right takes the greatest cube at once,
+  without waiting for anybody, and two more follow from that end, while
+  the other two begin at the small end. It gives slow rounds up as well.
+  Most rounds are sorted after four stops. One that is not would need a
+  fifth, so then a worker walks into a hole. Lost rounds do not count
+  for the time that the panel shows.
 
 ## Entries with their readings through every model update
 

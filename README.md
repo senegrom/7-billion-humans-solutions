@@ -203,6 +203,7 @@ the [OCD+ challenge stat page](https://tomorrowcorporation.com/7billionhumansSta
 | Year 60 | [Understaffed Sorting](https://github.com/senegrom/7-billion-humans-solutions/blob/master/Solutions50%2B/Year%2060%20-%20Understaffed%20Sorting%20(speed).txt) 📋                     | [senegrom](https://github.com/senegrom)                                      | 200     | **~38** ➕   |
 | Year 61 | [Lazy Pathways](https://github.com/senegrom/7-billion-humans-solutions/blob/master/Solutions50%2B/Year%2061%20-%20Lazy%20Pathways%20(size).txt)                                       | [dmr](https://steamcommunity.com/profiles/76561197960413748)                 | **7** ✔ | 926-967   |
 | Year 62 | [The Sorting Floor](https://github.com/senegrom/7-billion-humans-solutions/blob/master/Solutions50%2B/Year%2062%20-%20The%20Sorting%20Floor%20(size).txt)                             | [dmr](https://steamcommunity.com/profiles/76561197960413748), [senegrom](https://github.com/senegrom) | **10** ➕ | ~680      |
+| Year 62 | [The Sorting Floor](https://github.com/senegrom/7-billion-humans-solutions/blob/master/Solutions50%2B/Year%2062%20-%20The%20Sorting%20Floor%20(speed).txt)                           | [senegrom](https://github.com/senegrom)                                      | 198     | **~7** ➕  |
 
 ###### <50% Solutions
 
