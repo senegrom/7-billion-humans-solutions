@@ -18,8 +18,7 @@ elevator before the next try.
 
 |  # | Level | Paste this | The game should show | The row now | Kept |
 |---:|:------|:-----------|:---------------------|:------------|-----:|
-| 1 | Year 42 - Important Email Organization | [62-64 s](<SolutionsToTry/Year 42 - Important Email Organization - 50 percent speed 63 at size 198.txt>) | **62-64 s**, 198 commands | none; main table ~64 s, 194 commands | 30 of 100 |
-| 2 | Year 60 - Understaffed Sorting | [36-39 s](<SolutionsToTry/Year 60 - Understaffed Sorting - 50 percent speed 37 at size 200.txt>) | **36-39 s**, 200 commands | ~38 s, 201 commands | 35 of 100 |
+| 1 | Year 60 - Understaffed Sorting | [36-39 s](<SolutionsToTry/Year 60 - Understaffed Sorting - 50 percent speed 37 at size 200.txt>) | **36-39 s**, 200 commands | ~38 s, 201 commands | 35 of 100 |
 
 ## How to test one
 
@@ -70,32 +69,6 @@ the figures came about, one model update after another, are in
 [QUEUE_HISTORY.md](QUEUE_HISTORY.md).
 
 ## The entries, in the order of the lists
-
-### [ ] Year 42 - Important Email Organization - 50 percent speed 63 at size 198 📋
-
-- **Paste-ready program:** [SolutionsToTry/Year 42 - Important Email Organization - 50 percent speed 63 at size 198.txt](<SolutionsToTry/Year 42 - Important Email Organization - 50 percent speed 63 at size 198.txt>)
-- Goal: a first speed row for this level in the table of 50 to 99
-  percent: **63.5 s** on average, where the main table's program takes
-  64.5.
-- What is new: it gives slow rounds up, because lost rounds do not count
-  for the time that the panel shows. Nobody can know early how long a
-  round will take, and nobody has time to count. But in a slow round
-  somebody walks in vain: it finds everything around it empty, or the
-  cube it was heading for has just been taken. Then it sets itself a
-  mark. If it finds everything empty a second time, it lifts a label,
-  which this level forbids, and the round is lost at once.
-- Apart from that it is the new program of the main table, somewhat
-  bolder.
-- The runs vary. Over 17,000 rounds of the model (2027-01-01) it wins
-  55.0%, at a mean of 63.5 s. With the workers' turns shuffled it wins
-  171 of 300.
-- The panel shows the mean of the won rounds among its 25: by the model
-  this program shows 63 s in two cases of three, 62 in one of five, else
-  64. An attempt is kept in 30 cases of a hundred, so a lost run or the
-  message that it failed too often says nothing against it.
-- It can only be pasted in, because `pickup nw,e` names several
-  directions, which the editor only allows on step and foreachdir.
-- Result: _not yet tested in the game_.
 
 ### [ ] Year 60 - Understaffed Sorting - 50 percent speed 37 at size 200 📋
 

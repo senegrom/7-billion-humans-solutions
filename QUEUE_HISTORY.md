@@ -1612,6 +1612,17 @@ showed and why they are faster or shorter.
   and the same command. The columns empty more evenly as well. In the
   row the east side was always the last, and the ways there are the
   longest.
+- **Year 42 - Important Email Organization, speed, 50 to 99 percent**
+  (2027-01-01): 198 commands, ~63 s, a first row in the table of 50 to
+  99 percent; the main table's stands at 194 commands and ~64 s
+  (senegrom). It gives slow rounds up, because lost rounds do not count
+  for the time that the panel shows. Nobody can know early how long a
+  round will take, and nobody has time to count. But in a slow round
+  somebody walks in vain: it finds everything around it empty, or the
+  cube it was heading for has just been taken. Then it sets itself a
+  mark. If it finds everything empty a second time, it lifts a label,
+  which this level forbids, and the round is lost at once. Apart from
+  that it is the new program of the main table, somewhat bolder.
 
 ## Entries with their readings through every model update
 

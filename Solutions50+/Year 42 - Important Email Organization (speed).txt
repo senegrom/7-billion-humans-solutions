@@ -1,6 +1,6 @@
 -- 7 Billion Humans (2235) --
 -- 42: Important Email Organization --
--- Size 198 Speed 62-64s --
+-- Size 198 Speed ~63s --
 
 mem4 = nearest worker
 mem3 = nearest wall
