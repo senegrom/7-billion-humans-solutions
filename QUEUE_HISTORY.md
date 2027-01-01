@@ -1539,6 +1539,21 @@ showed and why they are faster or shorter.
   their cubes the wrong way round change places. Five workers share two
   texts: one for the two in the upper row, one for the three in the
   lower. Who is who each of them asks anew on every arrival.
+- **Year 54 - Terrain Leveler, speed** (2027-01-01): 201 commands, ~27
+  s, where the row stood at 190 commands and ~28 s (senegrom). The plan
+  is the row's. A worker waits one tick for every unit of the numbers it
+  has seen and then lifts a cube, and the next one goes on with its own
+  numbers. So a chain through six workers, twice from right to left,
+  ends at a fixed tick plus the sum. Every hand-over is quicker. Waiting
+  for a number means falling through a row of questions, one tick each.
+  Here two of a worker's numbers have a row of questions each, and then
+  a single question tells whether anything is left to do. So a turn
+  takes 12 ticks beside the numbers themselves where it took 21, and 7
+  instead of 14 in the second round. The seventh worker, the clock that
+  finds the average, gives the word itself as soon as it knows the
+  result; in the row the last one of the chain did it. The last one now
+  lifts its cube before its last turn and not behind it, so the clock
+  does not have to wait for it any more.
 
 ## Entries with their readings through every model update
 

@@ -11,7 +11,6 @@ table of 50 to 99 percent.
 
 |  # | Level | Paste this | The game should show | The record now | Note |
 |---:|:------|:-----------|:---------------------|:---------------|:-----|
-| 1 | Year 54 - Terrain Leveler | [27-28 s](<SolutionsToTry/Year 54 - Terrain Leveler - speed 27 at size 201.txt>) | **27-28 s**, 201 commands | ~28 s, 190 commands | **depends on the exact timing** and may fail for that reason alone, see its entry; **the runs vary:** on average 27.9 s against the record's 29.3 s; 📋 can only be pasted in |
 
 The average over many rounds of the model decides here, because three or
 four runs cannot: the game sets its dice to the same value whenever a
@@ -29,7 +28,7 @@ elevator before the next try.
 
 |  # | Level | Paste this | The game should show | The row now | Kept |
 |---:|:------|:-----------|:---------------------|:------------|-----:|
-| 2 | Year 60 - Understaffed Sorting | [37-40 s](<SolutionsToTry/Year 60 - Understaffed Sorting - 50 percent speed 38 at size 204.txt>) | **37-40 s**, 204 commands | 39-40 s, 203 commands | 42 of 100 |
+| 1 | Year 60 - Understaffed Sorting | [37-40 s](<SolutionsToTry/Year 60 - Understaffed Sorting - 50 percent speed 38 at size 204.txt>) | **37-40 s**, 204 commands | 39-40 s, 203 commands | 42 of 100 |
 
 ## How to test one
 
@@ -74,52 +73,6 @@ the figures came about, one model update after another, are in
 [QUEUE_HISTORY.md](QUEUE_HISTORY.md).
 
 ## The entries, in the order of the lists
-
-### [ ] Year 54 - Terrain Leveler - speed 27 at size 201 📋
-
-- **Paste-ready program:** [SolutionsToTry/Year 54 - Terrain Leveler - speed 27 at size 201.txt](<SolutionsToTry/Year 54 - Terrain Leveler - speed 27 at size 201.txt>)
-- Goal: a speed record on the average, **27.9 s** against 29.3 s for the
-  row's 190 commands (our own, kept by the game on 2026-12-30).
-- **This program depends on the exact timing**, like the row's. One tick
-  more or less at a hand-over changes the sum by one, and the round is
-  lost. With the workers' turns shuffled it loses nearly every round,
-  and so does the row's. The game never shuffles them, and on the game's
-  own code it wins all five deals tried, each at exactly the tick the
-  model predicts. If it fails in the game even once at a tick that the
-  model did not predict, it leaves this queue; the row stays as it is
-  until the game has kept it.
-- What is new: the plan is the row's. A worker waits one tick for every
-  unit of the numbers it has seen and then lifts a cube, and the next
-  one goes on with its own numbers. So a chain through six workers,
-  twice from right to left, ends at a fixed tick plus the sum.
-- Every hand-over is quicker. Waiting for a number means falling through
-  a row of questions, one tick each. Here two of a worker's numbers have
-  a row of questions each, and then a single question tells whether
-  anything is left to do. So a turn takes 12 ticks beside the numbers
-  themselves where it took 21, and 7 instead of 14 in the second round.
-- The seventh worker, the clock that finds the average, gives the word
-  itself as soon as it knows the result; in the row the last one of the
-  chain did it. The last one now lifts its cube before its last turn and
-  not behind it, so the clock does not have to wait for it any more.
-- The runs vary. Over 6,000 rounds of the model (2027-01-01) it wins
-  5,953 = 99.2%, at a mean of 27.9 s; the row's program wins 99.9%, at
-  29.3 s. Eight rounds in a thousand are lost because somebody is late
-  in an unusual deal.
-- The panel shows the mean of the won rounds among its 25: by the model
-  this program shows 27 s in a little more than half of the kept
-  completions, else 28, and the row's program 29 s in seven cases of
-  ten, else mostly 28. Where the game's dice stand behind the entry of
-  this level it is the same.
-- An earlier step of it with 200 commands (28.2 s on average) has been
-  played: the game kept it three times on 2027-01-01, at 28.59, 28.76
-  and 29.06 s, and the row's program three times beside it, at 28.94,
-  28.78 and 28.60. All six began on the same short stretch of the game's
-  dice, where that step has hardly a lead.
-- On the game's own code, on five deals of the room, it completes after
-  1,755, 1,627, 1,692, 1,621 and 1,692 ticks, the model's very ticks.
-- It can only be pasted in, because `mem4 = set ne,se` names several
-  directions, which the editor only allows on step and foreachdir.
-- Result: _not yet tested in the game_.
 
 ### [ ] Year 60 - Understaffed Sorting - 50 percent speed 38 at size 204 📋
 
