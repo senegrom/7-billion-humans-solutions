@@ -1,0 +1,264 @@
+-- 7 Billion Humans (2235) --
+-- 23: Sorting Hall --
+-- Size 146 Speed 14-15s --
+
+pickup s
+if myitem < 50:
+	if myitem < 13:
+		step w
+		if myitem < w:
+			step w
+		else:
+			if e == nothing or
+			 myitem > e:
+				step e
+			endif
+		endif
+		if myitem < w:
+			step w
+		else:
+			if e == nothing or
+			 myitem > e:
+				step e
+			endif
+		endif
+		if myitem < w:
+			step w
+		else:
+			if e == nothing or
+			 myitem > e:
+				step e
+			endif
+		endif
+		if myitem < w:
+			step w
+		else:
+			if e == nothing or
+			 myitem > e:
+				step e
+			endif
+		endif
+		if myitem < w:
+			step w
+		else:
+			if e == nothing or
+			 myitem > e:
+				step e
+			endif
+		endif
+		if myitem < w:
+			step w
+		else:
+			if e == nothing or
+			 myitem > e:
+				step e
+			endif
+		endif
+		if myitem < w:
+			step w
+		else:
+			if e == nothing or
+			 myitem > e:
+				step e
+			endif
+		endif
+		if myitem < w:
+			step w
+		else:
+			if e == nothing or
+			 myitem > e:
+				step e
+			else:
+				jump a
+			endif
+		endif
+		if myitem < w:
+			step w
+		else:
+			if e == nothing or
+			 myitem > e:
+				step e
+			endif
+		endif
+		a:
+		if myitem < w:
+			step w
+		else:
+			if e == nothing or
+			 myitem > e:
+				step e
+			endif
+		endif
+		if myitem < w:
+			step w
+		else:
+			if e == nothing or
+			 myitem > e:
+				step e
+			endif
+		endif
+		if myitem < w:
+			step w
+		else:
+			if e == nothing or
+			 myitem > e:
+				step e
+			endif
+		endif
+		if myitem < w:
+			step w
+		else:
+			if e == nothing or
+			 myitem > e:
+				step e
+			endif
+		endif
+		if myitem < w:
+			step w
+		else:
+			if e == nothing or
+			 myitem > e:
+				step e
+			endif
+		endif
+		if myitem < w:
+			step w
+		else:
+			if e == nothing or
+			 myitem > e:
+				step e
+			endif
+		endif
+		if myitem < w:
+			step w
+		else:
+			if e == nothing or
+			 myitem > e:
+				step e
+			endif
+		endif
+		drop
+	endif
+	step w
+	if myitem < w:
+		jump b
+	endif
+	if e == nothing or
+	 myitem > e:
+		jump c
+	endif
+	if myitem < w:
+		b:
+		d:
+		f:
+		g:
+		k:
+		m:
+		step w
+		n:
+		if myitem < w:
+			jump d
+		endif
+		if e == nothing or
+		 myitem > e:
+			jump e
+		endif
+		if myitem < w:
+			jump f
+		endif
+		i:
+		if myitem < w:
+			jump g
+		endif
+		if e == nothing or
+		 myitem > e:
+			c:
+			e:
+			h:
+			j:
+			l:
+			step e
+			if e == nothing or
+			 myitem > e:
+				jump h
+			endif
+			jump i
+		endif
+		if e == nothing or
+		 myitem > e:
+			jump j
+		endif
+		end
+	endif
+	if myitem < w:
+		jump k
+	endif
+	if e == nothing or
+	 myitem > e:
+		jump l
+	endif
+	if myitem < w:
+		jump m
+	endif
+	jump n
+endif
+step e
+if myitem > e:
+	jump o
+endif
+if w == nothing or
+ myitem < w:
+	jump p
+endif
+if myitem > e:
+	jump q
+endif
+if myitem > e:
+	jump r
+endif
+if w == nothing or
+ myitem < w:
+	jump s
+endif
+if myitem > e:
+	o:
+	q:
+	r:
+	t:
+	v:
+	w:
+	step e
+endif
+if myitem > e:
+	jump t
+endif
+if w == nothing or
+ myitem < w:
+	jump u
+endif
+if myitem > e:
+	jump v
+endif
+y:
+if myitem > e:
+	jump w
+endif
+if w == nothing or
+ myitem < w:
+	p:
+	s:
+	u:
+	x:
+	z:
+	step w
+	if w == nothing or
+	 myitem < w:
+		jump x
+	endif
+	jump y
+endif
+if w == nothing or
+ myitem < w:
+	jump z
+endif
+end

@@ -1,14 +1,34 @@
 # Solutions to Try in the Real Game
 
 Programs that should take a row of the record tables and only need the
-game to confirm it. At present there is none. The game has kept every
-program that stood here, 49 of them on 2026-12-30 and 39 on 2027-01-01,
-and their rows are in the [README](README.md) now, but for two steps of
-Year 54 that came out level with it.
+game to confirm it. The game has kept every program that stood here
+before, 49 of them on 2026-12-30 and 39 on 2027-01-01, and their rows
+are in the [README](README.md) now, but for two steps of Year 54 that
+came out level with it. One new record has been found since, and one
+program for the table of 50 to 99 percent.
 
-A new candidate gets a list and an entry here as soon as it is found.
-Until then this page only says how to test one and how to read an entry,
-and it keeps some programs that nobody needs to hurry to play.
+## First: one new record
+
+|  # | Level | Paste this | The game should show | The record now | Note |
+|---:|:------|:-----------|:---------------------|:---------------|:-----|
+| 1 | Year 43 - Multiplication Table | [20 s](<SolutionsToTry/Year 43 - Multiplication Table - speed 20 at size 138.txt>) | **20 s**, 138 commands | 20 s, 208 commands | the same 20 s with 70 commands fewer |
+
+One kept run is enough to confirm each. Which of two programs is the
+faster one is decided by the average over many rounds of the model: see
+the end of the next section.
+
+## For the table of 50 to 99 percent
+
+Such programs lose a good part of their rounds, and the game keeps a
+completion only if at least 14 of its 25 random rounds are won. The last
+column says how many attempts in a hundred end with a kept completion,
+by the model; so a lost run or the message that it failed too often says
+nothing against a program. After every failed round go back to the
+elevator before the next try.
+
+|  # | Level | Paste this | The game should show | The row now | Kept |
+|---:|:------|:-----------|:---------------------|:------------|-----:|
+| 2 | Year 23 - Sorting Hall | [14-15 s](<SolutionsToTry/Year 23 - Sorting Hall - 50 percent speed 15 at size 146.txt>) | **14-15 s**, 146 commands | ~14 s, 23 commands | 51 of 100 |
 
 ## How to test one
 
@@ -60,7 +80,47 @@ the figures came about, one model update after another, are in
 
 ## The entries, in the order of the lists
 
-None at present.
+### [ ] Year 43 - Multiplication Table - speed 20 at size 138
+
+- **Paste-ready program:** [SolutionsToTry/Year 43 - Multiplication Table - speed 20 at size 138.txt](<SolutionsToTry/Year 43 - Multiplication Table - speed 20 at size 138.txt>)
+- Goal: the speed row with far fewer commands, **138** instead of 208
+  (motlin's program, shortened by us), at the same 20 s.
+- What is new: how the nine workers learn what to write. Each goes up a
+  column of its own and writes the multiples of its number. In the row's
+  program five of them had their numbers written out one by one. Now
+  everybody writes the first cell by itself and then twice takes four
+  numbers into its memory, which one loop for all writes down on the way
+  up. Who is who comes from a few free questions at the start: which
+  wall and which colleague is the nearest.
+- The walk up the columns and the loop are the row's.
+- Every run takes the same time: 1,312 ticks, 20.99 s, the last tick
+  that still shows 20. It wins 300 of 300 rounds of the model
+  (2027-01-02), and 79 of 300 with the workers' turns shuffled; the
+  row's program wins 82 of them.
+- Result: _not yet tested in the game_.
+
+### [ ] Year 23 - Sorting Hall - 50 percent speed 15 at size 146
+
+- **Paste-ready program:** [SolutionsToTry/Year 23 - Sorting Hall - 50 percent speed 15 at size 146.txt](<SolutionsToTry/Year 23 - Sorting Hall - 50 percent speed 15 at size 146.txt>)
+- Goal: the speed row of the table of 50 to 99 percent: **15.1 s** on
+  average, where the row's 23 commands (n05ucc4u) take 15.9. Its "~14"
+  was one lucky run.
+- What is new: it is our program of the main table, which sorts by
+  changing places with a neighbour, and it gives slow rounds up. Whoever
+  holds a very small or a very great number has the longest way. It
+  counts its own looks, and if it is still not home after sixteen of
+  them, it puts its cube down and the round is lost. Lost rounds do not
+  count for the time that the panel shows.
+- The runs vary. Over 6,000 rounds of the model (2027-01-02) it wins
+  62.8%, at a mean of 15.1 s; the row's program wins 51.0% of the same
+  rounds, at 15.9 s. With the workers' turns shuffled it wins 194 of
+  300.
+- The panel shows the mean of the won rounds among its 25: by the model
+  this program shows 15 s in six cases of ten and 14 in four; the row's
+  program shows 15 or 16. An attempt is kept in 51 cases of a hundred,
+  so a lost run or the message that it failed too often says nothing
+  against it.
+- Result: _not yet tested in the game_.
 
 ## Optional, after the lists
 
