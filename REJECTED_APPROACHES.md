@@ -1646,7 +1646,7 @@ is meant.
 | 15 | 747 | 687 | 699 | 15 cubes on five workers: nine squares deep in all for each at best, three lifts, three gives, and one look to tell who is who |
 | 16 | 459 | 437 | | the one shredder takes a cube every 100 ticks, so the first cube must be at its front after 181; only one way is that short, and on it the other two workers get no cube in time |
 | 18 | 437 | 374 | | the top cube leaves 17 ticks to spare, no time for a look, and without one all ten walk alike |
-| 19 | 1,641 | 1,624 | 1,637 | 37 sheets by five workers: two of them must go round eight times, at 207 ticks a round |
+| 19 | 1,641 | 1,624 | 1,637 | 37 sheets by five workers: two of them must go round eight times, at 207 ticks a round; a search over hand-overs by the floor (2027-01-01) found no program in time either, and a worker who walks into the shredder is not counted there (tried on 2027-01-02) |
 | 24 | 2,599 | 2,562 | 2,591 | a chain gives a cube every 163 ticks, 73 until the first worker has it and 90 for the next one's take, and a cube needs 66 from hand to hand |
 | 28 | 3,214 | 3,187 | 3,205 | only the way of the first carrier counts, and the best one saves 9 |
 | 30 | 3,963 | 3,874 | 3,896 | the second sheet at 164, then 57 more at 65 each (the queue's program shows 62 s) |
